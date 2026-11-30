@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-29T07:02:07Z",
+ "generado": "2026-11-30T03:02:02Z",
  "errores": [],
  "fed": [
   {
    "fecha": "2026-12-09",
    "subir": 95.5,
-   "bajar": 0.5,
-   "mantener": 4.0,
+   "bajar": 1.0,
+   "mantener": 3.5,
    "tasaImplicita": 4.12
   },
   {
@@ -14,7 +14,7 @@
    "subir": 94.5,
    "bajar": 4.5,
    "mantener": 1.0,
-   "tasaImplicita": 4.22
+   "tasaImplicita": 4.23
   }
  ],
  "liquidez": {
@@ -161,7 +161,7 @@
    "pcrOI": 1.28,
    "callWall": 740.0,
    "putWall": 730.0,
-   "gammaFlip": 734.68,
+   "gammaFlip": 734.1,
    "maxPain": 728.0,
    "vencimientoCercano": "2026-11-30",
    "escalera": [
@@ -346,12 +346,12 @@
     "precio": 7299,
     "callWall": 7416,
     "putWall": 7316,
-    "gammaFlip": 7363,
+    "gammaFlip": 7357,
     "maxPain": 7296
    },
    "odte": {
     "vencimiento": "2026-11-30",
-    "esHoy": false,
+    "esHoy": true,
     "base": "gamma",
     "gexTotal": -1.12,
     "callWall": 730.0,
@@ -379,7 +379,7 @@
    "pcrOI": 1.22,
    "callWall": 650.0,
    "putWall": 650.0,
-   "gammaFlip": 655.8,
+   "gammaFlip": 656.71,
    "maxPain": 655.0,
    "vencimientoCercano": "2026-11-30",
    "escalera": [
@@ -544,12 +544,12 @@
     "precio": 26740,
     "callWall": 26708,
     "putWall": 26708,
-    "gammaFlip": 26946,
+    "gammaFlip": 26983,
     "maxPain": 26913
    },
    "odte": {
     "vencimiento": "2026-11-30",
-    "esHoy": false,
+    "esHoy": true,
     "base": "gamma",
     "gexTotal": -0.01,
     "callWall": 650.0,
@@ -566,15 +566,15 @@
    }
   },
   "fuente": "Calculado por NanoFx con Alpaca: open interest diario (OCC) y gamma del feed indicativo (≈15 min de retraso). Niveles del índice convertidos desde SPY/QQQ.",
-  "calculado": "2026-11-29T07:02:36Z"
+  "calculado": "2026-11-30T03:02:36Z"
  },
  "ciclo": {
-  "actualizado": "2026-11-29T07:02:47Z",
-  "total": 33,
+  "actualizado": "2026-11-30T03:02:53Z",
+  "total": 31,
   "fase": "Expansión",
-  "cambio4": -18,
-  "cambio13": -48,
-  "lectura": "Expansión (+33). Lo que más empuja a expansión: beneficios empresariales (EE. UU.). Lo más débil: bonos basura: tendencia.",
+  "cambio4": -20,
+  "cambio13": -50,
+  "lectura": "Expansión (+31). Lo que más empuja a expansión: beneficios empresariales (EE. UU.). Lo más débil: bonos basura: tendencia.",
   "indicadores": [
    {
     "id": "pib_bono",
@@ -620,8 +620,8 @@
     "id": "hy_prima",
     "n": "Prima de riesgo de los bonos basura",
     "peso": 3,
-    "score": -18,
-    "valor": "3,77 % (+1,17 en 3 meses)",
+    "score": -15,
+    "valor": "3,77 % (+1,14 en 3 meses)",
     "nota": "Si falta dinero, la burbuja pincha primero en los bonos basura. Prima baja = tranquilidad; si se dispara, alarma.",
     "fecha": "2026-11-26",
     "frec": "a diario"
@@ -690,10 +690,10 @@
     "id": "petroleo",
     "n": "Petróleo (WTI)",
     "peso": 1,
-    "score": 23,
-    "valor": "87,59 $ · +3,4 % sobre su media de 1 año",
+    "score": -26,
+    "valor": "81,42 $ · -3,9 % sobre su media de 1 año",
     "nota": "Petróleo firme = demanda. (Un pico muy brusco también puede frenar el consumo.)",
-    "fecha": "2026-11-20",
+    "fecha": "2026-11-23",
     "frec": "a diario"
    }
   ],
@@ -1327,8 +1327,8 @@
     "v": 33
    },
    {
-    "fecha": "2026-11-29",
-    "v": 33
+    "fecha": "2026-11-30",
+    "v": 31
    }
   ],
   "fuente": "FRED (Reserva Federal de St. Louis): GDP, DGS10, DFF, WALCL, WRESBAL, BAMLH0A0HYM2, BAMLHYH0A0HYM2TRIV, SP500, CP, TOTBKCR, FYFSGDA188S, PCOPPUSDM, DCOILWTICO",
