@@ -10,7 +10,7 @@
       "fecha": "2026-11-30",
       "horaUtc": "14:45",
       "impacto": "medio",
-      "nota": "Último día hábil de noviembre.",
+      "nota": "Último día hábil de noviembre. Publicación aún no confirmada en fuentes consultadas.",
       "pais": "EE. UU.",
       "previsto": "54,2 (estimación TMT Market Report; otra fuente apunta a 55,0, sin consenso oficial único de Investing.com)",
       "previstoNum": 54.2
@@ -225,7 +225,7 @@
       "impacto": "alto",
       "nota": "Reunión de dos días, confirmada 8-9 de diciembre de 2026. Semana siguiente (7-11 dic).",
       "pais": "EE. UU.",
-      "previsto": "probabilidad de subida 95,5% según Kalshi (motor de datos)",
+      "previsto": "probabilidad de subida 97,5% según Kalshi (motor de datos)",
       "previstoNum": null
     },
     {
@@ -245,9 +245,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-11-30T15:49:05Z",
+    "actualizado": "2026-11-30T17:51:44Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi, con la tasa implícita sin cambios en el 4,12%. Para la reunión de enero de 2027 también se mantiene en el 94,5% (tasa implícita 4,23%).",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi, sin cambios frente a la última lectura, con la tasa implícita también estable en el 4,12%. Para la reunión de enero de 2027 se mantiene igualmente en el 94,5% (tasa implícita 4,23%).",
     "reuniones": [
       {
         "bajar": 1,
@@ -666,204 +666,204 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, sesión de Nueva York (12:15 ET aprox.)",
-      "changePct": 0.6,
+      "changeNote": "en vivo, derivado del ETF SPY vía Alpaca (≈13:15 hora de Nueva York)",
+      "changePct": 1,
       "claves": [
-        "Call wall en 7.509 (ETF SPY 750,0 $); put wall en 7.009 (ETF SPY 700,0 $), sin cambios.",
-        "Gamma flip en 7.337 (ETF SPY 732,78 $): el precio en vivo (7.315) vuelve a quedar por debajo, en zona de gamma negativa.",
-        "Max pain en 7.289 (ETF SPY 728,0 $); gexTotal -0,24 mil M$ por 1 % (antes +0,02, vuelve a terreno negativo); put/call OI 1,22 (antes 1,19); open interest del 25-nov.",
-        "0DTE de hoy: call wall 7.609, put wall 6.758, max pain 7.289, put/call OI 1,74 (antes 1,69)."
+        "Call wall en 7.509 (ETF SPY 750,0 $) y put wall en 7.309 (ETF SPY 730,0 $): el put wall sube desde 7.009, estrechando el rango.",
+        "Gamma flip en 7.343 (ETF SPY 733,39 $): el índice vuelve a gamma positiva (antes negativa), lo que suele amortiguar los movimientos.",
+        "Max pain en 7.289; gexTotal +0,33 mil M$ por 1 % (antes -0,24), de vuelta a terreno positivo; put/call OI 1,18 (antes 1,22); open interest del 25-nov.",
+        "0DTE de hoy: call wall 7.609, put wall 6.758, max pain 7.289, put/call OI 1,66 (antes 1,74)."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1718,
+        "contratos": 1683,
         "escalera": [
           {
-            "gex": -6.9,
-            "strike": 709
-          },
-          {
-            "gex": -266,
-            "strike": 710
-          },
-          {
-            "gex": 1.1,
-            "strike": 711
-          },
-          {
-            "gex": -55.4,
+            "gex": -56.9,
             "strike": 712
           },
           {
-            "gex": -14.3,
+            "gex": -16.4,
             "strike": 713
           },
           {
-            "gex": 2.9,
+            "gex": -4.4,
             "strike": 714
           },
           {
-            "gex": -48.4,
+            "gex": -63.7,
             "strike": 715
           },
           {
-            "gex": -25.5,
+            "gex": -29.3,
             "strike": 716
           },
           {
-            "gex": 51.4,
+            "gex": 42.7,
             "strike": 717
           },
           {
-            "gex": -54.5,
+            "gex": -55.9,
             "strike": 718
           },
           {
-            "gex": 48.2,
+            "gex": 23.6,
             "strike": 719
           },
           {
-            "gex": -176.1,
+            "gex": -169.1,
             "strike": 720
           },
           {
-            "gex": 26.1,
+            "gex": 24.5,
             "strike": 721
           },
           {
-            "gex": 48.5,
+            "gex": 43,
             "strike": 722
           },
           {
-            "gex": -90.7,
+            "gex": -92.5,
             "strike": 723
           },
           {
-            "gex": 28,
+            "gex": 15.9,
             "strike": 724
           },
           {
-            "gex": -63,
+            "gex": -66.1,
             "strike": 725
           },
           {
-            "gex": -12.4,
+            "gex": -13.8,
             "strike": 726
           },
           {
-            "gex": 73.4,
+            "gex": 71.8,
             "strike": 727
           },
           {
-            "gex": 16,
+            "gex": 13.8,
             "strike": 728
           },
           {
-            "gex": -3.8,
+            "gex": -8,
             "strike": 729
           },
           {
-            "gex": -194.6,
+            "gex": -202.4,
             "strike": 730
           },
           {
-            "gex": 56.8,
+            "gex": 57.4,
             "strike": 731
           },
           {
-            "gex": 37.6,
+            "gex": 39.6,
             "strike": 732
           },
           {
-            "gex": 56.1,
+            "gex": 60.7,
             "strike": 733
           },
           {
-            "gex": 79.4,
+            "gex": 86.1,
             "strike": 734
           },
           {
-            "gex": -140,
+            "gex": -145.3,
             "strike": 735
           },
           {
-            "gex": 46.9,
+            "gex": 53.5,
             "strike": 736
           },
           {
-            "gex": 13.3,
+            "gex": 18.9,
             "strike": 737
           },
           {
-            "gex": 8.1,
+            "gex": 10.9,
             "strike": 738
           },
           {
-            "gex": 38,
+            "gex": 44.6,
             "strike": 739
           },
           {
-            "gex": 264,
+            "gex": 321.7,
             "strike": 740
           },
           {
-            "gex": 17.6,
+            "gex": 22.8,
             "strike": 741
           },
           {
-            "gex": 49.3,
+            "gex": 60.3,
             "strike": 742
           },
           {
-            "gex": 92.8,
+            "gex": 112.8,
             "strike": 743
           },
           {
-            "gex": 32.5,
+            "gex": 38.8,
             "strike": 744
           },
           {
-            "gex": 81.3,
+            "gex": 110.3,
             "strike": 745
           },
           {
-            "gex": 47.8,
+            "gex": 57.8,
             "strike": 746
           },
           {
-            "gex": 16.8,
+            "gex": 25.9,
             "strike": 747
           },
           {
-            "gex": 6.1,
+            "gex": 7.8,
             "strike": 748
           },
           {
-            "gex": 26.8,
+            "gex": 32,
             "strike": 749
           },
           {
-            "gex": 361.2,
+            "gex": 415.3,
             "strike": 750
           },
           {
-            "gex": 2.3,
+            "gex": 5.1,
             "strike": 751
           },
           {
-            "gex": 1.7,
+            "gex": 2.8,
             "strike": 752
+          },
+          {
+            "gex": 4.5,
+            "strike": 753
+          },
+          {
+            "gex": 4.8,
+            "strike": 754
+          },
+          {
+            "gex": 55.9,
+            "strike": 755
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 732.78,
-        "gexTotal": -0.24,
+        "gammaFlip": 733.39,
+        "gexTotal": 0.33,
         "indice": {
           "callWall": 7509,
-          "gammaFlip": 7337,
+          "gammaFlip": 7343,
           "maxPain": 7289,
-          "precio": 7315,
-          "putWall": 7009
+          "precio": 7347,
+          "putWall": 7309
         },
         "maxPain": 728,
         "odte": {
@@ -879,91 +879,75 @@
             "putWall": 6758
           },
           "maxPain": 728,
-          "pcrOI": 1.74,
+          "pcrOI": 1.66,
           "putWall": 675,
           "vencimiento": "2026-11-30"
         },
         "oiFecha": "2026-11-25",
-        "pcrOI": 1.22,
-        "precio": 730.6,
-        "putWall": 700,
+        "pcrOI": 1.18,
+        "precio": 733.85,
+        "putWall": 730,
         "ratioFecha": "2026-11-27",
         "ratioIndice": 10.0122,
-        "regimen": "negativa",
+        "regimen": "positiva",
         "vencimientoCercano": "2026-11-30"
       },
       "id": "SPX",
-      "lectura": "El motor de opciones (recalculado a las 16:50 UTC) muestra al S&P 500 de vuelta en gamma negativa: gexTotal -0,24 mil M$ por 1% (antes +0,02), con el precio en vivo (7.315) por debajo del gammaflip (7.337). El put/call OI sube a 1,22 (antes 1,19) y el 0DTE a 1,74 (antes 1,69), señal de algo más de cobertura bajista. La Fed de Kevin Warsh mantiene en el 97,5% (Kalshi) la probabilidad de una subida el 9 de diciembre. El ISM manufacturero de mañana y el informe de empleo del viernes siguen siendo las referencias clave. Sesgo neutral: el mercado vuelve a fluctuar en zona de gamma negativa.",
+      "lectura": "El motor de opciones (recalculado a las 17:52 UTC) muestra al S&P 500 de vuelta en gamma positiva: gexTotal +0,33 mil M$ por 1% (antes -0,24), con el precio en vivo (≈7.347) por encima del gammaflip (7.343). El put/call OI baja a 1,18 (antes 1,22) y el 0DTE a 1,66 (antes 1,74), señal de algo menos de cobertura bajista. La Fed de Kevin Warsh mantiene en el 97,5% (Kalshi) la probabilidad de una subida el 9 de diciembre, sin cambios. El ISM manufacturero de mañana y el informe de empleo del viernes siguen siendo las referencias clave; Nvidia pierde hoy la corona de mayor empresa del mundo frente a Apple. Sesgo neutral, con el mercado de vuelta en zona de gamma positiva.",
       "levels": {
         "callWall": 7509,
-        "gammaFlip": 7337,
+        "gammaFlip": 7343,
         "maxPain": 7289,
-        "putWall": 7009
+        "putWall": 7309
       },
       "name": "S&P 500",
-      "netGex": "negativa (-0,24 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-25)",
-      "precio": 7315,
-      "regime": "negativa",
-      "regimen": "negativa",
-      "score": -8,
+      "netGex": "positiva (0,33 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-25)",
+      "precio": 7347,
+      "regime": "positiva",
+      "regimen": "positiva",
+      "score": 4,
       "sesgo": "neutral",
-      "spot": 7315
+      "spot": 7347
     },
     {
-      "changeNote": "en vivo, sesión de Nueva York (12:15 ET aprox.)",
-      "changePct": 1,
+      "changeNote": "en vivo, derivado del ETF QQQ vía Alpaca (≈13:15 hora de Nueva York)",
+      "changePct": 1.6,
       "claves": [
-        "Call wall en 27.925 (ETF QQQ 680,0 $); put wall en 26.693 (ETF QQQ 650,0 $), sin cambios.",
-        "Gamma flip en 26.980 (ETF QQQ 656,99 $): el precio en vivo (26.918) queda justo por debajo, en zona de gamma negativa.",
-        "Max pain en 26.899 (ETF QQQ 655,0 $); gexTotal -0,03 mil M$ por 1 % (antes +0,03); put/call OI 1,08 (antes 1,07); open interest del 25-nov.",
-        "0DTE de hoy: call wall 27.720, put wall 25.051, max pain 26.899, put/call OI 0,83, sin cambios."
+        "Call wall en 27.925 y put wall en 26.693 (ETF QQQ 680,0 $/650,0 $), sin cambios.",
+        "Gamma flip en 26.890 (ETF QQQ 654,78 $): el índice pasa a gamma positiva (antes negativa, 26.980).",
+        "Max pain en 26.899; gexTotal +0,38 mil M$ por 1 % (antes -0,03), de vuelta a terreno positivo; put/call OI 0,98 (antes 1,08); open interest del 25-nov.",
+        "0DTE de hoy: call wall 27.720, put wall 25.051, max pain 26.899, put/call OI 0,77 (antes 0,83)."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1676,
+        "contratos": 1660,
         "escalera": [
           {
-            "gex": -0.6,
-            "strike": 636
-          },
-          {
-            "gex": 0.2,
-            "strike": 637
-          },
-          {
-            "gex": -3.7,
-            "strike": 638
-          },
-          {
-            "gex": 2,
-            "strike": 639
-          },
-          {
-            "gex": -210.2,
+            "gex": -204.6,
             "strike": 640
           },
           {
-            "gex": -1.7,
+            "gex": -1.2,
             "strike": 641
           },
           {
-            "gex": 32.9,
+            "gex": 29.5,
             "strike": 642
           },
           {
-            "gex": 2.8,
+            "gex": 2.4,
             "strike": 643
           },
           {
-            "gex": 5.9,
+            "gex": 4.8,
             "strike": 644
           },
           {
-            "gex": -92,
+            "gex": -93.2,
             "strike": 645
           },
           {
-            "gex": 10.1,
+            "gex": 8,
             "strike": 646
           },
           {
@@ -971,126 +955,142 @@
             "strike": 647
           },
           {
-            "gex": 10.7,
+            "gex": 10.4,
             "strike": 648
           },
           {
-            "gex": 0.6,
+            "gex": 0.7,
             "strike": 649
           },
           {
-            "gex": -95.2,
+            "gex": -94.7,
             "strike": 650
           },
           {
-            "gex": 5.6,
+            "gex": 5.4,
             "strike": 651
           },
           {
-            "gex": 8.5,
+            "gex": 8.4,
             "strike": 652
           },
           {
-            "gex": 34,
+            "gex": 34.3,
             "strike": 653
           },
           {
-            "gex": 2.5,
+            "gex": 2.3,
             "strike": 654
           },
           {
-            "gex": 10.9,
+            "gex": 11.6,
             "strike": 655
           },
           {
-            "gex": 7.3,
+            "gex": 7.5,
             "strike": 656
           },
           {
-            "gex": 8.5,
+            "gex": 8.7,
             "strike": 657
           },
           {
-            "gex": 6.2,
+            "gex": 6.6,
             "strike": 658
           },
           {
-            "gex": 4.6,
+            "gex": 4.8,
             "strike": 659
           },
           {
-            "gex": 73.7,
+            "gex": 78.2,
             "strike": 660
           },
           {
-            "gex": 7.8,
+            "gex": 8.4,
             "strike": 661
           },
           {
-            "gex": 4,
+            "gex": 4.7,
             "strike": 662
           },
           {
-            "gex": 2.3,
+            "gex": 2.9,
             "strike": 663
           },
           {
-            "gex": 2.3,
+            "gex": 2.7,
             "strike": 664
           },
           {
-            "gex": 95.8,
+            "gex": 110.6,
             "strike": 665
           },
           {
-            "gex": 8.5,
+            "gex": 10.4,
             "strike": 666
           },
           {
-            "gex": 8.5,
+            "gex": 10.2,
             "strike": 667
           },
           {
-            "gex": 6.4,
+            "gex": 7.6,
             "strike": 668
           },
           {
-            "gex": 14.5,
+            "gex": 15.9,
             "strike": 669
           },
           {
-            "gex": 186.8,
+            "gex": 200.9,
             "strike": 670
           },
           {
-            "gex": 11.2,
+            "gex": 12.5,
             "strike": 671
           },
           {
-            "gex": 5.1,
+            "gex": 6.6,
             "strike": 672
           },
           {
-            "gex": 9.2,
+            "gex": 10,
             "strike": 673
           },
           {
-            "gex": 5.6,
+            "gex": 6.7,
             "strike": 674
           },
           {
-            "gex": 19.6,
+            "gex": 31.4,
             "strike": 675
+          },
+          {
+            "gex": 3.6,
+            "strike": 676
+          },
+          {
+            "gex": 8.6,
+            "strike": 677
+          },
+          {
+            "gex": 10.1,
+            "strike": 678
+          },
+          {
+            "gex": 44.5,
+            "strike": 679
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 656.99,
-        "gexTotal": -0.03,
+        "gammaFlip": 654.78,
+        "gexTotal": 0.38,
         "indice": {
           "callWall": 27925,
-          "gammaFlip": 26980,
+          "gammaFlip": 26890,
           "maxPain": 26899,
-          "precio": 26918,
+          "precio": 27085,
           "putWall": 26693
         },
         "maxPain": 655,
@@ -1107,39 +1107,39 @@
             "putWall": 25051
           },
           "maxPain": 655,
-          "pcrOI": 0.83,
+          "pcrOI": 0.77,
           "putWall": 610,
           "vencimiento": "2026-11-30"
         },
         "oiFecha": "2026-11-25",
-        "pcrOI": 1.08,
-        "precio": 655.48,
+        "pcrOI": 0.98,
+        "precio": 659.53,
         "putWall": 650,
         "ratioFecha": "2026-11-27",
         "ratioIndice": 41.0667,
-        "regimen": "negativa",
+        "regimen": "positiva",
         "vencimientoCercano": "2026-11-30"
       },
       "id": "NDX",
-      "lectura": "El motor de opciones (recalculado a las 16:50 UTC) muestra al Nasdaq 100 también de vuelta en gamma negativa: gexTotal -0,03 mil M$ por 1% (antes +0,03), con el precio en vivo (26.918) justo por debajo del gammaflip (26.980). Call wall en 27.925 y put wall en 26.693 siguen marcando el rango. Pesan los aranceles Sección 301 de Trump sobre semiconductores y la comparecencia de Jensen Huang ante el Congreso, confirmada para el 1-2 de diciembre. El ISM manufacturero de mañana y el informe de empleo del viernes son las próximas referencias clave. Sesgo neutral.",
+      "lectura": "El motor de opciones (recalculado a las 17:52 UTC) muestra al Nasdaq 100 también de vuelta en gamma positiva: gexTotal +0,38 mil M$ por 1% (antes -0,03), con el precio en vivo (≈27.085) por encima del gammaflip (26.890). Call wall en 27.925 y put wall en 26.693 siguen marcando el rango. Nvidia pierde hoy la corona de mayor empresa del mundo frente a Apple, en un día en que los aranceles Sección 301 sobre semiconductores y la comparecencia de Jensen Huang ante el Congreso (1-2 dic) siguen pesando sobre el sector. El ISM manufacturero de mañana y el informe de empleo del viernes son las próximas referencias clave. Sesgo neutral, con el mercado de vuelta en zona de gamma positiva.",
       "levels": {
         "callWall": 27925,
-        "gammaFlip": 26980,
+        "gammaFlip": 26890,
         "maxPain": 26899,
         "putWall": 26693
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-0,03 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-25)",
-      "precio": 26918,
-      "regime": "negativa",
-      "regimen": "negativa",
-      "score": -2,
+      "netGex": "positiva (0,38 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-25)",
+      "precio": 27085,
+      "regime": "positiva",
+      "regimen": "positiva",
+      "score": 6,
       "sesgo": "neutral",
-      "spot": 26918
+      "spot": 27085
     }
   ],
   "liquidez": {
-    "actualizado": "2026-11-30T15:49:05Z",
+    "actualizado": "2026-11-30T17:51:44Z",
     "balance": 6732,
     "d4": 84,
     "dBalance": -9.5,
@@ -1151,7 +1151,7 @@
     "fecha4": "2026-10-28",
     "fechaPrev": "2026-11-18",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente se mantiene elevado en 22.750 millones $ (27 de noviembre) y el RRP diario en 350 millones $, señal de tensión puntual de liquidez que persiste.",
+    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente se mantiene elevado en 22.750 millones $ (27 de noviembre) y el RRP diario en 350 millones $, señal de tensión puntual de liquidez que persiste. Sin cambios desde la última lectura; el próximo dato (H.4.1) se publica el jueves 4 de diciembre.",
     "neta": 5829.7,
     "repo": 22.75,
     "repoFecha": "2026-11-27",
@@ -1274,6 +1274,17 @@
   "noticias": [
     {
       "activos": {
+        "NQ": "bajista"
+      },
+      "fuente": "Yahoo Finance",
+      "impacto": "alto",
+      "resumen": "La capitalización de Nvidia cae por debajo de la de Apple mientras el sector de semiconductores sigue bajo presión por los aranceles Sección 301.",
+      "titular": "Nvidia pierde la corona de mayor empresa del mundo frente a Apple en plena sesión",
+      "ts": "2026-11-30T18:00:00Z",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html"
+    },
+    {
+      "activos": {
         "NQ": "alcista",
         "SPX": "alcista"
       },
@@ -1286,6 +1297,17 @@
     },
     {
       "activos": {
+        "EURUSD": "bajista"
+      },
+      "fuente": "TradingNews",
+      "impacto": "medio",
+      "resumen": "El mercado asigna ya casi un 99% de probabilidad a una subida de la Fed el 9 de diciembre, lo que refuerza al dólar.",
+      "titular": "El EUR/USD cae a 1,0951 tras una inflación francesa y española más suave de lo esperado",
+      "ts": "2026-11-30T15:30:00Z",
+      "url": "https://www.tradingnews.com/news/eur-usd-slides-to-1-0951-on-soft-french-spanish-cpi-close-above-1-1006-opens-1-1100-usd-target"
+    },
+    {
+      "activos": {
         "NQ": "alcista",
         "SPX": "alcista"
       },
@@ -1295,6 +1317,17 @@
       "titular": "Wall Street extiende el rebote: S&P 500 +0,3% y Nasdaq Composite +0,55% en la apertura",
       "ts": "2026-11-30T15:00:00Z",
       "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+    },
+    {
+      "activos": {
+        "XAU": "alcista"
+      },
+      "fuente": "Yahoo Finance",
+      "impacto": "medio",
+      "resumen": "Cotiza en torno a 3.623 $/oz, aunque encara su tercera caída mensual consecutiva.",
+      "titular": "El oro logra su primera subida semanal pese a la esperada subida de tipos de la Fed",
+      "ts": "2026-11-30T13:30:00Z",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html"
     },
     {
       "activos": {
@@ -1317,6 +1350,17 @@
       "titular": "Nvidia cae en premercado ante la comparecencia de Huang en el Congreso, prevista el 1 de diciembre",
       "ts": "2026-11-30T12:30:00Z",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "Bitcoin.com",
+      "impacto": "medio",
+      "resumen": "Bitcoin cae por debajo de los 59.000 $ tras conocerse la exclusión de Strategy del MSCI, que agrava las dudas sobre la demanda institucional.",
+      "titular": "La salida de Strategy del índice MSCI profundiza las dudas sobre la demanda de bitcoin",
+      "ts": "2026-11-30T11:00:00Z",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
     },
     {
       "activos": {
@@ -1397,86 +1441,42 @@
       "titular": "Las salidas de los ETF de bitcoin tocan un récord de 5.780 millones $ en noviembre",
       "ts": "2026-11-30T07:15:00Z",
       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "WOL / CNBC",
-      "impacto": "medio",
-      "resumen": "S&P 500 futuros pasan a +0,15% y Nasdaq 100 futuros a +0,3%, recortando las subidas de hasta +0,76%/+1,07% de la madrugada.",
-      "titular": "Los futuros de Wall Street moderan su avance antes de la apertura europea",
-      "ts": "2026-11-30T07:00:00Z",
-      "url": "https://www.wol.com/2026/11/30/stock-market-today-live-updates-html-4/"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "FNArena",
-      "impacto": "medio",
-      "resumen": "El rendimiento del bono del Tesoro a 10 años repunta al 4,93% y las acciones de Anthropic cotizan en torno a 92 $, por encima de los 83 $ de la OPV pero lejos del máximo de 111,50 $ del primer día.",
-      "titular": "El bono a 10 años sube al 4,93% mientras Anthropic cotiza cerca de 92 $ tras su salida a bolsa",
-      "ts": "2026-11-30T06:30:00Z",
-      "url": "https://fnarena.com/2026/11/30/the-monday-report-30-november-2026/"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "Investing.com",
-      "impacto": "medio",
-      "resumen": "Bitcoin cotiza cerca de 59.000 $ tras un mes de salidas récord de más de 5.000 millones $ en los ETF al contado.",
-      "titular": "Bitcoin ronda los 59.000 $ en medio de un debate sobre si ya tocó suelo",
-      "ts": "2026-11-30T06:00:00Z",
-      "url": "https://investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
-    },
-    {
-      "activos": {},
-      "fuente": "FXStreet/BOJ",
-      "impacto": "bajo",
-      "resumen": "El gobernador del Banco de Japón afirma en Nagoya que evaluará cada reunión, incluida la de diciembre, vigilando riesgos de inflación pese al impacto de Oriente Medio en la economía japonesa.",
-      "titular": "Ueda dice que Japón se recupera con moderación y sopesará subir tipos en diciembre",
-      "ts": "2026-11-30T05:35:00Z",
-      "url": "https://www.fxstreet.com/news/bojs-ueda-says-will-assess-how-far-rate-is-from-neutral-by-monitoring-survey-results-and-data-202611300535"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,74.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,66.",
         "valor": "7609"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,74.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,66.",
         "valor": "6758"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,74.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 1,66.",
         "valor": "7289"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,83.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,77.",
         "valor": "27720"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,83.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,77.",
         "valor": "25051"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,83.",
+        "nota": "Vencimiento de hoy, lunes 30 de noviembre, base open interest. Put/call OI: 0,77.",
         "valor": "26899"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 30 de noviembre (base open interest, motor recalculado a las 16:50 UTC). En el S&P 500 el put/call OI 0DTE sube a 1,74 (antes 1,69), con call wall 7.609, put wall 6.758 y max pain 7.289, sin cambios en los niveles. En el Nasdaq 100 el call wall 0DTE se mantiene en 27.720 y el put wall en 25.051, con max pain en 26.899 y put/call OI en 0,83, sin cambios. El open interest de referencia sigue siendo el del 25 de noviembre."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 30 de noviembre (base open interest, motor recalculado a las 17:52 UTC). En el S&P 500 el put/call OI 0DTE baja a 1,66 (antes 1,74), con call wall 7.609, put wall 6.758 y max pain 7.289, sin cambios en los niveles. En el Nasdaq 100 el call wall 0DTE se mantiene en 27.720 y el put wall en 25.051, con max pain en 26.899 y put/call OI en 0,77 (antes 0,83). El open interest de referencia sigue siendo el del 25 de noviembre."
   },
   "politica": {
     "actualizado": "2026-11-30T15:51:56Z",
@@ -1576,51 +1576,51 @@
       }
     ]
   },
-  "resumen": "Son las 17:15 UTC (12:15 hora de Nueva York, 17:15 Canarias) del lunes 30 de noviembre de 2026, en plena sesión de Wall Street. El S&P 500 cotiza en torno a 7.315 puntos (+0,6%) y el Nasdaq 100 cerca de 26.918 (+1,0%), extendiendo el rebote de Black Friday. El motor de opciones (recalculado a las 16:50 UTC) muestra a ambos índices de vuelta en gamma negativa tras la breve incursión en positivo de la hora anterior (S&P 500: -0,24 mil M$ por 1%; Nasdaq 100: -0,03). La Fed de Kevin Warsh mantiene en el 97,5% (Kalshi) la probabilidad de una subida el 9 de diciembre. Trump mantiene la presión arancelaria (aranceles Sección 301, comentarios abiertos hasta el 5 de enero de 2027) y sobre la Fed, mientras Bessent conserva su cuarta advertencia dovish del mes. El oro se mantiene cerca de 3.655-3.700 $/oz sin romper esa resistencia, el petróleo WTI ronda 83-84 $/barril camino de su primera caída mensual desde junio, bitcoin se mantiene en la zona de 59.000-60.000 $ con salidas récord de ETF en noviembre (5.780 millones $) y el euro sigue bajo presión cerca de mínimos anuales (en torno a 1,089-1,094 $) ante las apuestas de una Fed más dura. La comparecencia de Jensen Huang ante el Congreso está confirmada para el 1-2 de diciembre, no hoy. El ISM manufacturero de mañana y el informe de empleo del viernes (90 mil nóminas esperadas frente a 165 mil previas) son las próximas referencias clave de la semana.",
+  "resumen": "Son las 18:21 UTC (13:21 hora de Nueva York, 18:21 Canarias) del lunes 30 de noviembre de 2026, en plena sesión de Wall Street. El S&P 500 cotiza en torno a 7.347 puntos (+1,0%) y el Nasdaq 100 cerca de 27.085 (+1,6%), extendiendo el rebote de Black Friday; Nvidia pierde hoy la corona de mayor empresa del mundo frente a Apple. El motor de opciones (recalculado a las 17:52 UTC) muestra a ambos índices de vuelta en gamma positiva tras la fase negativa de la hora anterior (S&P 500: +0,33 mil M$ por 1%; Nasdaq 100: +0,38). La Fed de Kevin Warsh mantiene en el 97,5% (Kalshi) la probabilidad de una subida el 9 de diciembre, sin cambios. El euro cae a 1,0951 $ tras una inflación francesa y española más suave de lo esperado, camino de fuertes ganancias mensuales para el dólar. El oro logra su primera subida semanal (en torno a 3.620-3.660 $/oz) pese a la esperada subida de la Fed, el petróleo WTI ronda 83-84 $/barril camino de su primera caída mensual desde junio, y bitcoin cae por debajo de los 59.000 $ tras la exclusión de Strategy del índice MSCI, que se suma a las salidas récord de ETF en noviembre (5.780 millones $). La comparecencia de Jensen Huang ante el Congreso sigue confirmada para el 1-2 de diciembre, no hoy. El ISM manufacturero de mañana y el informe de empleo del viernes (90 mil nóminas esperadas frente a 165 mil previas) son las próximas referencias clave de la semana.",
   "semana": {
     "activos": [
       {
-        "cambio": "De 22 a 24 (+2): el rebote de Black Friday se extiende el lunes (futuros ES +0,53%) y Bessent suma ya cuatro advertencias dovish, compensando el riesgo arancelario de Trump y el 95,5% de probabilidad de subida de la Fed el 9-dic.",
-        "expectativa": "El calendario (dólar esperado -31) favorece al S&P 500 vía unas nóminas mucho más débiles esperadas (90 mil frente a 165 mil), aunque la Fed sube al 97,5% la probabilidad de subida el 9-dic y el motor de gamma vuelve a régimen negativo tras la breve incursión positiva de esta mañana; la liquidez con tendencia positiva de 4 semanas (+84.000 M$) matiza el riesgo.",
+        "cambio": "De 24 a 27 (+3): el motor de opciones pasa a gamma positiva en ambos índices (antes negativa), lo que suele amortiguar los movimientos, mientras el rebote de Black Friday se extiende y Nvidia pierde la corona de mayor empresa del mundo frente a Apple.",
+        "expectativa": "El calendario (dólar esperado -31) favorece al S&P 500 vía unas nóminas mucho más débiles esperadas (90 mil frente a 165 mil), y el motor de gamma vuelve a régimen positivo; la Fed sube al 97,5% la probabilidad de subida el 9-dic y la liquidez con tendencia positiva de 4 semanas (+84.000 M$) matizan el cuadro.",
         "id": "SPX",
-        "score": 24,
+        "score": 27,
         "scoreInicial": 22,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 17 a 22 (+5): el Nasdaq Composite cerró el viernes +2,31% y los futuros extienden las ganancias (+1,00%) con los semiconductores liderando tras el regreso de Jensen Huang, aunque el riesgo arancelario Sección 301 antes de su comparecencia ante el Congreso (1-2 dic) limita la fuerza de la señal.",
-        "expectativa": "El saldo del calendario también favorece levemente al Nasdaq 100 vía un dólar algo más débil, pero el aviso de Warsh sobre valoraciones de IA, los aranceles Sección 301 sobre semiconductores y el regreso a gamma negativa matizan el optimismo técnico de la semana pasada.",
+        "cambio": "De 22 a 26 (+4): el Nasdaq 100 extiende las ganancias (+1,6% en vivo) y el motor de gamma pasa a régimen positivo, aunque Nvidia pierde hoy la corona de mayor empresa del mundo frente a Apple y los aranceles Sección 301 sobre semiconductores limitan la fuerza de la señal.",
+        "expectativa": "El saldo del calendario también favorece levemente al Nasdaq 100 vía un dólar algo más débil, y el regreso a gamma positiva mejora el cuadro técnico, pero el aviso de Warsh sobre valoraciones de IA y los aranceles sobre semiconductores matizan el optimismo.",
         "id": "NQ",
-        "score": 22,
+        "score": 26,
         "scoreInicial": 17,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 24 a 28 (+4): el oro extiende el rebote (en torno a 3.690 $, cerca de máximos de varias semanas) apoyado en la prima geopolítica (Hormuz, Ras Tanura) y ahora también en el aplazamiento de cuotas de la OPEP+, aunque el 95,5% de probabilidad de subida de la Fed sigue siendo el principal freno.",
-        "expectativa": "Un dólar algo más débil según el calendario, junto con la prima geopolítica sostenida y el impulso técnico tras testear los 3.700 $, deja un sesgo claramente alcista; la cuarta advertencia dovish de Bessent añade soporte.",
+        "cambio": "De 28 a 30 (+2): el oro logra su primera subida semanal pese al 97,5% de probabilidad de subida de la Fed, apoyado en la prima geopolítica y el aplazamiento de cuotas de la OPEP+.",
+        "expectativa": "Un dólar algo más débil según el calendario, junto con la prima geopolítica sostenida y la primera subida semanal confirmada, deja un sesgo claramente alcista.",
         "id": "XAU",
-        "score": 28,
+        "score": 30,
         "scoreInicial": 24,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 9 a 5: las salidas récord de los ETF de bitcoin en noviembre (5.390 millones $) y el 95,5% de probabilidad de subida de la Fed pesan más que el ligero sesgo de dólar débil del calendario; el precio se mantiene en la zona de 59.000-61.000 $ en pleno debate sobre si ya tocó suelo.",
-        "expectativa": "El calendario pesa poco para bitcoin frente al posicionamiento: las salidas de ETF compensan el sesgo de dólar débil, dejando un sesgo neutral con riesgo a la baja si la Fed confirma el tono duro.",
+        "cambio": "De 5 a 3: la salida de Strategy del índice MSCI se suma a las salidas récord de los ETF de bitcoin en noviembre (5.780 millones $) y pesa más que el ligero sesgo de dólar débil del calendario; el precio cae por debajo de los 59.000 $.",
+        "expectativa": "El calendario pesa poco para bitcoin frente al posicionamiento: la exclusión del MSCI y las salidas de ETF compensan el sesgo de dólar débil, dejando un sesgo neutral con riesgo a la baja si la Fed confirma el tono duro.",
         "id": "BTC",
-        "score": 5,
+        "score": 3,
         "scoreInicial": 9,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 2 a -4: el IPC preliminar alemán de noviembre sorprende a la baja (2,6% a/a frente al 2,7% esperado y 2,8% anterior), reforzando las apuestas de un BCE más suave, mientras la Fed mantiene el 95,5% de probabilidad de subida el 9-dic; el par retrocede a 1,0936 (-0,30%).",
-        "expectativa": "El saldo del calendario para el euro empeora a -64 tras la sorpresa a la baja del IPC alemán, aunque el saldo en EE. UU. se mantiene igual (dólar esperado -31) de cara al informe de empleo del viernes; el par arranca la semana con sesgo neutral-bajista.",
+        "cambio": "De -4 a -6: el EUR/USD cae a 1,0951 tras una inflación francesa y española más suave de lo esperado, que se suma a la sorpresa a la baja del IPC alemán; el mercado asigna ya casi un 99% de probabilidad a la subida de la Fed del 9-dic.",
+        "expectativa": "El saldo del calendario para el euro se mantiene en -64 tras las sorpresas a la baja de inflación en Francia, España y Alemania, aunque el saldo en EE. UU. se mantiene igual (dólar esperado -31) de cara al informe de empleo del viernes; el par mantiene un sesgo neutral-bajista.",
         "id": "EURUSD",
-        "score": -4,
+        "score": -6,
         "scoreInicial": 2,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 13 a 16: la OPEP+ aplazó la decisión de cuotas de 2027 y mantuvo sin cambios los objetivos del primer trimestre, sumándose a la tensión en Ormuz/Ras Tanura, mientras el WTI modera desde el pico de 86,53 $ de la semana pasada hacia los 84 $.",
+        "cambio": "Sin cambios desde la última lectura (16): la OPEP+ mantiene sin cambios las cuotas del primer trimestre de 2027 y la tensión en Ormuz/Ras Tanura persiste, mientras el WTI ronda 83-84 $.",
         "expectativa": "El petróleo depende más de la OPEP+ y la tensión geopolítica que del calendario macro, que de todos modos apunta a un dólar algo más débil; el sesgo de partida se mantiene alcista moderado.",
         "id": "WTI",
         "score": 16,
@@ -1890,7 +1890,7 @@
         "previsto": "4,1% (consenso CMC Markets, sin cambios)"
       }
     ],
-    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) mantiene un saldo moderadamente bajista para el dólar (-31): el frenazo esperado en las nóminas (90 mil frente a 165 mil previos) sigue pesando más que la mejora leve del ISM de servicios, con seis de los diez datos de EE. UU. en contra del dólar; el peso del calendario esta semana permanece en 0,55 (medio-alto). Para el euro el saldo sigue en -64 tras la sorpresa a la baja del IPC preliminar alemán de hoy (2,6% a/a frente al 2,7% esperado), de cara al dato agregado de la eurozona de mañana. La Fed de Kevin Warsh sube al 97,5% (Kalshi) la probabilidad de subir tipos el 9 de diciembre (antes 96,5%), y para enero de 2027 se mantiene en el 94,5% (tasa implícita 4,23%); la liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $), aunque el repo permanente sigue mostrando tensión puntual (22.750 millones $, 27-nov). El motor de gamma vuelve a mostrar régimen negativo en ambos índices (S&P 500 y Nasdaq 100), con el precio en vivo justo por debajo de su respectivo gammaflip tras la breve incursión en gamma positiva de esta mañana, lo que deja el mercado en el filo del pivote. En lo político, Trump mantiene su presión arancelaria (Sección 301, comentarios hasta el 5 de enero de 2027) y sobre la Fed, Bessent conserva su cuarta advertencia dovish del mes, Lagarde y Ueda mantienen el tono ya registrado, y la OPEP+ sostiene al petróleo tras mantener sin cambios las cuotas del primer trimestre de 2027.",
+    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) mantiene un saldo moderadamente bajista para el dólar (-31): el frenazo esperado en las nóminas (90 mil frente a 165 mil previos) sigue pesando más que la mejora leve del ISM de servicios, con seis de los diez datos de EE. UU. en contra del dólar; el peso del calendario esta semana permanece en 0,55 (medio-alto). Para el euro el saldo sigue en -64 tras la sorpresa a la baja del IPC preliminar alemán de hoy (2,6% a/a frente al 2,7% esperado) y la nueva caída del EUR/USD a 1,0951, de cara al dato agregado de la eurozona de mañana. La Fed de Kevin Warsh mantiene en el 97,5% (Kalshi) la probabilidad de subir tipos el 9 de diciembre, y para enero de 2027 se mantiene en el 94,5% (tasa implícita 4,23%); la liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $), aunque el repo permanente sigue mostrando tensión puntual (22.750 millones $, 27-nov). El motor de gamma ha pasado a régimen positivo en ambos índices (S&P 500 y Nasdaq 100) tras la fase negativa de la hora anterior, con el precio en vivo por encima de su respectivo gammaflip, lo que suele amortiguar los movimientos. En lo político no hay declaraciones nuevas confirmadas desde la última lectura; Nvidia pierde hoy la corona de mayor empresa del mundo frente a Apple y bitcoin cae por debajo de los 59.000 $ tras la salida de Strategy del índice MSCI.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "Semana cargada de cinco datos de impacto alto en EE. UU. y la eurozona (ISM manufacturero, ISM de servicios, nóminas y tasa de paro de noviembre, e IPC preliminar de la eurozona), con las nóminas como dato central tras una caída muy marcada esperada (90 mil frente a 165 mil); pero las señales están mezcladas -el ISM de servicios mejora ligeramente mientras el manufacturero y el empleo se enfrían-, así que el peso es medio-alto en vez de alto.",
     "rango": "30 de noviembre a 4 de diciembre de 2026",
@@ -1898,5 +1898,5 @@
     "updatedAt": "2026-11-30T15:51:56Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-11-30T17:18:00.000000Z"
+  "updatedAt": "2026-11-30T18:21:00.000000Z"
 }
