@@ -75,8 +75,8 @@
       "previstoNum": 2.6
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "55,4",
+      "actualNum": 55.4,
       "anterior": "55,5 (octubre)",
       "anteriorNum": 55.5,
       "divisaSiSube": "+",
@@ -84,13 +84,14 @@
       "fecha": "2026-12-01",
       "horaUtc": "15:00",
       "impacto": "alto",
+      "nota": "Publicado: 55,4 frente al 55,2 esperado y el 55,5 de octubre; undécimo mes consecutivo en expansión. El índice de precios pagados cae con fuerza (-5 puntos).",
       "pais": "EE. UU.",
       "previsto": "55,2 (consenso Investing.com)",
       "previstoNum": 55.2
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "7,739 millones",
+      "actualNum": 7.739,
       "anterior": "7,523 millones",
       "anteriorNum": 7.523,
       "divisaSiSube": "+",
@@ -98,6 +99,7 @@
       "fecha": "2026-12-01",
       "horaUtc": "15:00",
       "impacto": "medio",
+      "nota": "Publicado: 7,739 millones frente a los 7,49 millones esperados y los 7,523 millones de septiembre; sorpresa fuerte al alza.",
       "pais": "EE. UU.",
       "previsto": "7,490 millones (consenso Investing.com)",
       "previstoNum": 7.49
@@ -246,30 +248,30 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-01T13:52:28Z",
+    "actualizado": "2026-12-01T14:53:36Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios en la última hora. Para la reunión de enero de 2027 también se mantiene en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 en el 96,5% (tasa implícita 4,40%). El mercado sigue dando la subida de diciembre casi por descontada.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,13%, prácticamente sin cambios en la última hora). Para la reunión de enero de 2027 se mantiene en el 94,0% (tasa implícita 4,24%) y para la de marzo de 2027 en el 96,5% (tasa implícita 4,39%); el mercado sigue dando la subida de diciembre casi por descontada.",
     "reuniones": [
       {
         "bajar": 1,
         "fecha": "2026-12-09",
         "mantener": 1.5,
         "subir": 97.5,
-        "tasaImplicita": 4.12
+        "tasaImplicita": 4.13
       },
       {
         "bajar": 4.5,
         "fecha": "2027-01-27",
         "mantener": 1.5,
         "subir": 94,
-        "tasaImplicita": 4.23
+        "tasaImplicita": 4.24
       },
       {
         "bajar": 3.5,
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 96.5,
-        "tasaImplicita": 4.4
+        "tasaImplicita": 4.39
       },
       {
         "bajar": 3,
@@ -583,17 +585,17 @@
   ],
   "indices": [
     {
-      "changeNote": "futuro ES a las 14:21 UTC (14:21 Canarias); el Nasdaq lidera la subida por Nvidia mientras el S&P modera algo el avance a la espera del ISM de las 15:00 UTC.",
-      "changePct": 0.6,
+      "changeNote": "futuro ES hacia las 11:20 UTC (11:20 Canarias), premercado, antes del ISM y el JOLTS de las 15:00 UTC (ambos batieron la previsión).",
+      "changePct": 0.66,
       "claves": [
-        "Call wall en 7.509, put wall en 7.309; el gamma flip sube a 7.341, con el futuro (7.367) ya por encima: colchón de gamma positiva algo más amplio que hace una hora.",
-        "El gexTotal es de 0,93 mil M$ por 1 % de movimiento (antes 2,01); put/call OI 0,99; 1.668 contratos (SPY, OI del 27 de noviembre).",
-        "Max pain en 7.199, bastante por debajo del precio actual.",
-        "0DTE de hoy (vence 1-dic, base open interest): call wall 7.459, put wall 7.059, max pain 7.199, put/call OI 0,51."
+        "Call wall en 7.524, put wall en 7.323; el gamma flip sube a 7.356, con el futuro (7.399) por encima: colchón de gamma positiva se mantiene.",
+        "El gexTotal es de 1,29 mil M$ por 1 % de movimiento (antes 0,93); put/call OI 0,99; 1.732 contratos (SPY, OI del 27 de noviembre).",
+        "Max pain en 7.213, por debajo del precio actual.",
+        "0DTE de hoy (vence 1-dic, base open interest): call wall 7.474, put wall 7.073, max pain 7.213, put/call OI 0,51."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1668,
+        "contratos": 1732,
         "escalera": [
           {
             "gex": -17.5,
@@ -774,13 +776,13 @@
         ],
         "etf": "SPY",
         "gammaFlip": 733.23,
-        "gexTotal": 0.93,
+        "gexTotal": 1.29,
         "indice": {
-          "callWall": 7509,
-          "gammaFlip": 7341,
-          "maxPain": 7199,
-          "precio": 7367,
-          "putWall": 7309
+          "callWall": 7524,
+          "gammaFlip": 7356,
+          "maxPain": 7213,
+          "precio": 7395,
+          "putWall": 7323
         },
         "maxPain": 719,
         "odte": {
@@ -790,10 +792,10 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7459,
+            "callWall": 7474,
             "gammaFlip": null,
-            "maxPain": 7199,
-            "putWall": 7059
+            "maxPain": 7213,
+            "putWall": 7073
           },
           "maxPain": 719,
           "pcrOI": 0.51,
@@ -810,34 +812,34 @@
         "vencimientoCercano": "2026-12-01"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 (futuro en 7.367) se mantiene por encima de su gamma flip (7.341), con un colchón de gamma positiva algo más amplio que hace una hora tras subir el call wall a 7.509 y el put wall a 7.309. Pesan hoy la práctica certeza de una subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y el informe de Semafor sobre un posible interés de Trump en una participación del Estado en Nvidia, que ha impulsado más al Nasdaq que al S&P 500; el ISM manufacturero de las 15:00 UTC sigue siendo el dato clave de la sesión, con el informe de empleo del viernes como cita central de la semana.",
+      "lectura": "El S&P 500 (futuro en 7.399, +0,66%) se mantiene por encima de su gamma flip (7.356), con el call wall subiendo a 7.524 y el put wall a 7.323. El ISM manufacturero de noviembre bate la previsión (55,4 frente a 55,2) y las vacantes JOLTS de octubre sorprenden con fuerza al alza (7,739 millones frente a 7,49 millones esperados), reforzando la práctica certeza de una subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y dando algo de impulso al dólar. Jensen Huang comparece hoy a puerta cerrada ante el Congreso (el jueves en público ante el Senado) y el informe de empleo del viernes sigue siendo la cita central de la semana.",
       "levels": {
-        "callWall": 7509,
-        "gammaFlip": 7341,
-        "maxPain": 7199,
-        "putWall": 7309
+        "callWall": 7524,
+        "gammaFlip": 7356,
+        "maxPain": 7213,
+        "putWall": 7323
       },
       "name": "S&P 500",
-      "netGex": "positiva (0,93 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
-      "precio": 7367,
+      "netGex": "positiva (1,29 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
+      "precio": 7399,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 24,
       "sesgo": "alcista",
-      "spot": 7367
+      "spot": 7399
     },
     {
-      "changeNote": "futuro NQ a las 14:21 UTC (14:21 Canarias), acelerando tras el informe sobre una posible participación del Estado en Nvidia (+4% en premercado).",
-      "changePct": 1.5,
+      "changeNote": "futuro NQ hacia las 11:20 UTC (11:20 Canarias), premercado, sostenido por Nvidia tras el informe sobre una posible participación del Estado.",
+      "changePct": 0.93,
       "claves": [
-        "Call wall en 27.925, put wall en 26.283; el gamma flip sube a 26.989, con el futuro (27.171) bien por encima: colchón de gamma positiva amplio.",
-        "El gexTotal es de 0,50 mil M$ por 1 % de movimiento (antes 1,25); put/call OI 1,01; 1.701 contratos (QQQ, OI del 27 de noviembre).",
-        "Max pain en 26.365, por debajo del precio actual.",
-        "0DTE de hoy (vence 1-dic, base open interest): el futuro ya ha superado el call wall 0DTE (27.104); put wall 26.693, max pain 26.365, put/call OI 0,69."
+        "Call wall en 27.969, put wall en 26.735; el gamma flip baja levemente a 26.939, con el futuro (27.352) bien por encima: colchón de gamma positiva amplio.",
+        "El gexTotal es de 0,91 mil M$ por 1 % de movimiento (antes 0,50); put/call OI 0,94; 1.725 contratos (QQQ, OI del 27 de noviembre).",
+        "Max pain en 26.406, por debajo del precio actual.",
+        "0DTE de hoy (vence 1-dic, base open interest): call wall 27.146, put wall 26.735, max pain 26.406, put/call OI 0,64."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1701,
+        "contratos": 1725,
         "escalera": [
           {
             "gex": 25.5,
@@ -1002,13 +1004,13 @@
         ],
         "etf": "QQQ",
         "gammaFlip": 657.21,
-        "gexTotal": 0.5,
+        "gexTotal": 0.91,
         "indice": {
-          "callWall": 27925,
-          "gammaFlip": 26989,
-          "maxPain": 26365,
-          "precio": 27171,
-          "putWall": 26283
+          "callWall": 27969,
+          "gammaFlip": 26939,
+          "maxPain": 26406,
+          "precio": 27296,
+          "putWall": 26735
         },
         "maxPain": 642,
         "odte": {
@@ -1018,18 +1020,18 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 27104,
+            "callWall": 27146,
             "gammaFlip": null,
-            "maxPain": 26365,
-            "putWall": 26693
+            "maxPain": 26406,
+            "putWall": 26735
           },
           "maxPain": 642,
-          "pcrOI": 0.69,
+          "pcrOI": 0.64,
           "putWall": 650,
           "vencimiento": "2026-12-01"
         },
         "oiFecha": "2026-11-27",
-        "pcrOI": 1.01,
+        "pcrOI": 0.94,
         "precio": 661.62,
         "putWall": 640,
         "ratioFecha": "2026-11-27",
@@ -1038,25 +1040,25 @@
         "vencimientoCercano": "2026-12-01"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 (futuro en 27.171, +1,5%) ha roto al alza el call wall 0DTE (27.104) y mantiene un colchón de gamma positiva amplio frente a su gamma flip (26.989). El informe de Semafor/Bloomberg de que Trump estaría considerando que el Estado tome una participación en Nvidia ha disparado la acción más de un 4% en premercado y lidera las subidas, sumándose al rally de Alphabet (acuerdo de computación con SpaceX) y de memoria/almacenamiento; la comparecencia de Jensen Huang ante el Congreso (hoy a puerta cerrada, el jueves ante el Senado) y el ISM manufacturero de las 15:00 UTC son los focos antes del empleo del viernes.",
+      "lectura": "El Nasdaq 100 (futuro en 27.352, +0,93%) mantiene un colchón de gamma positiva amplio frente a su gamma flip (26.939), impulsado por el informe de Semafor/Bloomberg sobre un posible interés de Trump en una participación del Estado en Nvidia y el acuerdo de computación de Alphabet con SpaceX. El ISM manufacturero bate la previsión (55,4) y el JOLTS sorprende con fuerza al alza (7,739 millones), reforzando las apuestas de subida de la Fed el 9 de diciembre; la comparecencia de Jensen Huang ante el Congreso (hoy a puerta cerrada, el jueves ante el Senado) y el empleo del viernes son los focos de la semana.",
       "levels": {
-        "callWall": 27925,
-        "gammaFlip": 26989,
-        "maxPain": 26365,
-        "putWall": 26283
+        "callWall": 27969,
+        "gammaFlip": 26939,
+        "maxPain": 26406,
+        "putWall": 26735
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,50 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
-      "precio": 27171,
+      "netGex": "positiva (0,91 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
+      "precio": 27352,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 19,
       "sesgo": "alcista",
-      "spot": 27171
+      "spot": 27352
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-01T13:52:28Z",
+    "actualizado": "2026-12-01T14:53:36Z",
     "balance": 6732,
     "d4": 84,
     "dBalance": -9.5,
@@ -1189,6 +1191,36 @@
     "tga": 902
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "bajista",
+        "EURUSD": "bajista",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "XAU": "bajista"
+      },
+      "fuente": "FXStreet",
+      "impacto": "alto",
+      "resumen": "El dato bate ampliamente la previsión de 7,49 millones y supera los 7,523 millones de septiembre.",
+      "titular": "Las vacantes JOLTS de EE. UU. saltan a 7,74 millones en octubre, muy por encima de lo esperado",
+      "ts": "2026-12-01T15:05:00Z",
+      "url": "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
+    },
+    {
+      "activos": {
+        "BTC": "bajista",
+        "EURUSD": "bajista",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "XAU": "bajista"
+      },
+      "fuente": "TipRanks",
+      "impacto": "alto",
+      "resumen": "El índice bate la previsión de 55,2 y se mantiene casi igual que el 55,5 de octubre, el undécimo mes consecutivo en expansión.",
+      "titular": "El ISM manufacturero de EE. UU. sube a 55,4 en noviembre, por encima de lo esperado",
+      "ts": "2026-12-01T15:00:00Z",
+      "url": "https://www.tipranks.com/news/company-announcements/usa-ism-manufacturing-pmi-nov-beats-forecast-at-55-4-usd-pairs-in-focus"
+    },
     {
       "activos": {
         "NQ": "alcista"
@@ -1339,28 +1371,6 @@
       "titular": "Bitcoin recupera los 60.000 $ a pesar de salidas récord de 6.200 millones $ en ETFs",
       "ts": "2026-12-01T05:00:00Z",
       "url": "https://crypto.news/bitcoin-price-etf-outflows-short-squeeze-recovery/"
-    },
-    {
-      "activos": {
-        "XAU": "alcista"
-      },
-      "fuente": "FXStreet",
-      "impacto": "medio",
-      "resumen": "El USD se aleja levemente de sus máximos de 20 meses, dando algo de aire al oro, aunque el recorrido alcista sigue limitado por las apuestas de subida de la Fed el 9 de diciembre.",
-      "titular": "El oro rebota a unos 3.605-3.640 $/oz al ceder el dólar algo desde máximos de 20 meses",
-      "ts": "2026-12-01T04:34:00Z",
-      "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"
-    },
-    {
-      "activos": {
-        "XAU": "bajista"
-      },
-      "fuente": "FXStreet / Mitrade",
-      "impacto": "medio",
-      "resumen": "El oro retrocede a unos 3.626 $/oz tras fallar en romper la resistencia de 3.679-3.694 $, lastrado por un dólar fuerte.",
-      "titular": "El oro cae por debajo de 3.650 $ por la fortaleza del dólar y las apuestas de subida de la Fed",
-      "ts": "2026-12-01T04:30:00Z",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSDUSDOLLARF-202612010924"
     }
   ],
   "odte": {
@@ -1368,35 +1378,35 @@
       {
         "nombre": "Call wall 0DTE SPX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,51.",
-        "valor": "7459"
+        "valor": "7474"
       },
       {
         "nombre": "Put wall 0DTE SPX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,51.",
-        "valor": "7059"
+        "valor": "7073"
       },
       {
         "nombre": "Max pain 0DTE SPX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,51.",
-        "valor": "7199"
+        "valor": "7213"
       },
       {
         "nombre": "Call wall 0DTE NDX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,69.",
-        "valor": "27104"
+        "valor": "27146"
       },
       {
         "nombre": "Put wall 0DTE NDX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,69.",
-        "valor": "26693"
+        "valor": "26735"
       },
       {
         "nombre": "Max pain 0DTE NDX",
         "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,69.",
-        "valor": "26365"
+        "valor": "26406"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base open interest, motor recalculado a las 13:52 UTC). En el S&P 500 el futuro (7.367) se mantiene entre el max pain (7.199) y el call wall 0DTE (7.459), con un put/call OI de 0,51 que indica más interés abierto en calls. En el Nasdaq 100 el futuro (27.171) ha superado ya el call wall 0DTE (27.104), impulsado por el salto de Nvidia tras el informe sobre una posible participación del Estado; ese nivel podría pasar a actuar de soporte a corto plazo, con un put/call OI de 0,69. El open interest de referencia sigue siendo el del 27 de noviembre."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base open interest, motor recalculado a las 14:53 UTC). En el S&P 500 el futuro (7.399) se mantiene entre el max pain (7.213) y el call wall 0DTE (7.474), con un put/call OI de 0,51 que indica más interés abierto en calls. En el Nasdaq 100 el futuro (27.352) sigue por encima del call wall 0DTE (27.146), que podría actuar de soporte a corto plazo, con un put/call OI de 0,64 (antes 0,69). El open interest de referencia sigue siendo el del 27 de noviembre."
   },
   "politica": {
     "actualizado": "2026-12-01T14:21:05Z",
@@ -1496,69 +1506,69 @@
       }
     ]
   },
-  "resumen": "Son las 14:21 UTC (14:21 Canarias, 09:21 Nueva York) del martes 1 de diciembre de 2026, poco antes de la apertura de EE. UU. El futuro del S&P 500 (ES) sube a unos 7.367 puntos (+0,6%) y el del Nasdaq 100 (NQ) se dispara a unos 27.171 puntos (+1,5%), liderado por Nvidia tras un informe de Semafor/Bloomberg según el cual Trump estudiaría que el Estado tome una participación en la compañía (la acción sube más de un 4% en premercado, sin confirmar por la Casa Blanca ni por Nvidia); se suma al rally ya en marcha de Alphabet y de memoria/almacenamiento. El motor de gamma mantiene a ambos índices en régimen positivo: el Nasdaq 100 ha superado ya su call wall 0DTE (27.104) y el S&P 500 su gamma flip (7.341), con colchones algo más amplios que hace una hora. El dólar sigue cerca de máximos de 20 meses pese a la sorpresa a la baja del IPC de la eurozona (3,7%); el oro cede hacia 3.620-3.650 $/oz y el petróleo WTI cotiza débil tras la decisión de la OPEP+ de mantener las cuotas sin cambios. Bitcoin se mantiene en torno a 61.000 $. Quedan por delante el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), el testimonio de Jensen Huang ante el Congreso y el informe de empleo del viernes.",
+  "resumen": "Son las 15:16 UTC (15:16 Canarias, 10:16 Nueva York) del martes 1 de diciembre de 2026, con Wall Street ya abierta. El futuro del S&P 500 (ES) sube a unos 7.399 puntos (+0,66%) y el del Nasdaq 100 (NQ) a unos 27.352 puntos (+0,93%), sostenidos por el rally liderado por Nvidia tras el informe sobre una posible participación del Estado y por el acuerdo de computación de Alphabet con SpaceX. El ISM manufacturero de noviembre bate la previsión (55,4 frente a 55,2) y el JOLTS de octubre sorprende con fuerza al alza (7,739 millones frente a 7,49 millones esperados), reforzando la práctica certeza de una subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y dando algo de impulso al dólar. El motor de gamma mantiene a ambos índices en régimen positivo. El oro cede hacia 3.600-3.650 $/oz, bitcoin se mantiene en torno a 60.000-61.000 $ y el petróleo WTI sigue débil tras la decisión de la OPEP+ de mantener las cuotas sin cambios. Quedan por delante el testimonio de Jensen Huang ante el Congreso y el informe de empleo del viernes.",
   "semana": {
     "activos": [
       {
-        "cambio": "De 23 a 24 (+1): el futuro ES extiende algo la subida (7.367, +0,6%), apoyado en el rally liderado por Nvidia tras el informe sobre una posible participación del Estado, aunque el ISM manufacturero de las 15:00 UTC sigue pendiente y la Fed casi segura de subir el 9-dic limita la mejora.",
+        "cambio": "De 24 a 17 (-7): el ISM manufacturero bate la previsión (55,4 frente a 55,2) y el JOLTS sorprende con fuerza al alza (7,739 millones frente a 7,49 millones esperados), lo que refuerza el dólar y resta parte de la mejora del saldo del calendario (de -26 a -13), aunque el rally liderado por Nvidia sigue sosteniendo el futuro ES (7.399, +0,66%).",
         "expectativa": "El calendario (dólar en -26, con la sorpresa de Chicago PMI ya descontada) sigue siendo moderadamente favorable para el S&P 500 de cara a las nóminas del viernes (90 mil esperados frente a 165 mil), pero el ISM manufacturero de hoy puede mover el sesgo en cualquier dirección.",
         "id": "SPX",
-        "score": 24,
+        "score": 17,
         "scoreInicial": 24,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 25 a 28 (+3): el futuro NQ se dispara (27.171, +1,5%) tras el informe de Semafor/Bloomberg sobre un posible interés de Trump en una participación del Estado en Nvidia (+4% en premercado), que ha empujado al futuro por encima de su call wall 0DTE (27.104); se suma al rally de Alphabet y memoria/almacenamiento.",
+        "cambio": "De 28 a 21 (-7): mismo efecto del ISM y el JOLTS más fuertes de lo esperado sobre el dólar, que resta parte del impulso del calendario, aunque el futuro NQ (27.352, +0,93%) se mantiene sólido por el informe sobre una posible participación del Estado en Nvidia y el acuerdo de Alphabet con SpaceX.",
         "expectativa": "El saldo del calendario sigue siendo favorable para el Nasdaq 100 vía un dólar algo menos fuerte de lo temido, con el ISM manufacturero de hoy y la comparecencia de Jensen Huang (hoy a puerta cerrada, el jueves ante el Senado) como focos antes de las nóminas del viernes.",
         "id": "NQ",
-        "score": 28,
+        "score": 21,
         "scoreInicial": 24,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 12 a 13 (+1): el oro se mantiene débil (3.620-3.650 $/oz) con el dólar aún cerca de máximos de 20 meses, aunque cede algo de presión tras la sorpresa a la baja del IPC eurozona y un repliegue modesto del dólar.",
+        "cambio": "De 13 a 6 (-7): el ISM y el JOLTS mejores de lo esperado refuerzan el dólar, lo que pesa sobre el oro (3.600-3.650 $/oz) junto con las apuestas de subida de la Fed el 9 de diciembre.",
         "expectativa": "El saldo de dólar del calendario es algo menos bajista hoy (-26, antes -31) tras la sorpresa de Chicago PMI, y el oro ya lo refleja cediendo terreno; el ISM manufacturero de hoy y, sobre todo, las nóminas del viernes son las citas clave para saber si el dólar mantiene sus máximos de 20 meses.",
         "id": "XAU",
-        "score": 13,
+        "score": 6,
         "scoreInicial": 26,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sin cambios (14): bitcoin se estabiliza en torno a 60.000-61.000 $ tras marcar mínimos de 57.800 $ esta madrugada, en su noveno día consecutivo de salidas de ETF; el sesgo de dólar algo más débil del calendario sostiene un rebote frágil.",
+        "cambio": "De 14 a 8 (-6): el dólar algo más firme tras el ISM y el JOLTS mejores de lo esperado añade presión sobre bitcoin, que se mantiene en torno a 60.000-61.000 $ tras su noveno día consecutivo de salidas de ETF.",
         "expectativa": "El calendario pesa poco para bitcoin: las salidas de ETF siguen marcando el tono a corto plazo más que el saldo de dólar (-26), con el informe de empleo del viernes como principal catalizador de la semana.",
         "id": "BTC",
-        "score": 14,
+        "score": 8,
         "scoreInicial": 14,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De -4 a -6: el euro se mantiene neutral, cerca de 1,0905-1,0920, con el dólar aún cerca de máximos de 20 meses pese a la sorpresa a la baja de la inflación eurozona; el mercado sigue descontando una subida del BCE el 17 de diciembre.",
+        "cambio": "De -6 a -11 (-5): el ISM y el JOLTS de EE. UU. mejores de lo esperado refuerzan al dólar frente al euro, que cotiza cerca de 1,0900-1,0915, mientras el BCE sigue descontando una subida el 17 de diciembre.",
         "expectativa": "El saldo del euro en el calendario se mantiene muy negativo (-71) tras la sorpresa a la baja del IPC eurozona de esta mañana, lo que limita el margen de apreciación del euro incluso con una Fed casi segura de subir el 9 de diciembre.",
         "id": "EURUSD",
-        "score": -6,
+        "score": -11,
         "scoreInicial": -4,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 20 a 0 (-20): el WTI cae con fuerza (-3,5%, hasta unos 83,5 $) tras confirmarse que la OPEP+ mantiene las cuotas sin cambios para el primer trimestre de 2027 y aplaza decisiones a junio, mientras Irak niega estar considerando salir del cártel, lo que reduce la prima de riesgo de suministro a corto plazo.",
+        "cambio": "De 0 a -4 (-4): el dólar algo más fuerte tras los datos de EE. UU. añade una presión adicional menor sobre el petróleo, que ya cedía con fuerza tras la decisión de la OPEP+ de mantener las cuotas sin cambios.",
         "expectativa": "El petróleo depende hoy mucho más de la OPEP+ (cuotas sin cambios, decisión aplazada a junio) y de la negativa de Irak a salir del cártel que del saldo de dólar del calendario (-26); la prima de riesgo de suministro se ha desinflado con fuerza.",
         "id": "WTI",
-        "score": 0,
+        "score": -4,
         "scoreInicial": 20,
         "sesgo": "neutral"
       }
     ],
     "calendarioSesgo": {
       "activos": {
-        "BTC": 21,
-        "EURUSD": -3,
-        "NQ": 26,
-        "SPX": 26,
-        "WTI": 13,
-        "XAU": 26
+        "BTC": 10,
+        "EURUSD": -12,
+        "NQ": 13,
+        "SPX": 13,
+        "WTI": 6,
+        "XAU": 13
       },
-      "actualizado": "2026-12-01T13:00:00Z",
-      "dolar": -26,
+      "actualizado": "2026-12-01T15:16:00Z",
+      "dolar": -13,
       "dolarEsperado": -31,
       "euro": -71,
       "lunes": "2026-11-30"
@@ -1617,6 +1627,7 @@
         "previsto": "3,8% a/a (encuesta de 34 economistas; Admiral Markets apunta a 3,9%)"
       },
       {
+        "actual": "55,4",
         "anterior": "55,5 (octubre)",
         "casos": [
           {
@@ -1656,12 +1667,14 @@
             "nota": "Enfriamiento manufacturero: alivia la presión sobre la Fed y favorece activos de riesgo y el oro."
           }
         ],
-        "estado": "pendiente",
+        "estado": "publicado",
         "evento": "PMI manufacturero ISM (noviembre)",
         "expectativa": "Se espera una ligera moderación hasta 55,2 desde 55,5, primer gran dato de actividad de la semana antes del informe de empleo del viernes; el PMI de Chicago ya sorprendió al alza el lunes (57,4).",
         "fecha": "2026-12-01",
         "horaUtc": "15:00",
         "impacto": "alto",
+        "lectura": "Sorpresa moderada al alza: 55,4 frente al 55,2 esperado, prácticamente estable frente al 55,5 de octubre, el undécimo mes consecutivo en expansión; el índice de precios pagados cae con fuerza. Refuerza algo el dólar sin cambiar el diagnóstico de fondo sobre la Fed.",
+        "ocurrido": true,
         "pais": "EE. UU.",
         "previsto": "55,2 (consenso Investing.com)"
       },
@@ -1813,13 +1826,13 @@
         "previsto": "4,1% (consenso CMC Markets, sin cambios)"
       }
     ],
-    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) sigue con un saldo bajista para el dólar, aunque algo menos marcado tras la sorpresa al alza del PMI de Chicago (-26, antes -31): el frenazo esperado en las nóminas del viernes (90 mil frente a 165 mil previos) continúa pesando más que la mejora inesperada del Chicago PMI (57,4 frente a 54,2 esperado) y que el ISM manufacturero y el JOLTS de hoy, aún pendientes; el peso del calendario esta semana se mantiene en 0,55 (medio-alto). Para el euro el saldo sigue muy negativo (-71) tras la sorpresa a la baja del IPC preliminar de la eurozona (3,7% frente al 3,8-3,9% esperado) y de su subyacente (2,4%). El dólar se mantiene cerca de máximos de 20 meses porque el mercado da ya por hecha la subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y porque el BCE y el BOJ siguen descontando sus propias subidas en diciembre. La liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $) y el motor de gamma mantiene a ambos índices en régimen positivo. En el frente de materias primas, la OPEP+ ha desinflado la prima de riesgo del petróleo al mantener sin cambios las cuotas para el primer trimestre de 2027 y aplazar decisiones a junio, mientras Irak niega su salida del cártel; el oro cede terreno por la fortaleza del dólar. A media mañana se suma un nuevo catalizador puramente de renta variable: el informe de Semafor sobre un posible interés de Trump en una participación del Estado en Nvidia, que dispara al Nasdaq 100 más que al S&P 500.",
+    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) ha girado algo más neutral para el dólar (-13, antes -26) tras el ISM manufacturero (55,4 frente a 55,2 esperado) y, sobre todo, el salto del JOLTS (7,739 millones frente a 7,49 millones esperados), que reducen el margen de sorpresa bajista que aún quedaba en el saldo de la semana; el peso del calendario se mantiene en 0,55. El frenazo esperado en las nóminas del viernes (90 mil frente a 165 mil previos) sigue siendo la referencia dominante. Para el euro el saldo sigue muy negativo (-71) tras la sorpresa a la baja del IPC preliminar de la eurozona (3,7%) y de su subyacente (2,4%). El dólar se mantiene firme porque el mercado da ya por hecha la subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi). La liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $) y el motor de gamma mantiene a ambos índices en régimen positivo. El petróleo sigue débil tras la OPEP+; el oro cede algo más de terreno con el dólar más firme. El Nasdaq 100 sigue destacando sobre el S&P 500 por el informe de una posible participación del Estado en Nvidia y el acuerdo de Alphabet con SpaceX.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "Semana cargada de cinco datos de impacto alto en EE. UU. y la eurozona (ISM manufacturero, ISM de servicios, nóminas y tasa de paro de noviembre, e IPC preliminar de la eurozona), con las nóminas como dato central tras una caída muy marcada esperada (90 mil frente a 165 mil); pero las señales están mezcladas -el ISM de servicios mejora ligeramente mientras el manufacturero y el empleo se enfrían-, así que el peso es medio-alto en vez de alto.",
     "rango": "30 de noviembre a 4 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-01T14:21:05Z"
+    "updatedAt": "2026-12-01T15:16:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-01T14:21:05.000000Z"
+  "updatedAt": "2026-12-01T15:16:00Z"
 }
