@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-11-30T19:45:32Z",
+  "actualizado": "2026-12-01T07:46:00Z",
   "alarmas": [
     {
       "estado": "amarillo",
       "nombre": "Bono EE. UU. 30 años",
-      "nota": "A 19 pb del umbral de atención (5,5 %); -2 pb el lunes y +57 pb en un año (Trading Economics).",
-      "valor": "5,31 % (30 nov)"
+      "nota": "A 14 pb del umbral de atención (5,5 %); +2 pb el 1 dic, +7 pb en un mes y +61 pb en un año (Trading Economics).",
+      "valor": "5,36 % (1 dic)"
     },
     {
       "estado": "amarillo",
@@ -71,32 +71,32 @@
         "valor": "Capex 780.000-800.000 M$ 2026; CDS récord"
       }
     ],
-    "lectura": "La bolsa de EE. UU. y la IA siguen en 61/100 de burbuja, por debajo de los ~85 de 2000 y 1929: el S&P 500 rebota (+0,8 % el 30 nov) pero cierra noviembre con -2,5 %, Nvidia cede la corona a Apple y los inversores siguen más bajistas que alcistas. Lo que más pesa es la sobreinversión en IA a crédito, con seguros de impago en récord, y el apalancamiento (margen 1,45 bill. $ en octubre).",
+    "lectura": "La bolsa de EE. UU. y la IA siguen en 61/100 de burbuja, por debajo de los ~85 de 2000 y 1929: Wall Street cerró noviembre con su mejor semana en más de un año pero con -2,5 % en el mes, y los inversores siguen más bajistas que alcistas. Lo que más pesa es la sobreinversión en IA financiada con deuda, con seguros de impago en récord, y el apalancamiento (margen 1,45 bill. $ en octubre).",
     "nivel": 61,
     "pinchazo": [
       {
         "estado": "amarillo",
         "n": "Curva 2 frente a 30 años",
-        "nota": "30 nov: el 2 años sube (+3 pb, +14 pb en 1 mes) más que el 30 años (-2 pb): la curva se aplana por la Fed, no se empina (Trading Economics).",
-        "valor": "+56 pb (4,75 % / 5,31 %)"
+        "nota": "1 dic: en un mes el 2 años sube 18 pb y el 30 años 7 pb: la curva se aplana por la Fed, no se empina por miedo a la deuda (Trading Economics).",
+        "valor": "+58 pb (4,78 % / 5,36 %)"
       },
       {
         "estado": "rojo",
         "n": "Fed y tipos reales",
-        "nota": "30 nov: Kalshi da un 97,5 % de subida (implícita 4,12 %) y 94,5 % en enero; el empleo del 4 dic decidirá el ritmo.",
+        "nota": "1 dic: Kalshi da un 97,5 % de subida el 9 dic (implícita 4,12 %) y 94 % en enero; el empleo del 4 dic decidirá el ritmo.",
         "valor": "3,75-4,00 %; 97,5 % subida el 9 dic"
       },
       {
         "estado": "verde",
         "n": "Dólar (DXY)",
-        "nota": "30 nov: el dólar toca 104,53, máximo desde marzo de 2025, por las apuestas de subida de la Fed: no hay huida del dólar (Trading Economics).",
-        "valor": "104,4 (+2,6 % en 1 mes)"
+        "nota": "1 dic: el dólar cede algo desde el máximo de 20 meses (104,5 el 30 nov) pero sigue fuerte por la Fed: no hay huida del dólar (Trading Economics, FXStreet).",
+        "valor": "~104,3 (1 dic)"
       },
       {
         "estado": "verde",
         "n": "Oro",
-        "nota": "30 nov: -0,3 % en el día, -8 % en un mes y -14 % en un año; no señala huida del dinero papel (Trading Economics).",
-        "valor": "~3.632 $/oz"
+        "nota": "1 dic: rebota levemente al ceder el dólar, pero sigue -8 % en un mes y -14 % en un año: no señala huida del dinero papel (FXStreet).",
+        "valor": "~3.605-3.640 $/oz"
       },
       {
         "estado": "rojo",
@@ -107,6 +107,54 @@
     ]
   },
   "fuentes": [
+    {
+      "nombre": "Trading Economics – Bono 30 años EE. UU. (1 dic)",
+      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – Bono 10 años EE. UU. (1 dic)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – Bono 2 años EE. UU. (1 dic)",
+      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    },
+    {
+      "nombre": "Trading Economics – Bund 10 años (1 dic)",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – JGB 10 años (1 dic)",
+      "url": "https://tradingeconomics.com/japan/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – JGB 30 años (1 dic)",
+      "url": "https://tradingeconomics.com/japan/30-year-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – USD/JPY (1 dic)",
+      "url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "nombre": "Trading Economics – USD/CNY (1 dic)",
+      "url": "https://tradingeconomics.com/china/currency"
+    },
+    {
+      "nombre": "Fixed Income News – Ueda mantiene viva la subida de diciembre y matiza (1 dic)",
+      "url": "https://www.fixedincomenews.com.au/jgb-yields-rise-as-ueda-keeps-december-hike-in-play-then-clarifies/"
+    },
+    {
+      "nombre": "Trading and Investment News – Apuestas de subida del BoJ bajan al 75 % (30 nov)",
+      "url": "https://www.tradingandinvestmentnews.co.uk/bank-of-japan-rate-hike-bond-yields/"
+    },
+    {
+      "nombre": "FXStreet – PMI RatingDog de manufacturas 51,6 (1 dic)",
+      "url": "https://www.fxstreet.com/news/516-chinas-ratingdog-manufacturing-pmi-eases-in-november-but-beats-market-expectations-202612010146"
+    },
+    {
+      "nombre": "FXStreet – El oro rebota al ceder el dólar (1 dic)",
+      "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"
+    },
     {
       "nombre": "Bitcoin.com – Strategy sale del MSCI, BTC bajo 59.000 $ (30 nov)",
       "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
@@ -122,38 +170,6 @@
     {
       "nombre": "FinScans – Recesión francesa y perspectiva negativa de S&P (30 nov)",
       "url": "https://finscans.com/news/2026/11/30/eurusd-slides-toward-109-as-dollar-extends-five-week"
-    },
-    {
-      "nombre": "Trading Economics – Bono 30 años EE. UU. (30 nov)",
-      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – Bono 10 años EE. UU. (30 nov)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – Bono 2 años EE. UU. (30 nov)",
-      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
-    },
-    {
-      "nombre": "Trading Economics – Bund 10 años (30 nov)",
-      "url": "https://tradingeconomics.com/germany/government-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – JGB 10 años (30 nov)",
-      "url": "https://tradingeconomics.com/japan/government-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – JGB 30 años (27 nov)",
-      "url": "https://tradingeconomics.com/japan/30-year-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – USD/JPY (30 nov)",
-      "url": "https://tradingeconomics.com/japan/currency"
-    },
-    {
-      "nombre": "Trading Economics – USD/CNY (30 nov)",
-      "url": "https://tradingeconomics.com/china/currency"
     },
     {
       "nombre": "Trading Economics – Bono 10 años China (30 nov)",
@@ -270,41 +286,21 @@
     {
       "nombre": "Bloomberg – Los ETF de bitcoin, camino de su peor mes (25 nov)",
       "url": "https://bloomberg.com/news/articles/2026-11-25/bitcoin-funds-head-for-worst-month-as-outflows-near-5-billion"
-    },
-    {
-      "nombre": "JournalArta – Futuros del S&P 500 caen con los chips (25 nov)",
-      "url": "https://journalarta.com/en/2026/11/25/sp-500-futures-slip-as-chip-selloff-deepens-dow-futures-rise/"
-    },
-    {
-      "nombre": "Helious – Subasta de 5 años en línea (24 nov)",
-      "url": "https://helious.io/news/auc-91282CRZ6-2026-11-24/5-year-note-auction-in-line"
-    },
-    {
-      "nombre": "Yahoo Finance – Mercado en directo 24 nov (S&P 500, VIX, oro, Fed)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html"
-    },
-    {
-      "nombre": "StockTitan – Mercado en directo 24 nov (Nvidia, chips)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026"
-    },
-    {
-      "nombre": "Invezz – Bitcoin por debajo de 60.000 $ y salidas récord de ETF (24 nov)",
-      "url": "https://invezz.com/news/2026/11/24/why-is-bitcoin-down-today-below-60000/"
     }
   ],
-  "lectura": "EE. UU. sigue siendo lo que más preocupa: los seguros de impago de la deuda de IA siguen en récord, las últimas subastas largas salieron flojas y la Fed sube casi seguro el 9 dic (97,5 %, Kalshi). Desde esta mañana los bonos se relajan un poco al cierre de noviembre (30 años 5,31 %, 10 años 4,94 %) mientras el dólar toca máximos de 20 meses (DXY 104,4) y el yen repunta levemente tras el tono duro de Ueda. El riesgo se mantiene en 52.",
+  "lectura": "EE. UU. sigue siendo lo que más preocupa: el bono a 30 años vuelve a subir (5,36 %, a 14 pb del umbral de atención), los seguros de impago de la deuda de IA siguen en récord y las últimas subastas largas salieron flojas, con la Fed casi segura de subir el 9 dic (97,5 %). Desde anoche, los bonos de EE. UU. y Japón suben 2 pb, el yen roza 160 y Ueda rebajó las apuestas de subida de diciembre (~75 %). El riesgo se mantiene en 52.",
   "regiones": [
     {
       "datos": [
         {
-          "c": "30 nov, plano en el día (máx. intradía 4,98 %); +3 pb en 1 mes, +84 pb en un año (Trading Economics)",
+          "c": "1 dic, +2 pb en el día, +7 pb en 1 mes, +88 pb en un año (Trading Economics)",
           "n": "Bono 10 años",
-          "v": "4,94 %"
+          "v": "4,97 %"
         },
         {
-          "c": "30 nov, -2 pb en el día, +2 pb en 1 mes; +57 pb en un año (Trading Economics)",
+          "c": "1 dic, +2 pb en el día, +7 pb en 1 mes, +61 pb en un año (Trading Economics)",
           "n": "Bono 30 años",
-          "v": "5,31 %"
+          "v": "5,36 %"
         },
         {
           "c": "fin AF2026 (CRFB, 1 oct)",
@@ -320,14 +316,14 @@
       "estado": "amarillo",
       "id": "US",
       "nombre": "EE. UU.",
-      "nota": "Los bonos cierran noviembre casi planos (10 años 4,94 %, 30 años 5,31 % el 30 nov) con la bolsa rebotando; el mercado da un 97,5 % de subida de la Fed el 9 dic (Kalshi) y espera el empleo del viernes 4 dic."
+      "nota": "Los bonos empiezan diciembre al alza (10 años 4,97 %, 30 años 5,36 %, 2 años 4,78 % el 1 dic) con la subida de la Fed del 9 dic totalmente descontada (97,5 %, Kalshi) y a la espera del empleo del viernes 4 dic."
     },
     {
       "datos": [
         {
-          "c": "30 nov, -2 pb en el día, -5 pb en 1 mes (Trading Economics)",
+          "c": "1 dic, +0,5 pb en el día, -3 pb en 1 mes, +51 pb en un año (Trading Economics)",
           "n": "Bund 10 años",
-          "v": "3,25 %"
+          "v": "3,26 %"
         },
         {
           "c": "1T 2026 (Eurostat, 21 jul)",
@@ -348,7 +344,7 @@
       "estado": "amarillo",
       "id": "EU",
       "nombre": "Eurozona",
-      "nota": "El Bund se estabiliza (3,25 %) tras un IPC alemán más suave de lo esperado (2,6 % en noviembre, 30 nov); Francia, en recesión técnica (PIB 3T -0,2 %) y con perspectiva negativa de S&P, sigue siendo el punto débil antes del IPC de la eurozona del 1 dic."
+      "nota": "El Bund sigue estable (3,26 % el 1 dic) a la espera del IPC preliminar de la eurozona de hoy y del BCE del 17 dic (~91 % de subida); Francia, en recesión técnica y con perspectiva negativa de S&P, sigue siendo el punto débil."
     },
     {
       "datos": [
@@ -363,7 +359,7 @@
           "v": "563.900 M$"
         },
         {
-          "c": "30 nov (6,6540), -0,02 %; yuan offshore en máximo de 1 mes (Trading Economics)",
+          "c": "1 dic (6,6538), +0,02 % en el día, -5,9 % en un año; yuan offshore cerca de máximo de 1 mes (Trading Economics)",
           "n": "USD/CNY",
           "v": "6,65"
         },
@@ -376,17 +372,17 @@
       "estado": "amarillo",
       "id": "CN",
       "nombre": "China",
-      "nota": "El bono chino a 10 años roza mínimos históricos (1,59 %) con los PMI de noviembre en contracción (manufacturas 49,4, servicios 49,7) y el yuan en máximo de un mes; China sigue saliendo de los Treasuries (563.900 M$, mínimo desde 2008) y comprando oro (+25,8 t en octubre)."
+      "nota": "El PMI RatingDog de manufacturas baja a 51,6 en noviembre (1 dic) pero supera lo esperado, frente al oficial en contracción (49,4); el bono a 10 años sigue cerca de mínimos (1,59 %) y China sigue saliendo de los Treasuries (563.900 M$) y comprando oro."
     },
     {
       "datos": [
         {
-          "c": "30 nov, -1 pb al cierre (rebotó a ~2,69 % con Ueda); -13 pb en 1 mes (Trading Economics)",
+          "c": "1 dic, +2 pb en el día, -11 pb en 1 mes, +80 pb en un año; 2 años 1,82 % (Trading Economics)",
           "n": "JGB 10 años",
-          "v": "2,65 %"
+          "v": "2,67 %"
         },
         {
-          "c": "30 nov, +1 pb en el día y en 1 mes; récord 4,25 % en octubre (Trading Economics)",
+          "c": "1 dic, +0,5 pb en el día, +2 pb en 1 mes; récord 4,25 % en octubre (Trading Economics)",
           "n": "JGB 30 años",
           "v": "3,89 %"
         },
@@ -396,15 +392,15 @@
           "v": "1,063 bill. $"
         },
         {
-          "c": "30 nov, yen -1,1 % en 1 mes; sin intervención (Trading Economics)",
+          "c": "1 dic, +0,13 % en el día, +1,2 % en 1 mes; 160 se ve como posible umbral de intervención (Trading Economics)",
           "n": "USD/JPY",
-          "v": "159,6"
+          "v": "159,8"
         }
       ],
       "estado": "amarillo",
       "id": "JP",
       "nombre": "Japón",
-      "nota": "Ueda (30 nov) sopesa subir en diciembre: el mercado da ~87 % de subida desde el 1,25 % el 17-18 dic y el JGB a 10 años rebotó hasta ~2,69 % en la sesión, pero el yen sigue débil (159,6 por dólar)."
+      "nota": "Ueda dejó abierta la subida del 17-18 dic y luego matizó que no quería anticipar nada: el OIS bajó a ~75 % desde ~86 % (30 nov), aunque Trading Economics aún ve ~87 %; el yen sigue rozando 160 por dólar (159,8 el 1 dic)."
     },
     {
       "datos": [
@@ -740,6 +736,11 @@
       "burbuja": 61,
       "riesgo": 52,
       "ts": "2026-11-30T19:45:32Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-12-01T07:46:00Z"
     }
   ]
 }

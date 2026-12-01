@@ -245,9 +245,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-01T04:35:52Z",
+    "actualizado": "2026-12-01T07:44:54Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios. Para la reunión de enero de 2027 se mantiene en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 en el 96,5% (tasa implícita 4,39%), ambas también sin cambios.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios. Para la reunión de enero de 2027 sigue en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 se mantiene en el 96,5%, con la tasa implícita subiendo ligeramente a 4,40% (antes 4,39%); ambas prácticamente sin cambios.",
     "reuniones": [
       {
         "bajar": 1,
@@ -268,7 +268,7 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 96.5,
-        "tasaImplicita": 4.39
+        "tasaImplicita": 4.4
       },
       {
         "bajar": 3,
@@ -561,222 +561,222 @@
       "changeNote": "futuro ES antes de la apertura europea, 06:55 UTC, sobre el cierre de 7.349 del lunes",
       "changePct": 0.3,
       "claves": [
-        "Call wall en 7.409 y put wall en 7.309, sin cambios desde el cálculo del motor a las 04:36 UTC.",
-        "Gamma flip en 7.332; el futuro ES (7.370) cotiza por encima, con un colchón de gamma positiva moderado (unos 38 puntos, 0,5 %).",
-        "Max pain en 7.199; gexTotal +0,35 mil M$ por 1 % (régimen positivo); put/call OI 1,09; open interest del 25-nov.",
-        "0DTE de hoy (vence 1-dic, base gamma): call wall 7.309, put wall 7.209, max pain 7.199, put/call OI 0,58."
+        "Call wall sube a 7.509 (antes 7.409) y put wall se mantiene en 7.309, tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
+        "Gamma flip sube a 7.336; el futuro ES (7.370) mantiene un colchón de gamma positiva ajustado, de unos 34 puntos (0,5 %).",
+        "Max pain en 7.199; gexTotal +0,32 mil M$ por 1 % (régimen positivo); put/call OI 1,07; 1.724 contratos (SPY).",
+        "0DTE de hoy (vence 1-dic, base open interest): call wall 7.459, put wall 7.059, max pain 7.199, put/call OI 0,56."
       ],
       "gex": {
-        "callWall": 740,
-        "contratos": 1635,
+        "callWall": 750,
+        "contratos": 1724,
         "escalera": [
           {
-            "gex": -1,
+            "gex": -2.4,
             "strike": 711
           },
           {
-            "gex": -55.9,
+            "gex": -57.5,
             "strike": 712
           },
           {
-            "gex": -15.9,
+            "gex": -14.7,
             "strike": 713
           },
           {
-            "gex": -8,
+            "gex": -13.1,
             "strike": 714
           },
           {
-            "gex": -123,
+            "gex": -155.5,
             "strike": 715
           },
           {
-            "gex": -31,
+            "gex": -31.3,
             "strike": 716
           },
           {
-            "gex": 45,
+            "gex": 31.7,
             "strike": 717
           },
           {
-            "gex": -55.7,
+            "gex": -68.1,
             "strike": 718
           },
           {
-            "gex": 9.6,
+            "gex": 9.9,
             "strike": 719
           },
           {
-            "gex": -174.7,
+            "gex": -180.8,
             "strike": 720
           },
           {
-            "gex": 21.4,
+            "gex": 23.3,
             "strike": 721
           },
           {
-            "gex": 46.6,
+            "gex": 63.6,
             "strike": 722
           },
           {
-            "gex": -93,
+            "gex": -109.2,
             "strike": 723
           },
           {
-            "gex": 9.1,
+            "gex": -42.1,
             "strike": 724
           },
           {
-            "gex": -53.5,
+            "gex": -82.4,
             "strike": 725
           },
           {
-            "gex": -10.5,
+            "gex": -7.1,
             "strike": 726
           },
           {
-            "gex": 84.5,
+            "gex": 50.9,
             "strike": 727
           },
           {
-            "gex": 21.3,
+            "gex": 46.5,
             "strike": 728
           },
           {
-            "gex": 2.9,
+            "gex": -21.3,
             "strike": 729
           },
           {
-            "gex": -165.4,
+            "gex": -200.7,
             "strike": 730
           },
           {
-            "gex": 67,
+            "gex": 49.8,
             "strike": 731
           },
           {
-            "gex": 55.2,
+            "gex": 18,
             "strike": 732
           },
           {
-            "gex": 73.8,
+            "gex": 70.2,
             "strike": 733
           },
           {
-            "gex": 102.4,
+            "gex": 161.2,
             "strike": 734
           },
           {
-            "gex": -120.6,
+            "gex": -86.8,
             "strike": 735
           },
           {
-            "gex": 61.1,
+            "gex": 55.8,
             "strike": 736
           },
           {
-            "gex": 24.3,
+            "gex": 63.4,
             "strike": 737
           },
           {
-            "gex": 17.4,
+            "gex": 70,
             "strike": 738
           },
           {
-            "gex": 49.1,
+            "gex": 66.9,
             "strike": 739
           },
           {
-            "gex": 357.4,
+            "gex": 246.5,
             "strike": 740
           },
           {
-            "gex": 25.3,
+            "gex": 61.5,
             "strike": 741
           },
           {
-            "gex": 60.4,
+            "gex": 71,
             "strike": 742
           },
           {
-            "gex": 114.4,
+            "gex": 145.9,
             "strike": 743
           },
           {
-            "gex": 37.1,
+            "gex": 47.3,
             "strike": 744
           },
           {
-            "gex": 109.4,
+            "gex": 143,
             "strike": 745
           },
           {
-            "gex": 56,
+            "gex": 67.4,
             "strike": 746
           },
           {
-            "gex": 23,
+            "gex": 26.1,
             "strike": 747
           },
           {
-            "gex": 7.6,
+            "gex": 13,
             "strike": 748
           },
           {
-            "gex": 32.4,
+            "gex": 44,
             "strike": 749
           },
           {
-            "gex": 415.3,
+            "gex": 434.6,
             "strike": 750
           },
           {
-            "gex": 1.9,
+            "gex": 11.9,
             "strike": 751
           },
           {
-            "gex": 2.2,
+            "gex": 21.1,
             "strike": 752
           },
           {
-            "gex": 2.4,
+            "gex": 3.1,
             "strike": 753
           },
           {
-            "gex": 3.2,
+            "gex": 16.9,
             "strike": 754
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 732.27,
-        "gexTotal": 0.35,
+        "gammaFlip": 732.73,
+        "gexTotal": 0.32,
         "indice": {
-          "callWall": 7409,
-          "gammaFlip": 7332,
+          "callWall": 7509,
+          "gammaFlip": 7336,
           "maxPain": 7199,
           "precio": 7338,
           "putWall": 7309
         },
         "maxPain": 719,
         "odte": {
-          "base": "gamma",
-          "callWall": 730,
+          "base": "open interest",
+          "callWall": 745,
           "esHoy": true,
           "gammaFlip": null,
-          "gexTotal": 0.33,
+          "gexTotal": null,
           "indice": {
-            "callWall": 7309,
+            "callWall": 7459,
             "gammaFlip": null,
             "maxPain": 7199,
-            "putWall": 7209
+            "putWall": 7059
           },
           "maxPain": 719,
-          "pcrOI": 0.58,
-          "putWall": 720,
+          "pcrOI": 0.56,
+          "putWall": 705,
           "vencimiento": "2026-12-01"
         },
-        "oiFecha": "2026-11-25",
-        "pcrOI": 1.09,
+        "oiFecha": "2026-11-27",
+        "pcrOI": 1.07,
         "precio": 732.95,
         "putWall": 730,
         "ratioFecha": "2026-11-27",
@@ -785,15 +785,14 @@
         "vencimientoCercano": "2026-12-01"
       },
       "id": "SPX",
-      "lectura": "El futuro ES cotiza en 7.370 (+0,3 % sobre el cierre del lunes), por encima de su gammaflip (7.332) pero con un colchón de gamma positiva todavía moderado y el call wall relativamente cerca, en 7.409. Pesa más la Fed de Kevin Warsh, que mantiene en el 97,5% (Kalshi) la probabilidad de subir tipos el 9 de diciembre, y hoy hay dos datos de alto impacto por delante (IPC de la eurozona a las 10:00 UTC e ISM manufacturero de EE. UU. a las 15:00 UTC), lo que acerca el sesgo a cero antes de conocerse. De cara a la semana, el dato que más pesa sigue siendo el informe de empleo del viernes (90 mil nóminas esperadas frente a 165 mil previas). Sesgo neutral.",
       "levels": {
-        "callWall": 7409,
-        "gammaFlip": 7332,
+        "callWall": 7509,
+        "gammaFlip": 7336,
         "maxPain": 7199,
         "putWall": 7309
       },
       "name": "S&P 500",
-      "netGex": "positiva (0,35 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-25)",
+      "netGex": "positiva (0,32 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
       "precio": 7370,
       "regime": "positiva",
       "regimen": "positiva",
@@ -805,33 +804,33 @@
       "changeNote": "futuro NQ antes de la apertura europea, 06:55 UTC, sobre el cierre de 27.060 del lunes",
       "changePct": 0.3,
       "claves": [
-        "Call wall en 27.925 y put wall en 26.693, sin cambios desde el cálculo del motor a las 04:36 UTC.",
-        "Gamma flip en 26.851; el futuro NQ (27.140) mantiene un colchón cómodo de unos 289 puntos (1,1 %).",
-        "Max pain en 26.077; gexTotal +0,46 mil M$ por 1 % (régimen positivo); put/call OI 1,09; open interest del 25-nov.",
-        "0DTE de hoy (vence 1-dic, base gamma): call wall 27.104, put wall 26.693, max pain 26.077, put/call OI 0,41."
+        "Call wall se mantiene en 27.925, pero el put wall baja a 26.283 (antes 26.693) y el max pain sube a 26.365 (antes 26.077), tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
+        "Gamma flip sube a 26.961 (antes 26.851); el futuro NQ (27.140) mantiene un colchón de gamma positiva de unos 179 puntos (0,7 %).",
+        "gexTotal +0,30 mil M$ por 1 % (régimen positivo); put/call OI 1,13; 1.708 contratos (QQQ).",
+        "0DTE de hoy (vence 1-dic, base open interest): call wall 27.104, put wall 26.693, max pain 26.365, put/call OI 0,75."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1622,
+        "contratos": 1708,
         "escalera": [
           {
             "gex": 1.5,
             "strike": 639
           },
           {
-            "gex": -203.6,
+            "gex": -300.4,
             "strike": 640
           },
           {
-            "gex": -1.7,
+            "gex": 3.2,
             "strike": 641
           },
           {
-            "gex": 31.8,
+            "gex": 30.8,
             "strike": 642
           },
           {
-            "gex": 1,
+            "gex": 2.1,
             "strike": 643
           },
           {
@@ -839,27 +838,27 @@
             "strike": 644
           },
           {
-            "gex": -87.4,
+            "gex": -91.4,
             "strike": 645
           },
           {
-            "gex": 1,
+            "gex": 3.9,
             "strike": 646
           },
           {
-            "gex": 1.4,
+            "gex": 2.3,
             "strike": 647
           },
           {
-            "gex": 9.7,
+            "gex": 10.2,
             "strike": 648
           },
           {
-            "gex": 0.3,
+            "gex": 2.5,
             "strike": 649
           },
           {
-            "gex": -65.9,
+            "gex": -60.8,
             "strike": 650
           },
           {
@@ -867,11 +866,11 @@
             "strike": 651
           },
           {
-            "gex": 10.8,
+            "gex": 9.1,
             "strike": 652
           },
           {
-            "gex": 40,
+            "gex": 37.4,
             "strike": 653
           },
           {
@@ -879,145 +878,144 @@
             "strike": 654
           },
           {
-            "gex": 40.6,
+            "gex": 26.6,
             "strike": 655
           },
           {
-            "gex": 10.7,
+            "gex": 13.7,
             "strike": 656
           },
           {
-            "gex": 10.9,
+            "gex": 19,
             "strike": 657
           },
           {
-            "gex": 9.4,
+            "gex": 9.6,
             "strike": 658
           },
           {
-            "gex": 6.6,
+            "gex": 8.4,
             "strike": 659
           },
           {
-            "gex": 105.1,
+            "gex": 77.9,
             "strike": 660
           },
           {
-            "gex": 11.1,
+            "gex": 9.2,
             "strike": 661
           },
           {
-            "gex": 7.2,
+            "gex": 5.2,
             "strike": 662
           },
           {
-            "gex": 5.1,
+            "gex": 3.8,
             "strike": 663
           },
           {
-            "gex": 4.2,
+            "gex": 4.3,
             "strike": 664
           },
           {
-            "gex": 136.8,
+            "gex": 145.2,
             "strike": 665
           },
           {
-            "gex": 11.6,
+            "gex": 8.4,
             "strike": 666
           },
           {
-            "gex": 11.3,
+            "gex": 8.5,
             "strike": 667
           },
           {
-            "gex": 8.3,
+            "gex": 9,
             "strike": 668
           },
           {
-            "gex": 16.9,
+            "gex": 16.4,
             "strike": 669
           },
           {
-            "gex": 224.8,
+            "gex": 224.1,
             "strike": 670
           },
           {
-            "gex": 12.9,
+            "gex": 12.5,
             "strike": 671
           },
           {
-            "gex": 6.4,
+            "gex": 6.2,
             "strike": 672
           },
           {
-            "gex": 10.2,
+            "gex": 47.8,
             "strike": 673
           },
           {
-            "gex": 6.9,
+            "gex": 7.6,
             "strike": 674
           },
           {
-            "gex": 43.7,
+            "gex": 52.7,
             "strike": 675
           },
           {
-            "gex": 4.2,
+            "gex": 5.7,
             "strike": 676
           },
           {
-            "gex": 8.9,
+            "gex": 8.8,
             "strike": 677
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 653.83,
-        "gexTotal": 0.46,
+        "gammaFlip": 656.51,
+        "gexTotal": 0.3,
         "indice": {
           "callWall": 27925,
-          "gammaFlip": 26851,
-          "maxPain": 26077,
+          "gammaFlip": 26961,
+          "maxPain": 26365,
           "precio": 27020,
-          "putWall": 26693
+          "putWall": 26283
         },
-        "maxPain": 635,
+        "maxPain": 642,
         "odte": {
-          "base": "gamma",
+          "base": "open interest",
           "callWall": 660,
           "esHoy": true,
           "gammaFlip": null,
-          "gexTotal": 0.09,
+          "gexTotal": null,
           "indice": {
             "callWall": 27104,
             "gammaFlip": null,
-            "maxPain": 26077,
+            "maxPain": 26365,
             "putWall": 26693
           },
-          "maxPain": 635,
-          "pcrOI": 0.41,
+          "maxPain": 642,
+          "pcrOI": 0.75,
           "putWall": 650,
           "vencimiento": "2026-12-01"
         },
-        "oiFecha": "2026-11-25",
-        "pcrOI": 1.09,
+        "oiFecha": "2026-11-27",
+        "pcrOI": 1.13,
         "precio": 657.96,
-        "putWall": 650,
+        "putWall": 640,
         "ratioFecha": "2026-11-27",
         "ratioIndice": 41.0667,
         "regimen": "positiva",
         "vencimientoCercano": "2026-12-01"
       },
       "id": "NDX",
-      "lectura": "El futuro NQ cotiza en 27.140 (+0,3 % sobre el cierre del lunes), con margen cómodo sobre su gammaflip (26.851) y lejos todavía del call wall (27.925). El foco sigue en semiconductores: Nvidia perdió ayer la corona de mayor empresa del mundo frente a Apple el mismo día en que Jensen Huang testificó ante el Congreso por los aranceles de la Sección 301, mientras memoria y almacenamiento (Micron, Western Digital) siguen liderando. Como en el S&P 500, la Fed de Warsh (97,5% de probabilidad de subida el 9-dic) y los dos datos de alto impacto de hoy (IPC eurozona e ISM manufacturero) acercan el sesgo a cero. Sesgo neutral.",
       "levels": {
         "callWall": 27925,
-        "gammaFlip": 26851,
-        "maxPain": 26077,
-        "putWall": 26693
+        "gammaFlip": 26961,
+        "maxPain": 26365,
+        "putWall": 26283
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,46 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-25)",
+      "netGex": "positiva (0,30 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
       "precio": 27140,
       "regime": "positiva",
       "regimen": "positiva",
@@ -1165,45 +1163,38 @@
         "NQ": "alcista",
         "SPX": "alcista"
       },
+      "fuente": "Saxo Bank",
+      "impacto": "alto",
+      "resumen": "El S&P 500 avanzó un 0,6% y el Nasdaq 100 un 1,3% el lunes, impulsados por Alphabet tras los comentarios de Musk sobre más capacidad de computación de SpaceX para Google.",
+      "titular": "Alphabet sube un 7,3% y arrastra al Nasdaq 100 tras el acuerdo de computación con SpaceX de Musk",
+      "ts": "2026-12-01T08:00:00Z",
+      "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+      "activos": {
+        "EURUSD": "bajista",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "XAU": "bajista"
+      },
+      "fuente": "FinancialJuice",
+      "impacto": "medio",
+      "resumen": "El rendimiento del bono del Tesoro a 10 años subió 2 puntos básicos hasta el 4,98%, reflejando la práctica certeza de una subida de la Fed el 9 de diciembre.",
+      "titular": "El bono del Tesoro a 10 años sube al 4,98% ante las apuestas de subida de la Fed",
+      "ts": "2026-12-01T07:00:00Z",
+      "url": "https://features.financialjuice.com/2026/12/01/stocks-rise-treasury-yields-climb-asia-market-wrap/"
+    },
+    {
+      "activos": {
+        "NQ": "alcista",
+        "SPX": "alcista"
+      },
       "fuente": "investingLive / AP-WSLS",
       "impacto": "medio",
       "resumen": "Corea sube con fuerza (Kospi +2,3/2,9%), Japón y Australia al alza y Hong Kong a la baja; los futuros ES y NQ suben entre un 0,2% y un 0,4% tras la mejor semana de Wall Street en más de un año.",
       "titular": "Asia abre mixta para empezar diciembre; futuros de EE. UU. suben con moderación",
       "ts": "2026-12-01T06:00:00Z",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/"
-    },
-    {
-      "activos": {
-        "XAU": "alcista"
-      },
-      "fuente": "FXStreet",
-      "impacto": "medio",
-      "resumen": "El USD se aleja levemente de sus máximos de 20 meses, dando algo de aire al oro, aunque el recorrido alcista sigue limitado por las apuestas de subida de la Fed el 9 de diciembre.",
-      "titular": "El oro rebota a unos 3.605-3.640 $/oz al ceder el dólar algo desde máximos de 20 meses",
-      "ts": "2026-12-01T04:34:00Z",
-      "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"
-    },
-    {
-      "activos": {
-        "WTI": "alcista"
-      },
-      "fuente": "CNBC",
-      "impacto": "medio",
-      "resumen": "El ministro de Energía saudí, el príncipe Abdulaziz, asegura que la OPEP+ no se rompe, después de que trascendiera que Irak estudia abandonar el cártel por un desacuerdo sobre el estudio de capacidad.",
-      "titular": "Arabia Saudí descarta la ruptura de la OPEP+ tras la posible salida de Irak",
-      "ts": "2026-11-30T22:30:00Z",
-      "url": "https://cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
-    },
-    {
-      "activos": {
-        "EURUSD": "bajista"
-      },
-      "fuente": "Reuters / investing.com",
-      "impacto": "medio",
-      "resumen": "El índice dólar ronda 104,6, cerca de máximos de 20 meses, mientras el mercado asigna una probabilidad cercana al 98% a una subida de la Fed el 9 de diciembre; el EUR/USD cotiza en torno a 1,0889.",
-      "titular": "El dólar se mantiene cerca de máximos de 20 meses en la antesala de la Fed",
-      "ts": "2026-11-30T20:00:00Z",
-      "url": "https://ca.investing.com/news/economy-news/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus-4986767"
     },
     {
       "activos": {
@@ -1226,6 +1217,39 @@
       "titular": "Bitcoin recupera los 60.000 $ a pesar de salidas récord de 6.200 millones $ en ETFs",
       "ts": "2026-12-01T05:00:00Z",
       "url": "https://crypto.news/bitcoin-price-etf-outflows-short-squeeze-recovery/"
+    },
+    {
+      "activos": {
+        "XAU": "alcista"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "El USD se aleja levemente de sus máximos de 20 meses, dando algo de aire al oro, aunque el recorrido alcista sigue limitado por las apuestas de subida de la Fed el 9 de diciembre.",
+      "titular": "El oro rebota a unos 3.605-3.640 $/oz al ceder el dólar algo desde máximos de 20 meses",
+      "ts": "2026-12-01T04:34:00Z",
+      "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"
+    },
+    {
+      "activos": {
+        "XAU": "bajista"
+      },
+      "fuente": "FXStreet / Mitrade",
+      "impacto": "medio",
+      "resumen": "El oro retrocede a unos 3.626 $/oz tras fallar en romper la resistencia de 3.679-3.694 $, lastrado por un dólar fuerte.",
+      "titular": "El oro cae por debajo de 3.650 $ por la fortaleza del dólar y las apuestas de subida de la Fed",
+      "ts": "2026-12-01T04:30:00Z",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSDUSDOLLARF-202612010924"
+    },
+    {
+      "activos": {
+        "WTI": "alcista"
+      },
+      "fuente": "CNBC",
+      "impacto": "medio",
+      "resumen": "El ministro de Energía saudí, el príncipe Abdulaziz, asegura que la OPEP+ no se rompe, después de que trascendiera que Irak estudia abandonar el cártel por un desacuerdo sobre el estudio de capacidad.",
+      "titular": "Arabia Saudí descarta la ruptura de la OPEP+ tras la posible salida de Irak",
+      "ts": "2026-11-30T22:30:00Z",
+      "url": "https://cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
     },
     {
       "activos": {
@@ -1293,65 +1317,42 @@
       "titular": "El IPC preliminar de Alemania sorprende a la baja: 2,6% a/a en noviembre",
       "ts": "2026-11-30T13:06:00Z",
       "url": "https://www.newsquawk.com/headlines/german-cpi-prel-nov-yy-26-vs-exp-27-prev-28"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "Zacks",
-      "impacto": "alto",
-      "resumen": "El Dow sube un 5,7% y el S&P 500 otro 5,7% en la semana, su mayor avance semanal desde octubre de 2022 y abril de 2025 respectivamente.",
-      "titular": "Dow y S&P 500 firman su mejor semana en más de un año (+5,7%)",
-      "ts": "2026-11-30T12:00:00Z",
-      "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026"
-    },
-    {
-      "activos": {
-        "XAU": "bajista"
-      },
-      "fuente": "FXStreet / Mitrade",
-      "impacto": "medio",
-      "resumen": "El oro retrocede a unos 3.626 $/oz tras fallar en romper la resistencia de 3.679-3.694 $, lastrado por un dólar fuerte.",
-      "titular": "El oro cae por debajo de 3.650 $ por la fortaleza del dólar y las apuestas de subida de la Fed",
-      "ts": "2026-12-01T04:30:00Z",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSDUSDOLLARF-202612010924"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,58.",
-        "valor": "7309"
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,56.",
+        "valor": "7459"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,58.",
-        "valor": "7209"
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,56.",
+        "valor": "7059"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,58.",
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,56.",
         "valor": "7199"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,41.",
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,75.",
         "valor": "27104"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,41.",
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,75.",
         "valor": "26693"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 1 de diciembre, base gamma. Put/call OI: 0,41.",
-        "valor": "26077"
+        "nota": "Vencimiento de hoy, 1 de diciembre, base open interest. Put/call OI: 0,75.",
+        "valor": "26365"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base gamma, motor recalculado a las 04:36 UTC). En el S&P 500 el máximo dolor (7.199) queda por debajo del futuro (7.370), con un put/call OI de 0,58. En el Nasdaq 100 el máximo dolor (26.077) también queda por debajo del futuro (27.140), con un put/call OI de 0,41. El open interest de referencia sigue siendo el del 25 de noviembre."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base open interest, motor recalculado a las 07:45 UTC). En el S&P 500 el máximo dolor (7.199) queda por debajo del futuro (7.370), con un put/call OI de 0,56. En el Nasdaq 100 el máximo dolor (26.365) también queda por debajo del futuro (27.140), con un put/call OI de 0,75. El open interest de referencia pasa a ser el del 27 de noviembre."
   },
   "politica": {
     "actualizado": "2026-12-01T06:55:00Z",
@@ -1451,7 +1452,7 @@
       }
     ]
   },
-  "resumen": "Son las 06:55 UTC (01:55 hora de Nueva York, 07:55 Canarias) del martes 1 de diciembre de 2026, antes de la apertura europea. El dólar sigue cerca de máximos de 20 meses (índice DXY en torno a 104,6) ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0889-1,0900 y el oro cede algo, entre 3.605 y 3.640 $/oz según la fuente, con un ligero rebote por la pausa del dólar. Bitcoin se mueve entre 59.300 y 60.400 $, intentando estabilizarse tras un noviembre que se saldó con la mayor caída mensual desde 2022. Asia abre mixta para empezar diciembre (Corea +2,3/2,9%, Japón y Australia al alza, Hong Kong a la baja) y los futuros de EE. UU. suben de forma moderada (ES y NQ, +0,2/0,4%) tras la mejor semana de Wall Street en más de un año. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz y el Mar Rojo sin resolverse, mientras la OPEP+ no logra acuerdo sobre cuotas de 2027 e Irak amenaza con salir del cártel. Hoy son clave el IPC preliminar de la eurozona (10:00 UTC) y el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
+  "resumen": "Son las 08:25 UTC (03:25 hora de Nueva York, 08:25 Canarias) del martes 1 de diciembre de 2026, con la apertura europea en marcha. El dólar sigue cerca de máximos de 20 meses (DXY en torno a 104,6) ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0885-1,0900 y el oro cede, tras caer brevemente por debajo de 3.600 $/oz, con el bono a 10 años subiendo al 4,98% (+2 pb). El Nasdaq 100 cerró el lunes con una subida del 1,3% (S&P 500 +0,6%), impulsado por Alphabet (+7,3%) tras los comentarios de Musk sobre más capacidad de computación de SpaceX para Google. Bitcoin se mueve entre 59.300 y 60.400 $, intentando estabilizarse tras el peor noviembre desde 2022. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz y el Mar Rojo sin resolverse, mientras la OPEP+ no logra acuerdo sobre cuotas de 2027 e Irak amenaza con salir del cártel. El motor de opciones, recalculado a las 07:45 UTC con open interest ya del 27 de noviembre, eleva el call wall del S&P 500 a 7.509 y el gamma flip del Nasdaq 100 a 26.961. Hoy son clave el IPC preliminar de la eurozona (10:00 UTC) y el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
   "semana": {
     "activos": [
       {
@@ -1773,5 +1774,5 @@
     "updatedAt": "2026-12-01T06:55:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-01T07:15:30Z"
+  "updatedAt": "2026-12-01T08:25:00.000000Z"
 }
