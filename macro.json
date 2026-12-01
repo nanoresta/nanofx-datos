@@ -45,8 +45,8 @@
       "previstoNum": 0.8
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "3,7% a/a",
+      "actualNum": 3.7,
       "anterior": "4,0% a/a (octubre)",
       "anteriorNum": 4,
       "divisaSiSube": "+",
@@ -54,14 +54,14 @@
       "fecha": "2026-12-01",
       "horaUtc": "10:00",
       "impacto": "alto",
-      "nota": "De cara a la reunión del BCE del 17 de diciembre. Lagarde (30-nov, comparecencia ante el Parlamento Europeo) confirma que el dato de octubre fue 4,0% y que los riesgos de precios siguen sesgados al alza.",
+      "nota": "Publicado: sorpresa a la baja frente al 3,8-3,9% esperado y el 4,0% de octubre (Eurostat). El BCE sigue descontando una subida el 17 de diciembre pese a la moderación.",
       "pais": "Eurozona",
       "previsto": "3,8% a/a (encuesta de 34 economistas; Admiral Markets apunta a 3,9%)",
       "previstoNum": 3.8
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "2,4% a/a",
+      "actualNum": 2.4,
       "anterior": "2,6% a/a (octubre, revisado)",
       "anteriorNum": 2.6,
       "divisaSiSube": "+",
@@ -69,6 +69,7 @@
       "fecha": "2026-12-01",
       "horaUtc": "10:00",
       "impacto": "medio",
+      "nota": "Publicado: 2,4% frente al 2,6% esperado y anterior, también por debajo de lo previsto (Eurostat).",
       "pais": "Eurozona",
       "previsto": "2,6% a/a (encuesta de economistas)",
       "previstoNum": 2.6
@@ -245,9 +246,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-01T08:46:55Z",
+    "actualizado": "2026-12-01T09:47:59Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 sigue en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 se mantiene en el 96,5%, con la tasa implícita prácticamente igual en 4,39% (antes 4,40%).",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios respecto a la última hora. Para la reunión de enero de 2027 también se mantiene en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 en el 96,5% (tasa implícita 4,39%).",
     "reuniones": [
       {
         "bajar": 1,
@@ -558,201 +559,201 @@
   ],
   "indices": [
     {
-      "changeNote": "futuro ES a las 09:15 UTC, sobre el cierre de 7.349 del lunes",
+      "changeNote": "futuro ES a las 10:15 UTC, sin cambios desde la última hora",
       "changePct": 0.3,
       "claves": [
-        "Call wall sube a 7.509 (antes 7.409) y put wall se mantiene en 7.309, tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
-        "Gamma flip sube a 7.336; el futuro ES (7.371) mantiene un colchón de gamma positiva ajustado, de unos 35 puntos (0,5 %).",
-        "Max pain en 7.199; gexTotal +0,32 mil M$ por 1 % (régimen positivo); put/call OI 1,07; 1.724 contratos (SPY).",
+        "Call wall se mantiene en 7.509 y put wall en 7.309; el gamma flip baja a 7.326 (antes 7.336), tras el recálculo del motor a las 09:48 UTC con open interest del 27 de noviembre.",
+        "El gexTotal sube con fuerza a 1,01 mil M$ por 1 % (antes 0,32), reforzando el régimen de gamma positiva; put/call OI 1,07; 1.605 contratos (SPY).",
+        "Max pain en 7.199.",
         "0DTE de hoy (vence 1-dic, base open interest): call wall 7.459, put wall 7.059, max pain 7.199, put/call OI 0,56."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1724,
+        "contratos": 1605,
         "escalera": [
           {
-            "gex": -2.4,
+            "gex": -5.9,
             "strike": 711
           },
           {
-            "gex": -57.5,
+            "gex": -57.8,
             "strike": 712
           },
           {
-            "gex": -14.7,
+            "gex": -17.7,
             "strike": 713
           },
           {
-            "gex": -13.1,
+            "gex": -34.4,
             "strike": 714
           },
           {
-            "gex": -155.5,
+            "gex": -182.1,
             "strike": 715
           },
           {
-            "gex": -31.3,
+            "gex": -38.7,
             "strike": 716
           },
           {
-            "gex": 31.7,
+            "gex": 3.3,
             "strike": 717
           },
           {
-            "gex": -68.1,
+            "gex": -73.1,
             "strike": 718
           },
           {
-            "gex": 9.9,
+            "gex": 6.9,
             "strike": 719
           },
           {
-            "gex": -180.8,
+            "gex": -177.4,
             "strike": 720
           },
           {
-            "gex": 23.3,
+            "gex": 20.3,
             "strike": 721
           },
           {
-            "gex": 63.6,
+            "gex": 62.6,
             "strike": 722
           },
           {
-            "gex": -109.2,
+            "gex": -104.8,
             "strike": 723
           },
           {
-            "gex": -42.1,
+            "gex": -40.4,
             "strike": 724
           },
           {
-            "gex": -82.4,
+            "gex": -68.2,
             "strike": 725
           },
           {
-            "gex": -7.1,
+            "gex": 1.7,
             "strike": 726
           },
           {
-            "gex": 50.9,
+            "gex": 63.1,
             "strike": 727
           },
           {
-            "gex": 46.5,
+            "gex": 57.7,
             "strike": 728
           },
           {
-            "gex": -21.3,
+            "gex": -10.9,
             "strike": 729
           },
           {
-            "gex": -200.7,
+            "gex": -133.7,
             "strike": 730
           },
           {
-            "gex": 49.8,
+            "gex": 60.9,
             "strike": 731
           },
           {
-            "gex": 18,
+            "gex": 29.5,
             "strike": 732
           },
           {
-            "gex": 70.2,
+            "gex": 91.6,
             "strike": 733
           },
           {
-            "gex": 161.2,
+            "gex": 196.1,
             "strike": 734
           },
           {
-            "gex": -86.8,
+            "gex": -36.1,
             "strike": 735
           },
           {
-            "gex": 55.8,
+            "gex": 71.5,
             "strike": 736
           },
           {
-            "gex": 63.4,
+            "gex": 83.5,
             "strike": 737
           },
           {
-            "gex": 70,
+            "gex": 96.1,
             "strike": 738
           },
           {
-            "gex": 66.9,
+            "gex": 84.6,
             "strike": 739
           },
           {
-            "gex": 246.5,
+            "gex": 342.7,
             "strike": 740
           },
           {
-            "gex": 61.5,
+            "gex": 80,
             "strike": 741
           },
           {
-            "gex": 71,
+            "gex": 88.2,
             "strike": 742
           },
           {
-            "gex": 145.9,
+            "gex": 173.5,
             "strike": 743
           },
           {
-            "gex": 47.3,
+            "gex": 59,
             "strike": 744
           },
           {
-            "gex": 143,
+            "gex": 197.9,
             "strike": 745
           },
           {
-            "gex": 67.4,
+            "gex": 82.7,
             "strike": 746
           },
           {
-            "gex": 26.1,
+            "gex": 35.1,
             "strike": 747
           },
           {
-            "gex": 13,
+            "gex": 20.8,
             "strike": 748
           },
           {
-            "gex": 44,
+            "gex": 53.7,
             "strike": 749
           },
           {
-            "gex": 434.6,
+            "gex": 498.6,
             "strike": 750
           },
           {
-            "gex": 11.9,
+            "gex": 18.2,
             "strike": 751
           },
           {
-            "gex": 21.1,
+            "gex": 27.3,
             "strike": 752
           },
           {
-            "gex": 3.1,
+            "gex": 6.8,
             "strike": 753
           },
           {
-            "gex": 16.9,
+            "gex": 21.8,
             "strike": 754
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 732.73,
-        "gexTotal": 0.32,
+        "gammaFlip": 731.69,
+        "gexTotal": 1.01,
         "indice": {
           "callWall": 7509,
-          "gammaFlip": 7336,
+          "gammaFlip": 7326,
           "maxPain": 7199,
           "precio": 7338,
           "putWall": 7309
@@ -787,12 +788,12 @@
       "id": "SPX",
       "levels": {
         "callWall": 7509,
-        "gammaFlip": 7336,
+        "gammaFlip": 7326,
         "maxPain": 7199,
         "putWall": 7309
       },
       "name": "S&P 500",
-      "netGex": "positiva (0,32 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
+      "netGex": "positiva (1,01 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
       "precio": 7371,
       "regime": "positiva",
       "regimen": "positiva",
@@ -801,181 +802,181 @@
       "spot": 7371
     },
     {
-      "changeNote": "futuro NQ a las 09:15 UTC, sobre el cierre de 27.060 del lunes",
+      "changeNote": "futuro NQ a las 10:15 UTC, sin cambios desde la última hora",
       "changePct": 0.44,
       "claves": [
-        "Call wall se mantiene en 27.925, pero el put wall baja a 26.283 (antes 26.693) y el max pain sube a 26.365 (antes 26.077), tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
-        "Gamma flip sube a 26.961; el futuro NQ (27.179) mantiene un colchón de gamma positiva de unos 218 puntos (0,8 %).",
-        "gexTotal +0,30 mil M$ por 1 % (régimen positivo); put/call OI 1,13; 1.708 contratos (QQQ).",
+        "Call wall se mantiene en 27.925 y put wall en 26.283; el gamma flip baja a 26.876 (antes 26.961), tras el recálculo del motor a las 09:48 UTC.",
+        "El gexTotal sube a 0,59 mil M$ por 1 % (antes 0,30); put/call OI 1,13; 1.639 contratos (QQQ).",
+        "Max pain en 26.365.",
         "0DTE de hoy (vence 1-dic, base open interest): call wall 27.104, put wall 26.693, max pain 26.365, put/call OI 0,75."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1708,
+        "contratos": 1639,
         "escalera": [
           {
-            "gex": 1.5,
+            "gex": 1,
             "strike": 639
           },
           {
-            "gex": -300.4,
+            "gex": -286.3,
             "strike": 640
           },
           {
-            "gex": 3.2,
+            "gex": 1.4,
             "strike": 641
           },
           {
-            "gex": 30.8,
+            "gex": 29,
             "strike": 642
           },
           {
-            "gex": 2.1,
+            "gex": -0.3,
             "strike": 643
           },
           {
-            "gex": 1.8,
+            "gex": 0.9,
             "strike": 644
           },
           {
-            "gex": -91.4,
+            "gex": -87.1,
             "strike": 645
           },
           {
-            "gex": 3.9,
+            "gex": 3.2,
             "strike": 646
           },
           {
-            "gex": 2.3,
+            "gex": 2.2,
             "strike": 647
           },
           {
-            "gex": 10.2,
+            "gex": 9.5,
             "strike": 648
           },
           {
-            "gex": 2.5,
+            "gex": 3.1,
             "strike": 649
           },
           {
-            "gex": -60.8,
+            "gex": -35.9,
             "strike": 650
           },
           {
-            "gex": 7.2,
+            "gex": 18.9,
             "strike": 651
           },
           {
-            "gex": 9.1,
+            "gex": 10.8,
             "strike": 652
           },
           {
-            "gex": 37.4,
+            "gex": 41.6,
             "strike": 653
           },
           {
-            "gex": 5.2,
+            "gex": 4.5,
             "strike": 654
           },
           {
-            "gex": 26.6,
+            "gex": 47.4,
             "strike": 655
           },
           {
-            "gex": 13.7,
+            "gex": 16.1,
             "strike": 656
           },
           {
-            "gex": 19,
+            "gex": 21.7,
             "strike": 657
           },
           {
-            "gex": 9.6,
+            "gex": 11.2,
             "strike": 658
           },
           {
-            "gex": 8.4,
+            "gex": 9.6,
             "strike": 659
           },
           {
-            "gex": 77.9,
+            "gex": 108.6,
             "strike": 660
           },
           {
-            "gex": 9.2,
+            "gex": 11.1,
             "strike": 661
           },
           {
-            "gex": 5.2,
+            "gex": 7.1,
             "strike": 662
           },
           {
-            "gex": 3.8,
+            "gex": 5.6,
             "strike": 663
           },
           {
-            "gex": 4.3,
+            "gex": 5.6,
             "strike": 664
           },
           {
-            "gex": 145.2,
+            "gex": 177.4,
             "strike": 665
           },
           {
-            "gex": 8.4,
+            "gex": 10,
             "strike": 666
           },
           {
-            "gex": 8.5,
+            "gex": 9.7,
             "strike": 667
           },
           {
-            "gex": 9,
+            "gex": 10.2,
             "strike": 668
           },
           {
-            "gex": 16.4,
+            "gex": 17.9,
             "strike": 669
           },
           {
-            "gex": 224.1,
+            "gex": 254.3,
             "strike": 670
           },
           {
-            "gex": 12.5,
+            "gex": 13.8,
             "strike": 671
           },
           {
-            "gex": 6.2,
+            "gex": 7.1,
             "strike": 672
           },
           {
-            "gex": 47.8,
+            "gex": 51.1,
             "strike": 673
           },
           {
-            "gex": 7.6,
+            "gex": 8.7,
             "strike": 674
           },
           {
-            "gex": 52.7,
+            "gex": 70.3,
             "strike": 675
           },
           {
-            "gex": 5.7,
+            "gex": 6.9,
             "strike": 676
           },
           {
-            "gex": 8.8,
+            "gex": 9.8,
             "strike": 677
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 656.51,
-        "gexTotal": 0.3,
+        "gammaFlip": 654.44,
+        "gexTotal": 0.59,
         "indice": {
           "callWall": 27925,
-          "gammaFlip": 26961,
+          "gammaFlip": 26876,
           "maxPain": 26365,
           "precio": 27020,
           "putWall": 26283
@@ -1010,12 +1011,12 @@
       "id": "NDX",
       "levels": {
         "callWall": 27925,
-        "gammaFlip": 26961,
+        "gammaFlip": 26876,
         "maxPain": 26365,
         "putWall": 26283
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,30 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
+      "netGex": "positiva (0,59 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
       "precio": 27179,
       "regime": "positiva",
       "regimen": "positiva",
@@ -1025,7 +1026,7 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-01T08:46:55Z",
+    "actualizado": "2026-12-01T09:47:59Z",
     "balance": 6732,
     "d4": 84,
     "dBalance": -9.5,
@@ -1037,7 +1038,7 @@
     "fecha4": "2026-10-28",
     "fechaPrev": "2026-11-18",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente sigue bajo, en 8.216 millones $ (30 de noviembre) y el RRP diario en 242 millones $, sin cambios. Sin novedades desde la última hora; el próximo dato semanal (H.4.1) se publica el jueves 4 de diciembre a las 22:30 (Canarias).",
+    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente sigue bajo, en 8.216 millones $ (30 de noviembre) y el RRP diario en 242 millones $, sin cambios. Sin novedades desde la última hora; el próximo dato semanal (H.4.1) se publica el jueves 3 de diciembre a las 22:30 (Canarias).",
     "neta": 5829.7,
     "repo": 8.216,
     "repoFecha": "2026-11-30",
@@ -1158,6 +1159,17 @@
     "tga": 902
   },
   "noticias": [
+    {
+      "activos": {
+        "EURUSD": "bajista"
+      },
+      "fuente": "Eurostat / CNBC",
+      "impacto": "alto",
+      "resumen": "El IPC preliminar de la eurozona bajó a 3,7% interanual (3,9% esperado por consenso, 4,0% en octubre) y el subyacente cayó a 2,4% (desde 2,6%).",
+      "titular": "La inflación de la eurozona cae a 3,7% en noviembre, por debajo de lo esperado",
+      "ts": "2026-12-01T10:00:00Z",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    },
     {
       "activos": {
         "NQ": "alcista",
@@ -1319,17 +1331,6 @@
       "titular": "Nvidia pierde la corona de mayor empresa del mundo frente a Apple en plena sesión",
       "ts": "2026-11-30T18:00:00Z",
       "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html"
-    },
-    {
-      "activos": {
-        "EURUSD": "bajista"
-      },
-      "fuente": "Newsquawk",
-      "impacto": "medio",
-      "resumen": "El dato nacional alemán llega por debajo del 2,7% esperado y del 2,8% de octubre, señal de desinflación más rápida de lo previsto de cara al agregado de la eurozona del 1 de diciembre.",
-      "titular": "El IPC preliminar de Alemania sorprende a la baja: 2,6% a/a en noviembre",
-      "ts": "2026-11-30T13:06:00Z",
-      "url": "https://www.newsquawk.com/headlines/german-cpi-prel-nov-yy-26-vs-exp-27-prev-28"
     }
   ],
   "odte": {
@@ -1365,7 +1366,7 @@
         "valor": "26365"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base open interest, motor recalculado a las 07:45 UTC). En el S&P 500 el máximo dolor (7.199) queda por debajo del futuro (7.370), con un put/call OI de 0,56. En el Nasdaq 100 el máximo dolor (26.365) también queda por debajo del futuro (27.140), con un put/call OI de 0,75. El open interest de referencia pasa a ser el del 27 de noviembre."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 1 de diciembre (base open interest, motor recalculado a las 09:48 UTC). En el S&P 500 el máximo dolor (7.199) queda por debajo del futuro, con un put/call OI de 0,56. En el Nasdaq 100 el máximo dolor (26.365) también queda por debajo del futuro, con un put/call OI de 0,75. El open interest de referencia sigue siendo el del 27 de noviembre."
   },
   "politica": {
     "actualizado": "2026-12-01T06:55:00Z",
@@ -1465,12 +1466,12 @@
       }
     ]
   },
-  "resumen": "Son las 09:15 UTC (04:15 hora de Nueva York, 09:15 Canarias) del martes 1 de diciembre de 2026, con la apertura europea en marcha. El dólar sigue cerca de máximos de 20 meses ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0885-1,0900 y el oro cede, tras caer brevemente por debajo de 3.600 $/oz, con el bono a 10 años en el 4,98%. Los futuros de EE. UU. amplían el rebote de Acción de Gracias (ES +0,3%, NQ +0,44%) de cara a la comparecencia del jueves de Jensen Huang ante el Senado por los controles de exportación de chips de IA. Bitcoin se mueve entre 59.300 y 60.400 $, intentando estabilizarse tras el peor noviembre desde 2022. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz y el Mar Rojo sin resolverse, mientras la OPEP+ no logra acuerdo sobre cuotas de 2027 e Irak amenaza con salir del cártel. Hoy son clave el IPC preliminar de la eurozona (10:00 UTC) y el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
+  "resumen": "Son las 10:15 UTC (05:15 hora de Nueva York, 10:15 Canarias) del martes 1 de diciembre de 2026. El IPC preliminar de la eurozona sorprende a la baja: 3,7% interanual (frente al 3,8-3,9% esperado y el 4,0% de octubre) y el subyacente cae a 2,4% (desde 2,6%), aunque el mercado sigue descontando una subida del BCE el 17 de diciembre. El dólar sigue cerca de máximos de 20 meses ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0900-1,0915 y el oro se mueve entre 3.600 y 3.640 $/oz, con el bono a 10 años en el 4,98%. Los futuros de EE. UU. amplían el rebote de Acción de Gracias (ES +0,3%, NQ +0,44%) de cara a la comparecencia del jueves de Jensen Huang ante el Senado. Bitcoin se mueve entre 59.300 y 60.500 $. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz sin resolverse y la OPEP+ sin acuerdo sobre cuotas de 2027. Hoy quedan por delante el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
   "semana": {
     "activos": [
       {
         "cambio": "De 22 a 24 (+2): los futuros suben esta madrugada (+0,3%) y el gammaflip del motor se mantiene por debajo del precio, aunque con un colchón ajustado; la Fed casi segura de subir el 9-dic y el tono algo más duro de Lagarde limitan la mejora.",
-        "expectativa": "El calendario (dólar esperado -31) sigue favoreciendo al S&P 500 vía unas nóminas mucho más débiles esperadas el viernes (90 mil frente a 165 mil), pero hoy hay dos datos de alto impacto por delante (IPC eurozona e ISM manufacturero) que pueden mover el sesgo en cualquier dirección.",
+        "expectativa": "El calendario (dólar esperado -31) sigue favoreciendo al S&P 500 vía unas nóminas mucho más débiles esperadas el viernes (90 mil frente a 165 mil), pero hoy hay dos datos de alto impacto por delante (ISM manufacturero y JOLTS) que pueden mover el sesgo en cualquier dirección.",
         "id": "SPX",
         "score": 24,
         "scoreInicial": 22,
@@ -1486,14 +1487,14 @@
       },
       {
         "cambio": "De 24 a 26 (+2): el oro rebota ligeramente (3.605-3.640 $/oz) al ceder el dólar algo desde sus máximos de 20 meses, con la prima geopolítica (Ormuz, Houthis, desacuerdo de la OPEP+) sosteniendo el sesgo alcista.",
-        "expectativa": "Un dólar algo más débil según el calendario, junto con la prima geopolítica sostenida y la falta de acuerdo de la OPEP+ sobre cuotas de 2027, deja un sesgo alcista de cara al IPC de la eurozona de hoy y al informe de empleo del viernes.",
+        "expectativa": "Un dólar algo más débil según el calendario, junto con la prima geopolítica sostenida y la falta de acuerdo de la OPEP+ sobre cuotas de 2027, deja un sesgo alcista de cara al ISM manufacturero de hoy y al informe de empleo del viernes.",
         "id": "XAU",
         "score": 26,
         "scoreInicial": 24,
         "sesgo": "alcista"
       },
       {
-        "cambio": "De 9 a 14 (+5): bitcoin intenta estabilizarse entre 59.300 y 60.400 $ tras el peor noviembre desde 2022, pero las salidas récord de ETFs y la exclusión de Strategy del MSCI siguen compensando el ligero sesgo de dólar débil del calendario.",
+        "cambio": "De 9 a 14 (+5): bitcoin intenta estabilizarse entre 59.300 y 60.400 $ tras el peor noviembre desde 2022, pero las salidas récord de ETFs siguen compensando el ligero sesgo de dólar débil del calendario.",
         "expectativa": "El calendario pesa poco para bitcoin frente al posicionamiento: las salidas de ETF y la incertidumbre sobre la Fed del 9-dic compensan el sesgo de dólar débil, dejando un sesgo neutral con riesgo en ambas direcciones según el empleo del viernes.",
         "id": "BTC",
         "score": 14,
@@ -1501,10 +1502,10 @@
         "sesgo": "neutral"
       },
       {
-        "cambio": "De -6 a -3 (+3): el euro se mantiene cerca de mínimos del año (1,0889-1,0900) pese al matiz algo más duro de Lagarde, lastrado por la recesión francesa y los datos alemanes flojos; el dólar sigue cerca de máximos de 20 meses.",
-        "expectativa": "El saldo del calendario para el euro se mantiene en -64 tras las sorpresas a la baja de inflación en Francia, España y Alemania, aunque el tono algo más duro de Lagarde introduce un contrapeso; el par mantiene un sesgo neutral de cara al IPC agregado de la eurozona de hoy a las 10:00 UTC.",
+        "cambio": "De -3 a -4 (-1): el euro profundiza su descuento en el calendario (ahora -71, antes -64) tras la sorpresa a la baja del IPC preliminar de la eurozona (3,7% frente al 3,8-3,9% esperado) y de su subyacente (2,4% frente al 2,6% esperado), aunque el efecto neto en el score es mínimo porque el saldo de dólar del calendario no cambia.",
+        "expectativa": "El saldo del calendario para el euro se amplía a -71 tras los datos de inflación publicados hoy, aunque el par mantiene un sesgo neutral a la espera de la reacción real del mercado y del IPC agregado definitivo del 17 de diciembre (reunión del BCE).",
         "id": "EURUSD",
-        "score": -3,
+        "score": -4,
         "scoreInicial": 2,
         "sesgo": "neutral"
       },
@@ -1520,20 +1521,21 @@
     "calendarioSesgo": {
       "activos": {
         "BTC": 25,
-        "EURUSD": 2,
+        "EURUSD": 0,
         "NQ": 31,
         "SPX": 31,
         "WTI": 16,
         "XAU": 31
       },
-      "actualizado": "2026-12-01T06:55:00Z",
+      "actualizado": "2026-12-01T10:16:00.000000Z",
       "dolar": -31,
       "dolarEsperado": -31,
-      "euro": -64,
+      "euro": -71,
       "lunes": "2026-11-30"
     },
     "escenarios": [
       {
+        "actual": "3,7% a/a",
         "anterior": "4,0% a/a (octubre)",
         "casos": [
           {
@@ -1573,12 +1575,14 @@
             "nota": "Desinflación más rápida de lo previsto: abre la puerta a un BCE más suave y pesa sobre el euro."
           }
         ],
-        "estado": "pendiente",
+        "estado": "publicado",
         "evento": "IPC preliminar (anual, noviembre)",
         "expectativa": "El consenso espera una moderación hasta el 3,8-3,9% desde el 4,0% de octubre, de cara a la reunión del BCE del 17 de diciembre; Lagarde ya ha advertido que los riesgos de precios siguen al alza.",
         "fecha": "2026-12-01",
         "horaUtc": "10:00",
         "impacto": "alto",
+        "lectura": "Sorpresa moderada a la baja: 3,7% frente al 3,8-3,9% esperado y el 4,0% de octubre; el subyacente también sorprende a la baja (2,4% frente al 2,6% esperado y anterior). No es una caída lo bastante fuerte como para despejar una subida del BCE el 17 de diciembre, pero sí resta algo de presión alcista al euro a corto plazo.",
+        "ocurrido": true,
         "pais": "Eurozona",
         "previsto": "3,8% a/a (encuesta de 34 economistas; Admiral Markets apunta a 3,9%)"
       },
@@ -1779,13 +1783,13 @@
         "previsto": "4,1% (consenso CMC Markets, sin cambios)"
       }
     ],
-    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) mantiene un saldo moderadamente bajista para el dólar (-31): el frenazo esperado en las nóminas del viernes (90 mil frente a 165 mil previos) sigue pesando más que la mejora leve del ISM de servicios, con seis de los diez datos de EE. UU. en contra del dólar; el peso del calendario esta semana permanece en 0,55 (medio-alto). Para el euro el saldo sigue en -64. Hoy, antes de la apertura europea, el dólar cotiza aun así cerca de máximos de 20 meses porque el mercado da ya por hecha la subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y porque Lagarde introdujo el lunes un matiz algo más duro al confirmar que la inflación de la eurozona subió a 4,0% en octubre. La liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $) y la tensión de repo se mantiene baja (8.216 millones $). El motor de gamma mantiene a ambos índices en régimen positivo, con el S&P 500 con un colchón más ajustado sobre su gammaflip que el Nasdaq 100. En el frente geopolítico, la OPEP+ no logra acuerdo sobre las cuotas de 2027, Irak amenaza con salir del cártel y persisten los ataques en el estrecho de Ormuz y el Mar Rojo, lo que sostiene la prima de riesgo del petróleo y del oro.",
+    "narrativa": "El calendario de la semana (30 de noviembre a 4 de diciembre) mantiene un saldo moderadamente bajista para el dólar (-31): el frenazo esperado en las nóminas del viernes (90 mil frente a 165 mil previos) sigue pesando más que la mejora leve del ISM de servicios, con seis de los diez datos de EE. UU. en contra del dólar; el peso del calendario esta semana permanece en 0,55 (medio-alto). Para el euro el saldo se amplía a -71 (antes -64) tras la sorpresa a la baja del IPC preliminar de la eurozona (3,7% frente al 3,8-3,9% esperado) y de su subyacente (2,4% frente al 2,6% esperado), publicados esta mañana. Pese a ello el dólar cotiza aun así cerca de máximos de 20 meses porque el mercado da ya por hecha la subida de la Fed de Kevin Warsh el 9 de diciembre (97,5% según Kalshi) y porque el BCE sigue descontando una subida el 17 de diciembre a pesar de la moderación de precios. La liquidez neta conserva su tendencia positiva de las últimas cuatro semanas (+84.000 millones $) y la tensión de repo se mantiene baja (8.216 millones $). El motor de gamma mantiene a ambos índices en régimen positivo, con un gexTotal que sube con fuerza en el S&P 500 (1,01 mil M$ por 1%, antes 0,32). En el frente geopolítico, la OPEP+ no logra acuerdo sobre las cuotas de 2027, Irak amenaza con salir del cártel y persisten los ataques en el estrecho de Ormuz y el Mar Rojo, lo que sostiene la prima de riesgo del petróleo y del oro.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "Semana cargada de cinco datos de impacto alto en EE. UU. y la eurozona (ISM manufacturero, ISM de servicios, nóminas y tasa de paro de noviembre, e IPC preliminar de la eurozona), con las nóminas como dato central tras una caída muy marcada esperada (90 mil frente a 165 mil); pero las señales están mezcladas -el ISM de servicios mejora ligeramente mientras el manufacturero y el empleo se enfrían-, así que el peso es medio-alto en vez de alto.",
     "rango": "30 de noviembre a 4 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-01T06:55:00Z"
+    "updatedAt": "2026-12-01T10:16:00.000000Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-01T09:16:00.000000Z"
+  "updatedAt": "2026-12-01T10:16:00.000000Z"
 }
