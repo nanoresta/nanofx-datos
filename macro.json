@@ -245,9 +245,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-01T07:44:54Z",
+    "actualizado": "2026-12-01T08:46:55Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios. Para la reunión de enero de 2027 sigue en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 se mantiene en el 96,5%, con la tasa implícita subiendo ligeramente a 4,40% (antes 4,39%); ambas prácticamente sin cambios.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 97,5% según Kalshi (tasa implícita 4,12%), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 sigue en el 94,0% (tasa implícita 4,23%) y para la de marzo de 2027 se mantiene en el 96,5%, con la tasa implícita prácticamente igual en 4,39% (antes 4,40%).",
     "reuniones": [
       {
         "bajar": 1,
@@ -268,7 +268,7 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 96.5,
-        "tasaImplicita": 4.4
+        "tasaImplicita": 4.39
       },
       {
         "bajar": 3,
@@ -558,11 +558,11 @@
   ],
   "indices": [
     {
-      "changeNote": "futuro ES antes de la apertura europea, 06:55 UTC, sobre el cierre de 7.349 del lunes",
+      "changeNote": "futuro ES a las 09:15 UTC, sobre el cierre de 7.349 del lunes",
       "changePct": 0.3,
       "claves": [
         "Call wall sube a 7.509 (antes 7.409) y put wall se mantiene en 7.309, tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
-        "Gamma flip sube a 7.336; el futuro ES (7.370) mantiene un colchón de gamma positiva ajustado, de unos 34 puntos (0,5 %).",
+        "Gamma flip sube a 7.336; el futuro ES (7.371) mantiene un colchón de gamma positiva ajustado, de unos 35 puntos (0,5 %).",
         "Max pain en 7.199; gexTotal +0,32 mil M$ por 1 % (régimen positivo); put/call OI 1,07; 1.724 contratos (SPY).",
         "0DTE de hoy (vence 1-dic, base open interest): call wall 7.459, put wall 7.059, max pain 7.199, put/call OI 0,56."
       ],
@@ -793,19 +793,19 @@
       },
       "name": "S&P 500",
       "netGex": "positiva (0,32 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-27)",
-      "precio": 7370,
+      "precio": 7371,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 9,
       "sesgo": "neutral",
-      "spot": 7370
+      "spot": 7371
     },
     {
-      "changeNote": "futuro NQ antes de la apertura europea, 06:55 UTC, sobre el cierre de 27.060 del lunes",
-      "changePct": 0.3,
+      "changeNote": "futuro NQ a las 09:15 UTC, sobre el cierre de 27.060 del lunes",
+      "changePct": 0.44,
       "claves": [
         "Call wall se mantiene en 27.925, pero el put wall baja a 26.283 (antes 26.693) y el max pain sube a 26.365 (antes 26.077), tras el recálculo del motor a las 07:45 UTC con open interest ya del 27 de noviembre.",
-        "Gamma flip sube a 26.961 (antes 26.851); el futuro NQ (27.140) mantiene un colchón de gamma positiva de unos 179 puntos (0,7 %).",
+        "Gamma flip sube a 26.961; el futuro NQ (27.179) mantiene un colchón de gamma positiva de unos 218 puntos (0,8 %).",
         "gexTotal +0,30 mil M$ por 1 % (régimen positivo); put/call OI 1,13; 1.708 contratos (QQQ).",
         "0DTE de hoy (vence 1-dic, base open interest): call wall 27.104, put wall 26.693, max pain 26.365, put/call OI 0,75."
       ],
@@ -1016,16 +1016,16 @@
       },
       "name": "Nasdaq 100",
       "netGex": "positiva (0,30 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-27)",
-      "precio": 27140,
+      "precio": 27179,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 11,
       "sesgo": "neutral",
-      "spot": 27140
+      "spot": 27179
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-01T04:35:52Z",
+    "actualizado": "2026-12-01T08:46:55Z",
     "balance": 6732,
     "d4": 84,
     "dBalance": -9.5,
@@ -1037,7 +1037,7 @@
     "fecha4": "2026-10-28",
     "fechaPrev": "2026-11-18",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente sigue bajo, en 8.216 millones $ (30 de noviembre) y el RRP diario en 242 millones $, sin cambios. El próximo dato semanal (H.4.1) se publica el jueves 4 de diciembre.",
+    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el RRP se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente sigue bajo, en 8.216 millones $ (30 de noviembre) y el RRP diario en 242 millones $, sin cambios. Sin novedades desde la última hora; el próximo dato semanal (H.4.1) se publica el jueves 4 de diciembre a las 22:30 (Canarias).",
     "neta": 5829.7,
     "repo": 8.216,
     "repoFecha": "2026-11-30",
@@ -1163,6 +1163,18 @@
         "NQ": "alcista",
         "SPX": "alcista"
       },
+      "fuente": "Yahoo Finance",
+      "impacto": "medio",
+      "resumen": "Los futuros del S&P 500 suben un 0,3% y los del Nasdaq 100 un 0,44%, con Jensen Huang citado a testificar el jueves ante el Comité Bancario del Senado sobre los controles de exportación de chips de IA.",
+      "titular": "Los futuros de Wall Street amplían el rebote de Acción de Gracias ante la comparecencia de Huang y el empleo del viernes",
+      "ts": "2026-12-01T09:00:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-015113841.html"
+    },
+    {
+      "activos": {
+        "NQ": "alcista",
+        "SPX": "alcista"
+      },
       "fuente": "Saxo Bank",
       "impacto": "alto",
       "resumen": "El S&P 500 avanzó un 0,6% y el Nasdaq 100 un 1,3% el lunes, impulsados por Alphabet tras los comentarios de Musk sobre más capacidad de computación de SpaceX para Google.",
@@ -1172,6 +1184,7 @@
     },
     {
       "activos": {
+        "BTC": "bajista",
         "EURUSD": "bajista",
         "NQ": "bajista",
         "SPX": "bajista",
@@ -1452,7 +1465,7 @@
       }
     ]
   },
-  "resumen": "Son las 08:25 UTC (03:25 hora de Nueva York, 08:25 Canarias) del martes 1 de diciembre de 2026, con la apertura europea en marcha. El dólar sigue cerca de máximos de 20 meses (DXY en torno a 104,6) ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0885-1,0900 y el oro cede, tras caer brevemente por debajo de 3.600 $/oz, con el bono a 10 años subiendo al 4,98% (+2 pb). El Nasdaq 100 cerró el lunes con una subida del 1,3% (S&P 500 +0,6%), impulsado por Alphabet (+7,3%) tras los comentarios de Musk sobre más capacidad de computación de SpaceX para Google. Bitcoin se mueve entre 59.300 y 60.400 $, intentando estabilizarse tras el peor noviembre desde 2022. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz y el Mar Rojo sin resolverse, mientras la OPEP+ no logra acuerdo sobre cuotas de 2027 e Irak amenaza con salir del cártel. El motor de opciones, recalculado a las 07:45 UTC con open interest ya del 27 de noviembre, eleva el call wall del S&P 500 a 7.509 y el gamma flip del Nasdaq 100 a 26.961. Hoy son clave el IPC preliminar de la eurozona (10:00 UTC) y el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
+  "resumen": "Son las 09:15 UTC (04:15 hora de Nueva York, 09:15 Canarias) del martes 1 de diciembre de 2026, con la apertura europea en marcha. El dólar sigue cerca de máximos de 20 meses ante la práctica certeza de que la Fed de Kevin Warsh suba tipos el 9 de diciembre (97,5% según Kalshi, sin cambios); el EUR/USD ronda 1,0885-1,0900 y el oro cede, tras caer brevemente por debajo de 3.600 $/oz, con el bono a 10 años en el 4,98%. Los futuros de EE. UU. amplían el rebote de Acción de Gracias (ES +0,3%, NQ +0,44%) de cara a la comparecencia del jueves de Jensen Huang ante el Senado por los controles de exportación de chips de IA. Bitcoin se mueve entre 59.300 y 60.400 $, intentando estabilizarse tras el peor noviembre desde 2022. El petróleo se mantiene firme (WTI en torno a 86,5-87 $) con la tensión en el estrecho de Ormuz y el Mar Rojo sin resolverse, mientras la OPEP+ no logra acuerdo sobre cuotas de 2027 e Irak amenaza con salir del cártel. Hoy son clave el IPC preliminar de la eurozona (10:00 UTC) y el ISM manufacturero y el JOLTS de EE. UU. (15:00 UTC), de cara al informe de empleo del viernes.",
   "semana": {
     "activos": [
       {
@@ -1774,5 +1787,5 @@
     "updatedAt": "2026-12-01T06:55:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-01T08:25:00.000000Z"
+  "updatedAt": "2026-12-01T09:16:00.000000Z"
 }
