@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T19:46:12Z",
+  "actualizado": "2026-12-02T07:46:31Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
@@ -8,16 +8,16 @@
   },
   "fuentes": [
     {
+      "nombre": "Trading Economics – Bono 30 años EE. UU. (2 dic)",
+      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
+    },
+    {
       "nombre": "Trading Economics – El 10 años vuelve al 5 % (1 dic)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"
     },
     {
       "nombre": "Trading Economics – Índice del dólar: ISM 55,4 y JOLTS 7,74 M (1 dic)",
       "url": "https://tradingeconomics.com/united-states/currency"
-    },
-    {
-      "nombre": "Trading Economics – Bono 30 años EE. UU. (1 dic)",
-      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
     },
     {
       "nombre": "Trading Economics – Bono 10 años EE. UU. (1 dic)",
@@ -164,7 +164,7 @@
       "url": "https://www.morningstar.com/news/dow-jones/202609304693/second-quarter-gdp-growth-climbs-to-22-in-third-estimate"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; una Fed que suba más de lo previsto (94 % en enero), los aranceles de la Sección 301 o un bono a 30 años por encima del 5,5 % (hoy 5,42 %) lo adelantarían, mientras que datos fuertes como el ISM y el JOLTS de hoy lo retrasan; el empleo del viernes 4 dic (+85.000 esperados) es la próxima pista. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; una Fed que suba más de lo previsto (95 % en enero), los aranceles de la Sección 301 o un bono a 30 años por encima del 5,5 % (hoy 5,43 %) lo adelantarían, mientras que datos fuertes como el ISM y el JOLTS del 1 dic lo retrasan; el empleo del viernes 4 dic (+85.000 esperados) es la próxima pista. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1)",
@@ -173,7 +173,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "mantenidos el 28 oct · 98,5 % subida el 9 dic (implícita 4,13 %), 94 % en enero y 96,5 % en marzo (Kalshi, 1 dic)",
+      "c": "mantenidos el 28 oct · 98,5 % subida el 9 dic (implícita 4,13 %), 95 % en enero y 96,5 % en marzo (Kalshi, 2 dic)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "3,75-4,00 %"
@@ -203,10 +203,10 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "1 dic (Trading Economics) · +8 pb en el día, +12 pb en 1 mes; 2 años 4,84 %, 10 años 5,06 %",
+      "c": "2 dic (Trading Economics) · +1 pb en el día, +9 pb en 1 mes; 2 años 4,86 %, 10 años 5,06 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
-      "v": "5,42 %"
+      "v": "5,43 %"
     },
     {
       "c": "3T 2026 (BLS, 30 oct) · +0,8 % trimestral",
@@ -219,9 +219,9 @@
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años salta al 5,42 % (1 dic, +67 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años sigue en el 5,43 % (2 dic, +69 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. está pasado el techo del ciclo corto, pero la economía sigue corriendo: ISM 55,4 y vacantes JOLTS 7,74 M (1 dic), con el PCE subyacente en el 3,3 % y la Fed al 98,5 % de subir el 9 dic. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,7 %), y el bono a 30 años sube al 5,42 % (1 dic).",
+  "lectura": "EE. UU. está pasado el techo del ciclo corto, pero la economía sigue corriendo: ISM 55,4 y vacantes JOLTS 7,74 M (1 dic), con el PCE subyacente en el 3,3 % y la Fed al 98,5 % de subir el 9 dic. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,7 %), y el bono a 30 años se mantiene en el 5,43 % (2 dic).",
   "palancas": [
     {
       "estado": "rojo",
@@ -578,6 +578,11 @@
       "corto": 0.66,
       "largo": 0.76,
       "ts": "2026-12-01T19:46:12Z"
+    },
+    {
+      "corto": 0.66,
+      "largo": 0.76,
+      "ts": "2026-12-02T07:46:31Z"
     }
   ]
 }
