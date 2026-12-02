@@ -296,9 +296,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-02T09:11:55Z",
+    "actualizado": "2026-12-02T09:42:26Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios respecto a la actualización anterior. Para enero de 2027 el mercado sigue dando un 95,0% a una subida (tasa implícita 4,25%) y para marzo de 2027 un 96,5% (tasa implícita 4,39%, prácticamente igual que antes).",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios respecto a la actualización anterior. Para enero de 2027 el mercado sigue dando un 95,0% a una subida (tasa implícita 4,25%) y para marzo de 2027 un 96,5% (tasa implícita 4,39%), también sin cambios.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -441,8 +441,8 @@
   ],
   "indices": [
     {
-      "changeNote": "futuros ES, 08:10 UTC (cierre anterior 7.415, +0,94%)",
-      "changePct": -0.3,
+      "changeNote": "futuros ES, 11:00 UTC (Marvell y Huang pesan; cierre anterior 7.415, +0,94%)",
+      "changePct": -0.4,
       "claves": [
         "Call wall en 7.524, put wall en 7.323; gamma flip en 7.399, con el índice unos 13 puntos por encima: colchón de gamma positiva aún más fino (frente a los 17 puntos de la actualización anterior).",
         "gexTotal de 0,21 mil M$ por 1% de movimiento (cae desde 0,54); put/call OI 0,98; 1.638 contratos (SPY, open interest del 30 de noviembre).",
@@ -668,7 +668,7 @@
         "vencimientoCercano": "2026-12-02"
       },
       "id": "SPX",
-      "lectura": "Los futuros del S&P 500 ceden cerca de un 0,3% esta madrugada tras nuevas críticas a Jensen Huang en el Congreso, con el colchón de gamma positiva ahora aún más fino (flip en 7.399, apenas 13 puntos bajo el precio, frente a los 17 de la actualización anterior). Pesa más la Fed de Kevin Warsh, que da casi por hecha una subida el 9 de diciembre (98,5% según Kalshi) con el bono a 10 años ya en el 5,07%; las nóminas del viernes (90 mil esperados frente a 165 mil) son el dato del calendario que más puede mover el sesgo.",
+      "lectura": "Los futuros del S&P 500 ceden cerca de un 0,4% esta madrugada tras nuevas críticas a Jensen Huang en el Congreso y una previsión floja de Marvell que lastra al sector de semiconductores, con el colchón de gamma positiva ahora aún más fino (flip en 7.399, apenas 13 puntos bajo el precio). Pesa más la Fed de Kevin Warsh, que da casi por hecha una subida el 9 de diciembre (98,5% según Kalshi) con el bono a 10 años ya en el 5,07%; las nóminas del viernes (90 mil esperados frente a 165 mil) son el dato del calendario que más puede mover el sesgo.",
       "levels": {
         "callWall": 7524,
         "gammaFlip": 7399,
@@ -686,8 +686,8 @@
       "spot": 7415
     },
     {
-      "changeNote": "futuros NQ, 06:50 UTC (cierre anterior 27.562, +1,69%)",
-      "changePct": -0.8,
+      "changeNote": "futuros NQ, 11:00 UTC (Marvell lastra semis; cierre anterior 27.562, +1,69%)",
+      "changePct": -1,
       "claves": [
         "Call wall en 27.969, put wall en 26.735; gamma flip en 27.246, con el índice unos 274 puntos por encima: colchón de gamma positiva todavía amplio aunque algo más estrecho (frente a los 304 puntos anteriores).",
         "gexTotal de 0,22 mil M$ por 1% de movimiento (cae desde 0,44); put/call OI 0,90; 1.455 contratos (QQQ, open interest del 30 de noviembre).",
@@ -897,7 +897,7 @@
         "vencimientoCercano": "2026-12-02"
       },
       "id": "NDX",
-      "lectura": "Los futuros del Nasdaq 100 ceden cerca de un 0,8% esta madrugada por la renovada controversia sobre Jensen Huang en el Congreso (comparece ante el Senado el jueves), con el colchón de gamma positiva todavía amplio aunque algo más estrecho (flip en 27.246, unos 274 puntos bajo el precio, frente a los 304 anteriores) y el acuerdo Nvidia-Cerebras de ayer sigue dando soporte de fondo. La Fed casi segura de subir el 9 de diciembre y el dólar en máximos del ciclo pesan en contra; las nóminas del viernes son el próximo catalizador.",
+      "lectura": "Los futuros del Nasdaq 100 ceden cerca de un 1% esta madrugada por la renovada controversia sobre Jensen Huang en el Congreso y una previsión floja de Marvell que golpea a los semiconductores, con el colchón de gamma positiva todavía amplio aunque algo más estrecho (flip en 27.246, unos 274 puntos bajo el precio). La Fed casi segura de subir el 9 de diciembre y el dólar en máximos del ciclo pesan en contra; las nóminas del viernes son el próximo catalizador.",
       "levels": {
         "callWall": 27969,
         "gammaFlip": 27246,
@@ -1051,6 +1051,29 @@
   "noticias": [
     {
       "activos": {
+        "WTI": "alcista",
+        "XAU": "alcista"
+      },
+      "fuente": "Saxo Bank",
+      "impacto": "alto",
+      "resumen": "El crudo extiende su repunte tras otro incidente con petroleros cerca de Ormuz, con el Brent acercándose a 96 $ frente a los 94,8 $ de ayer.",
+      "titular": "El Brent se acerca a 96 $ por nuevos incidentes con minas en el estrecho de Ormuz",
+      "ts": "2026-12-02T10:30:00Z",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
+    },
+    {
+      "activos": {
+        "NQ": "bajista"
+      },
+      "fuente": "IC Markets",
+      "impacto": "medio",
+      "resumen": "El índice de semiconductores de Filadelfia subió un 4,7% el martes y el VIX cerró en 19,26 (-12,3%), pero las dudas sobre Marvell y Nvidia presionan hoy los futuros del Nasdaq.",
+      "titular": "La floja previsión de Marvell y el testimonio de Huang lastran los futuros tecnológicos",
+      "ts": "2026-12-02T09:00:00Z",
+      "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
+    },
+    {
+      "activos": {
         "BTC": "bajista"
       },
       "fuente": "CryptoTicker",
@@ -1199,33 +1222,6 @@
       "titular": "Wall Street cierra con subidas por tercera sesión consecutiva; Nvidia +3,1%",
       "ts": "2026-12-01T21:00:00Z",
       "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026"
-    },
-    {
-      "activos": {
-        "WTI": "alcista",
-        "XAU": "alcista"
-      },
-      "fuente": "CNBC",
-      "impacto": "alto",
-      "resumen": "Nuevos incidentes en el estrecho de Ormuz impulsan al Brent por encima de 92 $ y al WTI cerca de 84 $, compensando las dudas sobre el exceso de oferta.",
-      "titular": "Dos petroleros sufren explosiones por minas navales en el estrecho de Ormuz",
-      "ts": "2026-12-01T20:00:00Z",
-      "url": "https://cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
-    },
-    {
-      "activos": {
-        "BTC": "bajista",
-        "EURUSD": "bajista",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "XAU": "bajista"
-      },
-      "fuente": "investinglive",
-      "impacto": "alto",
-      "resumen": "El rendimiento del Tesoro a 10 años rompe el 5% y el mercado empieza a dar algo más de opción a un movimiento mayor de la Fed el 9 de diciembre.",
-      "titular": "El bono a 10 años supera el 5%; la probabilidad de una subida de 50 pb de la Fed sube al 11,1%",
-      "ts": "2026-12-01T19:00:00Z",
-      "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
     }
   ],
   "odte": {
@@ -1361,7 +1357,7 @@
       }
     ]
   },
-  "resumen": "Son las 10:15 UTC (10:15 en Canarias, 05:15 en Nueva York) del miércoles 2 de diciembre de 2026, con Londres ya abierta. El S&P 500 cerró ayer en 7.415 (+0,94%) y el Nasdaq 100 en 27.562 (+1,69%), con los futuros todavía algo flojos (S&P 500 en torno a -0,3%, Nasdaq 100 cerca de -0,8%) por las críticas a Jensen Huang antes de su comparecencia ante el Senado el jueves, mientras las bolsas asiáticas subieron con fuerza (Kospi +3%, Nikkei +2,25%). El dólar se mantiene cerca de máximos desde marzo de 2025 y el euro cotiza en torno a 1,086 $, cerca de mínimos de 20 meses, con el bono a 10 años en el 5,07% tras subir 11,5 puntos básicos. El petróleo extiende su repunte por nuevos ataques a petroleros cerca del estrecho de Ormuz: el Brent salta un 4,8% hasta 94,79 $ y el WTI sigue firme hacia 85,5-86 $. El oro continúa débil hacia 3.577 $ y bitcoin se mantiene cerca de 60.000 $ tras las salidas de ETF del día anterior. Hoy se publica el informe de empleo privado ADP (13:15 UTC, 75 mil esperados) antes de las nóminas del viernes.",
+  "resumen": "Son las 11:16 UTC (12:16 en Canarias, 06:16 en Nueva York) del miércoles 2 de diciembre de 2026, con Londres ya abierta. El S&P 500 cerró ayer en 7.415 (+0,94%) y el Nasdaq 100 en 27.562 (+1,69%), con los futuros ahora algo más flojos (S&P 500 en torno a -0,4%, Nasdaq 100 cerca de -1%) por la floja previsión de Marvell y las críticas a Jensen Huang antes de su comparecencia ante el Senado el jueves, mientras las bolsas asiáticas subieron con fuerza (Kospi +2,46%, Nikkei +2,01%). El dólar se mantiene cerca de máximos desde marzo de 2025 y el euro cotiza en torno a 1,086 $, con el bono a 10 años en el 5,07% tras subir 11,5 puntos básicos. El petróleo extiende su repunte por nuevos incidentes con minas navales cerca del estrecho de Ormuz: el Brent se acerca a 96 $ y el WTI sigue firme hacia 85,5-86 $. El oro continúa débil hacia 3.577 $ y bitcoin se mantiene cerca de 60.000 $ tras las salidas de ETF del día anterior. Hoy se publica el informe de empleo privado ADP (13:15 UTC, 75 mil esperados) antes de las nóminas del viernes.",
   "semana": {
     "activos": [
       {
@@ -1683,5 +1679,5 @@
     "updatedAt": "2026-12-01T21:50:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-02T10:19:36Z"
+  "updatedAt": "2026-12-02T11:19:00.000000Z"
 }
