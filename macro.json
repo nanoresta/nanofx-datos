@@ -296,9 +296,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-02T14:01:21Z",
+    "actualizado": "2026-12-02T15:02:26Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios respecto a la actualización anterior. Para enero de 2027 el mercado sigue dando un 95,0% a una subida (tasa implícita 4,25%) y para marzo de 2027 un 96,5% (tasa implícita 4,39%), prácticamente sin cambios.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios respecto a la actualización anterior. Para enero de 2027 el mercado sigue dando un 95,0% a una subida (tasa implícita 4,25%) y para marzo de 2027 un 96,5% (tasa implícita 4,40%, prácticamente sin cambios).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -319,7 +319,7 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 96.5,
-        "tasaImplicita": 4.39
+        "tasaImplicita": 4.4
       },
       {
         "bajar": 3,
@@ -457,11 +457,11 @@
   ],
   "indices": [
     {
-      "changeNote": "futuros ES, 14:15 UTC (cierre anterior 7.415, +0,94%)",
-      "changePct": 0.2,
+      "changeNote": "SPY convertido (×10,032), 15:02 UTC (cierre anterior 7.415, +0,94%)",
+      "changePct": 0.1,
       "claves": [
-        "Call wall en 7.524, put wall en 7.323; gamma flip en 7.379, con el índice unos 50 puntos por encima: el colchón de gamma positiva se ha ampliado ligeramente frente a los 36 puntos de la actualización anterior.",
-        "gexTotal de 2,17 mil M$ por 1% de movimiento (sube desde 1,95); put/call OI 0,89; 1.581 contratos (SPY, open interest del 30 de noviembre).",
+        "Call wall en 7.524, put wall en 7.323; gamma flip en 7.379, con el índice unos 43 puntos por encima: el motor no recalculó la conversión al índice esta hora (niveles sin cambios desde la actualización previa).",
+        "gexTotal de 2,17 mil M$ por 1% de movimiento; put/call OI 0,89; 1.581 contratos (SPY, open interest del 30 de noviembre).",
         "Max pain en 7.223, por debajo del precio actual.",
         "0DTE de hoy (vence 2-dic, base open interest): call wall 7.424, put wall 7.022, max pain 7.223, put/call OI 0,50."
       ],
@@ -684,7 +684,7 @@
         "vencimientoCercano": "2026-12-02"
       },
       "id": "SPX",
-      "lectura": "Los futuros del S&P 500 giran a terreno ligeramente positivo en la premarket (en torno a 7.429), recuperando parte de la caída previa, mientras el colchón de gamma positiva se ha ampliado un poco (flip en 7.379, unos 50 puntos bajo el precio) con el gexTotal subiendo a 2,17 mil M$ por 1%. Pesa de fondo la Fed de Kevin Warsh, que da casi por hecha una subida el 9 de diciembre (98,5% según Kalshi) con el bono a 10 años por encima del 5%; el ADP ya publicó (76 mil frente a 75 mil esperados) y las nóminas del viernes (90 mil esperados frente a 165 mil) siguen siendo la próxima gran referencia.",
+      "lectura": "El S&P 500 (en torno a 7.422, +0,1%, estimado vía SPY) se mantiene estable en la sesión de Nueva York. El motor de opciones no recalculó la conversión al índice esta hora, así que el colchón de gamma positiva se mantiene en los niveles de la actualización anterior (flip en 7.379). Pesa de fondo la Fed de Kevin Warsh, que da casi por hecha una subida el 9 de diciembre (98,5% según Kalshi) con el bono a 10 años por encima del 5%; el ISM de servicios de mañana y las nóminas del viernes (90 mil esperados frente a 165 mil) son las próximas referencias.",
       "levels": {
         "callWall": 7524,
         "gammaFlip": 7379,
@@ -693,28 +693,32 @@
       },
       "name": "S&P 500",
       "netGex": "positiva (2,17 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-11-30)",
-      "precio": 7429,
+      "precio": 7422,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 4,
       "sesgo": "neutral",
-      "spot": 7429
+      "spot": 7422
     },
     {
-      "changeNote": "futuros NQ, 14:15 UTC (cierre anterior 27.562, +1,69%)",
-      "changePct": -0.4,
+      "changeNote": "QQQ convertido (×41,07), 15:02 UTC (cierre anterior 27.562, +1,69%)",
+      "changePct": -0.64,
       "claves": [
-        "Call wall en 27.969, put wall en 26.735; gamma flip en 27.105, con el índice unos 343 puntos por encima: colchón de gamma positiva amplio, algo más estrecho que en la actualización anterior (457 puntos).",
-        "gexTotal de 1,21 mil M$ por 1% de movimiento (baja desde 1,25); put/call OI 0,94; 1.640 contratos (QQQ, open interest del 30 de noviembre).",
-        "Max pain en 26.735, por debajo del precio actual.",
-        "0DTE de hoy (vence 2-dic, base open interest): niveles concentrados en 26.735 (call wall, put wall y max pain), put/call OI 1,02."
+        "Call wall en 27.928, put wall en 26.696; gamma flip en 27.074, con el índice (27.385) unos 311 puntos por encima: el colchón de gamma positiva se estrecha un poco frente a los 343 puntos de la actualización anterior.",
+        "gexTotal de 1,13 mil M$ por 1% de movimiento (baja desde 1,21); put/call OI 0,94; 1.606 contratos (QQQ, open interest del 30 de noviembre).",
+        "Max pain en 26.696, por debajo del precio actual.",
+        "0DTE de hoy (vence 2-dic, base open interest): niveles concentrados en 26.696 (call wall, put wall y max pain), put/call OI 1,00."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1640,
+        "contratos": 1606,
         "escalera": [
           {
-            "gex": -36.6,
+            "gex": -3.6,
+            "strike": 647
+          },
+          {
+            "gex": -36.9,
             "strike": 648
           },
           {
@@ -722,107 +726,107 @@
             "strike": 649
           },
           {
-            "gex": -181.1,
+            "gex": -188.6,
             "strike": 650
           },
           {
-            "gex": 10.8,
+            "gex": 11.4,
             "strike": 651
           },
           {
-            "gex": 5.4,
+            "gex": 5.7,
             "strike": 652
           },
           {
-            "gex": 26.3,
+            "gex": 29.7,
             "strike": 653
           },
           {
-            "gex": -14.7,
+            "gex": -15.5,
             "strike": 654
           },
           {
-            "gex": -40.4,
+            "gex": -41.1,
             "strike": 655
           },
           {
-            "gex": 1,
+            "gex": 1.3,
             "strike": 656
           },
           {
-            "gex": 7.2,
+            "gex": 8.6,
             "strike": 657
           },
           {
-            "gex": -1.3,
+            "gex": -1,
             "strike": 658
           },
           {
-            "gex": 12.2,
+            "gex": 13.4,
             "strike": 659
           },
           {
-            "gex": 24.4,
+            "gex": 39.7,
             "strike": 660
           },
           {
-            "gex": 12.7,
+            "gex": 13.6,
             "strike": 661
           },
           {
-            "gex": 2.3,
+            "gex": 2.8,
             "strike": 662
           },
           {
-            "gex": 3.2,
+            "gex": 3.6,
             "strike": 663
           },
           {
-            "gex": 12.2,
+            "gex": 14,
             "strike": 664
           },
           {
-            "gex": 110.7,
+            "gex": 116.7,
             "strike": 665
           },
           {
-            "gex": 7.7,
+            "gex": 8,
             "strike": 666
           },
           {
-            "gex": 12.9,
+            "gex": 14,
             "strike": 667
           },
           {
-            "gex": 12.9,
+            "gex": 13.4,
             "strike": 668
           },
           {
-            "gex": 25.6,
+            "gex": 26.7,
             "strike": 669
           },
           {
-            "gex": 245.5,
+            "gex": 260.8,
             "strike": 670
           },
           {
-            "gex": 22.9,
+            "gex": 24.1,
             "strike": 671
           },
           {
-            "gex": 12.2,
+            "gex": 12.8,
             "strike": 672
           },
           {
-            "gex": 65.5,
+            "gex": 67.8,
             "strike": 673
           },
           {
-            "gex": 12.2,
+            "gex": 12.8,
             "strike": 674
           },
           {
-            "gex": 70,
+            "gex": 74.2,
             "strike": 675
           },
           {
@@ -830,59 +834,55 @@
             "strike": 676
           },
           {
-            "gex": 13.9,
+            "gex": 14.2,
             "strike": 677
           },
           {
-            "gex": 17.2,
+            "gex": 17.3,
             "strike": 678
           },
           {
-            "gex": 56.4,
+            "gex": 56.3,
             "strike": 679
           },
           {
-            "gex": 337.3,
+            "gex": 343.8,
             "strike": 680
           },
           {
-            "gex": 6.5,
+            "gex": 7,
             "strike": 681
           },
           {
-            "gex": 24.2,
+            "gex": 22.6,
             "strike": 682
           },
           {
-            "gex": 8.7,
+            "gex": 7.8,
             "strike": 683
           },
           {
-            "gex": 12.1,
+            "gex": 11.4,
             "strike": 684
           },
           {
-            "gex": 52.8,
+            "gex": 50.3,
             "strike": 685
           },
           {
-            "gex": 32.7,
+            "gex": 32.1,
             "strike": 686
-          },
-          {
-            "gex": 13.2,
-            "strike": 687
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 659,
-        "gexTotal": 1.21,
+        "gammaFlip": 659.21,
+        "gexTotal": 1.13,
         "indice": {
-          "callWall": 27969,
-          "gammaFlip": 27105,
-          "maxPain": 26735,
-          "precio": 27448,
-          "putWall": 26735
+          "callWall": 27928,
+          "gammaFlip": 27074,
+          "maxPain": 26696,
+          "precio": 27385,
+          "putWall": 26696
         },
         "maxPain": 650,
         "odte": {
@@ -892,45 +892,45 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 26735,
+            "callWall": 26696,
             "gammaFlip": null,
-            "maxPain": 26735,
-            "putWall": 26735
+            "maxPain": 26696,
+            "putWall": 26696
           },
           "maxPain": 650,
-          "pcrOI": 1.02,
+          "pcrOI": 1,
           "putWall": 650,
           "vencimiento": "2026-12-02"
         },
         "oiFecha": "2026-11-30",
         "pcrOI": 0.94,
-        "precio": 667.32,
+        "precio": 666.78,
         "putWall": 650,
-        "ratioFecha": "2026-11-30",
-        "ratioIndice": 41.131,
+        "ratioFecha": "2026-12-01",
+        "ratioIndice": 41.0704,
         "regimen": "positiva",
         "vencimientoCercano": "2026-12-02"
       },
       "id": "NDX",
-      "lectura": "Los futuros del Nasdaq 100 también recortan pérdidas (en torno a 27.448, -0,4%), aunque siguen algo más flojos que el S&P 500 por la presión sobre semiconductores antes del testimonio público de Huang el jueves; el colchón de gamma positiva sigue amplio (flip en 27.105, unos 343 puntos bajo el precio), aunque algo más estrecho que en la actualización anterior. La Fed casi segura de subir el 9 de diciembre y el dólar cerca de máximos de ciclo siguen pesando en contra; el testimonio de Huang el jueves y las nóminas del viernes son los próximos catálizadores.",
+      "lectura": "El Nasdaq 100 (en torno a 27.385, -0,6% vía QQQ) cede algo más que el S&P 500 por la presión persistente sobre semiconductores antes del testimonio público de Jensen Huang ante el Senado el jueves; el colchón de gamma positiva se ha estrechado ligeramente (flip en 27.074, unos 311 puntos bajo el precio, frente a 343 en la actualización anterior). La Fed casi segura de subir el 9 de diciembre y el dólar cerca de máximos de ciclo siguen pesando en contra; el testimonio de Huang el jueves y las nóminas del viernes son los próximos catalizadores.",
       "levels": {
-        "callWall": 27969,
-        "gammaFlip": 27105,
-        "maxPain": 26735,
-        "putWall": 26735
+        "callWall": 27928,
+        "gammaFlip": 27074,
+        "maxPain": 26696,
+        "putWall": 26696
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (1,21 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-30)",
-      "precio": 27448,
+      "netGex": "positiva (1,13 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-11-30)",
+      "precio": 27385,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 2,
       "sesgo": "neutral",
-      "spot": 27448
+      "spot": 27385
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-02T13:30:46Z",
+    "actualizado": "2026-12-02T15:02:26Z",
     "balance": 6732,
     "d4": 84,
     "dBalance": -9.5,
@@ -942,7 +942,7 @@
     "fecha4": "2026-10-28",
     "fechaPrev": "2026-11-18",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el repo inverso (RRP) se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente se mantiene elevado, en 22.354 millones $ (1 de diciembre), un salto típico de cierre de mes que apunta a cierta tensión puntual de liquidez a corto plazo; el RRP diario está en 570 millones $. El próximo dato semanal (H.4.1) se publica el jueves 3 de diciembre.",
+    "lectura": "En la semana del 18 al 25 de noviembre la liquidez neta subió 5.100 millones $ hasta 5.829.700 millones $: el balance de la Fed retiró 9.500 millones $ (hasta 6.732.000 millones $), mientras la cuenta del Tesoro (TGA) inyectó, cayendo 14.600 millones $ hasta 902.000 millones $, y el repo inverso (RRP) se mantuvo sin cambios. La tendencia de las últimas cuatro semanas (del 28 de octubre al 25 de noviembre) sigue siendo positiva, +84.000 millones $. El uso del repo permanente se mantiene elevado, en 22.354 millones $ (1 de diciembre), un salto típico de cierre de mes que apunta a cierta tensión puntual de liquidez a corto plazo; el RRP diario está en 570 millones $. El próximo dato semanal (H.4.1) se publica el jueves 3 de diciembre, a las 22:30 (Canarias); sin cambios desde la última actualización.",
     "neta": 5829.7,
     "repo": 22.354,
     "repoFecha": "2026-12-01",
@@ -1257,21 +1257,21 @@
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,02.",
-        "valor": "26.735"
+        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,00.",
+        "valor": "26.696"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,02.",
-        "valor": "26.735"
+        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,00.",
+        "valor": "26.696"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,02.",
-        "valor": "26.735"
+        "nota": "Vencimiento de hoy, 2 de diciembre, base open interest. Put/call OI: 1,00.",
+        "valor": "26.696"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 2 de diciembre (base open interest, motor recalculado a las 14:01 UTC). En el S&P 500 el índice (en torno a 7.429) queda entre el put wall 0DTE (7.022) y el call wall 0DTE (7.424), con el max pain en 7.223 y un put/call OI de 0,50, equilibrado entre calls y puts. En el Nasdaq 100 (en torno a 27.448) los tres niveles 0DTE se concentran en 26.735 (call wall, put wall y max pain), por debajo del precio actual, con un put/call OI de 1,02, ligeramente más puts que calls."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 2 de diciembre (base open interest, motor recalculado a las 15:02 UTC). En el S&P 500 el índice (en torno a 7.422) queda entre el put wall 0DTE (7.022) y el call wall 0DTE (7.424), con el max pain en 7.223 y un put/call OI de 0,50, equilibrado entre calls y puts. En el Nasdaq 100 (en torno a 27.385) los tres niveles 0DTE se concentran en 26.696 (call wall, put wall y max pain), por debajo del precio actual, con un put/call OI de 1,00, equilibrado entre calls y puts."
   },
   "politica": {
     "actualizado": "2026-12-02T13:55:00Z",
@@ -1371,7 +1371,7 @@
       }
     ]
   },
-  "resumen": "Son las 14:15 UTC (14:15 en Canarias, 09:15 en Nueva York) del miércoles 2 de diciembre de 2026, en horario pre-Nueva York. El S&P 500 cerró ayer en 7.415 (+0,94%) y el Nasdaq 100 en 27.562 (+1,69%); los futuros han girado a mixto-positivo, con el S&P 500 en torno a 7.429 (+0,2%) y el Nasdaq 100 en torno a 27.448 (-0,4%, lastrado por la presión sobre semiconductores antes del testimonio de Jensen Huang ante el Senado el jueves). El informe ADP de noviembre batió por poco la previsión (76 mil frente a 75 mil esperados). El dólar sigue cerca de máximos desde marzo de 2025 y el euro cotiza en torno a 1,0862 $, con el bono a 10 años por encima del 5%. Bitcoin cae hacia 59.500 $ (índice de miedo y codicia en 'miedo extremo', 12) tras las salidas de ETF. El petróleo mantiene su prima geopolítica por los incidentes en el estrecho de Ormuz. El colchón de gamma positiva se ha ampliado algo en el S&P 500 (flip en 7.379, 50 puntos bajo el precio) y sigue amplio en el Nasdaq 100 (flip en 27.105, 343 puntos bajo). El ISM de servicios de mañana y, sobre todo, las nóminas del viernes (90 mil esperados frente a 165 mil) son las próximas referencias clave antes de la Fed del 9 de diciembre.",
+  "resumen": "Son las 15:16 UTC (16:16 en Canarias, 10:16 en Nueva York) del miércoles 2 de diciembre de 2026, ya en la sesión de Nueva York. El S&P 500 cerró ayer en 7.415 (+0,94%) y el Nasdaq 100 en 27.562 (+1,69%); los precios implícitos vía SPY/QQQ apuntan a un S&P 500 en torno a 7.422 (+0,1%) y un Nasdaq 100 en torno a 27.385 (-0,6%), con los semiconductores bajo presión (el SMH cedió cerca de un 1,7% antes de la apertura) ante el testimonio de Jensen Huang ante el Senado el jueves. El ADP de noviembre bate por poco la previsión (76 mil frente a 75 mil esperados). El dólar sigue cerca de máximos desde marzo de 2025 y el euro cotiza en torno a 1,0862 $, con el bono a 10 años por encima del 5%. Bitcoin se mantiene débil, entre 59.500 y 61.000 $, tras su peor mes desde 2022 y nuevas salidas de ETF. El petróleo mantiene su prima geopolítica por los incidentes con minas en el estrecho de Ormuz (WTI cerca de 87-88 $, Brent cerca de 96 $). El colchón de gamma positiva se ha estrechado algo en el Nasdaq 100 (flip en 27.074, unos 311 puntos bajo el precio); en el S&P 500 el motor no recalculó la conversión al índice esta hora. El ISM de servicios de mañana y, sobre todo, las nóminas del viernes (90 mil esperados frente a 165 mil) son las próximas referencias clave antes de la Fed del 9 de diciembre.",
   "semana": {
     "activos": [
       {
@@ -1693,5 +1693,5 @@
     "updatedAt": "2026-12-01T21:50:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-02T14:30:00Z"
+  "updatedAt": "2026-12-02T15:16:09Z"
 }
