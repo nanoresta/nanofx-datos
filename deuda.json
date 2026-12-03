@@ -1,1 +1,766 @@
-{"actualizado": "2026-12-03T07:46:10Z", "alarmas": [{"estado": "amarillo", "nombre": "Bono EE. UU. 30 años", "nota": "A 8 pb del umbral de atención (5,5 %); +14 pb en un mes y +67 pb en un año (Trading Economics).", "valor": "5,42 % (3 dic)"}, {"estado": "amarillo", "nombre": "Subasta de 7 años (25 nov)", "nota": "Demanda floja: cobertura bajo su media (2,48) e indirectos muy por debajo (63,6 %); la de 5 años (24 nov) también tuvo indirectos débiles (Helious, ROIC).", "valor": "4,708 %; cola 1 pb; cobertura 2,43; indirectos 58,2 %"}, {"estado": "rojo", "nombre": "Deuda de IA (hyperscalers)", "nota": "Reuters/LSEG (2 dic): en tres meses los bonos de centros de datos amplían +118 pb y CoreWeave +557 pb; la deuda ligada a la IA supera 500.000 M$ en 2026 (279.000 M$ de hyperscalers, 2,5 veces 2025) y Amazon lanza 13.000 M$ en convertibles con flujo de caja libre negativo.", "valor": "Oracle +178 pb; CoreWeave ~17,5 %"}, {"estado": "amarillo", "nombre": "Morosidad hogares (paso a 90+ días)", "nota": "3T 2026 (Fed de Nueva York, 10 nov): tarjetas algo mejor que hace un año (7,05 %) y coches algo peor (2,99 %); deuda de tarjetas récord de 1,285 bill. $ y el 5,0 % de la deuda con algún retraso (+0,3 pt).", "valor": "Tarjetas 6,87 %; coches 3,02 %"}, {"estado": "amarillo", "nombre": "Tenencia extranjera de Treasuries", "nota": "TIC (18 nov): -75.500 M$ en septiembre, la mayor caída en seis meses y mínimo de un año, lideradas por China, Francia y Japón; el récord fue 9,487 bill. en febrero (Reuters).", "valor": "9,241 bill. $ (sept.)"}], "burbuja": {"indicadores": [{"estado": "rojo", "n": "Precios caros frente a su valor", "nota": "2 dic: el S&P 500 cierra casi plano en 7.401 con el Dow en 51.257 (séptima subida seguida) y salida de los chips; -3,9 % en un mes y +7,8 % en un año (Trading Economics). El CAPE (~41, 8 oct) sigue cerca de 2000.", "valor": "CAPE ~41 (8 oct); S&P 500 7.401 (2 dic)"}, {"estado": "amarillo", "n": "El precio ya descuenta subidas rápidas", "nota": "Con el S&P 500 en 7.401 (2 dic) la rentabilidad por beneficios ronda el 5,4 % (estim.) y el bono a 10 años está en el 5,08 % (3 dic): la prima casi desaparece.", "valor": "Prima de riesgo ≈ 35-60 pb (estim.)"}, {"estado": "amarillo", "n": "Muchos compradores nuevos", "nota": "Los ETF de bitcoin al contado encadenan unas diez sesiones de salidas (2 dic) y el bitcoin ronda 60.000 $; Anthropic cotizó bajo su OPV de 83 $ (25 nov): los compradores nuevos se retiran.", "valor": "BTC ~60.000 $; salidas de ETF"}, {"estado": "verde", "n": "Sentimiento eufórico", "nota": "Encuesta AAII al 25 nov: 37,1 % alcistas y 45,4 % bajistas; el índice de miedo y codicia cripto está en 'miedo extremo' (12, 2 dic): domina el miedo, no la euforia.", "valor": "AAII 45,4 % bajistas (25 nov)"}, {"estado": "rojo", "n": "Compras con mucho apalancamiento", "nota": "FINRA: la deuda de margen baja un 2,1 % en octubre hasta 1,45 bill. $ (Coinotag, 18 nov), aún cerca del récord de junio (1,50 bill.); en septiembre crecía un 31,4 % interanual.", "valor": "Margen 1,45 bill. $ (oct.)"}, {"estado": "rojo", "n": "Sobreinversión por miedo a quedarse fuera", "nota": "2 dic: Nvidia cae ~3 % tras admitir Huang que chips llegaron a China y Salesforce se hunde ~10 % fuera de hora por su previsión; la deuda ligada a la IA supera 500.000 M$ en 2026 y Amazon emite 13.000 M$ en convertibles con flujo de caja libre de -42.400 M$ (Reuters/LSEG).", "valor": "Deuda IA >500.000 M$ 2026; Amazon FCF -42.400 M$"}], "lectura": "La bolsa de EE. UU. y la IA siguen en 61/100 de burbuja, por debajo de los ~85 de 2000 y 1929: el S&P 500 aguanta en 7.401 (2 dic) mientras el dinero sale de los chips y del software (Nvidia -3 %, Salesforce -10 % fuera de hora). Lo que más pesa es la sobreinversión en IA financiada con deuda (más de 500.000 M$ en 2026) y el apalancamiento (margen 1,45 bill. $ en octubre).", "nivel": 61, "pinchazo": [{"estado": "amarillo", "n": "Curva 2 frente a 30 años", "nota": "3 dic: el 2 años sube 29 pb en un mes y el 30 años 14 pb: la curva se aplana, manda la Fed (Trading Economics).", "valor": "+54 pb (4,88 % / 5,42 %)"}, {"estado": "rojo", "n": "Fed y tipos reales", "nota": "3 dic: Kalshi mantiene en el 98,5 % la subida del 9 dic (implícita 4,13 %), 95 % en enero y 96,5 % en marzo; 93 economistas esperan el 4,00-4,25 %.", "valor": "3,75-4,00 %; 98,5 % subida el 9 dic"}, {"estado": "verde", "n": "Dólar (DXY)", "nota": "3 dic: roza 105, máximo desde marzo de 2025 (+3,4 % en un mes, +6,1 % en un año): no hay huida del dólar (Trading Economics).", "valor": "105,0 (3 dic)"}, {"estado": "verde", "n": "Oro", "nota": "3 dic: sube hacia 3.700 $ por la tensión en Ormuz, pero cae un 9,8 % en un mes y un 13 % en un año: aún no señala huida del dinero papel (Trading Economics).", "valor": "~3.662 $/oz (3 dic)"}, {"estado": "rojo", "n": "Necesidad de liquidez", "nota": "Reuters/LSEG (2 dic): los bonos de CoreWeave rinden ~17,5 % y S&P rebaja a BB a Edged Compute; los prestatarios débiles de la IA ya pagan mucho más por refinanciarse.", "valor": "CoreWeave ~17,5 %; centros de datos +118 pb"}]}, "fuentes": [{"nombre": "Reuters/The Star – La venta de deuda de IA divide a los prestatarios (2 dic)", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth"}, {"nombre": "FinancialMarkets.com – La factura de deuda de la IA se parte en dos (2 dic)", "url": "https://www.financialmarkets.com/article/ais-debt-bill-is-splitting-in-two-hyperscalers-barely-moved-while-data-center-pr"}, {"nombre": "The Company Chronicle – Nightcap: Salesforce cae fuera de hora (2 dic)", "url": "https://thecompanychronicle.com/story/the-nightcap-december-2-2026"}, {"nombre": "Motley Fool – El Dow sube y el Nasdaq cae con la salida de la tecnología (2 dic)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"}, {"nombre": "Trading Economics – El 10 años se mantiene sobre el 5 % tras el ADP (3 dic)", "url": "https://tradingeconomics.com/united-states/government-bond-yield"}, {"nombre": "Trading Economics – El S&P 500 casi plano, rotación fuera de los chips (3 dic)", "url": "https://tradingeconomics.com/united-states/stock-market"}, {"nombre": "Trading Economics – Índice del dólar en máximo de 20 meses (3 dic)", "url": "https://tradingeconomics.com/united-states/currency"}, {"nombre": "Trading Economics – El oro intenta recuperarse (3 dic)", "url": "https://tradingeconomics.com/commodity/gold"}, {"nombre": "Trading Economics – Bono 30 años EE. UU. (3 dic)", "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"}, {"nombre": "Trading Economics – Bono 2 años EE. UU. (3 dic)", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"}, {"nombre": "Trading Economics – El yen en mínimo de cuatro meses (3 dic)", "url": "https://tradingeconomics.com/japan/currency"}, {"nombre": "Trading Economics – JGB 10 años (3 dic)", "url": "https://tradingeconomics.com/japan/government-bond-yield"}, {"nombre": "Trading Economics – JGB 30 años (3 dic)", "url": "https://tradingeconomics.com/japan/30-year-bond-yield"}, {"nombre": "Trading Economics – Bund 10 años (3 dic)", "url": "https://tradingeconomics.com/germany/government-bond-yield"}, {"nombre": "Trading Economics – USD/CNY (2 dic)", "url": "https://tradingeconomics.com/china/currency"}, {"nombre": "Trading Economics – Bono 10 años China en mínimo histórico (2 dic)", "url": "https://tradingeconomics.com/china/government-bond-yield"}, {"nombre": "Trading Economics – OFZ 10 años Rusia (1 dic)", "url": "https://tradingeconomics.com/russia/government-bond-yield"}, {"nombre": "CNBC – Dólar en máximo de 21 meses y riesgo de intervención del yen (2 dic)", "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html"}, {"nombre": "CoinDesk – El escrutinio de Nvidia frena el rebote de la IA (2 dic)", "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"}, {"nombre": "Trading Economics – El 10 años vuelve al 5 % (1 dic)", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"}, {"nombre": "Bloomberg – El yen en mínimo desde julio, vigilancia de intervención (1 dic)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch"}, {"nombre": "Wisevoter – El yen pasa de 160 por dólar (1 dic)", "url": "https://wisevoter.com/world/2026/12/01/yen-weakens-past-160-per-dollar"}, {"nombre": "Factrail – Inflación de la eurozona 3,7 % en noviembre (1 dic)", "url": "https://factrail.ai/news/euro-inflation-november-2026-ecb-december-rate-test"}, {"nombre": "Fixed Income News – Ueda mantiene viva la subida de diciembre y matiza (1 dic)", "url": "https://www.fixedincomenews.com.au/jgb-yields-rise-as-ueda-keeps-december-hike-in-play-then-clarifies/"}, {"nombre": "Trading and Investment News – Apuestas de subida del BoJ bajan al 75 % (30 nov)", "url": "https://www.tradingandinvestmentnews.co.uk/bank-of-japan-rate-hike-bond-yields/"}, {"nombre": "FXStreet – PMI RatingDog de manufacturas 51,6 (1 dic)", "url": "https://www.fxstreet.com/news/516-chinas-ratingdog-manufacturing-pmi-eases-in-november-but-beats-market-expectations-202612010146"}, {"nombre": "FXStreet – El oro rebota al ceder el dólar (1 dic)", "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"}, {"nombre": "Bitcoin.com – Strategy sale del MSCI, BTC bajo 59.000 $ (30 nov)", "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"}, {"nombre": "Yahoo Finance – Mercado en directo 30 nov (Nvidia frente a Apple)", "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html"}, {"nombre": "Newsquawk – IPC preliminar de Alemania 2,6 % (30 nov)", "url": "https://www.newsquawk.com/headlines/german-cpi-prel-nov-yy-26-vs-exp-27-prev-28"}, {"nombre": "FinScans – Recesión francesa y perspectiva negativa de S&P (30 nov)", "url": "https://finscans.com/news/2026/11/30/eurusd-slides-toward-109-as-dollar-extends-five-week"}, {"nombre": "Coinotag – Deuda de margen FINRA 1,45 bill. $ en octubre (18 nov)", "url": "https://en.coinotag.com/finra-us-margin-debt-1-45-trillion-october"}, {"nombre": "WOL/CNBC – Mercado en directo 30 nov", "url": "https://www.wol.com/2026/11/30/stock-market-today-live-updates-html-4/"}, {"nombre": "FXStreet – Ueda sopesará subir en diciembre (30 nov)", "url": "https://www.fxstreet.com/news/bojs-ueda-says-will-assess-how-far-rate-is-from-neutral-by-monitoring-survey-results-and-data-202611300535"}, {"nombre": "FXStreet – El oro falla cerca de 3.700 $ (30 nov)", "url": "https://fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431"}, {"nombre": "Investing.com – Bitcoin ronda los 59.000 $ (30 nov)", "url": "https://investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"}, {"nombre": "Seeking Alpha – Wall Street cierra Black Friday en máximos del día (27 nov)", "url": "https://seekingalpha.com/news/4677074-us-equities-close-on-top-on-black-friday"}, {"nombre": "Xinhua – Subyacente de Tokio 2,9 % en noviembre (27 nov)", "url": "https://english.news.cn/20261127/282c4b29de0a46af8099d54c05e71f60/c.html"}, {"nombre": "Finexus – Encuesta AAII semana al 25 nov", "url": "https://api.finexus.net/api/news/economic/7876cb3e-bbd1-445b-b62d-d68cfe9db80a/html"}, {"nombre": "Seeking Alpha – Encuesta AAII (26 nov)", "url": "https://seekingalpha.com/news/4676815-bullish-and-bearish-views-rise-aaii-survey-shows"}, {"nombre": "GKToday – China compra 25,8 t de oro en octubre", "url": "https://www.gktoday.in/china-adds-25-8-tonnes-of-gold-to-reserves-in-october/"}, {"nombre": "China Daily HK – Reservas de oro de octubre (8 nov)", "url": "https://www.chinadailyhk.com/article/642391"}, {"nombre": "ROIC – La subasta de 7 años sale con cola (25 nov)", "url": "https://www.roic.ai/news/treasury-7-year-auction-tails-as-demand-disappoints-11-25-2026"}, {"nombre": "Helious – Subasta de 7 años (25 nov)", "url": "https://helious.io/news/auc-91282CSA0-2026-11-25/7-year-note-auction-in-line"}, {"nombre": "Disruption Banking – CDS de la IA en récord (25 nov)", "url": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/"}], "lectura": "EE. UU. sigue siendo lo que más preocupa: el bono a 30 años se mantiene en el 5,42 % (3 dic), a 8 pb del umbral de atención, el de 10 años en el 5,08 % y el dólar roza 105, con la Fed al 98,5 % de subir el 9 dic. Desde la última vez, la deuda de la IA se encarece para los más débiles (CoreWeave ~17,5 %, Amazon emite 13.000 M$ en convertibles) y el JGB a 30 años roza el 4 %; el riesgo se mantiene en 54.", "regiones": [{"datos": [{"c": "3 dic, +1 pb en el día, +19 pb en 1 mes, +98 pb en un año; se mantiene sobre el 5 % tras ADP e ISM fuertes (Trading Economics)", "n": "Bono 10 años", "v": "5,08 %"}, {"c": "3 dic, +1 pb en el día, +14 pb en 1 mes, +67 pb en un año (Trading Economics)", "n": "Bono 30 años", "v": "5,42 %"}, {"c": "fin AF2026 (CRFB, 1 oct)", "n": "Deuda en manos del público", "v": "32,3 bill. $ (~100 % PIB)"}, {"c": "3,4 % y 6,2 % del PIB", "n": "Intereses / déficit AF2026", "v": "1,1 bill. $ / 2,0 bill. $"}], "estado": "amarillo", "id": "US", "nombre": "EE. UU.", "nota": "Los bonos siguen en máximos el 3 dic (10 años 5,08 %, 30 años 5,42 %, 2 años 4,88 %) y el dólar roza 105; con la Fed casi segura de subir el 9 dic (98,5 % en Kalshi), el empleo del viernes 4 dic (previsión 90.000) es la próxima pista."}, {"datos": [{"c": "3 dic, +1 pb en el día, +3 pb en 1 mes, +54 pb en un año (Trading Economics)", "n": "Bund 10 años", "v": "3,32 %"}, {"c": "1T 2026 (Eurostat, 21 jul)", "n": "Deuda/PIB eurozona", "v": "88,9 %"}, {"c": "~91 % de subida de 25 pb el 17 dic (LSEG, 18 nov); el mercado descuenta dos subidas hasta junio de 2027 (Trading Economics, 27 nov)", "n": "Tipo depósito BCE", "v": "2,50 %"}, {"c": "28 oct; OAT 10 años 4,94 %", "n": "Prima Francia (OAT-Bund)", "v": "157 pb"}], "estado": "amarillo", "id": "EU", "nombre": "Eurozona", "nota": "La inflación de la eurozona baja al 3,7 % en noviembre (1 dic), pero el BCE sigue camino de subir 25 pb el 17 dic; el Bund aguanta en el 3,32 % (3 dic) y el euro cae a 1,083 $, mínimo desde abril de 2025."}, {"datos": [{"c": "2 dic, -2 pb en el día, -6 pb en 1 mes, -30 pb en un año; mínimo histórico por datos débiles y espera de más estímulos (Trading Economics)", "n": "Bono 10 años", "v": "1,56 %"}, {"c": "septiembre (TIC, 18 nov), -4,5 % (-26.800 M$); 4.ª caída, mínimo en más de 18 años", "n": "Treasuries en manos chinas", "v": "563.900 M$"}, {"c": "2 dic (6,6615), -0,04 % en el día, -5,6 % en un año: el yuan aguanta pese al dólar (Trading Economics)", "n": "USD/CNY", "v": "6,66"}, {"c": "24.º mes seguido, pese a la caída del precio (GKToday/China Daily, 8 nov)", "n": "Compras de oro PBOC", "v": "+25,8 t en oct."}], "estado": "amarillo", "id": "CN", "nombre": "China", "nota": "El yuan aguanta (6,66) pese al dólar en máximos y el bono a 10 años marca otro mínimo histórico (1,56 %); la fricción comercial sigue con el arancel extra del 20 % y Huang admite ante el Congreso que chips de Nvidia llegaron a China (2 dic)."}, {"datos": [{"c": "3 dic, +4 pb en el día, -6 pb en 1 mes, +82 pb en un año; sube arrastrado por los Treasuries (Trading Economics)", "n": "JGB 10 años", "v": "2,76 %"}, {"c": "3 dic, +4 pb en el día, +6 pb en 1 mes, +59 pb en un año; récord 4,25 % en octubre (Trading Economics)", "n": "JGB 30 años", "v": "3,99 %"}, {"c": "septiembre (TIC, 18 nov), -5.200 M$; 5.ª caída, mínimo desde dic-2024", "n": "Treasuries en manos japonesas", "v": "1,063 bill. $"}, {"c": "3 dic, +0,03 % en el día, +1,5 % en 1 mes, +3,7 % en un año; tras tocar ~161,5, mínimo del yen en cuatro meses (Trading Economics)", "n": "USD/JPY", "v": "160,9"}], "estado": "amarillo", "id": "JP", "nombre": "Japón", "nota": "El yen se estabiliza en 160,9 tras rozar 161,5 y el mercado vigila una intervención; el JGB a 30 años roza el 4 % (3,99 %) y se espera la subida del BoJ del 17-18 dic. Una intervención obligaría a vender Treasuries."}, {"datos": [{"c": "mantenido el 23 oct; IPC 6,8 % (19 oct), previsión 2026 7,1-7,6 %", "n": "Tipo oficial", "v": "14,00 %"}, {"c": "2 dic, +56 pb en 1 mes, +270 pb en un año; máximo desde 2022 en 17,10 % el 21 nov (Trading Economics)", "n": "OFZ 10 años", "v": "17,01 %"}, {"c": "estimación de septiembre; ene-sept 5,19 bill. (2,2 % PIB); plan inicial 3,79 bill.", "n": "Déficit 2026 (previsión)", "v": "7,35 bill. rublos (3,2 % PIB)"}, {"c": "1 oct (46.700 M$ en sept.)", "n": "FNB líquido", "v": "45.000 M$"}], "estado": "rojo", "id": "RU", "nombre": "Rusia", "nota": "El OFZ a 10 años sigue cerca del 17 %, máximo desde 2022, con el tipo oficial en el 14 % (próxima reunión en diciembre): el mercado descarta bajadas con un déficit que casi duplica el plan."}], "riesgo": 54, "serie": [{"riesgo": 64, "ts": "2026-10-11T11:31:47Z"}, {"burbuja": 71, "riesgo": 64, "ts": "2026-10-11T11:46:58Z"}, {"burbuja": 71, "riesgo": 64, "ts": "2026-10-12T06:46:36Z"}, {"burbuja": 71, "riesgo": 63, "ts": "2026-10-13T18:46:03Z"}, {"burbuja": 71, "riesgo": 63, "ts": "2026-10-14T06:46:42Z"}, {"burbuja": 71, "riesgo": 63, "ts": "2026-10-14T18:46:02Z"}, {"burbuja": 71, "riesgo": 52, "ts": "2026-10-15T06:46:53Z"}, {"burbuja": 71, "riesgo": 51, "ts": "2026-10-15T10:00:54Z"}, {"burbuja": 71, "riesgo": 51, "ts": "2026-10-15T18:46:03Z"}, {"burbuja": 71, "riesgo": 50, "ts": "2026-10-16T06:46:10Z"}, {"burbuja": 71, "riesgo": 51, "ts": "2026-10-16T18:46:31Z"}, {"burbuja": 71, "riesgo": 51, "ts": "2026-10-19T06:47:26Z"}, {"burbuja": 71, "riesgo": 51, "ts": "2026-10-19T18:46:02Z"}, {"burbuja": 70, "riesgo": 51, "ts": "2026-10-20T06:46:33Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-20T18:46:07Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-21T06:47:15Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-21T18:45:57Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-22T06:46:56Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-22T18:46:19Z"}, {"burbuja": 70, "riesgo": 50, "ts": "2026-10-23T06:58:00Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-27T19:46:36Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-28T07:46:33Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-28T19:46:32Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-29T07:46:43Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-29T19:46:06Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-30T07:47:05Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-10-30T19:46:13Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-11-02T07:46:17Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-11-03T19:46:03Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-11-04T07:46:53Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-11-04T19:45:55Z"}, {"burbuja": 72, "riesgo": 50, "ts": "2026-11-05T07:45:59Z"}, {"burbuja": 71, "riesgo": 50, "ts": "2026-11-05T19:45:27Z"}, {"burbuja": 68, "riesgo": 50, "ts": "2026-11-06T07:46:45Z"}, {"burbuja": 69, "riesgo": 50, "ts": "2026-11-10T19:46:15Z"}, {"burbuja": 69, "riesgo": 50, "ts": "2026-11-11T07:46:30Z"}, {"burbuja": 69, "riesgo": 51, "ts": "2026-11-11T19:45:52Z"}, {"burbuja": 69, "riesgo": 51, "ts": "2026-11-12T07:46:27Z"}, {"burbuja": 69, "riesgo": 51, "ts": "2026-11-12T19:46:01Z"}, {"burbuja": 69, "riesgo": 52, "ts": "2026-11-13T07:46:53Z"}, {"burbuja": 69, "riesgo": 52, "ts": "2026-11-13T19:46:19Z"}, {"burbuja": 68, "riesgo": 53, "ts": "2026-11-16T07:45:59Z"}, {"burbuja": 66, "riesgo": 52, "ts": "2026-11-17T19:46:01Z"}, {"burbuja": 66, "riesgo": 51, "ts": "2026-11-18T07:45:30Z"}, {"burbuja": 66, "riesgo": 50, "ts": "2026-11-18T19:45:38Z"}, {"burbuja": 68, "riesgo": 50, "ts": "2026-11-19T07:45:58Z"}, {"burbuja": 67, "riesgo": 50, "ts": "2026-11-19T19:46:13Z"}, {"burbuja": 66, "riesgo": 50, "ts": "2026-11-20T07:46:20Z"}, {"burbuja": 63, "riesgo": 50, "ts": "2026-11-20T19:46:11Z"}, {"burbuja": 58, "riesgo": 50, "ts": "2026-11-23T07:46:06Z"}, {"burbuja": 63, "riesgo": 50, "ts": "2026-11-23T19:45:29Z"}, {"burbuja": 63, "riesgo": 50, "ts": "2026-11-24T07:46:07Z"}, {"burbuja": 63, "riesgo": 50, "ts": "2026-11-24T19:46:00Z"}, {"burbuja": 63, "riesgo": 50, "ts": "2026-11-25T07:46:16Z"}, {"burbuja": 61, "riesgo": 51, "ts": "2026-11-25T19:46:09Z"}, {"burbuja": 61, "riesgo": 51, "ts": "2026-11-26T07:46:00Z"}, {"burbuja": 61, "riesgo": 51, "ts": "2026-11-26T19:46:03Z"}, {"burbuja": 61, "riesgo": 52, "ts": "2026-11-27T07:45:30Z"}, {"burbuja": 61, "riesgo": 52, "ts": "2026-11-27T19:46:13Z"}, {"burbuja": 61, "riesgo": 52, "ts": "2026-11-30T07:46:15Z"}, {"burbuja": 61, "riesgo": 52, "ts": "2026-11-30T19:45:32Z"}, {"burbuja": 61, "riesgo": 52, "ts": "2026-12-01T07:46:00Z"}, {"burbuja": 61, "riesgo": 53, "ts": "2026-12-01T19:46:12Z"}, {"burbuja": 61, "riesgo": 54, "ts": "2026-12-02T07:46:31Z"}, {"burbuja": 61, "riesgo": 54, "ts": "2026-12-02T19:46:12Z"}, {"burbuja": 61, "riesgo": 54, "ts": "2026-12-03T07:46:10Z"}]}
+{
+  "actualizado": "2026-12-03T07:46:10Z",
+  "alarmas": [
+    {
+      "estado": "amarillo",
+      "nombre": "Bono EE. UU. 30 años",
+      "nota": "A 8 pb del umbral de atención (5,5 %); +14 pb en un mes y +67 pb en un año (Trading Economics).",
+      "valor": "5,42 % (3 dic)"
+    },
+    {
+      "estado": "amarillo",
+      "nombre": "Subasta de 7 años (25 nov)",
+      "nota": "Demanda floja: cobertura bajo su media (2,48) e indirectos muy por debajo (63,6 %); la de 5 años (24 nov) también tuvo indirectos débiles (Helious, ROIC).",
+      "valor": "4,708 %; cola 1 pb; cobertura 2,43; indirectos 58,2 %"
+    },
+    {
+      "estado": "rojo",
+      "nombre": "Deuda de IA (hyperscalers)",
+      "nota": "Reuters/LSEG (2 dic): en tres meses los bonos de centros de datos amplían +118 pb y CoreWeave +557 pb; la deuda ligada a la IA supera 500.000 M$ en 2026 (279.000 M$ de hyperscalers, 2,5 veces 2025) y Amazon lanza 13.000 M$ en convertibles con flujo de caja libre negativo.",
+      "valor": "Oracle +178 pb; CoreWeave ~17,5 %"
+    },
+    {
+      "estado": "amarillo",
+      "nombre": "Morosidad hogares (paso a 90+ días)",
+      "nota": "3T 2026 (Fed de Nueva York, 10 nov): tarjetas algo mejor que hace un año (7,05 %) y coches algo peor (2,99 %); deuda de tarjetas récord de 1,285 bill. $ y el 5,0 % de la deuda con algún retraso (+0,3 pt).",
+      "valor": "Tarjetas 6,87 %; coches 3,02 %"
+    },
+    {
+      "estado": "amarillo",
+      "nombre": "Tenencia extranjera de Treasuries",
+      "nota": "TIC (18 nov): -75.500 M$ en septiembre, la mayor caída en seis meses y mínimo de un año, lideradas por China, Francia y Japón; el récord fue 9,487 bill. en febrero (Reuters).",
+      "valor": "9,241 bill. $ (sept.)"
+    }
+  ],
+  "burbuja": {
+    "indicadores": [
+      {
+        "estado": "rojo",
+        "n": "Precios caros frente a su valor",
+        "nota": "2 dic: el S&P 500 cierra casi plano en 7.401 con el Dow en 51.257 (séptima subida seguida) y salida de los chips; -3,9 % en un mes y +7,8 % en un año (Trading Economics). El CAPE (~41, 8 oct) sigue cerca de 2000.",
+        "valor": "CAPE ~41 (8 oct); S&P 500 7.401 (2 dic)"
+      },
+      {
+        "estado": "amarillo",
+        "n": "El precio ya descuenta subidas rápidas",
+        "nota": "Con el S&P 500 en 7.401 (2 dic) la rentabilidad por beneficios ronda el 5,4 % (estim.) y el bono a 10 años está en el 5,08 % (3 dic): la prima casi desaparece.",
+        "valor": "Prima de riesgo ≈ 35-60 pb (estim.)"
+      },
+      {
+        "estado": "amarillo",
+        "n": "Muchos compradores nuevos",
+        "nota": "Los ETF de bitcoin al contado encadenan unas diez sesiones de salidas (2 dic) y el bitcoin ronda 60.000 $; Anthropic cotizó bajo su OPV de 83 $ (25 nov): los compradores nuevos se retiran.",
+        "valor": "BTC ~60.000 $; salidas de ETF"
+      },
+      {
+        "estado": "verde",
+        "n": "Sentimiento eufórico",
+        "nota": "Encuesta AAII al 25 nov: 37,1 % alcistas y 45,4 % bajistas; el índice de miedo y codicia cripto está en 'miedo extremo' (12, 2 dic): domina el miedo, no la euforia.",
+        "valor": "AAII 45,4 % bajistas (25 nov)"
+      },
+      {
+        "estado": "rojo",
+        "n": "Compras con mucho apalancamiento",
+        "nota": "FINRA: la deuda de margen baja un 2,1 % en octubre hasta 1,45 bill. $ (Coinotag, 18 nov), aún cerca del récord de junio (1,50 bill.); en septiembre crecía un 31,4 % interanual.",
+        "valor": "Margen 1,45 bill. $ (oct.)"
+      },
+      {
+        "estado": "rojo",
+        "n": "Sobreinversión por miedo a quedarse fuera",
+        "nota": "2 dic: Nvidia cae ~3 % tras admitir Huang que chips llegaron a China y Salesforce se hunde ~10 % fuera de hora por su previsión; la deuda ligada a la IA supera 500.000 M$ en 2026 y Amazon emite 13.000 M$ en convertibles con flujo de caja libre de -42.400 M$ (Reuters/LSEG).",
+        "valor": "Deuda IA >500.000 M$ 2026; Amazon FCF -42.400 M$"
+      }
+    ],
+    "lectura": "La bolsa de EE. UU. y la IA siguen en 61/100 de burbuja, por debajo de los ~85 de 2000 y 1929: el S&P 500 aguanta en 7.401 (2 dic) mientras el dinero sale de los chips y del software (Nvidia -3 %, Salesforce -10 % fuera de hora). Lo que más pesa es la sobreinversión en IA financiada con deuda (más de 500.000 M$ en 2026) y el apalancamiento (margen 1,45 bill. $ en octubre).",
+    "nivel": 61,
+    "pinchazo": [
+      {
+        "estado": "amarillo",
+        "n": "Curva 2 frente a 30 años",
+        "nota": "3 dic: el 2 años sube 29 pb en un mes y el 30 años 14 pb: la curva se aplana, manda la Fed (Trading Economics).",
+        "valor": "+54 pb (4,88 % / 5,42 %)"
+      },
+      {
+        "estado": "rojo",
+        "n": "Fed y tipos reales",
+        "nota": "3 dic: Kalshi mantiene en el 98,5 % la subida del 9 dic (implícita 4,13 %), 95 % en enero y 96,5 % en marzo; 93 economistas esperan el 4,00-4,25 %.",
+        "valor": "3,75-4,00 %; 98,5 % subida el 9 dic"
+      },
+      {
+        "estado": "verde",
+        "n": "Dólar (DXY)",
+        "nota": "3 dic: roza 105, máximo desde marzo de 2025 (+3,4 % en un mes, +6,1 % en un año): no hay huida del dólar (Trading Economics).",
+        "valor": "105,0 (3 dic)"
+      },
+      {
+        "estado": "verde",
+        "n": "Oro",
+        "nota": "3 dic: sube hacia 3.700 $ por la tensión en Ormuz, pero cae un 9,8 % en un mes y un 13 % en un año: aún no señala huida del dinero papel (Trading Economics).",
+        "valor": "~3.662 $/oz (3 dic)"
+      },
+      {
+        "estado": "rojo",
+        "n": "Necesidad de liquidez",
+        "nota": "Reuters/LSEG (2 dic): los bonos de CoreWeave rinden ~17,5 % y S&P rebaja a BB a Edged Compute; los prestatarios débiles de la IA ya pagan mucho más por refinanciarse.",
+        "valor": "CoreWeave ~17,5 %; centros de datos +118 pb"
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "nombre": "Reuters/The Star – La venta de deuda de IA divide a los prestatarios (2 dic)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth"
+    },
+    {
+      "nombre": "FinancialMarkets.com – La factura de deuda de la IA se parte en dos (2 dic)",
+      "url": "https://www.financialmarkets.com/article/ais-debt-bill-is-splitting-in-two-hyperscalers-barely-moved-while-data-center-pr"
+    },
+    {
+      "nombre": "The Company Chronicle – Nightcap: Salesforce cae fuera de hora (2 dic)",
+      "url": "https://thecompanychronicle.com/story/the-nightcap-december-2-2026"
+    },
+    {
+      "nombre": "Motley Fool – El Dow sube y el Nasdaq cae con la salida de la tecnología (2 dic)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+    },
+    {
+      "nombre": "Trading Economics – El 10 años se mantiene sobre el 5 % tras el ADP (3 dic)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – El S&P 500 casi plano, rotación fuera de los chips (3 dic)",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "nombre": "Trading Economics – Índice del dólar en máximo de 20 meses (3 dic)",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "nombre": "Trading Economics – El oro intenta recuperarse (3 dic)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "nombre": "Trading Economics – Bono 30 años EE. UU. (3 dic)",
+      "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – Bono 2 años EE. UU. (3 dic)",
+      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    },
+    {
+      "nombre": "Trading Economics – El yen en mínimo de cuatro meses (3 dic)",
+      "url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "nombre": "Trading Economics – JGB 10 años (3 dic)",
+      "url": "https://tradingeconomics.com/japan/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – JGB 30 años (3 dic)",
+      "url": "https://tradingeconomics.com/japan/30-year-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – Bund 10 años (3 dic)",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – USD/CNY (2 dic)",
+      "url": "https://tradingeconomics.com/china/currency"
+    },
+    {
+      "nombre": "Trading Economics – Bono 10 años China en mínimo histórico (2 dic)",
+      "url": "https://tradingeconomics.com/china/government-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – OFZ 10 años Rusia (1 dic)",
+      "url": "https://tradingeconomics.com/russia/government-bond-yield"
+    },
+    {
+      "nombre": "CNBC – Dólar en máximo de 21 meses y riesgo de intervención del yen (2 dic)",
+      "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html"
+    },
+    {
+      "nombre": "CoinDesk – El escrutinio de Nvidia frena el rebote de la IA (2 dic)",
+      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+    },
+    {
+      "nombre": "Trading Economics – El 10 años vuelve al 5 % (1 dic)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605965"
+    },
+    {
+      "nombre": "Bloomberg – El yen en mínimo desde julio, vigilancia de intervención (1 dic)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch"
+    },
+    {
+      "nombre": "Wisevoter – El yen pasa de 160 por dólar (1 dic)",
+      "url": "https://wisevoter.com/world/2026/12/01/yen-weakens-past-160-per-dollar"
+    },
+    {
+      "nombre": "Factrail – Inflación de la eurozona 3,7 % en noviembre (1 dic)",
+      "url": "https://factrail.ai/news/euro-inflation-november-2026-ecb-december-rate-test"
+    },
+    {
+      "nombre": "Fixed Income News – Ueda mantiene viva la subida de diciembre y matiza (1 dic)",
+      "url": "https://www.fixedincomenews.com.au/jgb-yields-rise-as-ueda-keeps-december-hike-in-play-then-clarifies/"
+    },
+    {
+      "nombre": "Trading and Investment News – Apuestas de subida del BoJ bajan al 75 % (30 nov)",
+      "url": "https://www.tradingandinvestmentnews.co.uk/bank-of-japan-rate-hike-bond-yields/"
+    },
+    {
+      "nombre": "FXStreet – PMI RatingDog de manufacturas 51,6 (1 dic)",
+      "url": "https://www.fxstreet.com/news/516-chinas-ratingdog-manufacturing-pmi-eases-in-november-but-beats-market-expectations-202612010146"
+    },
+    {
+      "nombre": "FXStreet – El oro rebota al ceder el dólar (1 dic)",
+      "url": "https://fxstreet.com/news/gold-rebounds-amid-a-modest-usd-pullback-from-20-month-top-upside-seems-limited-202612010434"
+    },
+    {
+      "nombre": "Bitcoin.com – Strategy sale del MSCI, BTC bajo 59.000 $ (30 nov)",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
+    },
+    {
+      "nombre": "Yahoo Finance – Mercado en directo 30 nov (Nvidia frente a Apple)",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html"
+    },
+    {
+      "nombre": "Newsquawk – IPC preliminar de Alemania 2,6 % (30 nov)",
+      "url": "https://www.newsquawk.com/headlines/german-cpi-prel-nov-yy-26-vs-exp-27-prev-28"
+    },
+    {
+      "nombre": "FinScans – Recesión francesa y perspectiva negativa de S&P (30 nov)",
+      "url": "https://finscans.com/news/2026/11/30/eurusd-slides-toward-109-as-dollar-extends-five-week"
+    },
+    {
+      "nombre": "Coinotag – Deuda de margen FINRA 1,45 bill. $ en octubre (18 nov)",
+      "url": "https://en.coinotag.com/finra-us-margin-debt-1-45-trillion-october"
+    },
+    {
+      "nombre": "WOL/CNBC – Mercado en directo 30 nov",
+      "url": "https://www.wol.com/2026/11/30/stock-market-today-live-updates-html-4/"
+    },
+    {
+      "nombre": "FXStreet – Ueda sopesará subir en diciembre (30 nov)",
+      "url": "https://www.fxstreet.com/news/bojs-ueda-says-will-assess-how-far-rate-is-from-neutral-by-monitoring-survey-results-and-data-202611300535"
+    },
+    {
+      "nombre": "FXStreet – El oro falla cerca de 3.700 $ (30 nov)",
+      "url": "https://fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431"
+    },
+    {
+      "nombre": "Investing.com – Bitcoin ronda los 59.000 $ (30 nov)",
+      "url": "https://investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
+    },
+    {
+      "nombre": "Seeking Alpha – Wall Street cierra Black Friday en máximos del día (27 nov)",
+      "url": "https://seekingalpha.com/news/4677074-us-equities-close-on-top-on-black-friday"
+    },
+    {
+      "nombre": "Xinhua – Subyacente de Tokio 2,9 % en noviembre (27 nov)",
+      "url": "https://english.news.cn/20261127/282c4b29de0a46af8099d54c05e71f60/c.html"
+    },
+    {
+      "nombre": "Finexus – Encuesta AAII semana al 25 nov",
+      "url": "https://api.finexus.net/api/news/economic/7876cb3e-bbd1-445b-b62d-d68cfe9db80a/html"
+    },
+    {
+      "nombre": "Seeking Alpha – Encuesta AAII (26 nov)",
+      "url": "https://seekingalpha.com/news/4676815-bullish-and-bearish-views-rise-aaii-survey-shows"
+    },
+    {
+      "nombre": "GKToday – China compra 25,8 t de oro en octubre",
+      "url": "https://www.gktoday.in/china-adds-25-8-tonnes-of-gold-to-reserves-in-october/"
+    },
+    {
+      "nombre": "China Daily HK – Reservas de oro de octubre (8 nov)",
+      "url": "https://www.chinadailyhk.com/article/642391"
+    },
+    {
+      "nombre": "ROIC – La subasta de 7 años sale con cola (25 nov)",
+      "url": "https://www.roic.ai/news/treasury-7-year-auction-tails-as-demand-disappoints-11-25-2026"
+    },
+    {
+      "nombre": "Helious – Subasta de 7 años (25 nov)",
+      "url": "https://helious.io/news/auc-91282CSA0-2026-11-25/7-year-note-auction-in-line"
+    },
+    {
+      "nombre": "Disruption Banking – CDS de la IA en récord (25 nov)",
+      "url": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/"
+    }
+  ],
+  "lectura": "EE. UU. sigue siendo lo que más preocupa: el bono a 30 años se mantiene en el 5,42 % (3 dic), a 8 pb del umbral de atención, el de 10 años en el 5,08 % y el dólar roza 105, con la Fed al 98,5 % de subir el 9 dic. Desde la última vez, la deuda de la IA se encarece para los más débiles (CoreWeave ~17,5 %, Amazon emite 13.000 M$ en convertibles) y el JGB a 30 años roza el 4 %; el riesgo se mantiene en 54.",
+  "regiones": [
+    {
+      "datos": [
+        {
+          "c": "3 dic, +1 pb en el día, +19 pb en 1 mes, +98 pb en un año; se mantiene sobre el 5 % tras ADP e ISM fuertes (Trading Economics)",
+          "n": "Bono 10 años",
+          "v": "5,08 %"
+        },
+        {
+          "c": "3 dic, +1 pb en el día, +14 pb en 1 mes, +67 pb en un año (Trading Economics)",
+          "n": "Bono 30 años",
+          "v": "5,42 %"
+        },
+        {
+          "c": "fin AF2026 (CRFB, 1 oct)",
+          "n": "Deuda en manos del público",
+          "v": "32,3 bill. $ (~100 % PIB)"
+        },
+        {
+          "c": "3,4 % y 6,2 % del PIB",
+          "n": "Intereses / déficit AF2026",
+          "v": "1,1 bill. $ / 2,0 bill. $"
+        }
+      ],
+      "estado": "amarillo",
+      "id": "US",
+      "nombre": "EE. UU.",
+      "nota": "Los bonos siguen en máximos el 3 dic (10 años 5,08 %, 30 años 5,42 %, 2 años 4,88 %) y el dólar roza 105; con la Fed casi segura de subir el 9 dic (98,5 % en Kalshi), el empleo del viernes 4 dic (previsión 90.000) es la próxima pista."
+    },
+    {
+      "datos": [
+        {
+          "c": "3 dic, +1 pb en el día, +3 pb en 1 mes, +54 pb en un año (Trading Economics)",
+          "n": "Bund 10 años",
+          "v": "3,32 %"
+        },
+        {
+          "c": "1T 2026 (Eurostat, 21 jul)",
+          "n": "Deuda/PIB eurozona",
+          "v": "88,9 %"
+        },
+        {
+          "c": "~91 % de subida de 25 pb el 17 dic (LSEG, 18 nov); el mercado descuenta dos subidas hasta junio de 2027 (Trading Economics, 27 nov)",
+          "n": "Tipo depósito BCE",
+          "v": "2,50 %"
+        },
+        {
+          "c": "28 oct; OAT 10 años 4,94 %",
+          "n": "Prima Francia (OAT-Bund)",
+          "v": "157 pb"
+        }
+      ],
+      "estado": "amarillo",
+      "id": "EU",
+      "nombre": "Eurozona",
+      "nota": "La inflación de la eurozona baja al 3,7 % en noviembre (1 dic), pero el BCE sigue camino de subir 25 pb el 17 dic; el Bund aguanta en el 3,32 % (3 dic) y el euro cae a 1,083 $, mínimo desde abril de 2025."
+    },
+    {
+      "datos": [
+        {
+          "c": "2 dic, -2 pb en el día, -6 pb en 1 mes, -30 pb en un año; mínimo histórico por datos débiles y espera de más estímulos (Trading Economics)",
+          "n": "Bono 10 años",
+          "v": "1,56 %"
+        },
+        {
+          "c": "septiembre (TIC, 18 nov), -4,5 % (-26.800 M$); 4.ª caída, mínimo en más de 18 años",
+          "n": "Treasuries en manos chinas",
+          "v": "563.900 M$"
+        },
+        {
+          "c": "2 dic (6,6615), -0,04 % en el día, -5,6 % en un año: el yuan aguanta pese al dólar (Trading Economics)",
+          "n": "USD/CNY",
+          "v": "6,66"
+        },
+        {
+          "c": "24.º mes seguido, pese a la caída del precio (GKToday/China Daily, 8 nov)",
+          "n": "Compras de oro PBOC",
+          "v": "+25,8 t en oct."
+        }
+      ],
+      "estado": "amarillo",
+      "id": "CN",
+      "nombre": "China",
+      "nota": "El yuan aguanta (6,66) pese al dólar en máximos y el bono a 10 años marca otro mínimo histórico (1,56 %); la fricción comercial sigue con el arancel extra del 20 % y Huang admite ante el Congreso que chips de Nvidia llegaron a China (2 dic)."
+    },
+    {
+      "datos": [
+        {
+          "c": "3 dic, +4 pb en el día, -6 pb en 1 mes, +82 pb en un año; sube arrastrado por los Treasuries (Trading Economics)",
+          "n": "JGB 10 años",
+          "v": "2,76 %"
+        },
+        {
+          "c": "3 dic, +4 pb en el día, +6 pb en 1 mes, +59 pb en un año; récord 4,25 % en octubre (Trading Economics)",
+          "n": "JGB 30 años",
+          "v": "3,99 %"
+        },
+        {
+          "c": "septiembre (TIC, 18 nov), -5.200 M$; 5.ª caída, mínimo desde dic-2024",
+          "n": "Treasuries en manos japonesas",
+          "v": "1,063 bill. $"
+        },
+        {
+          "c": "3 dic, +0,03 % en el día, +1,5 % en 1 mes, +3,7 % en un año; tras tocar ~161,5, mínimo del yen en cuatro meses (Trading Economics)",
+          "n": "USD/JPY",
+          "v": "160,9"
+        }
+      ],
+      "estado": "amarillo",
+      "id": "JP",
+      "nombre": "Japón",
+      "nota": "El yen se estabiliza en 160,9 tras rozar 161,5 y el mercado vigila una intervención; el JGB a 30 años roza el 4 % (3,99 %) y se espera la subida del BoJ del 17-18 dic. Una intervención obligaría a vender Treasuries."
+    },
+    {
+      "datos": [
+        {
+          "c": "mantenido el 23 oct; IPC 6,8 % (19 oct), previsión 2026 7,1-7,6 %",
+          "n": "Tipo oficial",
+          "v": "14,00 %"
+        },
+        {
+          "c": "2 dic, +56 pb en 1 mes, +270 pb en un año; máximo desde 2022 en 17,10 % el 21 nov (Trading Economics)",
+          "n": "OFZ 10 años",
+          "v": "17,01 %"
+        },
+        {
+          "c": "estimación de septiembre; ene-sept 5,19 bill. (2,2 % PIB); plan inicial 3,79 bill.",
+          "n": "Déficit 2026 (previsión)",
+          "v": "7,35 bill. rublos (3,2 % PIB)"
+        },
+        {
+          "c": "1 oct (46.700 M$ en sept.)",
+          "n": "FNB líquido",
+          "v": "45.000 M$"
+        }
+      ],
+      "estado": "rojo",
+      "id": "RU",
+      "nombre": "Rusia",
+      "nota": "El OFZ a 10 años sigue cerca del 17 %, máximo desde 2022, con el tipo oficial en el 14 % (próxima reunión en diciembre): el mercado descarta bajadas con un déficit que casi duplica el plan."
+    }
+  ],
+  "riesgo": 54,
+  "serie": [
+    {
+      "riesgo": 64,
+      "ts": "2026-10-11T11:31:47Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 64,
+      "ts": "2026-10-11T11:46:58Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 64,
+      "ts": "2026-10-12T06:46:36Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 63,
+      "ts": "2026-10-13T18:46:03Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 63,
+      "ts": "2026-10-14T06:46:42Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 63,
+      "ts": "2026-10-14T18:46:02Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 52,
+      "ts": "2026-10-15T06:46:53Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 51,
+      "ts": "2026-10-15T10:00:54Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 51,
+      "ts": "2026-10-15T18:46:03Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 50,
+      "ts": "2026-10-16T06:46:10Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 51,
+      "ts": "2026-10-16T18:46:31Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 51,
+      "ts": "2026-10-19T06:47:26Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 51,
+      "ts": "2026-10-19T18:46:02Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 51,
+      "ts": "2026-10-20T06:46:33Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-20T18:46:07Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-21T06:47:15Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-21T18:45:57Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-22T06:46:56Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-22T18:46:19Z"
+    },
+    {
+      "burbuja": 70,
+      "riesgo": 50,
+      "ts": "2026-10-23T06:58:00Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-27T19:46:36Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-28T07:46:33Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-28T19:46:32Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-29T07:46:43Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-29T19:46:06Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-30T07:47:05Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-10-30T19:46:13Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-11-02T07:46:17Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-11-03T19:46:03Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-11-04T07:46:53Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-11-04T19:45:55Z"
+    },
+    {
+      "burbuja": 72,
+      "riesgo": 50,
+      "ts": "2026-11-05T07:45:59Z"
+    },
+    {
+      "burbuja": 71,
+      "riesgo": 50,
+      "ts": "2026-11-05T19:45:27Z"
+    },
+    {
+      "burbuja": 68,
+      "riesgo": 50,
+      "ts": "2026-11-06T07:46:45Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 50,
+      "ts": "2026-11-10T19:46:15Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 50,
+      "ts": "2026-11-11T07:46:30Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 51,
+      "ts": "2026-11-11T19:45:52Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 51,
+      "ts": "2026-11-12T07:46:27Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 51,
+      "ts": "2026-11-12T19:46:01Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 52,
+      "ts": "2026-11-13T07:46:53Z"
+    },
+    {
+      "burbuja": 69,
+      "riesgo": 52,
+      "ts": "2026-11-13T19:46:19Z"
+    },
+    {
+      "burbuja": 68,
+      "riesgo": 53,
+      "ts": "2026-11-16T07:45:59Z"
+    },
+    {
+      "burbuja": 66,
+      "riesgo": 52,
+      "ts": "2026-11-17T19:46:01Z"
+    },
+    {
+      "burbuja": 66,
+      "riesgo": 51,
+      "ts": "2026-11-18T07:45:30Z"
+    },
+    {
+      "burbuja": 66,
+      "riesgo": 50,
+      "ts": "2026-11-18T19:45:38Z"
+    },
+    {
+      "burbuja": 68,
+      "riesgo": 50,
+      "ts": "2026-11-19T07:45:58Z"
+    },
+    {
+      "burbuja": 67,
+      "riesgo": 50,
+      "ts": "2026-11-19T19:46:13Z"
+    },
+    {
+      "burbuja": 66,
+      "riesgo": 50,
+      "ts": "2026-11-20T07:46:20Z"
+    },
+    {
+      "burbuja": 63,
+      "riesgo": 50,
+      "ts": "2026-11-20T19:46:11Z"
+    },
+    {
+      "burbuja": 58,
+      "riesgo": 50,
+      "ts": "2026-11-23T07:46:06Z"
+    },
+    {
+      "burbuja": 63,
+      "riesgo": 50,
+      "ts": "2026-11-23T19:45:29Z"
+    },
+    {
+      "burbuja": 63,
+      "riesgo": 50,
+      "ts": "2026-11-24T07:46:07Z"
+    },
+    {
+      "burbuja": 63,
+      "riesgo": 50,
+      "ts": "2026-11-24T19:46:00Z"
+    },
+    {
+      "burbuja": 63,
+      "riesgo": 50,
+      "ts": "2026-11-25T07:46:16Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 51,
+      "ts": "2026-11-25T19:46:09Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 51,
+      "ts": "2026-11-26T07:46:00Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 51,
+      "ts": "2026-11-26T19:46:03Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-11-27T07:45:30Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-11-27T19:46:13Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-11-30T07:46:15Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-11-30T19:45:32Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 52,
+      "ts": "2026-12-01T07:46:00Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 53,
+      "ts": "2026-12-01T19:46:12Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 54,
+      "ts": "2026-12-02T07:46:31Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 54,
+      "ts": "2026-12-02T19:46:12Z"
+    },
+    {
+      "burbuja": 61,
+      "riesgo": 54,
+      "ts": "2026-12-03T07:46:10Z"
+    }
+  ]
+}
