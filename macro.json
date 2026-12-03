@@ -298,9 +298,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-03T15:59:24Z",
+    "actualizado": "2026-12-03T16:31:07Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios en la última hora. Para enero de 2027 sigue en el 95,0% (tasa implícita 4,25%) y para marzo de 2027 en el 93,5% (tasa implícita 4,38%, prácticamente igual): el mercado mantiene intacto el escenario de endurecimiento prolongado tras el fuerte ISM de servicios publicado hoy.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios en la última hora. Para enero de 2027 sigue en el 95,0% (tasa implícita 4,25%), y la de marzo de 2027 repunta al 95,5% desde el 93,5% anterior (tasa implícita 4,40%): el mercado refuerza ligeramente el escenario de endurecimiento prolongado tras el fuerte ISM de servicios de hoy.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -319,9 +319,9 @@
       {
         "bajar": 3.5,
         "fecha": "2027-03-17",
-        "mantener": 3,
-        "subir": 93.5,
-        "tasaImplicita": 4.38
+        "mantener": 1,
+        "subir": 95.5,
+        "tasaImplicita": 4.4
       },
       {
         "bajar": 3,
@@ -546,200 +546,204 @@
       "changeNote": "estimado por NanoFx a partir de SPY (motor, 15:59 UTC)",
       "changePct": -0.27,
       "claves": [
-        "Régimen de gamma vuelve a POSITIVO: el precio (7.381) queda justo por encima del gamma flip (7.380), con el GEX total en +0,44 mil M$ por 1%, frente al casi neutro de la hora anterior.",
-        "Call wall en 7.513, put wall en 7.313; max pain en 7.343. Put/call OI 1,01 (SPY, open interest del 1 de diciembre).",
+        "Régimen de gamma POSITIVO se refuerza: el precio (7.404) se aleja al alza del gamma flip (7.386), con el GEX total ampliándose a +1,44 mil M$ por 1% (desde +0,44).",
+        "Call wall en 7.513, put wall en 7.313; max pain en 7.343. Put/call OI 1,00 (SPY, open interest del 1 de diciembre).",
         "0DTE de hoy (vence 3-dic, base open interest): call wall 7.533, put wall 6.862, max pain 7.343, put/call OI 0,76.",
-        "El ISM de servicios bate con fuerza las previsiones (55,8 frente a 54,6) y sostiene la probabilidad de la subida de la Fed el 9 de diciembre (98,5% en Kalshi); pesan la escalada con Irán en Ormuz y el testimonio de Huang."
+        "La probabilidad de la subida de la Fed el 9 de diciembre se mantiene en el 98,5% (Kalshi) tras el fuerte ISM de servicios; pesan la escalada con Irán en Ormuz y el testimonio de Huang."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1529,
+        "contratos": 1513,
         "escalera": [
           {
-            "gex": -208.2,
-            "strike": 715
-          },
-          {
-            "gex": -44.7,
-            "strike": 716
-          },
-          {
-            "gex": -21.6,
+            "gex": -15.2,
             "strike": 717
           },
           {
-            "gex": -97.8,
+            "gex": -89.8,
             "strike": 718
           },
           {
-            "gex": 2.5,
+            "gex": 1.9,
             "strike": 719
           },
           {
-            "gex": -342.8,
+            "gex": -322.7,
             "strike": 720
           },
           {
-            "gex": 9.8,
+            "gex": 7.6,
             "strike": 721
           },
           {
-            "gex": 22.4,
+            "gex": -25.5,
             "strike": 722
           },
           {
-            "gex": -140.3,
+            "gex": -136.6,
             "strike": 723
           },
           {
-            "gex": -61.2,
+            "gex": -57.3,
             "strike": 724
           },
           {
-            "gex": -342,
+            "gex": -315.7,
             "strike": 725
           },
           {
-            "gex": -54.5,
+            "gex": -51.5,
             "strike": 726
           },
           {
-            "gex": 14.2,
+            "gex": 9.8,
             "strike": 727
           },
           {
-            "gex": -37.8,
+            "gex": -36,
             "strike": 728
           },
           {
-            "gex": -77.3,
+            "gex": -72,
             "strike": 729
           },
           {
-            "gex": -446.2,
+            "gex": -431.7,
             "strike": 730
           },
           {
-            "gex": 2.4,
+            "gex": 4.4,
             "strike": 731
           },
           {
-            "gex": 6.8,
+            "gex": 5.7,
             "strike": 732
           },
           {
-            "gex": 36,
+            "gex": 35.2,
             "strike": 733
           },
           {
-            "gex": 76.6,
+            "gex": 73.1,
             "strike": 734
           },
           {
-            "gex": -292,
+            "gex": -298.2,
             "strike": 735
           },
           {
-            "gex": 51.4,
+            "gex": 48.8,
             "strike": 736
           },
           {
-            "gex": -54,
+            "gex": -55.3,
             "strike": 737
           },
           {
-            "gex": -21,
+            "gex": -21.9,
             "strike": 738
           },
           {
-            "gex": 12.6,
+            "gex": 9.7,
             "strike": 739
           },
           {
-            "gex": 211.9,
+            "gex": 228.2,
             "strike": 740
           },
           {
-            "gex": 162.6,
+            "gex": 180.7,
             "strike": 741
           },
           {
-            "gex": 158.8,
+            "gex": 186,
             "strike": 742
           },
           {
-            "gex": 245.3,
+            "gex": 289.3,
             "strike": 743
           },
           {
-            "gex": 187.9,
+            "gex": 232.7,
             "strike": 744
           },
           {
-            "gex": 374.3,
+            "gex": 463.5,
             "strike": 745
           },
           {
-            "gex": 71.1,
+            "gex": 80.1,
             "strike": 746
           },
           {
-            "gex": 238.5,
+            "gex": 317.4,
             "strike": 747
           },
           {
-            "gex": 180.8,
+            "gex": 250.9,
             "strike": 748
           },
           {
-            "gex": 100.2,
+            "gex": 123.6,
             "strike": 749
           },
           {
-            "gex": 603.5,
+            "gex": 717,
             "strike": 750
           },
           {
-            "gex": 28.1,
+            "gex": 42.1,
             "strike": 751
           },
           {
-            "gex": 91.6,
+            "gex": 108.8,
             "strike": 752
           },
           {
-            "gex": 41.6,
+            "gex": 52.6,
             "strike": 753
           },
           {
-            "gex": 20.9,
+            "gex": 25.7,
             "strike": 754
           },
           {
-            "gex": 76.7,
+            "gex": 102.2,
             "strike": 755
           },
           {
-            "gex": 33.6,
+            "gex": 39.6,
             "strike": 756
           },
           {
-            "gex": 29.6,
+            "gex": 34.1,
             "strike": 757
           },
           {
-            "gex": 35.2,
+            "gex": 41.5,
             "strike": 758
+          },
+          {
+            "gex": 26.4,
+            "strike": 759
+          },
+          {
+            "gex": 157.6,
+            "strike": 760
+          },
+          {
+            "gex": 73.9,
+            "strike": 761
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 736.74,
-        "gexTotal": 0.44,
+        "gammaFlip": 737.32,
+        "gexTotal": 1.44,
         "indice": {
           "callWall": 7513,
-          "gammaFlip": 7380,
+          "gammaFlip": 7386,
           "maxPain": 7343,
-          "precio": 7381,
+          "precio": 7404,
           "putWall": 7313
         },
         "maxPain": 733,
@@ -761,8 +765,8 @@
           "vencimiento": "2026-12-03"
         },
         "oiFecha": "2026-12-01",
-        "pcrOI": 1.01,
-        "precio": 736.8,
+        "pcrOI": 1,
+        "precio": 739.15,
         "putWall": 730,
         "ratioFecha": "2026-12-02",
         "ratioIndice": 10.0173,
@@ -770,15 +774,15 @@
         "vencimientoCercano": "2026-12-03"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 recupera terreno (hacia 7.381, -0,27%) y el posicionamiento en opciones vuelve a gamma POSITIVA, con el precio pegado al gamma flip (7.380) y el GEX total en +0,44 mil M$ por 1%, lo que reduce el riesgo de amplificación brusca. La probabilidad de una subida de la Fed el 9 de diciembre se mantiene en el 98,5% (Kalshi) tras el fuerte ISM de servicios de esta mañana, mientras la escalada con Irán en el estrecho de Ormuz y el testimonio de Jensen Huang ante el Senado siguen pesando. Bitcoin profundiza su desplome hacia mínimos de dos años. Las nóminas de mañana son el próximo gran catalizador.",
+      "lectura": "El S&P 500 sube hacia 7.404 y el posicionamiento en opciones refuerza la gamma POSITIVA (GEX total +1,44 mil M$ por 1%, desde +0,44), con el precio ya claramente por encima del gamma flip (7.386), lo que amortigua el riesgo de movimientos bruscos. La probabilidad de una subida de la Fed el 9 de diciembre se mantiene en el 98,5% (Kalshi) tras el fuerte ISM de servicios de esta mañana, mientras la escalada con Irán en el estrecho de Ormuz y el testimonio de Jensen Huang ante el Senado siguen pesando. Bitcoin profundiza su desplome hacia mínimos de dos años. Las nóminas de mañana son el próximo gran catalizador.",
       "levels": {
         "callWall": 7513,
-        "gammaFlip": 7380,
+        "gammaFlip": 7386,
         "maxPain": 7343,
         "putWall": 7313
       },
       "name": "S&P 500",
-      "netGex": "positiva (0.44 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-01)",
+      "netGex": "positiva (1.44 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-01)",
       "precio": 7381,
       "regime": "positiva",
       "regimen": "positiva",
@@ -790,89 +794,81 @@
       "changeNote": "estimado por NanoFx a partir de QQQ (motor, 15:59 UTC)",
       "changePct": 0.88,
       "claves": [
-        "Régimen de gamma POSITIVA se refuerza: precio (27.582) por encima del gamma flip (27.235), con el GEX total ampliándose a +1,42 mil M$ por 1% (desde +1,0).",
-        "Call wall en 27.934, put wall en 26.702; max pain en 27.154. Put/call OI 0,90 (QQQ, open interest del 1 de diciembre).",
+        "Régimen de gamma POSITIVA se refuerza: precio (27.673) por encima del gamma flip (27.239), con el GEX total ampliándose a +1,77 mil M$ por 1% (desde +1,42), el más alto del día.",
+        "Call wall en 27.934, put wall en 26.702; max pain en 27.154. Put/call OI 0,89 (QQQ, open interest del 1 de diciembre).",
         "0DTE de hoy: call wall 27.318, put wall 25.839, max pain 27.154, put/call OI 1,67.",
         "El testimonio de Huang ante el Senado sigue golpeando a los semiconductores, pero la ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensa buena parte del golpe tras la alerta de la NSA."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1506,
+        "contratos": 1507,
         "escalera": [
           {
-            "gex": 3,
-            "strike": 652
-          },
-          {
-            "gex": 17.1,
-            "strike": 653
-          },
-          {
-            "gex": -14.1,
+            "gex": -11.3,
             "strike": 654
           },
           {
-            "gex": -118.3,
+            "gex": -113.2,
             "strike": 655
           },
           {
-            "gex": 0.2,
+            "gex": 0.1,
             "strike": 656
           },
           {
-            "gex": 0.2,
+            "gex": 1.4,
             "strike": 657
           },
           {
-            "gex": -16.4,
+            "gex": -13.9,
             "strike": 658
           },
           {
-            "gex": 8.3,
+            "gex": 6.9,
             "strike": 659
           },
           {
-            "gex": -123.8,
+            "gex": -120.6,
             "strike": 660
           },
           {
-            "gex": 10.8,
+            "gex": 9.5,
             "strike": 661
           },
           {
-            "gex": -35.3,
+            "gex": -30.3,
             "strike": 662
           },
           {
-            "gex": -1.9,
+            "gex": -1.8,
             "strike": 663
           },
           {
-            "gex": 0.6,
+            "gex": 0,
             "strike": 664
           },
           {
-            "gex": 29.9,
+            "gex": 22.6,
             "strike": 665
           },
           {
-            "gex": 8.1,
+            "gex": 8,
             "strike": 666
           },
           {
-            "gex": -20.1,
+            "gex": -18.4,
             "strike": 667
           },
           {
-            "gex": 5.8,
+            "gex": 5.9,
             "strike": 668
           },
           {
-            "gex": 12.5,
+            "gex": 12.4,
             "strike": 669
           },
           {
-            "gex": 304.9,
+            "gex": 302.9,
             "strike": 670
           },
           {
@@ -884,90 +880,98 @@
             "strike": 672
           },
           {
-            "gex": 77.4,
+            "gex": 78.1,
             "strike": 673
           },
           {
-            "gex": 18.9,
+            "gex": 19.5,
             "strike": 674
           },
           {
-            "gex": 51.6,
+            "gex": 50.7,
             "strike": 675
           },
           {
-            "gex": 14,
+            "gex": 14.9,
             "strike": 676
           },
           {
-            "gex": 19.3,
+            "gex": 20.5,
             "strike": 677
           },
           {
-            "gex": 33.1,
+            "gex": 36.2,
             "strike": 678
           },
           {
-            "gex": 67.2,
+            "gex": 72.3,
             "strike": 679
           },
           {
-            "gex": 417.8,
+            "gex": 441.5,
             "strike": 680
           },
           {
-            "gex": 12.1,
+            "gex": 14.2,
             "strike": 681
           },
           {
-            "gex": 26.6,
+            "gex": 29.9,
             "strike": 682
           },
           {
-            "gex": 12.5,
+            "gex": 14.9,
             "strike": 683
           },
           {
-            "gex": 13.5,
+            "gex": 15.4,
             "strike": 684
           },
           {
-            "gex": 72.4,
+            "gex": 82.5,
             "strike": 685
           },
           {
-            "gex": 37.9,
+            "gex": 41.1,
             "strike": 686
           },
           {
-            "gex": 15.4,
+            "gex": 17.5,
             "strike": 687
           },
           {
-            "gex": 22.9,
+            "gex": 27.2,
             "strike": 688
           },
           {
-            "gex": 12.3,
+            "gex": 14.6,
             "strike": 689
           },
           {
-            "gex": 109.2,
+            "gex": 131.8,
             "strike": 690
           },
           {
-            "gex": 20.6,
+            "gex": 22.6,
             "strike": 691
+          },
+          {
+            "gex": 48.4,
+            "strike": 692
+          },
+          {
+            "gex": 21.9,
+            "strike": 693
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 662.98,
-        "gexTotal": 1.42,
+        "gammaFlip": 663.09,
+        "gexTotal": 1.77,
         "indice": {
           "callWall": 27934,
-          "gammaFlip": 27235,
+          "gammaFlip": 27239,
           "maxPain": 27154,
-          "precio": 27582,
+          "precio": 27673,
           "putWall": 26702
         },
         "maxPain": 661,
@@ -989,8 +993,8 @@
           "vencimiento": "2026-12-03"
         },
         "oiFecha": "2026-12-01",
-        "pcrOI": 0.9,
-        "precio": 671.42,
+        "pcrOI": 0.89,
+        "precio": 673.64,
         "putWall": 650,
         "ratioFecha": "2026-12-02",
         "ratioIndice": 41.0795,
@@ -998,15 +1002,15 @@
         "vencimientoCercano": "2026-12-03"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 sube hacia 27.582 (+0,88%), con el régimen de gamma en POSITIVO (flip en 27.235) y el GEX total ampliándose a +1,42 mil M$ por 1%, el más alto del día, señal de que los creadores de mercado amortiguan los movimientos. El testimonio de Jensen Huang ante el Senado sigue golpeando a los semiconductores, pero los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensan buena parte del golpe. La Fed de Warsh mantiene su sesgo hawkish (98,5% de probabilidad de subida el 9 de diciembre) y el dólar sigue cerca de máximos de 21 meses. Las nóminas de mañana son el próximo gran catalizador.",
+      "lectura": "El Nasdaq 100 sube con fuerza hacia 27.673, con el régimen de gamma POSITIVO reforzándose (flip en 27.239, precio claramente por encima) y el GEX total ampliándose a +1,77 mil M$ por 1%, el más alto del día, señal de que los creadores de mercado amortiguan los movimientos. El testimonio de Jensen Huang ante el Senado sigue golpeando a los semiconductores, pero los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensan buena parte del golpe. La Fed de Warsh mantiene su sesgo hawkish (98,5% de probabilidad de subida el 9 de diciembre) y el dólar sigue cerca de máximos de 21 meses. Las nóminas de mañana son el próximo gran catalizador.",
       "levels": {
         "callWall": 27934,
-        "gammaFlip": 27235,
+        "gammaFlip": 27239,
         "maxPain": 27154,
         "putWall": 26702
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (1.42 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-01)",
+      "netGex": "positiva (1.77 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-01)",
       "precio": 27582,
       "regime": "positiva",
       "regimen": "positiva",
@@ -1446,7 +1450,7 @@
       }
     ]
   },
-  "resumen": "Son las 16:15 UTC (11:15 en Nueva York) del jueves 3 de diciembre de 2026, en plena sesión de Wall Street. El S&P 500 recupera terreno hacia 7.381 (-0,27%) con el posicionamiento en opciones de vuelta a gamma positiva, mientras el Nasdaq 100 sube con fuerza hacia 27.582 (+0,88%), apoyado en el repunte de los valores de ciberseguridad frente al golpe en semiconductores por el testimonio de Jensen Huang ante el Senado. La probabilidad de una subida de la Fed el 9 de diciembre se mantiene en el 98,5% (Kalshi) tras el fuerte ISM de servicios. Bitcoin profundiza su caída hacia mínimos de dos años (en torno a 51.000 $, con pérdidas de casi 1,5 billones $ desde su máximo) por el miedo a la criptografía cuántica, el oro se mantiene firme por encima de 3.680 $/oz por la escalada en el estrecho de Ormuz, y el euro sigue en mínimos de 20 meses (en torno a 1,0821) ante un dólar reforzado. Las nóminas de mañana son el próximo gran catalizador.",
+  "resumen": "Son las 17:15 UTC (12:15 en Nueva York) del jueves 3 de diciembre de 2026, en plena sesión de Wall Street. El S&P 500 sube hacia 7.404 con el posicionamiento en opciones reforzando la gamma POSITIVA (GEX total +1,44 mil M$ por 1%, desde +0,44), mientras el Nasdaq 100 sube con fuerza hacia 27.673 y amplía su propia gamma positiva (+1,77 mil M$ por 1%, desde +1,42), apoyado en el repunte de los valores de ciberseguridad frente al golpe en semiconductores por el testimonio de Jensen Huang ante el Senado. La probabilidad de una subida de la Fed el 9 de diciembre se mantiene en el 98,5% (Kalshi), y la de marzo de 2027 repunta al 95,5% (desde el 93,5%). Bitcoin sigue hundido cerca de mínimos de dos años por el miedo a la criptografía cuántica, el oro se mantiene firme por encima de 3.680 $/oz por la escalada en el estrecho de Ormuz, y el euro sigue en mínimos de 20 meses ante un dólar reforzado. Las nóminas de mañana son el próximo gran catalizador.",
   "semana": {
     "activos": [
       {
@@ -1774,5 +1778,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-03T16:18:00Z"
+  "updatedAt": "2026-12-03T16:31:07Z"
 }
