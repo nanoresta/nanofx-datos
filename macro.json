@@ -297,9 +297,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-03T13:26:33Z",
+    "actualizado": "2026-12-03T14:58:15Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios desde la última lectura. Para enero de 2027 se mantiene en el 95,0% (tasa implícita 4,26%) y para marzo de 2027 repunta ligeramente al 93,5% desde el 93,0% previo (tasa implícita 4,38%), reflejando que el mercado sigue dando por hecho un ciclo de endurecimiento que se extiende más allá de diciembre.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% según Kalshi (tasa implícita 4,13%), sin cambios frente a la lectura anterior. Para enero de 2027 se mantiene en el 95,0% (tasa implícita 4,25%, frente al 4,26% previo) y para marzo de 2027 se mantiene en el 93,5% (tasa implícita 4,38%): el mercado sigue dando por hecho un ciclo de endurecimiento que se extiende más allá de diciembre.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -313,7 +313,7 @@
         "fecha": "2027-01-27",
         "mantener": 1,
         "subir": 95,
-        "tasaImplicita": 4.26
+        "tasaImplicita": 4.25
       },
       {
         "bajar": 3.5,
@@ -514,204 +514,208 @@
   ],
   "indices": [
     {
-      "changeNote": "estimado por NanoFx a partir de SPY (~13:57 UTC); los informes de futuros ES muestran bastante dispersión, entre -0,4% y -1,2%, según la fuente y la hora de la captura",
-      "changePct": -0.88,
+      "changeNote": "estimado por NanoFx a partir de SPY (motor, 14:58 UTC ≈ 15:16 Canarias); los futuros premarket mostraban más caída (ES -1,3%) antes de la apertura",
+      "changePct": -0.38,
       "claves": [
-        "Régimen de gamma NEGATIVA: el precio (7.336) sigue por debajo del gamma flip (7.377), lo que amplifica los movimientos en ambas direcciones.",
-        "Call wall en 7.513, put wall en 7.312; max pain en 7.342. GEX total de -1,08 mil M$ por 1% de movimiento, put/call OI 1,08 (SPY, open interest del 1 de diciembre).",
-        "0DTE de hoy (vence 3-dic, base open interest): call wall 7.533, put wall 6.862, max pain 7.342, put/call OI 0,80 (ligero predominio de calls).",
-        "Pesan la escalada con Irán en el estrecho de Ormuz, el testimonio de Jensen Huang ante el Senado y el temor a que la IA debilite el cifrado tras la guía poscuántica de las grandes tecnológicas, mientras Warsh mantiene el foco en frenar la inflación antes de la reunión del 9 de diciembre."
+        "Régimen de gamma NEGATIVA, pero el precio (7.373) ya pega al gamma flip (7.378): el GEX total se ha moderado a casi neutro (+0,1 mil M$ por 1%, frente a -1,08 hace una hora).",
+        "Call wall en 7.513, put wall en 7.313; max pain en 7.343. Put/call OI 1,01 (SPY, open interest del 1 de diciembre), más equilibrado que antes (1,08).",
+        "0DTE de hoy (vence 3-dic, base open interest): call wall 7.533, put wall 6.862, max pain 7.343, put/call OI 0,76.",
+        "Pesan la escalada con Irán en Ormuz, el testimonio de Huang ante el Senado y el repunte de los valores de ciberseguridad tras la alerta de la NSA sobre la IA, mientras Warsh mantiene el foco en la inflación antes del 9 de diciembre."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1519,
+        "contratos": 1558,
         "escalera": [
           {
-            "gex": -5.2,
-            "strike": 711
-          },
-          {
-            "gex": -65,
-            "strike": 712
-          },
-          {
-            "gex": -23.5,
-            "strike": 713
-          },
-          {
-            "gex": -31.3,
+            "gex": -43.1,
             "strike": 714
           },
           {
-            "gex": -256.2,
+            "gex": -217.7,
             "strike": 715
           },
           {
-            "gex": -47.1,
+            "gex": -41.3,
             "strike": 716
           },
           {
-            "gex": -18.2,
+            "gex": -26,
             "strike": 717
           },
           {
-            "gex": -66.9,
+            "gex": -80.8,
             "strike": 718
           },
           {
-            "gex": 4,
+            "gex": 4.9,
             "strike": 719
           },
           {
-            "gex": -413.9,
+            "gex": -354.4,
             "strike": 720
           },
           {
-            "gex": 7,
+            "gex": 8.2,
             "strike": 721
           },
           {
-            "gex": 61.1,
+            "gex": 41.7,
             "strike": 722
           },
           {
-            "gex": -143.2,
+            "gex": -140.8,
             "strike": 723
           },
           {
-            "gex": -64.6,
+            "gex": -62.3,
             "strike": 724
           },
           {
-            "gex": -380.2,
+            "gex": -352.8,
             "strike": 725
           },
           {
-            "gex": -57,
+            "gex": -55,
             "strike": 726
           },
           {
-            "gex": 19.4,
+            "gex": 15,
             "strike": 727
           },
           {
-            "gex": -39.3,
+            "gex": -38.3,
             "strike": 728
           },
           {
-            "gex": -83,
+            "gex": -79.1,
             "strike": 729
           },
           {
-            "gex": -451.8,
+            "gex": -452.1,
             "strike": 730
           },
           {
-            "gex": -0.6,
+            "gex": -1.6,
             "strike": 731
           },
           {
-            "gex": 5.9,
+            "gex": 6.7,
             "strike": 732
           },
           {
-            "gex": 38.6,
+            "gex": 35.5,
             "strike": 733
           },
           {
-            "gex": 78.5,
+            "gex": 77.4,
             "strike": 734
           },
           {
-            "gex": -291.5,
+            "gex": -293.9,
             "strike": 735
           },
           {
-            "gex": 48.2,
+            "gex": 49.6,
             "strike": 736
           },
           {
-            "gex": -46.4,
+            "gex": -54.1,
             "strike": 737
           },
           {
-            "gex": -9.8,
+            "gex": -18.1,
             "strike": 738
           },
           {
-            "gex": 21.7,
+            "gex": 15.3,
             "strike": 739
           },
           {
-            "gex": 148.8,
+            "gex": 193,
             "strike": 740
           },
           {
-            "gex": 123.1,
+            "gex": 152.5,
             "strike": 741
           },
           {
-            "gex": 110.7,
+            "gex": 144.9,
             "strike": 742
           },
           {
-            "gex": 179.5,
+            "gex": 226,
             "strike": 743
           },
           {
-            "gex": 129,
+            "gex": 170.8,
             "strike": 744
           },
           {
-            "gex": 258.8,
+            "gex": 333,
             "strike": 745
           },
           {
-            "gex": 48.1,
+            "gex": 63.1,
             "strike": 746
           },
           {
-            "gex": 170.4,
+            "gex": 215.6,
             "strike": 747
           },
           {
-            "gex": 125.2,
+            "gex": 157.4,
             "strike": 748
           },
           {
-            "gex": 81,
+            "gex": 94.6,
             "strike": 749
           },
           {
-            "gex": 509.8,
+            "gex": 585.8,
             "strike": 750
           },
           {
-            "gex": 21,
+            "gex": 25.9,
             "strike": 751
           },
           {
-            "gex": 70,
+            "gex": 90.6,
             "strike": 752
           },
           {
-            "gex": 33.7,
+            "gex": 39.1,
             "strike": 753
           },
           {
-            "gex": 13.1,
+            "gex": 18.4,
             "strike": 754
+          },
+          {
+            "gex": 78.5,
+            "strike": 755
+          },
+          {
+            "gex": 30.3,
+            "strike": 756
+          },
+          {
+            "gex": 29,
+            "strike": 757
+          },
+          {
+            "gex": 32.9,
+            "strike": 758
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 736.45,
-        "gexTotal": -1.08,
+        "gammaFlip": 736.49,
+        "gexTotal": 0.1,
         "indice": {
           "callWall": 7513,
-          "gammaFlip": 7377,
-          "maxPain": 7342,
-          "precio": 7336,
-          "putWall": 7312
+          "gammaFlip": 7378,
+          "maxPain": 7343,
+          "precio": 7373,
+          "putWall": 7313
         },
         "maxPain": 733,
         "odte": {
@@ -723,34 +727,34 @@
           "indice": {
             "callWall": 7533,
             "gammaFlip": null,
-            "maxPain": 7342,
+            "maxPain": 7343,
             "putWall": 6862
           },
           "maxPain": 733,
-          "pcrOI": 0.8,
+          "pcrOI": 0.76,
           "putWall": 685,
           "vencimiento": "2026-12-03"
         },
         "oiFecha": "2026-12-01",
-        "pcrOI": 1.08,
-        "precio": 732.36,
+        "pcrOI": 1.01,
+        "precio": 736.03,
         "putWall": 730,
-        "ratioFecha": "2026-12-01",
-        "ratioIndice": 10.017,
+        "ratioFecha": "2026-12-02",
+        "ratioIndice": 10.0173,
         "regimen": "negativa",
         "vencimientoCercano": "2026-12-03"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 se mantiene en gamma negativa (precio 7.336, aún por debajo del flip en 7.377), aunque el GEX total se ha moderado algo (-1,08 mil M$ por 1% frente a -1,71 anterior). Las peticiones de paro de esta mañana sorprendieron a la baja (181.000 frente a 188.000), reforzando la idea de un mercado laboral resistente que sostiene la probabilidad de una subida de la Fed de Kevin Warsh el 9 de diciembre (98,5% en Kalshi); Warsh insistió hoy en que su prioridad es frenar la inflación. Pesan también la escalada con Irán en el estrecho de Ormuz y el nuevo temor a que la IA debilite el cifrado tras la guía poscuántica de las grandes tecnológicas. El PMI de servicios ISM (15:00 UTC) y las nóminas de mañana son los próximos catalizadores.",
+      "lectura": "El S&P 500 se mantiene en gamma negativa, aunque el precio (7.373) ya pega al gamma flip (7.378) y el GEX total es casi neutro (+0,1 mil M$ por 1%, frente a -1,08 hace una hora), señal de que los creadores de mercado han dejado de amplificar las caídas. El put/call OI baja a 1,01 (desde 1,08). Las peticiones de paro de esta mañana sorprendieron a la baja (181.000 frente a 188.000) y Warsh insistió en frenar la inflación antes del 9 de diciembre (98,5% en Kalshi). Pesan también la escalada con Irán en Ormuz, el testimonio de Jensen Huang ante el Senado y el repunte de los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) tras la alerta de la NSA sobre riesgos de la IA. El PMI de servicios ISM (15:00 UTC) y las nóminas de mañana son los próximos catalizadores.",
       "levels": {
         "callWall": 7513,
-        "gammaFlip": 7377,
-        "maxPain": 7342,
-        "putWall": 7312
+        "gammaFlip": 7378,
+        "maxPain": 7343,
+        "putWall": 7313
       },
       "name": "S&P 500",
-      "netGex": "negativa (-1,08 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-01)",
-      "precio": 7336,
+      "netGex": "negativa (0,1 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-01)",
+      "precio": 7373,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -17,
@@ -758,188 +762,188 @@
       "spot": 7401
     },
     {
-      "changeNote": "estimado por NanoFx a partir de QQQ (~13:57 UTC); los futuros NQ muestran dispersión, entre -0,5% y -1,3% según la fuente y la hora de la captura",
-      "changePct": -0.46,
+      "changeNote": "estimado por NanoFx a partir de QQQ (motor, 14:58 UTC ≈ 15:16 Canarias); los futuros premarket mostraban más caída (NQ -1,4%) antes de la apertura",
+      "changePct": 0.48,
       "claves": [
-        "Régimen de gamma NEGATIVA (antes positiva): el precio (27.214) ha cruzado por debajo del gamma flip (27.309), lo que amplifica el riesgo de movimientos bruscos a partir de ahora.",
-        "Call wall en 27.928, put wall en 26.696; max pain en 27.148. GEX total de -0,2 mil M$ por 1%, put/call OI 1,11 (QQQ, open interest del 1 de diciembre).",
-        "0DTE de hoy: call wall 27.312, put wall 25.833, max pain 27.148, put/call OI 2,16 (predominio de puts más marcado que antes, cobertura bajista reforzada).",
-        "El testimonio de Jensen Huang ante el Senado y el temor a la criptografía poscuántica siguen golpeando a los semiconductores y la tecnología, mientras la Fed de Warsh se mantiene centrada en frenar la inflación antes del 9 de diciembre."
+        "Régimen de gamma ha vuelto a POSITIVA (precio 27.470 ya por encima del flip en 27.261), revirtiendo el giro a negativa de la lectura anterior.",
+        "Call wall en 27.934, put wall en 26.702; max pain en 27.154. GEX total +0,89 mil M$ por 1% (desde -0,2), put/call OI 0,96 (QQQ, open interest del 1 de diciembre).",
+        "0DTE de hoy: call wall 27.318, put wall 25.839, max pain 27.154, put/call OI 1,88 (predominio de puts se mantiene alto).",
+        "El testimonio de Huang ante el Senado golpea a los semiconductores, pero los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) suben con fuerza tras la alerta de la NSA sobre riesgos de la IA en la encriptación."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1553,
+        "contratos": 1536,
         "escalera": [
           {
-            "gex": -3.8,
-            "strike": 643
-          },
-          {
-            "gex": -2.8,
-            "strike": 644
-          },
-          {
-            "gex": -162.9,
-            "strike": 645
-          },
-          {
-            "gex": -43.3,
-            "strike": 646
-          },
-          {
-            "gex": -5.5,
-            "strike": 647
-          },
-          {
-            "gex": -1.2,
-            "strike": 648
-          },
-          {
-            "gex": 0.1,
+            "gex": 0.2,
             "strike": 649
           },
           {
-            "gex": -350.1,
+            "gex": -303.2,
             "strike": 650
           },
           {
-            "gex": 9.9,
+            "gex": 8.9,
             "strike": 651
           },
           {
-            "gex": 2.2,
+            "gex": 2.8,
             "strike": 652
           },
           {
-            "gex": 33.2,
+            "gex": 23,
             "strike": 653
           },
           {
-            "gex": -22.3,
+            "gex": -16.7,
             "strike": 654
           },
           {
-            "gex": -139.5,
+            "gex": -126.8,
             "strike": 655
           },
           {
-            "gex": -0.8,
+            "gex": -0.3,
             "strike": 656
           },
           {
-            "gex": -2.3,
+            "gex": -1.1,
             "strike": 657
           },
           {
-            "gex": -22.2,
+            "gex": -19.1,
             "strike": 658
           },
           {
-            "gex": 10.4,
+            "gex": 9.1,
             "strike": 659
           },
           {
-            "gex": -116.7,
+            "gex": -125.9,
             "strike": 660
           },
           {
-            "gex": 13.7,
+            "gex": 12.3,
             "strike": 661
           },
           {
-            "gex": -42.3,
+            "gex": -40.2,
             "strike": 662
           },
           {
-            "gex": -2.4,
+            "gex": -2.3,
             "strike": 663
           },
           {
-            "gex": 0.6,
+            "gex": 0.8,
             "strike": 664
           },
           {
-            "gex": 34.2,
+            "gex": 33,
             "strike": 665
           },
           {
-            "gex": 7.7,
+            "gex": 8.2,
             "strike": 666
           },
           {
-            "gex": -18.9,
+            "gex": -20.6,
             "strike": 667
           },
           {
-            "gex": 5.1,
+            "gex": 6.1,
             "strike": 668
           },
           {
-            "gex": 12.6,
+            "gex": 12,
             "strike": 669
           },
           {
-            "gex": 275.3,
+            "gex": 304.7,
             "strike": 670
           },
           {
-            "gex": 17.7,
+            "gex": 21.3,
             "strike": 671
           },
           {
-            "gex": 10.8,
+            "gex": 12.3,
             "strike": 672
           },
           {
-            "gex": 65.9,
+            "gex": 75.3,
             "strike": 673
           },
           {
-            "gex": 14,
+            "gex": 17.5,
             "strike": 674
           },
           {
-            "gex": 29.5,
+            "gex": 42,
             "strike": 675
           },
           {
-            "gex": 9.1,
+            "gex": 12.4,
             "strike": 676
           },
           {
-            "gex": 13.5,
+            "gex": 17.4,
             "strike": 677
           },
           {
-            "gex": 22,
+            "gex": 29.6,
             "strike": 678
           },
           {
-            "gex": 50.7,
+            "gex": 61.1,
             "strike": 679
           },
           {
-            "gex": 326.6,
+            "gex": 373,
             "strike": 680
           },
           {
-            "gex": 5.7,
+            "gex": 10.4,
             "strike": 681
           },
           {
-            "gex": 17.2,
+            "gex": 22.6,
             "strike": 682
+          },
+          {
+            "gex": 10,
+            "strike": 683
+          },
+          {
+            "gex": 12.1,
+            "strike": 684
+          },
+          {
+            "gex": 62.3,
+            "strike": 685
+          },
+          {
+            "gex": 34,
+            "strike": 686
+          },
+          {
+            "gex": 13.2,
+            "strike": 687
+          },
+          {
+            "gex": 19.3,
+            "strike": 688
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 664.93,
-        "gexTotal": -0.2,
+        "gammaFlip": 663.61,
+        "gexTotal": 0.89,
         "indice": {
-          "callWall": 27928,
-          "gammaFlip": 27309,
-          "maxPain": 27148,
-          "precio": 27214,
-          "putWall": 26696
+          "callWall": 27934,
+          "gammaFlip": 27261,
+          "maxPain": 27154,
+          "precio": 27470,
+          "putWall": 26702
         },
         "maxPain": 661,
         "odte": {
@@ -949,38 +953,38 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 27312,
+            "callWall": 27318,
             "gammaFlip": null,
-            "maxPain": 27148,
-            "putWall": 25833
+            "maxPain": 27154,
+            "putWall": 25839
           },
           "maxPain": 661,
-          "pcrOI": 2.16,
+          "pcrOI": 1.88,
           "putWall": 629,
           "vencimiento": "2026-12-03"
         },
         "oiFecha": "2026-12-01",
-        "pcrOI": 1.11,
-        "precio": 662.62,
+        "pcrOI": 0.96,
+        "precio": 668.7,
         "putWall": 650,
-        "ratioFecha": "2026-12-01",
-        "ratioIndice": 41.0704,
-        "regimen": "negativa",
+        "ratioFecha": "2026-12-02",
+        "ratioIndice": 41.0795,
+        "regimen": "positiva",
         "vencimientoCercano": "2026-12-03"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 ha pasado a gamma NEGATIVA (precio 27.214, ya por debajo del flip en 27.309), un giro desde la gamma positiva de la actualización anterior que amplifica el riesgo de movimientos bruscos. El testimonio público de Jensen Huang ante el Comité Bancario del Senado -admitiendo que no vio con claridad los riesgos geopolíticos de Nvidia- sigue golpeando a los semiconductores, y el 0DTE de hoy muestra un predominio de puts aún mayor (put/call OI 2,16 frente a 1,92). A ello se suma el temor a que la IA debilite el cifrado tras la guía poscuántica de las grandes tecnológicas, y una Fed de Warsh centrada en frenar la inflación. Las nóminas de mañana son el próximo gran catalizador.",
+      "lectura": "El Nasdaq 100 ha vuelto a gamma POSITIVA (precio 27.470, ya por encima del gamma flip en 27.261), revirtiendo el giro a negativa de hace una hora: el GEX total pasa a +0,89 mil M$ por 1% (desde -0,2) y el put/call OI baja a 0,96 (desde 1,11), aunque el 0DTE de hoy sigue con predominio de puts (1,88). El testimonio de Jensen Huang ante el Senado sigue golpeando a los semiconductores (Nvidia bajó un 3,7% antes de la comparecencia), pero los valores de ciberseguridad (Cloudflare +11%, Palo Alto +10%, CrowdStrike +8%) suben con fuerza tras la alerta de la NSA sobre riesgos de la IA en la encriptación. La Fed de Warsh centrada en frenar la inflación y el dólar fuerte añaden presión de fondo. Las nóminas de mañana son el próximo gran catalizador.",
       "levels": {
-        "callWall": 27928,
-        "gammaFlip": 27309,
-        "maxPain": 27148,
-        "putWall": 26696
+        "callWall": 27934,
+        "gammaFlip": 27261,
+        "maxPain": 27154,
+        "putWall": 26702
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-0,2 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-01)",
-      "precio": 27214,
-      "regime": "negativa",
-      "regimen": "negativa",
+      "netGex": "positiva (0,89 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-01)",
+      "precio": 27470,
+      "regime": "positiva",
+      "regimen": "positiva",
       "score": -16,
       "sesgo": "bajista",
       "spot": 27340
@@ -1120,6 +1124,17 @@
     "tga": 902
   },
   "noticias": [
+    {
+      "activos": {
+        "NQ": "neutral"
+      },
+      "fuente": "StockTitan",
+      "impacto": "medio",
+      "resumen": "Cloudflare sube un 11%, Palo Alto Networks un 10% y CrowdStrike un 8% en el premercado tras la advertencia de la NSA sobre la necesidad de reforzar la seguridad frente a la IA.",
+      "titular": "Las acciones de ciberseguridad se disparan tras la alerta de la NSA sobre riesgos de la IA en el cifrado",
+      "ts": "2026-12-03T14:45:00Z",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+    },
     {
       "activos": {
         "XAU": "alcista"
@@ -1290,36 +1305,36 @@
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,80.",
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,76.",
         "valor": "7.533"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,80.",
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,76.",
         "valor": "6.862"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,80.",
-        "valor": "7.342"
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 0,76.",
+        "valor": "7.343"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 2,16.",
-        "valor": "27.312"
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 1,88.",
+        "valor": "27.318"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 2,16.",
-        "valor": "25.833"
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 1,88.",
+        "valor": "25.839"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 2,16.",
-        "valor": "27.148"
+        "nota": "Vencimiento de hoy, 3 de diciembre, base open interest. Put/call OI: 1,88.",
+        "valor": "27.154"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 3 de diciembre (base open interest, motor recalculado a las 13:57 UTC). En el S&P 500 el índice queda entre el put wall 0DTE (6.862) y el call wall 0DTE (7.533), con el max pain en 7.342 y un put/call OI de 0,80, ligero predominio de calls. En el Nasdaq 100 los niveles 0DTE van de 25.833 (put wall) a 27.312 (call wall), con el max pain en 27.148, y un put/call OI de 2,16, predominio de puts aún más marcado que antes (cobertura bajista reforzada tras el golpe a semiconductores y el temor cripto-cuántico)."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 3 de diciembre (base open interest, motor recalculado a las 14:58 UTC). En el S&P 500 el índice queda entre el put wall 0DTE (6.862) y el call wall 0DTE (7.533), con el max pain en 7.343 y un put/call OI de 0,76 (predominio de calls se refuerza frente al 0,80 anterior). En el Nasdaq 100 los niveles 0DTE van de 25.839 (put wall) a 27.318 (call wall), con el max pain en 27.154, y un put/call OI de 1,88 (el predominio de puts se modera algo frente al 2,16 anterior, aunque sigue siendo claramente bajista)."
   },
   "politica": {
     "actualizado": "2026-12-03T13:50:59Z",
@@ -1419,7 +1434,7 @@
       }
     ]
   },
-  "resumen": "Son las 14:18 UTC (09:18 en Nueva York) del jueves 3 de diciembre de 2026, con Wall Street ya abierta. El S&P 500 y el Nasdaq 100 siguen a la baja (en torno a -0,9% y -0,5%, estimado por NanoFx a partir de SPY/QQQ), y el Nasdaq 100 ha pasado ahora a régimen de gamma NEGATIVA (antes positiva), justo cuando el S&P 500 ya cotizaba en negativa, lo que puede amplificar los movimientos del día. Jensen Huang sigue compareciendo ante el Senado, las peticiones de paro semanales batieron expectativas (181.000 frente a 188.000) y la Fed de Kevin Warsh mantiene casi descontada una subida el 9 de diciembre (98,5% en Kalshi) tras insistir en que su prioridad es frenar la inflación. El oro abrió en 3.687 $/oz (+1,5%) pese a que Citi recortó su objetivo a 3 meses a 3.700 $ desde 4.500 $, mientras bitcoin profundiza su desplome (por debajo de 54.000 $, más de un 10% en el día) tras una guía conjunta de criptografía poscuántica de las grandes tecnológicas que alimenta el temor a que la IA debilite el cifrado. El petróleo WTI se mantiene firme (en torno a 87 $) por la escalada en el estrecho de Ormuz. El PMI de servicios ISM (alto impacto) se publica a las 15:00 UTC, antes del informe de empleo de mañana.",
+  "resumen": "Son las 15:16 UTC (10:16 en Nueva York) del jueves 3 de diciembre de 2026. El S&P 500 recorta algo su caída (-0,38%, hacia 7.373) y el Nasdaq 100 ha pasado a positivo (+0,48%, hacia 27.470), con el régimen de gamma del Nasdaq volviendo a POSITIVO tras una hora en negativo, mientras el S&P 500 sigue en gamma negativa aunque muy cerca de su flip. El testimonio de Jensen Huang ante el Senado sigue pesando sobre los semiconductores, pero los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) se disparan tras la alerta de la NSA sobre los riesgos de la IA para el cifrado. La Fed de Kevin Warsh mantiene casi descontada una subida el 9 de diciembre (98,5% en Kalshi), el oro se mantiene firme por encima de 3.650-3.700 $/oz y bitcoin sigue muy debilitado tras el susto de criptografía poscuántica. El PMI de servicios ISM (alto impacto, 15:00 UTC) aún no se ha confirmado y las nóminas de mañana son el próximo gran catalizador.",
   "semana": {
     "activos": [
       {
@@ -1744,5 +1759,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-03T14:18:53Z"
+  "updatedAt": "2026-12-03T15:20:00Z"
 }
