@@ -339,6 +339,14 @@
   },
   "fuentes": [
     {
+      "nombre": "Business Standard / Free Malaysia Today · Asian stocks mixed as Nvidia inquiry widens; Nikkei gains 1.6%",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+    },
+    {
+      "nombre": "Political.org · Fed expected to raise interest rates on December 9 and again in early 2027, economists say",
+      "url": "https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/"
+    },
+    {
       "nombre": "TheStreet · Scott Bessent reframes the case for a Fed December rate hike",
       "url": "https://www.thestreet.com/fed/scott-bessent-reframes-federal-reserve-december-rate-hike"
     },
@@ -1069,6 +1077,18 @@
   "noticias": [
     {
       "activos": {
+        "EURUSD": "bajista",
+        "NQ": "alcista"
+      },
+      "fuente": "Business Standard / Free Malaysia Today",
+      "impacto": "medio",
+      "resumen": "Nikkei +1,6% y Kospi +3,1% por la fiebre de semiconductores en Asia, mientras el índice dólar sube un 0,12% en su quinta sesión alcista seguida y el oro se mantiene en 3.674 $ (+0,4%).",
+      "titular": "Asia extiende el rally de IA; el dólar encadena su quinta sesión alcista",
+      "ts": "2026-12-03T05:00:00Z",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+    },
+    {
+      "activos": {
         "EURUSD": "bajista"
       },
       "fuente": "FinScans",
@@ -1077,6 +1097,19 @@
       "titular": "El EUR/USD cae a 1,0830, mínimo desde abril de 2025, sexta caída diaria consecutiva",
       "ts": "2026-12-03T04:00:00Z",
       "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10830-as-eurozone-weakness-meets-resilient"
+    },
+    {
+      "activos": {
+        "EURUSD": "bajista",
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
+      "fuente": "Political.org",
+      "impacto": "alto",
+      "resumen": "Los 93 economistas consultados entre el 30 de noviembre y el 2 de diciembre coinciden en que la Fed subirá tipos al 4,00%-4,25% el 9 de diciembre, con otra subida en enero o marzo de 2027; el gobernador Waller sigue abierto a un movimiento de 50 puntos básicos.",
+      "titular": "Encuesta: unanimidad entre economistas en que la Fed subirá tipos el 9 de diciembre",
+      "ts": "2026-12-02T22:00:00Z",
+      "url": "https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/"
     },
     {
       "activos": {
@@ -1217,28 +1250,6 @@
       "titular": "La floja previsión de Marvell y el testimonio de Huang lastran los futuros tecnológicos",
       "ts": "2026-12-02T09:00:00Z",
       "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "CryptoTicker",
-      "impacto": "medio",
-      "resumen": "Las doce ETF spot de bitcoin en EE. UU. registraron salidas netas de 314,4 millones $ el 1 de diciembre, con el fondo de BlackRock a la cabeza.",
-      "titular": "Los ETF de bitcoin en EE. UU. pierden 314,4 millones $ en un día, la mayoría de BlackRock",
-      "ts": "2026-12-02T07:30:00Z",
-      "url": "https://cryptoticker.io/en/blackrock-ibit-outflow-bitcoin-price-holds-60000-range/"
-    },
-    {
-      "activos": {
-        "EURUSD": "bajista"
-      },
-      "fuente": "FXStreet / Danske Bank",
-      "impacto": "medio",
-      "resumen": "El euro cotiza en 1,0862 dólares tras tocar 1,0851 de madrugada, su nivel más bajo desde abril de 2025, lastrado por los datos fuertes de EE. UU. y la prima de riesgo fiscal de Francia.",
-      "titular": "El euro se estabiliza en 1,0862 $, cerca de mínimos de 20 meses, con prima de riesgo francesa",
-      "ts": "2026-12-02T07:23:00Z",
-      "url": "https://www.fxstreet.com/news/euro-falls-against-us-dollar-as-us-labour-demand-strengthens-danske-bank-202612020723"
     }
   ],
   "odte": {
@@ -1277,7 +1288,7 @@
     "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 3 de diciembre (base gamma, motor recalculado a las 04:45 UTC). En el S&P 500 el índice queda entre el put wall 0DTE (7.312) y el call wall 0DTE (7.413), con el max pain en 7.252 y un put/call OI de 0,66, predominio de calls. En el Nasdaq 100 los niveles 0DTE se reparten entre 26.614 (put wall) y 27.312 (call wall), con el max pain en 26.696, y un put/call OI de 2,30, claro predominio de puts."
   },
   "politica": {
-    "actualizado": "2026-12-02T21:49:42Z",
+    "actualizado": "2026-12-03T06:48:57Z",
     "ajuste": -10,
     "declaraciones": [
       {
@@ -1322,7 +1333,7 @@
       }
     ],
     "efecto": "mixto",
-    "lectura": "La Fed de Warsh sigue dando casi por hecha una subida el 9 de diciembre (98,5% en Kalshi) con el bono al 5% y los datos de actividad de EE. UU. (ISM manufacturero, JOLTS y ADP) batiendo previsiones esta semana, lo que refuerza el argumento hawkish; Lagarde y Ueda mantienen tono duro fuera de EE. UU. y China (He Lifeng) sostiene su advertencia comercial, mientras Trump combina la idea de una participación del Estado en Nvidia y celebra la reforma de permisos con la defensa pública de sus aranceles, y Bessent sigue pidiendo prudencia a la Fed por el shock energético de Oriente Medio: balance mixto con sesgo algo bajista.",
+    "lectura": "La Fed de Warsh sigue dando casi por hecha una subida el 9 de diciembre (98,5% en Kalshi) con el bono al 5% y los datos de actividad de EE. UU. (ISM manufacturero, JOLTS y ADP) batiendo previsiones esta semana; una encuesta publicada el 2 de diciembre entre 93 economistas coincide de forma unánime en esa subida al 4,00%-4,25%, reforzando el consenso hawkish, aunque ya está casi totalmente recogido en precio. Lagarde y Ueda mantienen tono duro fuera de EE. UU. y China (He Lifeng) sostiene su advertencia comercial, mientras Trump combina la idea de una participación del Estado en Nvidia y celebra la reforma de permisos con la defensa pública de sus aranceles, y Bessent sigue pidiendo prudencia a la Fed por el shock energético de Oriente Medio: balance mixto con sesgo algo bajista.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -1374,7 +1385,7 @@
       }
     ]
   },
-  "resumen": "Son las 06:15 UTC (06:15 en Canarias, 01:15 en Nueva York) del jueves 3 de diciembre de 2026, en la sesión asiática/europea previa a la apertura de Wall Street. El S&P 500 cerró la sesión anterior prácticamente plano, en 7.401 puntos (-0,04%), mientras el Nasdaq 100 cerró más débil, cerca de 27.340 (-0,6% a -0,8%), lastrado por los semiconductores tras el testimonio de Jensen Huang ante el Congreso. El dólar sigue fuerte: el EUR/USD cae a 1,0830, su nivel más bajo desde abril de 2025, en su sexta caída diaria consecutiva, lastrado por la debilidad de la eurozona (paro al 6,6%) y la fortaleza del dólar. El oro se mantiene cerca de sus niveles de ayer, en torno a 3.670-3.680 $/oz, apoyado por la demanda de refugio ante la tensión en el estrecho de Ormuz, mientras bitcoin sigue débil, en torno a 59.400 $, camino de su peor mes en más de cuatro años con salidas de ETF por décimo día consecutivo. El petróleo WTI se mantiene elevado, cerca de 87 $, por la prima geopolítica de Ormuz. La Fed de Kevin Warsh sigue dando casi por hecha una subida de tipos el 9 de diciembre (98,5% según Kalshi, sin cambios); hoy se publican el PMI de servicios ISM y las peticiones semanales de subsidio por desempleo, antes del informe de empleo del viernes, la referencia clave de la semana.",
+  "resumen": "Son las 06:48 UTC (07:48 en Canarias, 01:48 en Nueva York) del jueves 3 de diciembre de 2026, en la sesión asiática previa a la apertura europea. El S&P 500 cerró la sesión anterior prácticamente plano en 7.401 puntos (-0,04%) y el Nasdaq 100 cerró más débil, cerca de 27.340 (-0,6% a -0,8%), lastrado por los semiconductores tras el testimonio de Jensen Huang ante el Congreso. En la madrugada asiática el apetito por el riesgo sigue firme en bolsa (Nikkei +1,4/1,6%, Kospi +3,1% por el rally de semiconductores) pero el dólar extiende su fortaleza por quinta sesión consecutiva (índice dólar +0,12%), lo que mantiene al EUR/USD cerca de 1,0830, su nivel más bajo desde abril de 2025. El oro se mantiene firme en torno a 3.670-3.680 $/oz (unos 3.674 $ en la sesión asiática, +0,4%) por la demanda de refugio ante la escalada en el estrecho de Ormuz, mientras el petróleo sigue elevado: el Brent ronda 95-96 $ y el WTI unos 87 $ tras nuevos incidentes con petroleros iraníes. Bitcoin sigue débil, en torno a 59.000-59.500 $, camino de su peor mes en más de cuatro años con salidas de ETF por décimo día consecutivo. La Fed de Kevin Warsh sigue dando casi por hecha una subida de tipos el 9 de diciembre (98,5% según Kalshi); una encuesta publicada ayer entre 93 economistas coincide en unanimidad en esa subida al rango 4,00%-4,25%, reforzando el sesgo hawkish de fondo. Hoy se publican el PMI de servicios ISM y las peticiones semanales de subsidio por desempleo (ambos a las 13:30-15:00 UTC), último gran dato de actividad antes del informe de empleo de EE. UU. de mañana viernes, la referencia clave de la semana para la decisión de la Fed.",
   "semana": {
     "activos": [
       {
@@ -1699,5 +1710,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-03T06:15:29Z"
+  "updatedAt": "2026-12-03T07:30:00Z"
 }
