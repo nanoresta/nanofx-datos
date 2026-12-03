@@ -1,12 +1,24 @@
 {
-  "actualizado": "2026-12-03T07:46:10Z",
+  "actualizado": "2026-12-03T19:45:53Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
     "fase": 0.66,
-    "lectura": "ISM manufacturero 55,4 y vacantes JOLTS 7,74 M (1 dic), ADP de 76.000 empleos (2 dic), PCE subyacente 3,3 % y PIB del 3T al 4,3 %, con la Fed (3,75-4,00 %) al 98,5 % de subir el 9 dic: la economía sigue caliente, el bono a 10 años está en el 5,08 % y el dólar roza 105 (3 dic); pasado el techo, pero la desaceleración aún no llega."
+    "lectura": "ISM de servicios 55,8 con pedidos en máximo desde 2021 y paro semanal de 181.000 (3 dic), ISM manufacturero 55,4 (1 dic), PCE subyacente 3,3 % y PIB del 3T al 4,3 %, con la Fed (3,75-4,00 %) al 98,5 % de subir el 9 dic: la economía sigue caliente y el bono a 10 años está en el 5,07 %; pasado el techo, pero la desaceleración aún no llega."
   },
   "fuentes": [
+    {
+      "nombre": "FXStreet – ISM de servicios 55,8 (3 dic)",
+      "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505"
+    },
+    {
+      "nombre": "Investing.com – Peticiones de paro 181.000 (3 dic)",
+      "url": "https://za.investing.com/news/stock-market-news/us-initial-jobless-claims-fall-surpassing-expectations-93CH-4608835"
+    },
+    {
+      "nombre": "NBC News – Warsh: la Fed se centra en la inflación (3 dic)",
+      "url": "https://www.nbcnews.com/business/economy/will-fed-raise-interest-rates-kevin-warsh-offer-clues-rcna603661"
+    },
     {
       "nombre": "Trading Economics – Bono 30 años EE. UU. (3 dic)",
       "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
@@ -164,7 +176,7 @@
       "url": "https://www.morningstar.com/news/dow-jones/202609304693/second-quarter-gdp-growth-climbs-to-22-in-third-estimate"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; una Fed que suba más de lo previsto (95 % en enero), un petróleo al alza por Ormuz (Brent ~96 $), los aranceles o un bono a 30 años por encima del 5,5 % (hoy 5,42 %, 3 dic) lo adelantarían, mientras que datos fuertes como el ISM y el JOLTS lo retrasan; el empleo del viernes 4 dic es la próxima pista. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; una Fed que suba más de lo previsto (95 % en enero), el petróleo por Ormuz, los aranceles o un bono a 30 años por encima del 5,5 % (hoy 5,42 %, 3 dic) lo adelantarían, mientras que datos fuertes como los ISM (servicios 55,8) y el paro bajo lo retrasan; el empleo del viernes 4 dic es la próxima pista. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1)",
@@ -173,7 +185,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "mantenidos el 28 oct · 98,5 % subida el 9 dic (implícita 4,13 %), 95 % en enero y 96,5 % en marzo (Kalshi, 3 dic)",
+      "c": "mantenidos el 28 oct · 98,5 % subida el 9 dic (implícita 4,13 %), 95 % en enero y 95,5 % en marzo (Kalshi, 3 dic)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "3,75-4,00 %"
@@ -185,13 +197,13 @@
       "v": "+0,4 % mensual (oct.)"
     },
     {
-      "c": "octubre (BLS, 6 nov) · ADP nov. +76.000 (2 dic) · vacantes JOLTS 7,74 M en oct. (1 dic) · subsidios 189.000 (25 nov)",
+      "c": "octubre (BLS, 6 nov) · ADP nov. +76.000 (2 dic) · vacantes JOLTS 7,74 M en oct. (1 dic) · subsidios 181.000 (3 dic)",
       "estado": "verde",
       "n": "Empleo",
       "v": "+165.000 · paro 4,1 %"
     },
     {
-      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · ISM manufacturero 55,4 en nov. (1 dic) · consumo real plano en octubre",
+      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · ISM servicios 55,8 y manufacturero 55,4 en nov. (3 y 1 dic)",
       "estado": "verde",
       "n": "Crecimiento (PIB real)",
       "v": "+4,3 % anual"
@@ -203,7 +215,7 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "3 dic (Trading Economics) · +1 pb en el día, +14 pb en 1 mes; 2 años 4,88 %, 10 años 5,08 %",
+      "c": "3 dic (Trading Economics) · +1 pb en el día, +14 pb en 1 mes; 2 años 4,87 %, 10 años 5,07 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
       "v": "5,42 %"
@@ -219,9 +231,9 @@
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años sigue en el 5,42 % (3 dic, +67 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años sigue en el 5,42 % (3 dic, +66 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. está pasado el techo del ciclo corto, pero la economía sigue corriendo: ISM 55,4 (1 dic), ADP de 76.000 empleos (2 dic) y PCE subyacente del 3,3 %, con la Fed al 98,5 % de subir el 9 dic. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,7 %), y el bono a 30 años se mantiene en el 5,42 % (3 dic).",
+  "lectura": "EE. UU. está pasado el techo del ciclo corto, pero la economía sigue corriendo: ISM de servicios 55,8 y paro semanal de 181.000 (3 dic), con PCE subyacente del 3,3 % y la Fed al 98,5 % de subir el 9 dic. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,7 %), y el bono a 30 años se mantiene en el 5,42 % (3 dic).",
   "palancas": [
     {
       "estado": "rojo",
@@ -244,7 +256,7 @@
     {
       "estado": "amarillo",
       "n": "Imprimir dinero",
-      "nota": "Hoy la Fed va en sentido contrario (98,5 % de subida el 9 dic), pero el Tesoro duplica las recompras de deuda larga (Bessent, 4 nov) y se habla de una participación del Estado en Nvidia: si la caída de la IA se convierte en crisis, sigue siendo la salida más probable.",
+      "nota": "Hoy la Fed va en sentido contrario (98,5 % de subida el 9 dic), pero el Tesoro duplica las recompras de deuda larga (Bessent, 4 nov): si la caída de la IA se convierte en crisis, sigue siendo la salida más probable.",
       "valor": "Riesgo"
     }
   ],
@@ -593,6 +605,11 @@
       "corto": 0.66,
       "largo": 0.76,
       "ts": "2026-12-03T07:46:10Z"
+    },
+    {
+      "corto": 0.66,
+      "largo": 0.76,
+      "ts": "2026-12-03T19:45:53Z"
     }
   ]
 }
