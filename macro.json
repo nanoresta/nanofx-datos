@@ -177,8 +177,8 @@
       "previstoNum": 188
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "-6 mil",
+      "actualNum": -6,
       "anterior": "165 mil (octubre)",
       "anteriorNum": 165,
       "divisaSiSube": "+",
@@ -186,13 +186,15 @@
       "fecha": "2026-12-04",
       "horaUtc": "13:30",
       "impacto": "alto",
+      "lectura": "Sorpresa muy negativa: el empleo cae por primera vez en meses (-6 mil) frente a los +86-90 mil esperados, con revisiones a la baja de septiembre y octubre por 78 mil conjuntos. Dato propio de un mercado laboral que se enfría con fuerza, aunque la reacción inicial de las bolsas es de alivio moderado más que de pánico.",
+      "ocurrido": true,
       "pais": "EE. UU.",
       "previsto": "90 mil",
       "previstoNum": 90
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "4,0%",
+      "actualNum": 4,
       "anterior": "4,1% (octubre)",
       "anteriorNum": 4.1,
       "divisaSiSube": "-",
@@ -200,6 +202,8 @@
       "fecha": "2026-12-04",
       "horaUtc": "13:30",
       "impacto": "alto",
+      "lectura": "Baja a 4,0% frente al 4,1% esperado y el 4,1% de octubre, en contraste con la caída de nóminas: la mezcla (menos puestos pero menos paro) sugiere más gente saliendo de la población activa, un signo de debilidad y no de fortaleza del mercado laboral.",
+      "ocurrido": true,
       "pais": "EE. UU.",
       "previsto": "4,1%",
       "previstoNum": 4.1
@@ -309,16 +313,16 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-04T12:42:51Z",
+    "actualizado": "2026-12-04T14:00:38Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,13 %), sin cambios desde el último recálculo. Para enero de 2027 sigue en el 95,0 % y para marzo de 2027 en el 96,0 %: el mercado permanece totalmente a la espera del informe de empleo de noviembre, que se publica a las 13:30 UTC, en menos de una hora. Warsh está ya en periodo de blackout previo a la reunión; la llamada que Trump dice haber recibido de él no ha movido la probabilidad implícita.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), prácticamente sin cambios tras el informe de empleo de noviembre (nóminas -6 mil, paro 4,0 %): el mercado sigue dando la subida casi por segura. Para enero de 2027 la probabilidad sigue en el 95,0 % y para marzo de 2027 en el 96,0 %, en línea con el recálculo anterior.",
     "reuniones": [
       {
-        "bajar": 0.5,
+        "bajar": 1,
         "fecha": "2026-12-09",
-        "mantener": 1,
+        "mantener": 0.5,
         "subir": 98.5,
-        "tasaImplicita": 4.13
+        "tasaImplicita": 4.12
       },
       {
         "bajar": 4,
@@ -352,79 +356,245 @@
   },
   "fuentes": [
     {
-      "nombre": "Al Jazeera · Why are attacks intensifying in the Strait of Hormuz, and what's next?",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+      "nombre": "CNBC · November payrolls fell 6,000, unemployment rate 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     },
     {
-      "nombre": "Seoul Economic Daily / NBC · Trump reveals Warsh call during Fed blackout, pressing for lower rates",
-      "url": "https://en.sedaily.com/world/2026/12/04/trump-reveals-warsh-call-during-fed-blackout-pressing-for"
+      "nombre": "Unusual Whales · November jobs report payrolls fall below forecast",
+      "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
     },
     {
-      "nombre": "Japan Times / TipRanks · Bessent-Katayama call on foreign exchange",
-      "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
+      "nombre": "IndexBox · November Jobs Report: Payrolls Decline 6,000, Unemployment Rate Holds at 4.0%",
+      "url": "https://www.indexbox.io/blog/us-labor-market-holds-steady-in-november-payrolls-down-6000-unemployment-at-40/"
     },
     {
-      "nombre": "FinScans · Gold slips to $3,644 as US dollar hits 21-month high ahead of jobs data",
-      "url": "https://finscans.com/news/2026/12/04/gold-slips-to-3644-as-us-dollar-hits-21-month-high-ahead-of"
+      "nombre": "TokenPost · Gold, Silver and Crypto Rise After Weak U.S. Jobs Data",
+      "url": "https://www.tokenpost.com/news/investing/68554"
     },
     {
-      "nombre": "Fortune · Price of bitcoin, December 4 2026",
-      "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+      "nombre": "iux24 · SP 500 Futures Trim Losses Following Weaker-Than-Expected November Jobs Report",
+      "url": "https://www.iux24.com/news/sp-500-futures-trim-losses-following-weaker-than-expected-november-jobs-report-20261204/"
     },
     {
-      "nombre": "CNBC · Trump says he received phone call from Warsh ahead of Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+      "nombre": "Benzinga · Trump Calls for Lower Interest Rates, Says Kevin Warsh Praised the Economy",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/63862446/trump-fed-chair-kevin-warsh-economy-praise-lower-interest-rates-jobs-report"
     },
     {
-      "nombre": "CBS News · Iran war live updates: Strait of Hormuz attacks continue",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      "nombre": "qz.com · Trump said Fed Chair Kevin Warsh called him before rate meeting",
+      "url": "https://qz.com/trump-warsh-call-fed-rate-decision-cuts-120426"
     },
     {
-      "nombre": "Bloomberg · Bessent, Katayama discuss markets in call after latest yen drop",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop"
+      "nombre": "Jerusalem Post · IRGC says three oil tankers hit naval mines while transiting Strait of Hormuz",
+      "url": "https://jpost.com/middle-east/iran-news/article-917101"
     },
     {
-      "nombre": "Benzinga · Stock Market Today: Anthropic Hits Record, Cyber Stocks Soar",
-      "url": "https://benzinga.com/markets/equities/26/12/63846208/stock-market-today-anthropic-record-cybersecurity-rally-bitcoin-post-quantum"
+      "nombre": "tafs.uz · Lagarde: ECB will keep a measured approach to rates amid high energy-driven inflation",
+      "url": "https://tafs.uz/en/2026/12/01/lagarde-ecb-will-keep-a-measured-approach-to-rates-amid-high-energy-driven-inflation"
     },
     {
-      "nombre": "Portfolio Adviser · Warsh sticks to the script as Fed holds rates but December hike highly likely",
-      "url": "https://portfolio-adviser.com/warsh-sticks-to-the-script-as-fed-holds-rates-but-december-hike-highly-likely/"
-    },
-    {
-      "nombre": "eunews · Lagarde bids farewell to Parliament, confident in the future and leaving behind a strong ECB",
-      "url": "https://www.eunews.it/en/2026/11/30/lagarde-expresses-confidence-in-the-future-leaves-behind-a-strong-ecb/"
-    },
-    {
-      "nombre": "FXStreet · Attention turns to US jobs report",
-      "url": "https://www.fxstreet.com/analysis/attention-turns-to-us-jobs-report-202612040638"
-    },
-    {
-      "nombre": "France24 · China warns of 'necessary measures' after new US tariffs",
-      "url": "https://www.france24.com/en/live-news/20261126-china-warns-of-necessary-measures-after-new-us-tariffs"
+      "nombre": "FXStreet · Why softer US payrolls may not derail the US Dollar rally",
+      "url": "https://www.fxstreet.com/news/experts-agree-us-jobs-data-may-do-little-to-shift-fed-outlook-202612041248"
     }
   ],
   "indices": [
     {
-      "changeNote": "futuro ES (E-mini S&P 500), ~12:50 UTC: cede frente al cierre del jueves (7.405,98) por el temor renovado a la IA tras el informe sobre ingresos de OpenAI; dato de mercado de futuros, no un feed en vivo exacto",
-      "changePct": -0.82,
+      "changeNote": "en vivo, 14:15 Canarias: el futuro ES se mantiene estable en torno a -0,4 % tras el rebote posterior al informe de empleo; dato de futuros, no un feed exacto",
+      "changePct": -0.4,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -1,03 mil M$ por 1 % (mejora algo desde -1,93 en el recálculo anterior), con el gamma flip en 7.409 y el precio ya por DEBAJO en el futuro ES (~7.345, -0,8 %): zona que puede amplificar el movimiento del informe de empleo.",
-        "El call wall se mantiene en 7.763; el put wall baja a 7.313, coincidiendo ahora con el max pain (7.313): doble soporte técnico justo por debajo del precio actual.",
-        "Put/call OI 0,94 (SPY, open interest del 2 de diciembre).",
+        "Régimen de gamma NEGATIVO: GEX total -1.46 mil M$ por 1 %, con el gamma flip en 7409.",
+        "Call wall en 7763; put wall y max pain coinciden en 7313.",
+        "Put/call OI 0.95 (SPY, open interest del 2026-12-02).",
         "0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.313, put/call OI 0,69."
       ],
       "gex": {
         "callWall": 775,
-        "contratos": 1503,
+        "contratos": 1469,
+        "escalera": [
+          {
+            "gex": -199.3,
+            "strike": 715
+          },
+          {
+            "gex": -41.5,
+            "strike": 716
+          },
+          {
+            "gex": -3,
+            "strike": 717
+          },
+          {
+            "gex": -89.8,
+            "strike": 718
+          },
+          {
+            "gex": 1.2,
+            "strike": 719
+          },
+          {
+            "gex": -359.8,
+            "strike": 720
+          },
+          {
+            "gex": 12,
+            "strike": 721
+          },
+          {
+            "gex": -25.3,
+            "strike": 722
+          },
+          {
+            "gex": -161.6,
+            "strike": 723
+          },
+          {
+            "gex": -63.8,
+            "strike": 724
+          },
+          {
+            "gex": -316.3,
+            "strike": 725
+          },
+          {
+            "gex": -58.4,
+            "strike": 726
+          },
+          {
+            "gex": -19.1,
+            "strike": 727
+          },
+          {
+            "gex": -62.8,
+            "strike": 728
+          },
+          {
+            "gex": -60.3,
+            "strike": 729
+          },
+          {
+            "gex": -540.1,
+            "strike": 730
+          },
+          {
+            "gex": 5,
+            "strike": 731
+          },
+          {
+            "gex": -16.5,
+            "strike": 732
+          },
+          {
+            "gex": 68.2,
+            "strike": 733
+          },
+          {
+            "gex": 96.9,
+            "strike": 734
+          },
+          {
+            "gex": -379.7,
+            "strike": 735
+          },
+          {
+            "gex": 18.8,
+            "strike": 736
+          },
+          {
+            "gex": -27.4,
+            "strike": 737
+          },
+          {
+            "gex": -37.7,
+            "strike": 738
+          },
+          {
+            "gex": 112.8,
+            "strike": 739
+          },
+          {
+            "gex": -134.1,
+            "strike": 740
+          },
+          {
+            "gex": 106.3,
+            "strike": 741
+          },
+          {
+            "gex": 73.8,
+            "strike": 742
+          },
+          {
+            "gex": 91.1,
+            "strike": 743
+          },
+          {
+            "gex": 53.3,
+            "strike": 744
+          },
+          {
+            "gex": 118,
+            "strike": 745
+          },
+          {
+            "gex": 39.2,
+            "strike": 746
+          },
+          {
+            "gex": 107.4,
+            "strike": 747
+          },
+          {
+            "gex": 56.7,
+            "strike": 748
+          },
+          {
+            "gex": 64.6,
+            "strike": 749
+          },
+          {
+            "gex": 440.4,
+            "strike": 750
+          },
+          {
+            "gex": 13.7,
+            "strike": 751
+          },
+          {
+            "gex": 60.9,
+            "strike": 752
+          },
+          {
+            "gex": 30.5,
+            "strike": 753
+          },
+          {
+            "gex": 8.3,
+            "strike": 754
+          },
+          {
+            "gex": 53.4,
+            "strike": 755
+          },
+          {
+            "gex": 18.5,
+            "strike": 756
+          },
+          {
+            "gex": 15.5,
+            "strike": 757
+          },
+          {
+            "gex": 28.2,
+            "strike": 758
+          }
+        ],
         "etf": "SPY",
         "gammaFlip": 739.65,
-        "gexTotal": -1.03,
+        "gexTotal": -1.46,
         "indice": {
           "callWall": 7763,
           "gammaFlip": 7409,
           "maxPain": 7313,
-          "precio": 7405,
+          "precio": 7375,
           "putWall": 7313
         },
         "maxPain": 730,
@@ -446,8 +616,8 @@
           "vencimiento": "2026-12-04"
         },
         "oiFecha": "2026-12-02",
-        "pcrOI": 0.94,
-        "precio": 739.22,
+        "pcrOI": 0.95,
+        "precio": 736.19,
         "putWall": 730,
         "ratioFecha": "2026-12-02",
         "ratioIndice": 10.0173,
@@ -455,7 +625,7 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 cede en el futuro ES hacia los 7.345 (-0,8 % aprox.) en la antesala del informe de empleo de noviembre, que se publica en 38 minutos. La gamma sigue en régimen NEGATIVO (GEX total -1,03 mil M$ por 1 %, algo mejor que el recálculo anterior), con el precio ya por debajo del gamma flip (7.409) y acercándose al put wall/max pain, ahora coincidentes en 7.313: zona de alta sensibilidad que puede amplificar el movimiento si las nóminas sorprenden con fuerza. Pesa sobre el índice la Fed de Kevin Warsh, que sigue dando casi por hecha la subida del 9 de diciembre (98,5 % en Kalshi) pese a que Trump reveló hoy que Warsh le llamó durante el apagón previo al FOMC y predijo que anunciará la subida; el dólar en máximos de 21 meses y la escalada confirmada por la OMI en el estrecho de Ormuz (más de 150 incidentes a petroleros) añaden presión. El dato que más pesa hoy es, con diferencia, el informe de empleo de las 13:30 UTC (consenso 86-90 mil); el sesgo se mantiene cerca de neutro precisamente por tener ese dato de alto impacto aún pendiente.",
+      "lectura": "El S&P 500 (futuro ES ~7.375, -0,4 %) se mantiene estable tras recortar buena parte de la caída provocada por el informe de empleo. La gamma se ha vuelto algo más negativa en el recálculo de las 14:00 UTC (GEX total -1,46 mil M$ por 1 %, frente a -0,92 anterior), con el gamma flip en 7.409 muy cerca del precio: zona de alta sensibilidad. El call wall sigue en 7.763 y el put wall/max pain coinciden en 7.313, dando un doble soporte técnico por debajo. La probabilidad de subida de la Fed de Kevin Warsh el 9 de diciembre sigue clavada en el 98,5 % (Kalshi), sin cambios tras el dato de empleo. El dólar toca un nuevo máximo del año (DXY ~105,26) y la escalada en el estrecho de Ormuz continúa; la apertura de Wall Street es la siguiente referencia.",
       "levels": {
         "callWall": 7763,
         "gammaFlip": 7409,
@@ -463,36 +633,198 @@
         "putWall": 7313
       },
       "name": "S&P 500",
-      "netGex": "negativa (-1,03 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
-      "precio": 7345,
+      "netGex": "negativa (-1.46 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
+      "precio": 7375,
       "regime": "negativa",
-      "score": -14,
+      "score": -9,
       "sesgo": "neutral",
-      "spot": 7345
+      "spot": 7375
     },
     {
-      "changeNote": "futuro NQ, ~12:50 UTC: cifras discordantes entre fuentes (Investing.com/TradingView), tratar como aproximado; se mantiene cerca del cierre del jueves (27.548) gracias al repunte de ciberseguridad que compensa el temor a la IA",
-      "changePct": 0.26,
+      "changeNote": "en vivo, 14:15 Canarias: el futuro NQ recorta algo la caída previa (de -1,4 % a -1,2 %) pero sigue siendo el índice más débil, lastrado por el temor a la IA; dato de futuros, no un feed exacto",
+      "changePct": -1.2,
       "claves": [
-        "Régimen de gamma POSITIVO, con el GEX total mejorando a +0,1 mil M$ por 1 % (desde -0,66): el colchón vuelve a terreno positivo, con el precio por encima del gamma flip, que baja a 27.205.",
-        "El put wall baja a 26.702 y el call wall se mantiene en 27.934; el max pain sigue en 27.030.",
-        "Put/call OI 0,87 (QQQ, open interest del 2 de diciembre).",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.523, put wall 26.085, max pain 27.030, put/call OI 1,00."
+        "Régimen de gamma ahora NEGATIVO (antes positivo): GEX total -0.73 mil M$ por 1 %, con el gamma flip en 27364.",
+        "Call wall en 27934; put wall en 26702; max pain en 26989.",
+        "Put/call OI 1.07 (QQQ, open interest del 2026-12-02).",
+        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.523, put wall 26.085, max pain 26.989, put/call OI 1,20."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1492,
+        "contratos": 1518,
+        "escalera": [
+          {
+            "gex": -2.9,
+            "strike": 643
+          },
+          {
+            "gex": -3.5,
+            "strike": 644
+          },
+          {
+            "gex": -152.9,
+            "strike": 645
+          },
+          {
+            "gex": -42.8,
+            "strike": 646
+          },
+          {
+            "gex": -0.4,
+            "strike": 647
+          },
+          {
+            "gex": -1.9,
+            "strike": 648
+          },
+          {
+            "gex": -67.7,
+            "strike": 649
+          },
+          {
+            "gex": -321.3,
+            "strike": 650
+          },
+          {
+            "gex": 5.1,
+            "strike": 651
+          },
+          {
+            "gex": 5.7,
+            "strike": 652
+          },
+          {
+            "gex": -4.7,
+            "strike": 653
+          },
+          {
+            "gex": -7.4,
+            "strike": 654
+          },
+          {
+            "gex": -131.5,
+            "strike": 655
+          },
+          {
+            "gex": 3,
+            "strike": 656
+          },
+          {
+            "gex": 4.1,
+            "strike": 657
+          },
+          {
+            "gex": -8.9,
+            "strike": 658
+          },
+          {
+            "gex": 0.3,
+            "strike": 659
+          },
+          {
+            "gex": -164.6,
+            "strike": 660
+          },
+          {
+            "gex": -90.5,
+            "strike": 661
+          },
+          {
+            "gex": -2.7,
+            "strike": 662
+          },
+          {
+            "gex": -2,
+            "strike": 663
+          },
+          {
+            "gex": -12.3,
+            "strike": 664
+          },
+          {
+            "gex": -23.2,
+            "strike": 665
+          },
+          {
+            "gex": -0.8,
+            "strike": 666
+          },
+          {
+            "gex": 4.3,
+            "strike": 667
+          },
+          {
+            "gex": 3.2,
+            "strike": 668
+          },
+          {
+            "gex": 16.7,
+            "strike": 669
+          },
+          {
+            "gex": 139.7,
+            "strike": 670
+          },
+          {
+            "gex": 13.5,
+            "strike": 671
+          },
+          {
+            "gex": 9.6,
+            "strike": 672
+          },
+          {
+            "gex": 50.7,
+            "strike": 673
+          },
+          {
+            "gex": 8.1,
+            "strike": 674
+          },
+          {
+            "gex": 8.3,
+            "strike": 675
+          },
+          {
+            "gex": 3.2,
+            "strike": 676
+          },
+          {
+            "gex": 9.5,
+            "strike": 677
+          },
+          {
+            "gex": 12.7,
+            "strike": 678
+          },
+          {
+            "gex": 38.6,
+            "strike": 679
+          },
+          {
+            "gex": 238.9,
+            "strike": 680
+          },
+          {
+            "gex": 2.8,
+            "strike": 681
+          },
+          {
+            "gex": 11.2,
+            "strike": 682
+          }
+        ],
         "etf": "QQQ",
-        "gammaFlip": 662.25,
-        "gexTotal": 0.1,
+        "gammaFlip": 666.13,
+        "gexTotal": -0.73,
         "indice": {
           "callWall": 27934,
-          "gammaFlip": 27205,
-          "maxPain": 27030,
-          "precio": 27604,
+          "gammaFlip": 27364,
+          "maxPain": 26989,
+          "precio": 27221,
           "putWall": 26702
         },
-        "maxPain": 658,
+        "maxPain": 657,
         "odte": {
           "base": "open interest",
           "callWall": 670,
@@ -502,42 +834,42 @@
           "indice": {
             "callWall": 27523,
             "gammaFlip": null,
-            "maxPain": 27030,
+            "maxPain": 26989,
             "putWall": 26085
           },
-          "maxPain": 658,
-          "pcrOI": 1,
+          "maxPain": 657,
+          "pcrOI": 1.2,
           "putWall": 635,
           "vencimiento": "2026-12-04"
         },
         "oiFecha": "2026-12-02",
-        "pcrOI": 0.87,
-        "precio": 671.97,
+        "pcrOI": 1.07,
+        "precio": 662.65,
         "putWall": 650,
         "ratioFecha": "2026-12-02",
         "ratioIndice": 41.0795,
-        "regimen": "positiva",
+        "regimen": "negativa",
         "vencimientoCercano": "2026-12-04"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 se mueve con menos claridad en el futuro NQ (cifras algo discordantes entre fuentes), pero se mantiene cerca del cierre del jueves (27.548) tras el susto inicial de esta madrugada por el informe sobre el estancamiento de ingresos de OpenAI, que llegó a hacer caer los futuros hasta un 2,2 %: el repunte de los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensa buena parte del golpe a los semiconductores. La gamma vuelve a régimen POSITIVO (GEX total +0,1 mil M$ por 1 %, desde -0,66), con el precio aún por encima del gamma flip (27.205): colchón que amortigua la reacción a las nóminas de las 13:30 UTC, el catalizador clave de la sesión. La Fed hawkish de Warsh y el dólar en máximos de 21 meses siguen siendo el telón de fondo bajista, mientras la escalada en Ormuz añade cautela adicional; el sesgo se mantiene cerca de neutro a la espera del dato de empleo.",
+      "lectura": "El Nasdaq 100 (futuro NQ ~27.221, -1,2 %) sigue siendo el índice más débil de la sesión, lastrado por el temor a la IA tras el informe sobre el estancamiento de ingresos de OpenAI. Cambio relevante en el recálculo de las 14:00 UTC: la gamma pasa de régimen POSITIVO a NEGATIVO (GEX total -0,73 mil M$ por 1 %, frente a +0,13 anterior), con el gamma flip en 27.364 ahora por encima del precio: el índice pierde el colchón que amortiguaba las caídas. El call wall sube a 27.934 y el put wall queda en 26.702. La Fed de Warsh mantiene su sesgo hawkish (98,5 % de probabilidad de subida el 9 de diciembre) y el dólar sigue en máximos del año; la apertura de Wall Street es el próximo catalizador clave.",
       "levels": {
         "callWall": 27934,
-        "gammaFlip": 27205,
-        "maxPain": 27030,
+        "gammaFlip": 27364,
+        "maxPain": 26989,
         "putWall": 26702
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,1 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
-      "precio": 27620,
-      "regime": "positiva",
-      "score": -4,
+      "netGex": "negativa (-0.73 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
+      "precio": 27221,
+      "regime": "negativa",
+      "score": -11,
       "sesgo": "neutral",
-      "spot": 27620
+      "spot": 27221
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-04T12:42:51Z",
+    "actualizado": "2026-12-04T14:00:38Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -549,7 +881,7 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente, subiendo 5.800 millones $ hasta 6.737.800 millones $, mientras la cuenta del Tesoro (TGA) retiró con fuerza, subiendo 60.700 millones $ hasta 962.700 millones $, y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente continúa mínimo (3 millones $), sin señales de tensión. Sin cambios desde el recálculo anterior; el próximo dato semanal de la Fed llega el jueves que viene.",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), mientras la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente continúa mínimo (3 millones $), sin señales de tensión. Sin cambios desde el recálculo anterior; el próximo dato semanal de la Fed llega el jueves que viene.",
     "neta": 5774.2,
     "repo": 0.003,
     "repoFecha": "2026-12-03",
@@ -670,6 +1002,43 @@
     "tga": 962.7
   },
   "noticias": [
+    {
+      "activos": {
+        "EURUSD": "alcista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "XAU": "alcista"
+      },
+      "fuente": "CNBC / Unusual Whales",
+      "impacto": "alto",
+      "resumen": "El informe de empleo sorprende con fuerza a la baja (-6 mil frente a 86-90 mil esperados), con revisiones a la baja de septiembre y octubre por 78 mil empleos conjuntos; la tasa de paro cae al 4,0% frente al 4,1% esperado.",
+      "titular": "Las nóminas de EE. UU. caen 6.000 en noviembre, muy por debajo de lo esperado; el paro baja a 4,0%",
+      "ts": "2026-12-04T13:30:00Z",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+      "activos": {
+        "XAU": "alcista"
+      },
+      "fuente": "TokenPost",
+      "impacto": "medio",
+      "resumen": "El oro recupera cerca de 70 $ desde los 3.644 $ previos al informe de empleo, al leerse el dato de nóminas como un alivio para la trayectoria de tipos de la Fed.",
+      "titular": "El oro rebota a 3.704 $/oz tras el dato de empleo flojo de EE. UU.",
+      "ts": "2026-12-04T13:37:00Z",
+      "url": "https://www.tokenpost.com/news/investing/68554"
+    },
+    {
+      "activos": {
+        "NQ": "bajista",
+        "SPX": "alcista"
+      },
+      "fuente": "iux24 / CNBC",
+      "impacto": "medio",
+      "resumen": "El futuro ES pasa de ceder un 0,8% a cerca de un 0,4% tras las nóminas flojas, mientras el futuro NQ se mantiene en torno a -1,4% por el informe sobre el estancamiento de ingresos de OpenAI.",
+      "titular": "El S&P 500 recorta pérdidas tras el informe de empleo, pero el Nasdaq 100 sigue débil por el temor a la IA",
+      "ts": "2026-12-04T13:45:00Z",
+      "url": "https://www.iux24.com/news/sp-500-futures-trim-losses-following-weaker-than-expected-november-jobs-report-20261204/"
+    },
     {
       "activos": {
         "NQ": "bajista",
@@ -812,29 +1181,6 @@
       "titular": "El euro cae a mínimos desde abril de 2025 y el yen roza 161 antes de las nóminas de EE. UU.",
       "ts": "2026-12-04T05:00:00Z",
       "url": "https://www.mitrade.com/insights/forex-analysis/eur/fxstreet-EURUSDUSDOLLARFUSDJPY-202612040925"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "bajista"
-      },
-      "fuente": "Goodreturns",
-      "impacto": "alto",
-      "resumen": "El Dow y el S&P 500 caen en futuros y el Nasdaq sube, con el mercado centrado en las nóminas que se publican hoy.",
-      "titular": "Los futuros de EE. UU. dudan antes del informe de empleo clave de noviembre",
-      "ts": "2026-12-04T04:00:00Z",
-      "url": "https://www.goodreturns.in/news/us-stock-market-dow-jones-s-p-500-futures-fall-nasdaq-rises-us-nonfarm-payroll-wall-street-outlook-1551389.html"
-    },
-    {
-      "activos": {
-        "BTC": "alcista"
-      },
-      "fuente": "AP / PBS NewsHour",
-      "impacto": "medio",
-      "resumen": "Bitcoin Core se compromete a presentar firmas poscuánticas antes de finales de enero de 2027 tras el pánico por el riesgo de cifrado.",
-      "titular": "Los desarrolladores de Bitcoin prometen propuestas de corrección cuántica para enero de 2027",
-      "ts": "2026-12-03T23:00:00Z",
-      "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
     }
   ],
   "odte": {
@@ -856,25 +1202,25 @@
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,20.",
         "valor": "27.523"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,20.",
         "valor": "26.085"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
-        "valor": "27.030"
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,20.",
+        "valor": "26.989"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest, motor recalculado a las 12:43 UTC). En el S&P 500 el índice cotiza (futuro ES ~7.345) entre el put wall 0DTE (7.012) y el call wall 0DTE (7.513), con el max pain en 7.313 y un put/call OI de 0,69. En el Nasdaq 100 los niveles 0DTE van de 26.085 (put wall) a 27.523 (call wall), con el max pain en 27.030 y un put/call OI de 1,00: equilibrado, sin sesgo claro antes del informe de empleo de las 13:30 UTC."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest, recálculo de las 14:00 UTC). En el S&P 500 el futuro ES (~7.375) cotiza entre el put wall 0DTE (7.012) y el call wall 0DTE (7.513), con el max pain en 7.313 y un put/call OI de 0,69, sin cambios. En el Nasdaq 100 los niveles 0DTE van de 26.085 (put wall) a 27.523 (call wall), con el max pain en 26.989 (ligeramente más bajo) y un put/call OI que sube a 1,20 desde 1,00: más peso de puts frente a calls, en línea con el giro a gamma negativa del índice. El futuro NQ (~27.221) se mantiene por debajo del max pain, reflejando la debilidad relativa del Nasdaq frente al S&P 500."
   },
   "politica": {
-    "actualizado": "2026-12-04T12:52:20Z",
-    "ajuste": -15,
+    "actualizado": "2026-12-04T13:50:00Z",
+    "ajuste": -12,
     "declaraciones": [
       {
         "dicho": "La OMI confirma más de 150 incidentes a petroleros en Ormuz; CENTCOM dice haber rechazado 163 intentos.",
@@ -918,7 +1264,7 @@
       }
     ],
     "efecto": "bajista",
-    "lectura": "La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5 % en Kalshi) y permanece en periodo de blackout previo al FOMC, sin pistas públicas propias. Trump reveló hoy que Warsh le llamó durante ese apagón y predijo que anunciará la subida, insistiendo en pedir tipos más bajos y cuestionando la independencia de la Fed. Bessent coordinó el jueves con Japón por la caída del yen, pero sin compromiso de intervención: el yen vuelve a debilitarse hacia 161 por dólar y el dólar amplía su fortaleza global a máximos de 21 meses. La escalada en el estrecho de Ormuz se intensifica y queda más verificada: la OMI confirma ya más de 150 incidentes a petroleros desde el inicio de la crisis y CENTCOM dice haber rechazado 163 intentos de entrada/salida de puertos iraníes, dando soporte de fondo al petróleo y al oro aunque hoy ambos caen por la fuerza del dólar. China (He Lifeng) mantiene su 'preocupación grave' sin represalias explícitas de cara a la cumbre Trump-Xi en el resort Doral de Trump cerca de Miami (14-15 de diciembre), con la tregua arancelaria venciendo el 10 de enero de 2027 y la amenaza de Trump de subir el arancel combinado al 65 % si no se extiende; Lagarde sostiene un BCE de política medida de cara al 17 de diciembre. Saldo: bajista para la renta variable de EE. UU. por la Fed dura, el dólar en máximos de 21 meses y la escalada geopolítica, con el informe de empleo de hoy como catalizador que puede revertir o reforzar este sesgo.",
+    "lectura": "La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5 % en Kalshi), sin que el informe de empleo de noviembre -nóminas en -6 mil, muy por debajo de lo esperado, con el paro bajando a 4,0 %- haya movido esa probabilidad ni un punto; Warsh permanece en blackout previo al FOMC. Trump reveló el jueves que Warsh le llamó para elogiar la economía ('nunca he visto una economía como esta'), y el propio Trump insiste en pedir tipos más bajos, cuestionando la independencia de la Fed. Bessent coordinó la semana pasada con Japón por la caída del yen, sin compromiso de intervención: el dólar cede algo desde sus máximos de 21 meses tras el dato de empleo, pero sigue fuerte. La escalada en el estrecho de Ormuz continúa y queda más verificada, con nuevos ataques con minas denunciados por el CGRI iraní esta madrugada (disputados por CENTCOM). China (He Lifeng) mantiene su 'preocupación grave' de cara a la cumbre Trump-Xi, con la tregua arancelaria venciendo el 10 de enero de 2027; Lagarde mantiene un BCE de política medida de cara al 17 de diciembre. Saldo: bajista para la renta variable de EE. UU. por la Fed dura y la escalada geopolítica, algo moderado por el alivio parcial que supone la sorpresa negativa de las nóminas.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -970,60 +1316,60 @@
       }
     ]
   },
-  "resumen": "Son las 12:52 UTC (07:52 en Nueva York) del viernes 4 de diciembre de 2026, a 38 minutos del informe de empleo de noviembre de EE. UU. (consenso 86-90 mil nóminas, paro 4,1%), el catalizador clave de la sesión. El futuro ES del S&P 500 cede hacia los 7.345 (-0,8% aprox. frente al cierre del jueves en 7.405,98) por el temor renovado a la IA tras el informe sobre el estancamiento de ingresos de OpenAI, mientras el Nasdaq 100 se mantiene algo más sostenido gracias al repunte de los valores de ciberseguridad que compensa el golpe a semiconductores. El dólar sigue en máximos de 21 meses, el oro cae con fuerza hacia 3.644 $/oz (desde 3.740 $ el jueves) y bitcoin se mantiene deprimido en torno a 51.000-51.500 $ tras desplomarse cerca de un 12% por el pánico sobre el riesgo de la criptografía poscuántica. La Fed de Kevin Warsh sigue dando casi por hecha la subida de tipos del 9 de diciembre (98,5% en Kalshi) y la escalada en el estrecho de Ormuz se intensifica: la OMI confirma ya más de 150 incidentes a petroleros y CENTCOM dice haber rechazado 163 intentos de entrada/salida de puertos iraníes.",
+  "resumen": "Son las 14:15 UTC (14:15 en Canarias / 09:15 en Nueva York) del viernes 4 de diciembre de 2026. El mercado sigue digiriendo el informe de empleo de noviembre (nóminas -6 mil, paro 4,0 %): el futuro ES del S&P 500 se mantiene estable en torno a -0,4 % (~7.375), mientras el futuro NQ del Nasdaq 100 recorta algo su caída hasta -1,2 % (~27.221) pero sigue siendo el más débil, lastrado por el temor a la IA tras el informe sobre ingresos de OpenAI. Cambio relevante en el recálculo de opciones de las 14:00 UTC: la gamma del Nasdaq 100 pasa de régimen positivo a NEGATIVO (GEX -0,73 mil M$ por 1 %), mientras la del S&P 500 se vuelve algo más negativa (-1,46 frente a -0,92). La probabilidad de subida de la Fed de Kevin Warsh el 9 de diciembre sigue clavada en el 98,5 % (Kalshi). El dólar marca un nuevo máximo del año (DXY ~105,26) con el euro cerca de mínimos desde abril de 2025 (~1,08), el oro cotiza en torno a 3.740-3.765 $/oz y bitcoin sigue deprimido en torno a 51.000-53.000 $ por el pánico de la criptografía poscuántica. La escalada en el estrecho de Ormuz continúa.",
   "semana": {
     "activos": [
       {
-        "cambio": "De 24 a -11: el calendario sigue casi neutro para el dólar, pero la vuelta a gamma negativa, el dólar en máximos de 21 meses y la escalada en Ormuz pesan más que a media semana.",
-        "expectativa": "El calendario ya ha votado mayoritariamente a favor del dólar esta semana; las nóminas y la tasa de paro de hoy son el factor que puede reforzar o revertir el sesgo si sorprenden con fuerza en cualquier dirección.",
+        "cambio": "De -8 a -9: la gamma se vuelve algo más negativa (GEX -1,46 frente a -0,92 mil M$ por 1 %) tras el recálculo de las 14:00 UTC, aunque el precio se mantiene estable tras el alivio por el informe de empleo.",
+        "expectativa": "El informe de empleo ya se ha publicado (nóminas -6 mil, paro 4,0%): sorpresa negativa en nóminas que el mercado lee como alivio parcial más que como señal de recesión; la apertura de Wall Street es la siguiente referencia.",
         "id": "SPX",
-        "narrativa": "El saldo de dólar del calendario se mantiene casi neutro (+3): la semana de datos de EE. UU. ha sido mejor de lo esperado en conjunto, pero no decisiva por sí sola. La Fed de Kevin Warsh sigue dando casi por hecho el alza del 9 de diciembre (98,5% en Kalshi) y el dólar toca máximos de 21 meses, mientras Trump insiste en pedir tipos más bajos sin mover esa probabilidad. La liquidez conserva una tendencia ligeramente negativa en las últimas cuatro semanas y la gamma en opciones vuelve a ser NEGATIVA (GEX -1,03 mil M$ por 1%), zona que puede amplificar el movimiento de las nóminas de hoy. Pesan además la escalada confirmada en el estrecho de Ormuz y el desplome de bitcoin; el informe de empleo de las 13:30 UTC es, con diferencia, el catalizador más importante que queda.",
+        "narrativa": "El saldo de dólar del calendario sigue casi neutro (+3): la semana ha sido mejor de lo esperado en actividad (ISM) pero las nóminas de hoy sorprenden con fuerza a la baja (-6 mil frente a 86-90 mil esperados), con el paro bajando a 4,0%. La Fed de Kevin Warsh mantiene el 98,5% de probabilidad de subida el 9 de diciembre (Kalshi) sin cambios tras el dato, y el dólar cede algo desde máximos de 21 meses sin perder su fortaleza de fondo. La gamma en opciones sigue NEGATIVA (GEX -0,92 mil M$ por 1%), con el precio pegado al gamma flip, zona que puede amplificar el movimiento en la apertura. Pesan también la escalada en el estrecho de Ormuz y el desplome de bitcoin; el mercado ya ha reaccionado con alivio moderado (el futuro ES recorta su caída a -0,4%).",
+        "score": -9,
+        "scoreInicial": 24,
+        "sesgo": "neutral"
+      },
+      {
+        "cambio": "De -8 a -11: cambio relevante en el recálculo de las 14:00 UTC, la gamma del Nasdaq 100 pasa de régimen positivo a NEGATIVO (GEX -0,73 frente a +0,13 mil M$ por 1 %), perdiendo el colchón que amortiguaba las caídas pese al leve recorte de pérdidas del futuro NQ.",
+        "expectativa": "El riesgo específico de semiconductores/IA (ingresos de OpenAI) sigue pesando más que el dato de empleo, ya publicado y sorprendentemente débil (-6 mil, paro 4,0%); la apertura de Wall Street decidirá si el Nasdaq recupera parte del terreno perdido.",
+        "id": "NQ",
+        "narrativa": "El saldo de dólar del calendario es el mismo que para el S&P 500 (casi neutro, +3). El Nasdaq 100 mantiene gamma POSITIVA (GEX +0,13 mil M$ por 1%, precio por encima del gamma flip), pero el futuro NQ sigue cerca de -1,4% pese al alivio en el S&P 500 tras el informe de empleo, lastrado por el informe sobre el estancamiento de ingresos de OpenAI de esta madrugada. La Fed de Warsh mantiene su sesgo hawkish (98,5% de probabilidad de subida, sin cambios), y el dólar, aunque cede algo, sigue fuerte. La apertura de Wall Street es el próximo catalizador clave.",
         "score": -11,
         "scoreInicial": 24,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 24 a -5: la gamma vuelve a positiva y la ciberseguridad compensa el golpe de la IA, dejando el sesgo cerca de neutro a la espera de las nóminas.",
-        "expectativa": "El riesgo específico de semiconductores/IA sigue pesando tanto como el calendario macro; unas nóminas débiles hoy reforzarían la narrativa de una Fed más cautelosa a medio plazo.",
-        "id": "NQ",
-        "narrativa": "El saldo de dólar del calendario es el mismo que para el S&P 500 (casi neutro, +3). El Nasdaq 100 recupera gamma POSITIVA (GEX +0,1 mil M$ por 1%, precio por encima del gamma flip), con el repunte de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensando el golpe a semiconductores y el susto de esta madrugada por el informe sobre ingresos de OpenAI. La Fed de Warsh mantiene su sesgo hawkish pese a la presión pública de Trump, y el dólar en máximos de 21 meses añade un contexto de aversión al riesgo moderada. Las nóminas de hoy son el próximo catalizador clave.",
-        "score": -5,
-        "scoreInicial": 24,
-        "sesgo": "neutral"
-      },
-      {
-        "cambio": "De 26 a -8: el dólar en máximos de 21 meses pesa hoy claramente más que la demanda de refugio por Ormuz y el pánico cripto, con el oro cediendo con fuerza desde los 3.740 $.",
-        "expectativa": "Si el dólar sigue firme hasta las nóminas, el oro puede seguir corrigiendo; unas nóminas muy débiles hoy reforzarían de nuevo la demanda de refugio.",
+        "cambio": "De 26 a 3: el oro rebota con fuerza tras la sorpresa negativa de las nóminas, recuperando buena parte de la caída del dólar fuerte de esta mañana.",
+        "expectativa": "El oro ya ha reaccionado al alza (+70 $ hasta 3.704 $/oz) tras el dato de empleo flojo; si el dólar sigue cediendo hasta el cierre, el oro puede consolidar la recuperación, pero la Fed dura limita el margen de subida.",
         "id": "XAU",
-        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), pero el dólar en máximos de 21 meses domina hoy sobre la demanda de refugio: el oro cae con fuerza desde los 3.740 $/oz del jueves hasta cerca de 3.644 $/oz (-2,6% aprox.). La Fed de Warsh hawkish eleva el coste de oportunidad de mantener oro, y la presión de Trump por tipos más bajos no ha cambiado esa expectativa. La escalada confirmada en Ormuz (OMI: más de 150 incidentes) y el pánico en bitcoin siguen dando soporte de fondo, pero no evitan la caída de hoy; la liquidez con tendencia ligeramente negativa tampoco ayuda.",
-        "score": -8,
+        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), pero el oro reacciona hoy con fuerza a la sorpresa negativa de las nóminas (-6 mil frente a 86-90 mil esperados): rebota desde los 3.644 $/oz previos al dato hasta cerca de 3.704 $/oz, al leerse el informe de empleo como un alivio parcial para la trayectoria de tipos. La Fed de Warsh hawkish (98,5% de probabilidad de subida, sin cambios) y el dólar, que sigue fuerte aunque cede desde máximos de 21 meses, limitan el alcance de la subida. La escalada en Ormuz y el pánico en bitcoin siguen dando soporte de fondo adicional.",
+        "score": 3,
         "scoreInicial": 26,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 14 a -37: el pánico por la criptografía poscuántica sigue dominando, con el precio nuevos mínimos cerca de 51.000 $, muy por debajo del nivel de ayer.",
-        "expectativa": "Las salidas de ETF y el miedo al riesgo cuántico siguen marcando el tono mucho más que el calendario; las nóminas de hoy son el catalizador macro de la semana, pero el riesgo idiosincrático domina con claridad.",
+        "cambio": "De 14 a -20: el pánico por la criptografía poscuántica sigue dominando con claridad sobre cualquier lectura macro, incluida la sorpresa de las nóminas.",
+        "expectativa": "Las salidas de ETF y el miedo al riesgo cuántico siguen marcando el tono; el informe de empleo, ya publicado y débil, apenas roza el precio. El compromiso de Bitcoin Core de corregir el riesgo cuántico para enero de 2027 es el catalizador a vigilar la semana próxima.",
         "id": "BTC",
-        "narrativa": "El calendario pesa poco para bitcoin (saldo de dólar +3, casi neutro): domina el pánico específico del activo, que se mantiene deprimido en torno a 51.000-51.500 $ tras desplomarse cerca de un 12% en 24 horas por las advertencias sobre el riesgo de la criptografía poscuántica para la red, con salidas sostenidas de los ETF spot y liquidaciones acumuladas por más de 2.000 millones $. El compromiso de los desarrolladores de Bitcoin Core de presentar firmas poscuánticas antes de enero de 2027 y el inicio de cobertura de cortos que señala JPMorgan no han logrado frenar la sangría. La Fed hawkish y el dólar fuerte añaden un telón de fondo adicional, pero el riesgo idiosincrático domina con claridad.",
-        "score": -37,
+        "narrativa": "El calendario pesa poco para bitcoin (saldo de dólar +3, casi neutro): domina el pánico específico del activo, que se mantiene deprimido en torno a 52.000-53.000 $ tras desplomarse cerca de un 13% por las advertencias sobre el riesgo de la criptografía poscuántica, con salidas sostenidas de los ETF spot. Las nóminas flojas de hoy (-6 mil) y la posible lectura de una Fed algo menos presionada no han logrado frenar la sangría. JPMorgan señala posicionamiento extremadamente bajista e inicio de cobertura de cortos, lo que podría limitar nuevas caídas a corto plazo, pero el riesgo idiosincrático domina con claridad.",
+        "score": -20,
         "scoreInicial": 14,
         "sesgo": "bajista"
       },
       {
-        "cambio": "De 20 a -2: el dólar en máximos de 21 meses y el aumento de inventarios compensan la escalada confirmada en Ormuz, dejando el sesgo neutro.",
-        "expectativa": "Mientras los inventarios sigan creciendo, el WTI puede seguir sin dirección clara a pesar de la escalada militar; si los ataques a petroleros se intensifican más o afectan al flujo real de crudo, el sesgo podría volver a ser claramente alcista.",
+        "cambio": "De 20 a -3: la escalada en Ormuz compite con el aumento de inventarios y un dólar aún fuerte, dejando el sesgo neutro tras el dato de empleo.",
+        "expectativa": "Si los ataques a petroleros se intensifican o afectan al flujo real de crudo, el sesgo podría volver a ser claramente alcista; de momento el mercado no traslada toda la escalada al precio.",
         "id": "WTI",
-        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), por lo que el petróleo depende hoy del equilibrio entre la escalada en el estrecho de Ormuz -confirmada ya por la OMI con más de 150 incidentes- y el aumento de los inventarios de crudo en EE. UU. por cuarta semana consecutiva junto al dólar en máximos de 21 meses. El WTI cede ligeramente hacia 83,5 $ (desde ~84,5 $), mostrando que el mercado no está trasladando toda la escalada geopolítica al precio, posiblemente por escepticismo sobre su impacto en la oferta real o por el peso de la fortaleza del dólar.",
-        "score": -2,
+        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), por lo que el petróleo depende del equilibrio entre la escalada verificada en el estrecho de Ormuz -con nuevos ataques con minas denunciados por Irán esta madrugada- y el aumento de inventarios de crudo en EE. UU. más un dólar que, aunque cede algo tras las nóminas flojas, sigue cerca de máximos de 21 meses. El WTI se mueve en torno a 84 $, mostrando que el mercado sigue sin trasladar toda la prima geopolítica al precio.",
+        "score": -3,
         "scoreInicial": 20,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De -4 a -29: el euro sigue débil por el deterioro laboral europeo y el dólar amplía su fortaleza hasta máximos de 21 meses, con el yen debilitándose de nuevo pese a la llamada de Bessent.",
-        "expectativa": "El deterioro del mercado laboral de la eurozona limita el margen de apreciación del euro; unas nóminas hoy muy débiles serían el principal riesgo a la baja para el dólar esta semana.",
+        "cambio": "De -4 a -27: el deterioro laboral de la eurozona y la Fed dura siguen pesando con fuerza, aunque las nóminas flojas de EE. UU. frenan algo la fortaleza del dólar.",
+        "expectativa": "El deterioro del mercado laboral de la eurozona (paro al 6,6%) limita el margen de apreciación del euro; la sorpresa negativa de las nóminas de EE. UU. es el principal alivio para el euro esta semana, aunque insuficiente para revertir la tendencia.",
         "id": "EURUSD",
-        "narrativa": "El saldo del euro en el calendario sigue muy negativo (-73) tras la subida del paro de la eurozona al 6,6% y la moderación de la inflación preliminar (3,7%), mientras el saldo del dólar se mantiene casi neutro (+3). Lagarde mantiene un tono de política medida pese a una inflación aún elevada, y la Fed de Warsh hawkish (98,5% de probabilidad de subida el 9 de diciembre) sostiene al dólar, que toca ya máximos de 21 meses -reforzado también por la renovada debilidad del yen hacia 161, pese a la llamada de Bessent con Japón, sin compromiso de intervención-. El EUR/USD amplía sus mínimos desde abril de 2025 a la espera de las nóminas de hoy, el próximo gran catalizador.",
-        "score": -29,
+        "narrativa": "El saldo del euro en el calendario sigue muy negativo (-73) tras la subida del paro de la eurozona al 6,6% y la moderación de la inflación preliminar (3,7%), mientras el saldo del dólar se mantiene casi neutro (+3). Lagarde mantiene un tono de política medida de cara al 17 de diciembre, y la Fed de Warsh hawkish (98,5% de probabilidad de subida) sostiene al dólar, que cede algo desde máximos de 21 meses tras la sorpresa negativa de las nóminas (-6 mil) pero sigue fuerte. El EUR/USD se mantiene cerca de mínimos desde abril de 2025, con la apertura de Wall Street como siguiente referencia.",
+        "score": -27,
         "scoreInicial": -4,
         "sesgo": "bajista"
       }
@@ -1037,7 +1383,7 @@
         "WTI": -2,
         "XAU": -3
       },
-      "actualizado": "2026-12-04T12:52:20Z",
+      "actualizado": "2026-12-04T14:15:37Z",
       "dolar": 3,
       "dolarEsperado": -31,
       "euro": -73
@@ -1197,6 +1543,7 @@
         "pais": "EE. UU."
       },
       {
+        "actual": "-6 mil",
         "anterior": "165 mil (octubre)",
         "casos": [
           {
@@ -1236,15 +1583,18 @@
             "nota": "Miedo a recesión: bajista para acciones, bitcoin y petróleo, pero alcista para el oro como refugio; el dólar débil favorece al euro."
           }
         ],
-        "estado": "pendiente",
+        "estado": "publicado",
         "evento": "Informe de empleo (nóminas no agrícolas, noviembre)",
         "expectativa": "El consenso se sitúa en 86-90 mil, con TD Securities en 60 mil, Natixis en 75 mil y Société Générale, el más optimista, en 130 mil; la ADP de esta semana (76 mil) apoya un dato flojo.",
         "fecha": "2026-12-04",
         "horaUtc": "13:30",
         "impacto": "alto",
+        "lectura": "Sorpresa muy negativa: nóminas en -6 mil frente a los 86-90 mil esperados, con revisiones a la baja de septiembre y octubre por 78 mil conjuntos. Pese a tratarse del caso de 'se desploma con fuerza' del guion (señal de enfriamiento laboral), la reacción inicial del mercado es de alivio moderado -el futuro ES recorta pérdidas y el oro rebota- más que de pánico por recesión, ya que la probabilidad de subida de la Fed del 9 de diciembre no se ha movido.",
+        "ocurrido": true,
         "pais": "EE. UU."
       },
       {
+        "actual": "4,0%",
         "anterior": "4,1% (octubre)",
         "casos": [
           {
@@ -1284,12 +1634,14 @@
             "nota": "Deterioro laboral: junto a unas nóminas débiles, alimenta el miedo a recesión; bajista para acciones, bitcoin y petróleo, alcista para el oro, y el dólar débil favorece al euro."
           }
         ],
-        "estado": "pendiente",
+        "estado": "publicado",
         "evento": "Tasa de paro (noviembre)",
         "expectativa": "Se espera que se mantenga estable en el 4,1%, aunque TD Securities y Natixis ven riesgo de subida hasta el 4,2%; publicada junto con las nóminas, puede amplificar el impacto combinado del informe de empleo.",
         "fecha": "2026-12-04",
         "horaUtc": "13:30",
         "impacto": "alto",
+        "lectura": "Baja a 4,0% frente al 4,1% esperado, en contraste con la caída de nóminas: la combinación sugiere salida de población activa más que fortaleza real del mercado laboral. El mercado prioriza la lectura de las nóminas (débiles) sobre la de la tasa de paro, por lo que el efecto neto es de alivio moderado para la renta variable y de leve apoyo para el oro, no el escenario de 'mercado laboral fuerte' que habría sido bajista para todo salvo el dólar.",
+        "ocurrido": true,
         "pais": "EE. UU."
       }
     ],
@@ -1298,5 +1650,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-04T13:16:00Z"
+  "updatedAt": "2026-12-04T14:15:37Z"
 }
