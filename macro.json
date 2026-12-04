@@ -312,9 +312,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-04T15:18:06Z",
+    "actualizado": "2026-12-04T15:48:46Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,0 % (Kalshi, tasa implícita 4,12 %), prácticamente sin cambios tras el informe de empleo de noviembre (nóminas -6 mil, paro 4,0 %): el mercado sigue dando la subida casi por segura. Para enero de 2027 la probabilidad sigue en el 95,0 % y para marzo de 2027 en el 96,0 %, en línea con el recálculo anterior.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,0 % (Kalshi, tasa implícita 4,12 %), sin cambios desde la lectura anterior pese a la sorpresa muy negativa de las nóminas de noviembre (-6 mil) y la caída del paro al 4,0 %: el mercado sigue dando la subida casi por segura. Para enero de 2027 la probabilidad continúa en el 95,0 % y para marzo de 2027 en el 96,0 %.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -413,8 +413,8 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 15:52 UTC: el S&P 500 cae un 1,25% hasta 7.313,6, ampliando pérdidas tras el informe de empleo; fuente Yahoo Finance/AP, dato intradía, no un feed exacto",
-      "changePct": -1.25,
+      "changeNote": "en vivo, 17:15 Canarias: recorta parte de las pérdidas de apertura tras el informe de empleo; fuente CP24/CTV, dato intradía, no un feed exacto",
+      "changePct": -1.17,
       "claves": [
         "Régimen de gamma NEGATIVO: GEX total -2,70 mil M$ por 1 %, con el gamma flip en 7.403.",
         "Call wall en 7.763; put wall y max pain coinciden en 7.313.",
@@ -461,7 +461,7 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 se mantiene pegado a su put wall y max pain (7.313), tras caer un 1,25% hasta 7.313,6 por el informe de empleo. La gamma se ha vuelto algo más negativa (GEX -2,70 mil M$ por 1 %, frente a -2,27 hace media hora), con el precio por debajo del gamma flip (7.403): zona de alta sensibilidad que puede amplificar el movimiento hacia el cierre. Pesa sobre todo la Fed de Kevin Warsh, que mantiene el 98,0 % de probabilidad de subida el 9 de diciembre (Kalshi) pese a la sorpresa muy negativa de las nóminas de noviembre (-6 mil); Trump sigue presionando por tipos más bajos tras revelar su llamada con Warsh. La escalada en el estrecho de Ormuz añade presión bajista de fondo.",
+      "lectura": "El S&P 500 recorta parte de las pérdidas de apertura, de -1,25% a -1,17% (7.319,2), moviéndose entre su put wall y max pain (7.313) tras el informe de empleo. La gamma sigue NEGATIVA (GEX -2,70 mil M$ por 1 %), con el precio por debajo del gamma flip (7.403): zona de alta sensibilidad. Pesa sobre todo la Fed de Kevin Warsh, que mantiene el 98,0 % de probabilidad de subida el 9 de diciembre (Kalshi) pese a la sorpresa muy negativa de las nóminas de noviembre (-6 mil); Trump sigue presionando por tipos más bajos. La escalada en el estrecho de Ormuz añade presión bajista de fondo.",
       "levels": {
         "callWall": 7763,
         "gammaFlip": 7403,
@@ -470,16 +470,16 @@
       },
       "name": "S&P 500",
       "netGex": "negativa (-2,70 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
-      "precio": 7313.61,
+      "precio": 7319.21,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -35,
       "sesgo": "bajista",
-      "spot": 7313.61
+      "spot": 7319.21
     },
     {
-      "changeNote": "estimado a partir del Nasdaq Composite (-2,48%, Yahoo Finance/AP) y la conversión QQQ→NDX del motor; no hay cotización exacta del NDX en las fuentes consultadas",
-      "changePct": -2.2,
+      "changeNote": "estimado a partir del Nasdaq Composite (-2,09%, CP24/CTV) y la conversión QQQ→NDX del motor; no hay cotización exacta del NDX en las fuentes consultadas",
+      "changePct": -1.85,
       "claves": [
         "Régimen de gamma NEGATIVO: GEX total -1,45 mil M$ por 1 %, con el gamma flip en 27.644.",
         "Call wall en 27.936; put wall en 26.703; max pain en 26.991.",
@@ -526,7 +526,7 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 sigue liderando las pérdidas de la sesión (en torno al -2,2 %, con el Nasdaq Composite en -2,48 %), muy por debajo de su gamma flip (27.644) en régimen de gamma NEGATIVO, con el GEX total profundizándose a -1,45 mil M$ por 1 % (frente a -1,33 hace media hora). El detonante sigue siendo el informe sobre el estancamiento de ingresos de OpenAI, que golpea a los valores de chips, sumándose al temor por la Fed dura de Kevin Warsh (98,0 % de probabilidad de subida el 9 de diciembre) y a la sorpresa negativa del informe de empleo. El índice se mueve entre el put wall (26.703) y el max pain (26.991) del 0DTE de hoy, con riesgo de ampliar pérdidas si pierde el put wall 0DTE en 26.087.",
+      "lectura": "El Nasdaq 100 sigue liderando las pérdidas, en torno al -1,85% (el Nasdaq Composite recorta a -2,09% desde el -2,48% inicial), aún muy por debajo de su gamma flip (27.644) en régimen de gamma NEGATIVO (GEX -1,45 mil M$ por 1 %). El detonante sigue siendo el informe sobre el estancamiento de ingresos de OpenAI, sumado al temor por la Fed dura de Kevin Warsh (98,0 % de probabilidad de subida el 9 de diciembre). El índice se mueve cerca del put wall (26.703) y el max pain (26.991) del 0DTE de hoy.",
       "levels": {
         "callWall": 27936,
         "gammaFlip": 27644,
@@ -535,16 +535,16 @@
       },
       "name": "Nasdaq 100",
       "netGex": "negativa (-1,45 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
-      "precio": 26900,
+      "precio": 26996,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -52,
       "sesgo": "bajista",
-      "spot": 26900
+      "spot": 26996
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-04T15:18:06Z",
+    "actualizado": "2026-12-04T15:48:46Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -677,6 +677,22 @@
     "tga": 962.7
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "CP24/CTV News",
+      "impacto": "medio",
+      "resumen": "El S&P 500 modera su caída hasta 7.319,2 puntos (-1,17%) y el Nasdaq Composite hasta 24.255,3 (-2,09%), mejorando frente a las caídas de apertura tras el informe de empleo.",
+      "titular": "Wall Street recorta pérdidas a media sesión: S&P 500 -1,17%, Nasdaq -2,09%",
+      "ts": "2026-12-04T16:00:00Z",
+      "url": "https://www.cp24.com/news/money/2026/12/04/sptsx-composite-edges-higher-in-late-morning-trading-us-stocks-down/"
+    },
     {
       "activos": {
         "BTC": "neutral",
@@ -854,17 +870,6 @@
       "titular": "El dólar toca máximos de 21 meses, el oro cede un 1,6% y bitcoin amplía su caída antes de las nóminas de EE. UU.",
       "ts": "2026-12-04T06:38:00Z",
       "url": "https://www.fxstreet.com/analysis/attention-turns-to-us-jobs-report-202612040638"
-    },
-    {
-      "activos": {
-        "EURUSD": "bajista"
-      },
-      "fuente": "Japan Times / TipRanks",
-      "impacto": "medio",
-      "resumen": "No hay compromiso de intervención concreto tras la coordinación cambiaria del jueves; el dólar amplía su fortaleza global.",
-      "titular": "El yen vuelve a debilitarse hacia 161 por dólar pese a la llamada de Bessent con Japón",
-      "ts": "2026-12-04T06:00:00Z",
-      "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
     }
   ],
   "odte": {
@@ -1000,7 +1005,7 @@
       }
     ]
   },
-  "resumen": "Son las 16:15 UTC (17:15 en Canarias / 11:15 en Nueva York) del viernes 4 de diciembre de 2026, en plena sesión de Wall Street. Las pérdidas se mantienen amplias tras el informe de empleo de noviembre (nóminas -6 mil, paro 4,0%): el S&P 500 cae un 1,25% hasta 7.313,6 y el Nasdaq Composite se desploma un 2,48% hasta 24.158, con el Nasdaq 100 cediendo de forma similar (en torno al -2,2%) lastrado por el temor a la IA tras el informe sobre el estancamiento de ingresos de OpenAI; el Dow se mantiene casi plano. En opciones, la gamma sigue profundizándose en negativo en ambos índices (SPX GEX -2,70 mil M$ por 1%, NDX -1,45, frente a -2,27 y -1,33 hace media hora), con el S&P 500 cotizando justo sobre su put wall/max pain (7.313) y el Nasdaq 100 muy por debajo de su gamma flip (27.644): zona de alta sensibilidad que puede amplificar el movimiento. La Fed de Kevin Warsh sigue dando casi por segura la subida del 9 de diciembre (98,0% en Kalshi). El dólar se mantiene cerca de máximos de 21 meses, el oro ronda 3.710-3.740 $/oz tras el dato de empleo, bitcoin sigue deprimido en torno a 51.000-53.000 $ por el pánico de la criptografía poscuántica, y la escalada en el estrecho de Ormuz continúa.",
+  "resumen": "Son las 17:22 UTC (17:22 en Canarias / 12:22 en Nueva York) del viernes 4 de diciembre de 2026. Wall Street recorta parte de las pérdidas de la mañana tras el informe de empleo de noviembre (nóminas -6 mil, paro 4,0%): el S&P 500 cae un 1,17% hasta 7.319,2 y el Nasdaq Composite un 2,09% hasta 24.255,3, con el Nasdaq 100 cediendo de forma similar (en torno al -1,85%) lastrado por el temor a la IA tras el informe sobre el estancamiento de ingresos de OpenAI; el Dow se mantiene casi plano. En opciones, la gamma sigue negativa en ambos índices (SPX GEX -2,70 mil M$ por 1%, NDX -1,45), con el S&P 500 cotizando justo sobre su put wall/max pain (7.313). La Fed de Kevin Warsh sigue dando casi por segura la subida del 9 de diciembre (98,0% en Kalshi). El dólar se mantiene cerca de máximos de 21 meses, el oro ronda 3.650-3.740 $/oz, bitcoin sigue deprimido en torno a 51.000-52.000 $ por el pánico de la criptografía poscuántica, y la escalada en el estrecho de Ormuz continúa.",
   "semana": {
     "activos": [
       {
@@ -1334,5 +1339,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-04T16:15:28Z"
+  "updatedAt": "2026-12-04T17:22:00Z"
 }
