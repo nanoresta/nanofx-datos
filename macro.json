@@ -303,9 +303,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-04T10:06:19Z",
+    "actualizado": "2026-12-04T10:55:55Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% (Kalshi, tasa implícita 4,13%), sin cambios en la última hora. Para marzo de 2027 sube ligeramente al 96,0% (antes 95,5%), mientras enero de 2027 se mantiene en el 95,0%: el mercado sigue a la espera del informe de empleo de las 13:30 UTC, el próximo gran catalizador de la sesión.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% (Kalshi, tasa implícita 4,13%), sin cambios en la última hora. Para enero de 2027 se mantiene en el 95,0% y para marzo de 2027 en el 96,0%: el mercado sigue totalmente volcado en el informe de empleo de noviembre, que se publica a las 13:30 UTC.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -408,201 +408,201 @@
   ],
   "indices": [
     {
-      "changeNote": "cierre de ayer; sin apertura europea aún, a la espera de las nóminas",
-      "changePct": -0.05,
+      "changeNote": "en vivo, 11:15 Canarias (plano frente al cierre del jueves)",
+      "changePct": 0,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,99 mil M$ por 1% (antes -0,13), con el precio (7.405) pegado al gamma flip (7.405), zona de máxima sensibilidad antes del informe de empleo.",
-        "El call wall se mantiene en 7.763 y el put wall sube con fuerza a 7.363 (antes 7.313), que deja de coincidir con el max pain (7.313).",
-        "Put/call OI 0,94 (SPY, open interest del 2 de diciembre), cerca del equilibrio.",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.313, put/call OI 0,69."
+        "Régimen de gamma NEGATIVO: GEX total -2,71 mil M$ por 1% (antes -2,99), con el gamma flip subiendo a 7.418 y el precio (7.405) quedando ya justo por debajo: la sensibilidad se modera algo antes del informe de empleo.",
+        "El call wall se mantiene en 7.763 y el put wall en 7.363, sin cambios frente al recálculo anterior.",
+        "El max pain se mantiene en 7.313.",
+        "Put/call OI 0,94 (SPY, open interest del 2 de diciembre). 0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.313, put/call OI 0,69."
       ],
       "gex": {
         "callWall": 775,
-        "contratos": 1390,
+        "contratos": 1408,
         "escalera": [
           {
-            "gex": -112.5,
+            "gex": -106.5,
             "strike": 718
           },
           {
-            "gex": -12,
+            "gex": -9.3,
             "strike": 719
           },
           {
-            "gex": -507.9,
+            "gex": -473.9,
             "strike": 720
           },
           {
-            "gex": -10.4,
+            "gex": -6.6,
             "strike": 721
           },
           {
-            "gex": -46.4,
+            "gex": -42.2,
             "strike": 722
           },
           {
-            "gex": -212.1,
+            "gex": -201.2,
             "strike": 723
           },
           {
-            "gex": -92.3,
+            "gex": -86.2,
             "strike": 724
           },
           {
-            "gex": -512.6,
+            "gex": -468.8,
             "strike": 725
           },
           {
-            "gex": -99.9,
+            "gex": -91.2,
             "strike": 726
           },
           {
-            "gex": -53.9,
+            "gex": -47.5,
             "strike": 727
           },
           {
-            "gex": -137.4,
+            "gex": -123.2,
             "strike": 728
           },
           {
-            "gex": -106.8,
+            "gex": -97.1,
             "strike": 729
           },
           {
-            "gex": -959.2,
+            "gex": -868.8,
             "strike": 730
           },
           {
-            "gex": -58.3,
+            "gex": -46.3,
             "strike": 731
           },
           {
-            "gex": -95.8,
+            "gex": -79,
             "strike": 732
           },
           {
-            "gex": -74.5,
+            "gex": -49.1,
             "strike": 733
           },
           {
-            "gex": -14.2,
+            "gex": 4.3,
             "strike": 734
           },
           {
-            "gex": -1033.2,
+            "gex": -969.2,
             "strike": 735
           },
           {
-            "gex": -35.6,
+            "gex": -54.7,
             "strike": 736
           },
           {
-            "gex": -72.3,
+            "gex": -83.9,
             "strike": 737
           },
           {
-            "gex": -40.3,
+            "gex": -50.2,
             "strike": 738
           },
           {
-            "gex": 40.9,
+            "gex": 46.2,
             "strike": 739
           },
           {
-            "gex": -206.8,
+            "gex": -347.6,
             "strike": 740
           },
           {
-            "gex": 85.4,
+            "gex": 55.2,
             "strike": 741
           },
           {
-            "gex": 47.7,
+            "gex": 55.3,
             "strike": 742
           },
           {
-            "gex": 55.4,
+            "gex": 63.1,
             "strike": 743
           },
           {
-            "gex": 31.4,
+            "gex": 36,
             "strike": 744
           },
           {
-            "gex": 107.1,
+            "gex": 128,
             "strike": 745
           },
           {
-            "gex": 36.9,
+            "gex": 38.5,
             "strike": 746
           },
           {
-            "gex": 104,
+            "gex": 98.6,
             "strike": 747
           },
           {
-            "gex": 76.6,
+            "gex": 59,
             "strike": 748
           },
           {
-            "gex": 92,
+            "gex": 78.6,
             "strike": 749
           },
           {
-            "gex": 517.8,
+            "gex": 431.4,
             "strike": 750
           },
           {
-            "gex": 52.3,
+            "gex": 54.7,
             "strike": 751
           },
           {
-            "gex": 89.5,
+            "gex": 93.6,
             "strike": 752
           },
           {
-            "gex": 56.8,
+            "gex": 58.5,
             "strike": 753
           },
           {
-            "gex": 34.8,
+            "gex": 36.1,
             "strike": 754
           },
           {
-            "gex": 183.9,
+            "gex": 180.4,
             "strike": 755
           },
           {
-            "gex": 48.1,
+            "gex": 48.7,
             "strike": 756
           },
           {
-            "gex": 52.1,
+            "gex": 52.3,
             "strike": 757
           },
           {
-            "gex": 49.4,
+            "gex": 48.9,
             "strike": 758
           },
           {
-            "gex": 33.7,
+            "gex": 33.8,
             "strike": 759
           },
           {
-            "gex": 305.6,
+            "gex": 316.6,
             "strike": 760
           },
           {
-            "gex": 76.7,
+            "gex": 79.6,
             "strike": 761
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 739.25,
-        "gexTotal": -2.99,
+        "gammaFlip": 740.52,
+        "gexTotal": -2.71,
         "indice": {
           "callWall": 7763,
-          "gammaFlip": 7405,
+          "gammaFlip": 7418,
           "maxPain": 7313,
           "precio": 7405,
           "putWall": 7363
@@ -635,205 +635,205 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 cerró el jueves prácticamente plano en 7.398 y cotiza en el índice en torno a 7.405, con la apertura europea ya en marcha y los futuros del Euro Stoxx 50 marcando -0,5%. El recálculo de opciones de las 10:06 UTC mantiene la gamma en régimen NEGATIVO, ampliando el GEX total a -2,99 mil M$ por 1% (desde -0,13), con el precio del índice (7.405) pegado al gamma flip (7.405): zona de máxima sensibilidad antes de las nóminas de las 13:30 UTC. El put wall sube con fuerza hasta 7.363 (desde 7.313) y deja de coincidir con el max pain (7.313), mientras el call wall se mantiene en 7.763. El dólar sigue en máximos de 21 meses y bitcoin se estabiliza cerca de 54.000 $ tras el desplome de ayer; el informe de empleo (consenso 86-90 mil, paro 4,1%) sigue siendo el catalizador clave de la sesión.",
+      "lectura": "El S&P 500 cerró el jueves prácticamente plano en 7.405,98 (+0,06%) y cotiza en el índice en torno a 7.405, con la apertura europea en marcha y el mercado totalmente centrado en las nóminas de las 13:30 UTC. El recálculo de opciones de las 10:56 UTC suaviza algo la gamma negativa del S&P 500, con el GEX total en -2,71 mil M$ por 1% (desde -2,99) y el gamma flip subiendo a 7.418, justo por encima del precio: sigue siendo zona de máxima sensibilidad antes de las nóminas. El put wall se mantiene en 7.363 y el call wall en 7.763. El dólar sigue en máximos de 21 meses y bitcoin se estabiliza cerca de 54.000 $ tras el desplome de ayer; el informe de empleo (consenso 86-90 mil, paro 4,1%) sigue siendo el catalizador clave de la sesión.",
       "levels": {
         "callWall": 7763,
-        "gammaFlip": 7405,
+        "gammaFlip": 7418,
         "maxPain": 7313,
         "putWall": 7363
       },
       "name": "S&P 500",
-      "netGex": "negativa (-2.99 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
+      "netGex": "negativa (-2.71 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
       "precio": 7405,
       "regime": "negativa",
       "score": -10,
       "sesgo": "neutral",
-      "spot": 7398
+      "spot": 7405.98
     },
     {
-      "changeNote": "cierre de ayer; sin apertura europea aún, a la espera de las nóminas",
-      "changePct": -0.12,
+      "changeNote": "en vivo, 11:15 Canarias (motor de opciones, SPY/QQQ)",
+      "changePct": 0.2,
       "claves": [
-        "Régimen de gamma POSITIVO según el motor, aunque el GEX total pasa a -1,05 mil M$ por 1% (antes +1,21), con el precio (27.604) todavía por encima del gamma flip (27.343).",
-        "El put wall sube con fuerza a 27.112 (antes 26.702) y el call wall se mantiene en 27.934; el max pain sigue en 27.030.",
+        "Régimen de gamma POSITIVO según el motor, con el GEX total en -1,03 mil M$ por 1% (antes -1,05): colchón prácticamente igual, precio (27.604) todavía por encima del gamma flip (27.353, antes 27.343).",
+        "El put wall se mantiene en 27.112 y el call wall en 27.934; el max pain sigue en 27.030.",
         "Put/call OI 0,87 (QQQ, open interest del 2 de diciembre).",
         "0DTE de hoy (vence 4-dic, base open interest): call wall 27.523, put wall 26.085, max pain 27.030, put/call OI 1,00."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1225,
+        "contratos": 1241,
         "escalera": [
           {
-            "gex": -7.8,
+            "gex": -6,
             "strike": 652
           },
           {
-            "gex": -13.1,
+            "gex": -11.7,
             "strike": 653
           },
           {
-            "gex": -19.7,
+            "gex": -16.9,
             "strike": 654
           },
           {
-            "gex": -360.3,
+            "gex": -324.3,
             "strike": 655
           },
           {
-            "gex": -12.7,
+            "gex": -10.3,
             "strike": 656
           },
           {
-            "gex": -20.8,
+            "gex": -15.8,
             "strike": 657
           },
           {
-            "gex": -37,
+            "gex": -30.3,
             "strike": 658
           },
           {
-            "gex": -17.3,
+            "gex": -13.7,
             "strike": 659
           },
           {
-            "gex": -654.2,
+            "gex": -568,
             "strike": 660
           },
           {
-            "gex": -17,
+            "gex": -352.5,
             "strike": 661
           },
           {
-            "gex": -12.1,
+            "gex": -23.8,
             "strike": 662
           },
           {
-            "gex": -13,
+            "gex": -14.1,
             "strike": 663
           },
           {
-            "gex": -8.5,
+            "gex": -34,
             "strike": 664
           },
           {
-            "gex": -255.1,
+            "gex": -240.6,
             "strike": 665
           },
           {
-            "gex": -6.6,
+            "gex": -6.4,
             "strike": 666
           },
           {
-            "gex": 6.9,
+            "gex": -3.8,
             "strike": 667
           },
           {
-            "gex": 7.6,
+            "gex": -0.1,
             "strike": 668
           },
           {
-            "gex": 13,
+            "gex": 14.2,
             "strike": 669
           },
           {
-            "gex": -110,
+            "gex": -91.5,
             "strike": 670
           },
           {
-            "gex": 8.4,
+            "gex": 9.1,
             "strike": 671
           },
           {
-            "gex": 5.9,
+            "gex": 6,
             "strike": 672
           },
           {
-            "gex": 37,
+            "gex": 35.5,
             "strike": 673
           },
           {
-            "gex": 5,
+            "gex": 5.1,
             "strike": 674
           },
           {
-            "gex": 72.2,
+            "gex": 78.8,
             "strike": 675
           },
           {
-            "gex": 9.4,
+            "gex": 9.8,
             "strike": 676
           },
           {
-            "gex": 11.9,
+            "gex": 12.5,
             "strike": 677
           },
           {
-            "gex": 14.2,
+            "gex": 14.6,
             "strike": 678
           },
           {
-            "gex": 35.2,
+            "gex": 36.1,
             "strike": 679
           },
           {
-            "gex": 414.7,
+            "gex": 428.6,
             "strike": 680
           },
           {
-            "gex": 18.9,
+            "gex": 18.7,
             "strike": 681
           },
           {
-            "gex": 16.1,
+            "gex": 15.5,
             "strike": 682
           },
           {
-            "gex": 13.4,
+            "gex": 13.1,
             "strike": 683
           },
           {
-            "gex": 12.4,
+            "gex": 12,
             "strike": 684
           },
           {
-            "gex": 109,
+            "gex": 112.3,
             "strike": 685
           },
           {
-            "gex": 30.1,
+            "gex": 31,
             "strike": 686
           },
           {
-            "gex": 13.4,
+            "gex": 13.8,
             "strike": 687
           },
           {
-            "gex": 17.3,
+            "gex": 17.9,
             "strike": 688
           },
           {
-            "gex": 12.4,
+            "gex": 12.8,
             "strike": 689
           },
           {
-            "gex": 281.1,
+            "gex": 288.5,
             "strike": 690
           },
           {
-            "gex": 17.9,
+            "gex": 18.4,
             "strike": 691
           },
           {
-            "gex": 37.8,
+            "gex": 39.3,
             "strike": 692
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 665.6,
-        "gexTotal": -1.05,
+        "gammaFlip": 665.86,
+        "gexTotal": -1.03,
         "indice": {
           "callWall": 27934,
-          "gammaFlip": 27343,
+          "gammaFlip": 27353,
           "maxPain": 27030,
           "precio": 27604,
           "putWall": 27112
@@ -866,15 +866,15 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 cerró el jueves prácticamente plano en 27.548 y cotiza en el índice en torno a 27.604, con la apertura europea en marcha y a la espera del informe de empleo de las 13:30 UTC. La gamma se mantiene en régimen POSITIVO según el motor, aunque el GEX total pasa a -1,05 mil M$ por 1% (desde +1,21): el colchón se reduce justo antes de las nóminas. El put wall salta a 27.112 (desde 26.702) y el gamma flip sube a 27.343 (desde 27.266), mientras el call wall se mantiene en 27.934 y el max pain en 27.030. El dólar en máximos de 21 meses y la estabilización de bitcoin cerca de 54.000 $ tras el desplome de ayer añaden cautela antes del dato de empleo.",
+      "lectura": "El Nasdaq 100 cerró el jueves prácticamente plano en 27.548 y cotiza en el índice en torno a 27.604, con la apertura europea en marcha y a la espera del informe de empleo de las 13:30 UTC. La gamma se mantiene en régimen POSITIVO según el motor, con el GEX total casi sin cambios en -1,03 mil M$ por 1% (desde -1,05): el colchón apenas se mueve antes de las nóminas. El put wall se mantiene en 27.112 y el gamma flip sube ligeramente a 27.353 (desde 27.343), mientras el call wall se mantiene en 27.934 y el max pain en 27.030. El dólar en máximos de 21 meses y la estabilización de bitcoin cerca de 54.000 $ tras el desplome de ayer añaden cautela antes del dato de empleo.",
       "levels": {
         "callWall": 27934,
-        "gammaFlip": 27343,
+        "gammaFlip": 27353,
         "maxPain": 27030,
         "putWall": 27112
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (-1.05 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
+      "netGex": "positiva (-1.03 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
       "precio": 27604,
       "regime": "positiva",
       "score": 2,
@@ -883,7 +883,7 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-04T07:55:25Z",
+    "actualizado": "2026-12-04T10:55:55Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -895,7 +895,7 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente, subiendo 5.800 millones $ hasta 6.737.800 millones $, mientras la cuenta del Tesoro (TGA) retiró con fuerza, subiendo 60.700 millones $ hasta 962.700 millones $, y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) es ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue siendo mínimo (3 millones $), sin señales de tensión. Sin cambios desde el recálculo anterior; el próximo dato semanal de la Fed llega el jueves.",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente, subiendo 5.800 millones $ hasta 6.737.800 millones $, mientras la cuenta del Tesoro (TGA) retiró con fuerza, subiendo 60.700 millones $ hasta 962.700 millones $, y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente continúa mínimo (3 millones $), sin señales de tensión. Sin cambios desde el recálculo anterior; el próximo dato semanal de la Fed llega el jueves que viene.",
     "neta": 5774.2,
     "repo": 0.003,
     "repoFecha": "2026-12-03",
@@ -1330,7 +1330,7 @@
       }
     ]
   },
-  "resumen": "Son las 10:16 UTC (10:16 en Canarias, 05:16 en Nueva York) del viernes 4 de diciembre de 2026, con la apertura europea ya en marcha y el mercado totalmente centrado en el informe de empleo de noviembre de las 13:30 UTC (consenso 86-90 mil nóminas, paro 4,1%). El dólar sigue en máximos de 21 meses y bitcoin, tras desplomarse casi un 14% por la alerta sobre criptografía poscuántica, se estabiliza cerca de 54.000 $, con JPMorgan señalando un posicionamiento extremadamente bajista que podría frenar nuevas caídas. La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5% en Kalshi, sin cambios), mientras la probabilidad para marzo de 2027 sube ligeramente al 96,0%. El recálculo de opciones de las 10:06 UTC amplía la gamma negativa del S&P 500 (GEX total -2,99 mil M$ por 1%, precio pegado al gamma flip), zona de máxima sensibilidad antes de las nóminas, mientras el Nasdaq 100 reduce su colchón positivo (GEX -1,05 mil M$ por 1%).",
+  "resumen": "Son las 11:15 UTC (11:15 en Canarias, 06:15 en Nueva York) del viernes 4 de diciembre de 2026, con la apertura europea en marcha y el mercado totalmente centrado en el informe de empleo de noviembre de las 13:30 UTC (consenso 86-90 mil nóminas, paro 4,1%). El dólar sigue en máximos de 21 meses y bitcoin, tras desplomarse casi un 14% por la alerta sobre criptografía poscuántica, se mantiene estabilizado cerca de 54.000 $. La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5% en Kalshi, sin cambios en la última hora). El recálculo de opciones de las 10:56 UTC suaviza algo la gamma negativa del S&P 500 (GEX total -2,71 mil M$ por 1%, desde -2,99) con el precio pegado al gamma flip, mientras el Nasdaq 100 mantiene su colchón positivo prácticamente sin cambios (GEX -1,03 mil M$ por 1%). Sin datos macro nuevos publicados desde el PMI de servicios ISM de ayer; las nóminas son, con diferencia, el catalizador de la sesión.",
   "semana": {
     "activos": [
       {
@@ -1658,5 +1658,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-04T10:20:09Z"
+  "updatedAt": "2026-12-04T11:15:32Z"
 }
