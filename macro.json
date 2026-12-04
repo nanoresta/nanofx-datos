@@ -312,15 +312,15 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-04T15:48:46Z",
+    "actualizado": "2026-12-04T19:10:11Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,0 % (Kalshi, tasa implícita 4,12 %), sin cambios desde la lectura anterior pese a la sorpresa muy negativa de las nóminas de noviembre (-6 mil) y la caída del paro al 4,0 %: el mercado sigue dando la subida casi por segura. Para enero de 2027 la probabilidad continúa en el 95,0 % y para marzo de 2027 en el 96,0 %.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre baja ligeramente al 97,5 % (Kalshi, tasa implícita 4,12 %), desde el 98,0 % anterior, mientras la de mantener sube al 2,0 %; para enero de 2027 se mantiene en el 95,0 % y para marzo de 2027 en el 96,0 %.",
     "reuniones": [
       {
         "bajar": 0.5,
         "fecha": "2026-12-09",
-        "mantener": 1.5,
-        "subir": 98,
+        "mantener": 2,
+        "subir": 97.5,
         "tasaImplicita": 4.12
       },
       {
@@ -416,23 +416,24 @@
       "changeNote": "en vivo, 18:20 Canarias: Nvidia y AMD lideran la caída de tecnología (-8% cada una); fuente Motley Fool/CP24, dato intradía, no un feed exacto",
       "changePct": -1.17,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,70 mil M$ por 1 %, con el gamma flip en 7.403.",
-        "Call wall en 7.763; put wall y max pain coinciden en 7.313.",
+        "Régimen de gamma NEGATIVO: GEX total -3,15 mil M$ por 1 %, con el gamma flip en 7.406.",
+        "Call wall en 7.516; put wall y max pain coinciden en 7.315.",
         "Put/call OI 1,04 (SPY, open interest del 2026-12-02).",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.313, put/call OI 0,76."
+        "0DTE de hoy (vence 4-dic, base open interest): call wall 7.516, put wall 7.015, max pain 7.315, put/call OI 0,76."
       ],
       "gex": {
-        "callWall": 775,
-        "contratos": 1565,
+        "callWall": 750,
+        "contratos": 1498,
+        "escalera": null,
         "etf": "SPY",
-        "gammaFlip": 738.98,
-        "gexTotal": -2.7,
+        "gammaFlip": 739.04,
+        "gexTotal": -3.15,
         "indice": {
-          "callWall": 7763,
-          "gammaFlip": 7403,
-          "maxPain": 7313,
-          "precio": 7329,
-          "putWall": 7313
+          "callWall": 7516,
+          "gammaFlip": 7406,
+          "maxPain": 7315,
+          "precio": 7308,
+          "putWall": 7315
         },
         "maxPain": 730,
         "odte": {
@@ -442,10 +443,10 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7513,
+            "callWall": 7516,
             "gammaFlip": null,
-            "maxPain": 7313,
-            "putWall": 7012
+            "maxPain": 7315,
+            "putWall": 7015
           },
           "maxPain": 730,
           "pcrOI": 0.76,
@@ -454,23 +455,23 @@
         },
         "oiFecha": "2026-12-02",
         "pcrOI": 1.04,
-        "precio": 730.13,
+        "precio": 729.22,
         "putWall": 730,
-        "ratioFecha": "2026-12-02",
-        "ratioIndice": 10.0173,
+        "ratioFecha": "2026-12-03",
+        "ratioIndice": 10.0212,
         "regimen": "negativa",
         "vencimientoCercano": "2026-12-04"
       },
       "id": "SPX",
       "lectura": "El S&P 500 recorta parte de las pérdidas de apertura, de -1,25% a -1,17% (7.319,2), moviéndose entre su put wall y max pain (7.313) tras el informe de empleo. La gamma sigue NEGATIVA (GEX -2,70 mil M$ por 1 %), con el precio por debajo del gamma flip (7.403): zona de alta sensibilidad. Pesa sobre todo la Fed de Kevin Warsh, que mantiene el 98,0 % de probabilidad de subida el 9 de diciembre (Kalshi) pese a la sorpresa muy negativa de las nóminas de noviembre (-6 mil); Trump sigue presionando por tipos más bajos. La escalada en el estrecho de Ormuz añade presión bajista de fondo. A media sesión, la caída de Nvidia y AMD (en torno al 8% cada una) por dudas sobre el gasto en IA mantiene la presión sobre el índice.",
       "levels": {
-        "callWall": 7763,
-        "gammaFlip": 7403,
-        "maxPain": 7313,
-        "putWall": 7313
+        "callWall": 7516,
+        "gammaFlip": 7406,
+        "maxPain": 7315,
+        "putWall": 7315
       },
       "name": "S&P 500",
-      "netGex": "negativa (-2,70 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
+      "netGex": "negativa (-3,15 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
       "precio": 7319.21,
       "regime": "negativa",
       "regimen": "negativa",
@@ -482,22 +483,23 @@
       "changeNote": "en vivo, 18:20 Canarias: el Nasdaq Composite amplía la caída a cerca del -2% por la venta de Nvidia y AMD (en torno al -8% cada una); fuente Motley Fool, dato intradía, no un feed exacto",
       "changePct": -1.85,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -1,45 mil M$ por 1 %, con el gamma flip en 27.644.",
+        "Régimen de gamma NEGATIVO: GEX total -1,42 mil M$ por 1 %, con el gamma flip en 27.607.",
         "Call wall en 27.936; put wall en 26.703; max pain en 26.991.",
-        "Put/call OI 1,36 (QQQ, open interest del 2026-12-02).",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.525, put wall 26.087, max pain 26.991, put/call OI 1,35."
+        "Put/call OI 1,35 (QQQ, open interest del 2026-12-02).",
+        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.525, put wall 26.087, max pain 26.991, put/call OI 1,34."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1535,
+        "contratos": 1524,
+        "escalera": null,
         "etf": "QQQ",
-        "gammaFlip": 672.9,
-        "gexTotal": -1.45,
+        "gammaFlip": 672,
+        "gexTotal": -1.42,
         "indice": {
           "callWall": 27936,
-          "gammaFlip": 27644,
+          "gammaFlip": 27607,
           "maxPain": 26991,
-          "precio": 26912,
+          "precio": 26979,
           "putWall": 26703
         },
         "maxPain": 657,
@@ -514,13 +516,13 @@
             "putWall": 26087
           },
           "maxPain": 657,
-          "pcrOI": 1.35,
+          "pcrOI": 1.34,
           "putWall": 635,
           "vencimiento": "2026-12-04"
         },
         "oiFecha": "2026-12-02",
-        "pcrOI": 1.36,
-        "precio": 655.08,
+        "pcrOI": 1.35,
+        "precio": 656.71,
         "putWall": 650,
         "ratioFecha": "2026-12-03",
         "ratioIndice": 41.082,
@@ -531,12 +533,12 @@
       "lectura": "El Nasdaq 100 sigue liderando las pérdidas, en torno al -1,85% (el Nasdaq Composite se amplía a cerca del -2% a media sesión), aún muy por debajo de su gamma flip (27.644) en régimen de gamma NEGATIVO (GEX -1,45 mil M$ por 1 %). El detonante sigue siendo el informe sobre el estancamiento de ingresos de OpenAI, ahora reforzado por el desplome de Nvidia y AMD (en torno al 8% cada una) a media sesión, sumado al temor por la Fed dura de Kevin Warsh (98,0 % de probabilidad de subida el 9 de diciembre). El índice se mueve cerca del put wall (26.703) y el max pain (26.991) del 0DTE de hoy.",
       "levels": {
         "callWall": 27936,
-        "gammaFlip": 27644,
+        "gammaFlip": 27607,
         "maxPain": 26991,
         "putWall": 26703
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-1,45 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
+      "netGex": "negativa (-1,42 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
       "precio": 26996,
       "regime": "negativa",
       "regimen": "negativa",
@@ -546,7 +548,7 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-04T15:48:46Z",
+    "actualizado": "2026-12-04T19:10:11Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -558,14 +560,14 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), mientras la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente continúa mínimo (3 millones $), sin señales de tensión. Sin cambios desde el recálculo anterior; el próximo dato semanal de la Fed llega el jueves que viene.",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue mínimo (1 millón $), sin señales de tensión; la Fed publica el próximo balance semanal el jueves 10 de diciembre a las 22:30 (Canarias).",
     "neta": 5774.2,
-    "repo": 0.003,
-    "repoFecha": "2026-12-03",
+    "repo": 0.001,
+    "repoFecha": "2026-12-04",
     "reservas": 2905.4,
     "rrp": 0.9,
-    "rrpFecha": "2026-12-03",
-    "rrpHoy": 0.94,
+    "rrpFecha": "2026-12-04",
+    "rrpHoy": 0.504,
     "serie": [
       {
         "fecha": "2026-06-03",
@@ -679,6 +681,22 @@
     "tga": 962.7
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "bajista",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "alcista"
+      },
+      "fuente": "Bloomberg",
+      "impacto": "alto",
+      "resumen": "El bono a 10 años cae a cerca del 4,99% mientras los inversores recortan apuestas a nuevas subidas de la Fed, aunque siguen dando casi por segura la del 9 de diciembre.",
+      "titular": "Wall Street profundiza pérdidas: Nasdaq 100 cae hasta un 2,7% y el S&P 500 un 1,6% en mínimos de sesión",
+      "ts": "2026-12-04T19:00:00Z",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+    },
     {
       "activos": {
         "BTC": "neutral",
@@ -866,17 +884,6 @@
       "titular": "El oro cae a 3.644 $/oz, con el dólar en máximos de 21 meses antes de las nóminas",
       "ts": "2026-12-04T09:00:00Z",
       "url": "https://finscans.com/news/2026/12/04/gold-slips-to-3644-as-us-dollar-hits-21-month-high-ahead-of"
-    },
-    {
-      "activos": {
-        "BTC": "alcista"
-      },
-      "fuente": "The Block",
-      "impacto": "medio",
-      "resumen": "El banco señala que los operadores de momentum se han vuelto muy bajistas tras el desplome de casi un 14%, lo que podría frenar nuevas caídas a corto plazo.",
-      "titular": "JPMorgan ve el posicionamiento en bitcoin extremadamente bajista y detecta inicio de cobertura de cortos",
-      "ts": "2026-12-04T08:00:00Z",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758"
     }
   ],
   "odte": {
@@ -884,35 +891,35 @@
       {
         "nombre": "Call wall 0DTE SPX",
         "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,76.",
-        "valor": "7.513"
+        "valor": "7.516"
       },
       {
         "nombre": "Put wall 0DTE SPX",
         "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,76.",
-        "valor": "7.012"
+        "valor": "7.015"
       },
       {
         "nombre": "Max pain 0DTE SPX",
         "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,76.",
-        "valor": "7.313"
+        "valor": "7.315"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,35.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,34.",
         "valor": "27.525"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,35.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,34.",
         "valor": "26.087"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,35.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,34.",
         "valor": "26.991"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest). El S&P 500 (7.313,6) cotiza prácticamente sobre el max pain 0DTE (7.313) y bien dentro del rango put wall (7.012) - call wall (7.513), con un put/call OI de 0,76 que sigue mostrando algo más de peso de calls. El Nasdaq 100 (en torno a 26.900) se mueve entre el put wall 0DTE (26.087) y el max pain (26.991), quedando ligeramente por debajo de este último, con un put/call OI de 1,35 que confirma más peso de puts, en línea con el giro a gamma negativa del índice. Si el Nasdaq 100 pierde el put wall 0DTE (26.087) el movimiento podría acelerarse."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest). El S&P 500 (en torno a 7.319) cotiza por encima del max pain 0DTE (7.315), dentro del rango put wall (7.015) - call wall (7.516), con un put/call OI de 0,76 que sigue mostrando algo más de peso de calls. El Nasdaq 100 (en torno a 26.996) se mueve justo por encima del max pain (26.991), entre el put wall 0DTE (26.087) y el call wall (27.525), con un put/call OI de 1,34 que confirma algo más de peso de puts, en línea con la gamma negativa del índice. Si el Nasdaq 100 pierde el put wall 0DTE (26.087) el movimiento podría acelerarse."
   },
   "politica": {
     "actualizado": "2026-12-04T15:52:00Z",
@@ -1346,5 +1353,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-04T18:20:00Z"
+  "updatedAt": "2026-12-04T19:20:00Z"
 }
