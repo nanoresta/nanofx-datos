@@ -303,9 +303,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-04T05:49:21Z",
+    "actualizado": "2026-12-04T06:52:50Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5% (Kalshi, tasa implícita 4,13%), sin cambios respecto al cierre de ayer. Para enero de 2027 la probabilidad de otra subida sigue en el 95,0% y para marzo de 2027 en el 95,5% (tasa implícita 4,40%): el mercado mantiene intacta la expectativa de un ciclo de endurecimiento que se prolonga hasta bien entrado 2027, a la espera del informe de empleo de hoy.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre sigue en el 98,5% (Kalshi, tasa implícita 4,13%), sin cambios en el último recálculo del motor. Para enero de 2027 la subida se mantiene en el 95,0% y para marzo de 2027 en el 95,5% (tasa implícita 4,39%): el mercado no mueve estas probabilidades a la espera del informe de empleo de las 13:30 UTC.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -326,7 +326,7 @@
         "fecha": "2027-03-17",
         "mantener": 1,
         "subir": 95.5,
-        "tasaImplicita": 4.4
+        "tasaImplicita": 4.39
       },
       {
         "bajar": 3,
@@ -400,31 +400,36 @@
     {
       "nombre": "eunews · Lagarde bids farewell to Parliament, confident in the future and leaving behind a strong ECB",
       "url": "https://www.eunews.it/en/2026/11/30/lagarde-expresses-confidence-in-the-future-leaves-behind-a-strong-ecb/"
+    },
+    {
+      "nombre": "FXStreet · Attention turns to US jobs report",
+      "url": "https://www.fxstreet.com/analysis/attention-turns-to-us-jobs-report-202612040638"
     }
   ],
   "indices": [
     {
-      "changeNote": "cierre, 21:55 Canarias",
+      "changeNote": "cierre de ayer; sin apertura europea aún, a la espera de las nóminas",
       "changePct": -0.05,
       "claves": [
-        "Régimen de gamma NEGATIVO con el recálculo de madrugada: el GEX total es de -0,04 mil M$ por 1%, con el precio (7.405) justo por debajo del gamma flip (7.416), una posición que puede amplificar los movimientos antes de las nóminas.",
-        "Call wall en 7.513, put wall en 7.313; max pain en 7.283. Put/call OI 1,00 (SPY, open interest del 1 de diciembre).",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.283, put/call OI 0,70."
+        "Régimen de gamma NEGATIVO: GEX total -0,13 mil M$ por 1%, con el precio (7.405) justo por debajo del gamma flip (7.417), zona que puede amplificar el movimiento de las nóminas.",
+        "El call wall ha saltado con fuerza a 7.763 (antes 7.513) y el put wall se mantiene en 7.313, que coincide ahora con el max pain.",
+        "Put/call OI 0,94 (SPY, open interest del 2 de diciembre), cerca del equilibrio.",
+        "0DTE de hoy (vence 4-dic, base open interest): call wall 7.513, put wall 7.012, max pain 7.313, put/call OI 0,69."
       ],
       "gex": {
-        "callWall": 750,
-        "contratos": 1548,
+        "callWall": 775,
+        "contratos": 1595,
         "etf": "SPY",
-        "gammaFlip": 740.27,
-        "gexTotal": -0.04,
+        "gammaFlip": 740.41,
+        "gexTotal": -0.13,
         "indice": {
-          "callWall": 7513,
-          "gammaFlip": 7416,
-          "maxPain": 7283,
+          "callWall": 7763,
+          "gammaFlip": 7417,
+          "maxPain": 7313,
           "precio": 7405,
           "putWall": 7313
         },
-        "maxPain": 727,
+        "maxPain": 730,
         "odte": {
           "base": "open interest",
           "callWall": 750,
@@ -434,16 +439,16 @@
           "indice": {
             "callWall": 7513,
             "gammaFlip": null,
-            "maxPain": 7283,
+            "maxPain": 7313,
             "putWall": 7012
           },
-          "maxPain": 727,
-          "pcrOI": 0.7,
+          "maxPain": 730,
+          "pcrOI": 0.69,
           "putWall": 700,
           "vencimiento": "2026-12-04"
         },
-        "oiFecha": "2026-12-01",
-        "pcrOI": 1,
+        "oiFecha": "2026-12-02",
+        "pcrOI": 0.94,
         "precio": 739.22,
         "putWall": 730,
         "ratioFecha": "2026-12-02",
@@ -452,43 +457,44 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 cerró la sesión del jueves prácticamente plano en 7.398 (-0,05%). La gamma vuelve a mostrar más colchón al cierre: el GEX total sube a +2,04 mil M$ por 1% (desde +1,03 a media sesión), con el precio por encima del gamma flip (7.387). Pesan el desplome de bitcoin (hasta -15%) por el miedo a la criptografía cuántica y la caída de Salesforce (-10%), compensados por el ISM de servicios (55,8, el dato que más ha pesado hoy) y los pedidos de fábrica, que refuerzan la probabilidad de una subida de la Fed de Kevin Warsh el 9 de diciembre (98,5% en Kalshi); Trump ha presionado hoy por tipos más bajos llamando a Warsh, sin que haya movido esa probabilidad. Las nóminas de mañana (consenso 86-90 mil) son el próximo gran catalizador.",
+      "lectura": "El S&P 500 cerró el jueves prácticamente plano en 7.398 y cotiza en el índice en torno a 7.405 en la antesala de la apertura europea, con los futuros del Euro Stoxx 50 marcando -0,5% y las bolsas asiáticas mayoritariamente a la baja. El recálculo de opciones de las 06:53 UTC mantiene la gamma en régimen NEGATIVO (GEX total -0,13 mil M$ por 1%), con el precio del índice (7.405) justo por debajo del gamma flip (7.417): zona que puede amplificar el movimiento de las nóminas de las 13:30 UTC. El call wall ha subido con fuerza hasta 7.763 (desde 7.513 en el cálculo anterior), señal de que se ha añadido bastante open interest de calls en strikes más altos, mientras el put wall se mantiene en 7.313 y coincide ahora con el max pain. El dólar sigue en máximos de 21 meses y bitcoin amplía su caída: el informe de empleo (consenso 86-90 mil, paro 4,1%) sigue siendo, con diferencia, el catalizador clave de la sesión.",
       "levels": {
-        "callWall": 7513,
-        "gammaFlip": 7416,
-        "maxPain": 7283,
+        "callWall": 7763,
+        "gammaFlip": 7417,
+        "maxPain": 7313,
         "putWall": 7313
       },
       "name": "S&P 500",
-      "netGex": "negativa (-0.04 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-01)",
+      "netGex": "negativa (-0.13 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-02)",
       "precio": 7405,
       "regime": "negativa",
-      "score": -8,
+      "score": -10,
       "sesgo": "neutral",
       "spot": 7398
     },
     {
-      "changeNote": "cierre, 21:55 Canarias",
+      "changeNote": "cierre de ayer; sin apertura europea aún, a la espera de las nóminas",
       "changePct": -0.12,
       "claves": [
-        "Régimen de gamma POSITIVO, algo menos holgado tras el recálculo de madrugada: el GEX total es de +1,2 mil M$ por 1%, con el precio (27.604) por encima del gamma flip (27.203).",
-        "Call wall en 27.934, put wall en 26.702; max pain en 26.907. Put/call OI 0,86 (QQQ, open interest del 1 de diciembre).",
-        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.523, put wall 26.085, max pain 26.907, put/call OI 1,06."
+        "Régimen de gamma POSITIVO: GEX total +1,21 mil M$ por 1%, con el precio (27.604) por encima del gamma flip (27.266), colchón que sigue ofreciendo protección antes de las nóminas.",
+        "Call wall en 27.934, put wall en 26.702; el max pain sube ligeramente a 27.030 (antes 26.907).",
+        "Put/call OI 0,87 (QQQ, open interest del 2 de diciembre).",
+        "0DTE de hoy (vence 4-dic, base open interest): call wall 27.523, put wall 26.085, max pain 27.030, put/call OI 1,00."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1449,
+        "contratos": 1484,
         "etf": "QQQ",
-        "gammaFlip": 662.2,
-        "gexTotal": 1.2,
+        "gammaFlip": 663.73,
+        "gexTotal": 1.21,
         "indice": {
           "callWall": 27934,
-          "gammaFlip": 27203,
-          "maxPain": 26907,
+          "gammaFlip": 27266,
+          "maxPain": 27030,
           "precio": 27604,
           "putWall": 26702
         },
-        "maxPain": 655,
+        "maxPain": 658,
         "odte": {
           "base": "open interest",
           "callWall": 670,
@@ -498,16 +504,16 @@
           "indice": {
             "callWall": 27523,
             "gammaFlip": null,
-            "maxPain": 26907,
+            "maxPain": 27030,
             "putWall": 26085
           },
-          "maxPain": 655,
-          "pcrOI": 1.06,
+          "maxPain": 658,
+          "pcrOI": 1,
           "putWall": 635,
           "vencimiento": "2026-12-04"
         },
-        "oiFecha": "2026-12-01",
-        "pcrOI": 0.86,
+        "oiFecha": "2026-12-02",
+        "pcrOI": 0.87,
         "precio": 671.97,
         "putWall": 650,
         "ratioFecha": "2026-12-02",
@@ -516,24 +522,24 @@
         "vencimientoCercano": "2026-12-04"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 cierra la sesión del jueves prácticamente plano en torno a 27.548 (-0,12%), con la gamma en régimen POSITIVO y más colchón al cierre (GEX total +1,88 mil M$ por 1%, desde +1,37) y el precio claramente por encima del gamma flip (27.268). Salesforce se desploma cerca de un 10% tras una guía débil, arrastrando al software, mientras el testimonio de Jensen Huang ante el Senado sigue pesando sobre los semiconductores; los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensan buena parte del golpe. La Fed de Warsh mantiene su sesgo hawkish pese a la presión pública de Trump por tipos más bajos, y el put/call OI del 0DTE (1,67) sigue mostrando más demanda de puts de cara a las nóminas de mañana, el próximo gran catalizador.",
+      "lectura": "El Nasdaq 100 cerró el jueves prácticamente plano en 27.548, a la espera del informe de empleo de las 13:30 UTC y con los futuros europeos (Euro Stoxx 50 -0,5%) apuntando a una apertura floja. La gamma se mantiene en régimen POSITIVO (GEX total +1,21 mil M$ por 1%), con el precio (27.604) por encima del gamma flip (27.266): el colchón sigue ofreciendo algo de protección frente a la volatilidad de las nóminas. El max pain sube ligeramente a 27.030 y el put/call OI se mantiene equilibrado en 0,87. El dólar en máximos de 21 meses y la nueva caída de bitcoin añaden cautela, aunque la fortaleza relativa de los valores de ciberseguridad sigue compensando parte del golpe en semiconductores.",
       "levels": {
         "callWall": 27934,
-        "gammaFlip": 27203,
-        "maxPain": 26907,
+        "gammaFlip": 27266,
+        "maxPain": 27030,
         "putWall": 26702
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (1.2 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-01)",
+      "netGex": "positiva (1.21 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-02)",
       "precio": 27604,
       "regime": "positiva",
-      "score": 4,
+      "score": 2,
       "sesgo": "neutral",
       "spot": 27548
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-04T05:49:21Z",
+    "actualizado": "2026-12-04T06:52:50Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -545,7 +551,7 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente, subiendo 5.800 millones $ hasta 6.737.800 millones $, mientras la cuenta del Tesoro (TGA) retiró con fuerza, subiendo 60.700 millones $ hasta 962.700 millones $, y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) es ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue siendo mínimo (3 millones $), sin señales de tensión.",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente, subiendo 5.800 millones $ hasta 6.737.800 millones $, mientras la cuenta del Tesoro (TGA) retiró con fuerza, subiendo 60.700 millones $ hasta 962.700 millones $, y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) es ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue siendo mínimo (3 millones $), sin señales de tensión. Sin cambios desde el último recálculo (el próximo dato semanal de la Fed llega el jueves).",
     "neta": 5774.2,
     "repo": 0.003,
     "repoFecha": "2026-12-03",
@@ -666,6 +672,22 @@
     "tga": 962.7
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "bajista",
+        "EURUSD": "bajista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "bajista"
+      },
+      "fuente": "FXStreet",
+      "impacto": "alto",
+      "resumen": "En la sesión asiática el oro retrocede hasta cerca de 3.670 $/oz, bitcoin cae otro 2,5% hasta unos 52.300 $ tras desplomarse hasta un 9% de madrugada, y el WTI se estabiliza cerca de 84,5 $; el mercado espera el informe de empleo de noviembre a las 13:30 UTC.",
+      "titular": "El dólar toca máximos de 21 meses, el oro cede un 1,6% y bitcoin amplía su caída antes de las nóminas de EE. UU.",
+      "ts": "2026-12-04T06:38:00Z",
+      "url": "https://www.fxstreet.com/analysis/attention-turns-to-us-jobs-report-202612040638"
+    },
     {
       "activos": {
         "EURUSD": "bajista"
@@ -831,56 +853,45 @@
       "titular": "Las acciones de ciberseguridad se disparan tras la alerta de la NSA sobre riesgos de la IA en el cifrado",
       "ts": "2026-12-03T14:45:00Z",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
-    },
-    {
-      "activos": {
-        "WTI": "bajista"
-      },
-      "fuente": "OilPrice.com",
-      "impacto": "medio",
-      "resumen": "Las reservas de crudo suben por cuarta semana consecutiva, compensando parcialmente la prima de riesgo geopolítico por los ataques a petroleros en el estrecho de Ormuz.",
-      "titular": "El petróleo cede más de un 2% por el aumento de los inventarios en EE. UU., pese a la tensión en Ormuz",
-      "ts": "2026-12-03T14:30:00Z",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,70.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,69.",
         "valor": "7.513"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,70.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,69.",
         "valor": "7.012"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,70.",
-        "valor": "7.283"
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 0,69.",
+        "valor": "7.313"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,06.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
         "valor": "27.523"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,06.",
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
         "valor": "26.085"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,06.",
-        "valor": "26.907"
+        "nota": "Vencimiento de hoy, 4 de diciembre, base open interest. Put/call OI: 1,00.",
+        "valor": "27.030"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest, motor recalculado a las 05:49 UTC). En el S&P 500 el índice cotiza entre el put wall 0DTE (7.012) y el call wall 0DTE (7.513), con el max pain en 7.283 y un put/call OI de 0,70. En el Nasdaq 100 los niveles 0DTE van de 26.085 (put wall) a 27.523 (call wall), con el max pain en 26.907 y un put/call OI de 1,06: equilibrado, sin sesgo claro antes del informe de empleo de hoy."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, viernes 4 de diciembre (base open interest, motor recalculado a las 06:53 UTC). En el S&P 500 el índice cotiza entre el put wall 0DTE (7.012) y el call wall 0DTE (7.513), con el max pain subiendo a 7.313 (antes 7.283) y un put/call OI de 0,69. En el Nasdaq 100 los niveles 0DTE van de 26.085 (put wall) a 27.523 (call wall), con el max pain en 27.030 (antes 26.907) y un put/call OI de 1,00: equilibrado, sin sesgo claro antes del informe de empleo de las 13:30 UTC."
   },
   "politica": {
-    "actualizado": "2026-12-03T21:55:00Z",
+    "actualizado": "2026-12-04T06:55:00Z",
     "ajuste": -13,
     "declaraciones": [
       {
@@ -925,7 +936,7 @@
       }
     ],
     "efecto": "bajista",
-    "lectura": "La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5% en Kalshi) e insiste en frenar la inflación, y hoy Trump ha llamado a Warsh pidiendo tipos más bajos pese a la economía fuerte, tachando el previsible mensaje hawkish de 'inflation yips': la probabilidad en Kalshi no se ha movido, pero añade ruido sobre la independencia de la Fed. Bessent ha coordinado hoy con el ministro de Finanzas japonés tras la caída del yen por debajo de 160 por dólar: dólar fuerte de fondo. La Armada del CGRI afirma nuevos ataques con minas contra petroleros en el estrecho de Ormuz, dando soporte al petróleo y al oro y restando apetito por el riesgo; China (He Lifeng) mantiene su 'preocupación grave' sin pasar a represalias explícitas, y Lagarde sostiene un BCE de política medida de cara al 17 de diciembre. Saldo: bajista para la renta variable de EE. UU. por la Fed dura, el dólar fuerte y el riesgo geopolítico, algo menos acusado que ayer por el ruido de Trump sobre los tipos.",
+    "lectura": "La Fed de Kevin Warsh sigue dando casi por hecha la subida del 9 de diciembre (98,5% en Kalshi) y mantiene el foco en frenar la inflación, mientras Trump insiste en pedir tipos más bajos tras su llamada de ayer con Warsh, tachando el previsible mensaje hawkish de 'inflation yips': la probabilidad en Kalshi sigue sin moverse, pero el ruido sobre la independencia de la Fed continúa. Bessent coordinó ayer con Japón tras la caída del yen bajo 160, y el dólar toca ya máximos de 21 meses en la sesión asiática: dólar fuerte de fondo antes de las nóminas de hoy. Irán (Tangsiri) mantiene la escalada en el estrecho de Ormuz dando soporte al petróleo y al oro, aunque el oro cede algo de terreno hoy por la fortaleza del dólar; China (He Lifeng) mantiene su 'preocupación grave' sin pasar a represalias explícitas de cara a la cumbre Trump-Xi del G20 en Miami (14-15 de diciembre), y Lagarde sostiene un BCE de política medida de cara al 17 de diciembre. Saldo: bajista para la renta variable de EE. UU. por la Fed dura, el dólar en máximos de 21 meses y el riesgo geopolítico, con las nóminas de hoy como catalizador que puede revertir o reforzar este sesgo.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -977,60 +988,60 @@
       }
     ]
   },
-  "resumen": "Son las 06:15 UTC (07:15 en Canarias, 01:15 en Nueva York) del viernes 4 de diciembre de 2026, antes de la apertura de Wall Street. El S&P 500 y el Nasdaq 100 cerraron el jueves prácticamente planos (7.398 y 27.548); el recálculo de opciones de madrugada muestra la gamma del S&P 500 girando a régimen NEGATIVO (-0,04 mil M$ por 1%) mientras el Nasdaq 100 mantiene un colchón POSITIVO más moderado (+1,2 mil M$ por 1%). El euro cae a mínimos de 20 meses y el yen roza 161 por dólar, y los futuros de EE. UU. dudan antes del informe de empleo de noviembre (consenso 86-90 mil) y la tasa de paro, que se publican hoy a las 13:30 UTC y son el gran catalizador antes de la reunión de la Fed de Kevin Warsh del 9 de diciembre (98,5% de probabilidad de subida en Kalshi).",
+  "resumen": "Son las 07:15 UTC (08:15 en Canarias, 02:15 en Nueva York) del viernes 4 de diciembre de 2026, con la apertura europea inminente (futuros del Euro Stoxx 50 en torno a -0,5%) y las bolsas asiáticas mayoritariamente a la baja. El S&P 500 y el Nasdaq 100 cerraron el jueves prácticamente planos (7.398 y 27.548). El recálculo de opciones de las 06:53 UTC confirma que la gamma del S&P 500 sigue en régimen NEGATIVO (-0,13 mil M$ por 1%), con un salto notable del call wall hasta 7.763 (desde 7.513), mientras el Nasdaq 100 mantiene un colchón POSITIVO (+1,21 mil M$ por 1%). El dólar sigue en máximos de 21 meses, el oro cede en torno a un 1,6% hasta cerca de 3.670 $/oz y bitcoin amplía su caída; el WTI se mantiene cerca de 84,5 $. Todo el mercado espera el informe de empleo de noviembre (consenso 86-90 mil, paro 4,1%) a las 13:30 UTC, antes de la reunión de la Fed de Kevin Warsh del 9 de diciembre (98,5% de probabilidad de subida en Kalshi, sin cambios).",
   "semana": {
     "activos": [
       {
-        "cambio": "De 24 a -9: el calendario ya casi neutro para el dólar y la vuelta a gamma positiva con más colchón al cierre suavizan el sesgo bajista, pero la Fed dura, la presión de Trump sobre su independencia y la escalada con Irán lo mantienen por debajo de cero.",
-        "expectativa": "El calendario ya ha votado mayoritariamente a favor del dólar esta semana; lo que queda -las nóminas y la tasa de paro de mañana- puede reforzar o revertir el sesgo si sorprende con fuerza en cualquier dirección.",
+        "cambio": "De 24 a -8: el calendario casi neutro para el dólar y la gamma vuelta a negativo se compensan; el dólar en máximos de 21 meses y el ruido sobre la Fed mantienen el sesgo ligeramente bajista a la espera de las nóminas.",
+        "expectativa": "El calendario ya ha votado mayoritariamente a favor del dólar esta semana; las nóminas y la tasa de paro de hoy son el factor que puede reforzar o revertir el sesgo si sorprenden con fuerza en cualquier dirección.",
         "id": "SPX",
-        "narrativa": "El saldo de dólar del calendario pasa de un -31 esperado a casi neutro (+3) tras un ISM manufacturero, ISM de servicios, pedidos de fábrica y peticiones de paro mejores de lo esperado esta semana. La Fed de Kevin Warsh da casi por hecha el alza del 9 de diciembre (98,5% en Kalshi), sin que la llamada de Trump pidiendo tipos más bajos ('inflation yips') haya movido esa probabilidad. El posicionamiento en opciones vuelve a mostrar gamma POSITIVA con más colchón al cierre (GEX total +2,04 mil M$ por 1%, desde +1,03 a media sesión), y la liquidez conserva una tendencia positiva de fondo (+84.000 millones $ en cuatro semanas). Pesan además la escalada con Irán en el estrecho de Ormuz y el testimonio de Jensen Huang; las nóminas de mañana (consenso 86-90 mil) son el próximo gran catalizador.",
-        "score": -9,
+        "narrativa": "El saldo de dólar del calendario se mantiene casi neutro (+3) tras una semana de datos de EE. UU. mejores de lo esperado. La Fed de Kevin Warsh da casi por hecha el alza del 9 de diciembre (98,5% en Kalshi), sin que la llamada de Trump pidiendo tipos más bajos ('inflation yips') haya movido esa probabilidad, y el dólar toca ya máximos de 21 meses en la sesión asiática. El posicionamiento en opciones vuelve a mostrar gamma NEGATIVA en el S&P 500 (GEX total -0,04 mil M$ por 1%, con el precio pegado al gamma flip), una zona que puede amplificar el movimiento de las nóminas de hoy; la liquidez conserva una tendencia ligeramente negativa en las últimas cuatro semanas. Pesan además la escalada con Irán en el estrecho de Ormuz y el desplome de bitcoin; las nóminas de hoy (consenso 86-90 mil) son, con diferencia, el catalizador más importante de la sesión.",
+        "score": -8,
         "scoreInicial": 24,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 24 a 3: la vuelta a gamma positiva con buen colchón y el repunte de la ciberseguridad compensan el golpe de Huang y la Fed dura, dejando el sesgo en terreno neutro.",
-        "expectativa": "El riesgo específico de semiconductores (Huang) pesa tanto como el calendario macro; unas nóminas débiles mañana reforzarían la narrativa de una Fed más cautelosa a medio plazo.",
+        "cambio": "De 24 a 2: la gamma positiva con colchón algo menor y el repunte de la ciberseguridad compensan el golpe de Huang y la Fed dura, dejando el sesgo en terreno neutro a la espera de las nóminas.",
+        "expectativa": "El riesgo específico de semiconductores (Huang) sigue pesando tanto como el calendario macro; unas nóminas débiles hoy reforzarían la narrativa de una Fed más cautelosa a medio plazo.",
         "id": "NQ",
-        "narrativa": "El saldo de dólar del calendario es el mismo que para el S&P 500 (casi neutro, +3). El Nasdaq 100 añade un riesgo propio: el testimonio de Jensen Huang ante el Senado golpea a los semiconductores, mientras los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensan buena parte del golpe. La Fed de Warsh mantiene su sesgo hawkish pese a la presión pública de Trump por tipos más bajos, y la gamma vuelve a terreno POSITIVO con buen colchón al cierre (GEX total +1,88 mil M$ por 1%, desde +1,37), con el precio claramente por encima del gamma flip (27.268). La liquidez conserva su tendencia positiva y las nóminas de mañana son el próximo catalizador clave.",
-        "score": 3,
+        "narrativa": "El saldo de dólar del calendario es el mismo que para el S&P 500 (casi neutro, +3). El Nasdaq 100 conserva su régimen de gamma POSITIVO (GEX total +1,2 mil M$ por 1%, precio por encima del gamma flip), aunque con algo menos de colchón que a media semana, mientras el testimonio de Jensen Huang ante el Senado sigue golpeando a los semiconductores y los valores de ciberseguridad (Cloudflare, Palo Alto, CrowdStrike) compensan buena parte del golpe. La Fed de Warsh mantiene su sesgo hawkish pese a la presión pública de Trump por tipos más bajos, y el dólar en máximos de 21 meses añade un contexto de aversión al riesgo moderada. Las nóminas de hoy son el próximo catalizador clave.",
+        "score": 2,
         "scoreInicial": 24,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 26 a 4: el dólar casi neutro y los tipos altos limitan el alza, pero Ormuz y el pánico cripto mantienen la demanda de refugio; el sesgo se mantiene neutro.",
-        "expectativa": "Si la tensión en el Golfo y el nerviosismo cripto se mantienen, el oro puede seguir sosteniéndose incluso con una Fed hawkish y un dólar firme; unas nóminas muy débiles mañana reforzarían aún más la demanda de refugio.",
+        "cambio": "De 26 a 3: el dólar en máximos de 21 meses pesa hoy más que la demanda de refugio por Ormuz y el pánico cripto, moderando el sesgo hacia neutro tras el retroceso del 1,6% en la sesión asiática.",
+        "expectativa": "Si el dólar sigue firme hasta las nóminas, el oro puede seguir corrigiendo parte de la subida de esta semana; unas nóminas muy débiles hoy reforzarían de nuevo la demanda de refugio.",
         "id": "XAU",
-        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), pero el euro sigue muy débil (-73) por el paro al 6,6% y la moderación de la inflación en la eurozona, lo que sostiene al dólar de fondo. La Fed de Warsh hawkish eleva el coste de oportunidad de mantener oro -y la presión de Trump por tipos más bajos no ha cambiado esa expectativa-, pero la demanda de refugio por la escalada en Ormuz y por el pánico en bitcoin tras la alarma de criptografía cuántica llevan al oro a cerrar cerca de 3.740 $/oz. La liquidez con tendencia positiva de fondo añade soporte adicional.",
-        "score": 4,
+        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), pero el dólar toca máximos de 21 meses en la sesión asiática ante la proximidad de las nóminas, lo que ha hecho retroceder al oro un 1,6% desde los 3.740 $/oz de ayer hasta cerca de 3.670 $/oz. La Fed de Warsh hawkish eleva el coste de oportunidad de mantener oro -y la presión de Trump por tipos más bajos no ha cambiado esa expectativa-, pero la demanda de refugio por la escalada en Ormuz y por el pánico en bitcoin (nuevo mínimo de dos años) sigue dando soporte de fondo. La liquidez con tendencia ligeramente negativa en las últimas semanas no ayuda al oro por el lado de la liquidez global.",
+        "score": 3,
         "scoreInicial": 26,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De 14 a -33: el pánico por la criptografía poscuántica se intensifica (hasta -15% hoy) y domina sobre cualquier factor macro, llevando el sesgo a claramente bajista.",
-        "expectativa": "Las salidas de ETF y el miedo al riesgo cuántico marcan el tono mucho más que el calendario; las nóminas de mañana son el catalizador macro de la semana, pero el riesgo idiosincrático domina con claridad.",
+        "cambio": "De 14 a -36: el pánico por la criptografía poscuántica se intensifica y se extiende a la sesión asiática (otro -2,5%, hasta unos 52.300 $, tras el -9% de madrugada), dominando con claridad sobre cualquier factor macro.",
+        "expectativa": "Las salidas de ETF y el miedo al riesgo cuántico siguen marcando el tono mucho más que el calendario; las nóminas de hoy son el catalizador macro de la semana, pero el riesgo idiosincrático domina con claridad.",
         "id": "BTC",
-        "narrativa": "El calendario pesa poco para bitcoin (saldo de dólar +3, casi neutro): lo que domina es el pánico específico del activo, con un desplome de hasta el 15% hasta la zona de 51.000-53.000 $ tras advertencias sobre el riesgo de la criptografía cuántica para la red bitcoin, más de 2.000 millones $ en liquidaciones y salidas sostenidas de los ETF spot. La Fed de Warsh hawkish y el dólar fuerte añaden presión adicional sobre los activos de riesgo más especulativos, sin que el calendario macro ni el ruido de Trump sobre los tipos alteren el cuadro.",
-        "score": -33,
+        "narrativa": "El calendario pesa poco para bitcoin (saldo de dólar +3, casi neutro): lo que domina es el pánico específico del activo, que se ha extendido a la sesión asiática con otra caída del 2,5% hasta unos 52.300 $ tras el desplome de hasta el 9% de madrugada, en medio de las advertencias sobre el riesgo de la criptografía poscuántica para la red bitcoin, más de 2.000 millones $ en liquidaciones acumuladas y salidas sostenidas de los ETF spot. La Fed de Warsh hawkish, el dólar en máximos de 21 meses y el compromiso de los desarrolladores de Bitcoin Core de presentar firmas poscuánticas antes de enero de 2027 no han logrado frenar la sangría, sin que el calendario macro ni el ruido de Trump sobre los tipos alteren el cuadro.",
+        "score": -36,
         "scoreInicial": 14,
         "sesgo": "bajista"
       },
       {
-        "cambio": "De 20 a 4: el aumento de inventarios en EE. UU. pesa hoy más que la escalada en Ormuz y el dólar firme limita el alza, moderando el sesgo de alcista a neutro.",
-        "expectativa": "Mientras los inventarios sigan creciendo, el WTI puede seguir corrigiendo a pesar de la escalada militar; si los ataques a petroleros se verifican de forma independiente o se intensifican, el sesgo podría volver a ser claramente alcista.",
+        "cambio": "De 20 a 4: el WTI se estabiliza cerca de 84,5 $ en la sesión asiática, con el aumento de inventarios de EE. UU. y la escalada en Ormuz compensándose; el sesgo se mantiene neutro.",
+        "expectativa": "Mientras los inventarios sigan creciendo, el WTI puede seguir sin dirección clara a pesar de la escalada militar; si los ataques a petroleros se intensifican o se verifican de forma independiente, el sesgo podría volver a ser claramente alcista.",
         "id": "WTI",
-        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), por lo que el petróleo depende hoy más de la escalada en el estrecho de Ormuz -el CGRI afirma hasta cuatro petroleros golpeados por minas en 24 horas- frente al aumento de los inventarios de crudo en EE. UU. por cuarta semana consecutiva, que hoy ha pesado más y ha llevado al WTI a retroceder en torno a un 2% hasta la zona de 84-85 $. La disciplina de la OPEP+ da soporte de fondo, pero el dólar firme limita el potencial alcista.",
+        "narrativa": "El saldo de dólar del calendario es casi neutro (+3), por lo que el petróleo depende hoy más del equilibrio entre la escalada en el estrecho de Ormuz -el CGRI mantiene su campaña contra petroleros- y el aumento de los inventarios de crudo en EE. UU. por cuarta semana consecutiva, que ayer llevó al WTI a retroceder en torno a un 2%. En la sesión asiática el WTI se estabiliza cerca de 84,5 $ (Brent en torno a 93 $), con la disciplina de la OPEP+ dando soporte de fondo pero el dólar en máximos de 21 meses limitando el potencial alcista antes de las nóminas de hoy.",
         "score": 4,
         "scoreInicial": 20,
         "sesgo": "neutral"
       },
       {
-        "cambio": "De -4 a -22: el euro sigue débil por el deterioro laboral europeo, y aunque el saldo de dólar del calendario ya es casi neutro, la Fed dura y el yen débil mantienen el sesgo bajista.",
-        "expectativa": "El deterioro del mercado laboral de la eurozona limita el margen de apreciación del euro; unas nóminas mañana muy débiles serían el principal riesgo a la baja para el dólar esta semana.",
+        "cambio": "De -4 a -24: el euro sigue débil por el deterioro laboral europeo y el dólar amplía su fortaleza hasta máximos de 21 meses en la sesión asiática, manteniendo el sesgo bajista antes de las nóminas.",
+        "expectativa": "El deterioro del mercado laboral de la eurozona limita el margen de apreciación del euro; unas nóminas hoy muy débiles serían el principal riesgo a la baja para el dólar esta semana.",
         "id": "EURUSD",
-        "narrativa": "El saldo del euro en el calendario sigue muy negativo (-73) tras la subida del paro de la eurozona al 6,6% y la moderación de la inflación preliminar (3,7%), mientras el saldo del dólar ha pasado a ser casi neutro (+3, antes se esperaba -31) tras una semana de datos de EE. UU. mejores de lo esperado. Lagarde mantiene un tono de política medida pese a una inflación aún elevada, y la Fed de Warsh hawkish (98,5% de probabilidad de subida el 9 de diciembre) sostiene al dólar -la presión de Trump por tipos más bajos no ha cambiado esa expectativa-, reforzado también por la caída del yen bajo 160, que ha llevado a Bessent a hablar con Japón. El EUR/USD cotiza en mínimos de varios meses, en torno a 1,0825, con las nóminas de mañana como próximo catalizador.",
-        "score": -22,
+        "narrativa": "El saldo del euro en el calendario sigue muy negativo (-73) tras la subida del paro de la eurozona al 6,6% y la moderación de la inflación preliminar (3,7%), mientras el saldo del dólar se mantiene casi neutro (+3) tras una semana de datos de EE. UU. mejores de lo esperado. Lagarde mantiene un tono de política medida pese a una inflación aún elevada, y la Fed de Warsh hawkish (98,5% de probabilidad de subida el 9 de diciembre) sostiene al dólar, que en la sesión asiática toca ya máximos de 21 meses -reforzado también por la caída del yen bajo 160, que llevó a Bessent a hablar con Japón-. El EUR/USD amplía sus mínimos de varios meses a la espera de las nóminas de hoy, el próximo gran catalizador.",
+        "score": -24,
         "scoreInicial": -4,
         "sesgo": "bajista"
       }
@@ -1044,7 +1055,7 @@
         "WTI": -2,
         "XAU": -3
       },
-      "actualizado": "2026-12-03T21:55:00Z",
+      "actualizado": "2026-12-04T06:55:00Z",
       "dolar": 3,
       "dolarEsperado": -31,
       "euro": -73
@@ -1305,5 +1316,5 @@
     "rango": "30 de noviembre a 4 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-04T06:20:00.000000Z"
+  "updatedAt": "2026-12-04T07:16:00Z"
 }
