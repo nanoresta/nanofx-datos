@@ -1,15 +1,31 @@
 {
-  "actualizado": "2026-12-04T07:48:44Z",
+  "actualizado": "2026-12-04T19:45:51Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
-    "fase": 0.66,
-    "lectura": "ISM de servicios 55,8 y paro semanal de 181.000 (3 dic), ISM manufacturero 55,4 (1 dic), PCE subyacente 3,3 % y PIB del 3T al 4,3 %, con la Fed (3,75-4,00 %) al 98,5 % de subir el 9 dic y el bono a 10 años en el 5,07 % (4 dic): pasado el techo, pero la desaceleración aún no llega; el empleo de noviembre (hoy) puede confirmarla."
+    "fase": 0.68,
+    "lectura": "El empleo de noviembre cae en 6.000 puestos (con -78.000 de revisiones) y los salarios por hora se frenan al 3,0 % anual, pero el paro baja al 4,0 % y la Fed (3,75-4,00 %) sigue al 97,5 % de subir el 9 dic: pasado el techo y con la desaceleración empezando a asomar."
   },
   "fuentes": [
     {
+      "nombre": "Trading Economics – EE. UU. pierde 6.000 empleos en noviembre (4 dic)",
+      "url": "https://tradingeconomics.com/united-states/non-farm-payrolls"
+    },
+    {
+      "nombre": "CNBC – Informe de empleo de noviembre (4 dic)",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
       "nombre": "Trading Economics – Bono 30 años EE. UU. (4 dic)",
       "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
+    },
+    {
+      "nombre": "Trading Economics – El 10 años cae tras el empleo (4 dic)",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "nombre": "Motley Fool – Nvidia y AMD caen un 8 % (4 dic)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
     },
     {
       "nombre": "KuCoin/BlockBeats – Frenazo de ingresos de OpenAI (4 dic)",
@@ -26,10 +42,6 @@
     {
       "nombre": "NBC News – Warsh: la Fed se centra en la inflación (3 dic)",
       "url": "https://www.nbcnews.com/business/economy/will-fed-raise-interest-rates-kevin-warsh-offer-clues-rcna603661"
-    },
-    {
-      "nombre": "Trading Economics – El 10 años sobre el 5 % tras ADP e ISM (3 dic)",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
       "nombre": "Trading Economics – El 10 años vuelve al 5 % (1 dic)",
@@ -154,21 +166,9 @@
     {
       "nombre": "Newsquawk · Subasta de 30 años (12 nov)",
       "url": "https://www.newsquawk.com/headlines/us-sells-usd-25bln-of-30-year-bonds-tail-04bps-"
-    },
-    {
-      "nombre": "Dalio · Cómo funciona la máquina económica",
-      "url": "https://www.youtube.com/watch?v=npoNbXXS4oQ"
-    },
-    {
-      "nombre": "BLS · Productividad 2T 2026",
-      "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
-    },
-    {
-      "nombre": "Fed · Z.1 Financial Accounts",
-      "url": "https://www.federalreserve.gov/releases/z1/current/recent_developments.htm"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; una Fed que suba más de lo previsto (95 % en enero), un pinchazo de la IA (el frenazo de ingresos de OpenAI del 4 dic), el petróleo por Ormuz o un bono a 30 años por encima del 5,5 % (hoy 5,41 %) lo adelantarían, mientras que datos fuertes como los ISM y el paro bajo lo retrasan; el empleo de hoy es la próxima pista. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses, y el primer empleo negativo desde julio la acerca; una Fed que siga subiendo pese a ello (95 % en enero), el pinchazo de la IA (Nvidia y AMD -8 % el 4 dic) o un bono a 30 años sobre el 5,5 % (hoy 5,37 %) la adelantarían, mientras que el paro bajo (4,0 %) y los ISM fuertes la retrasan. Con la deuda tan alta, la salida más probable en una crisis sería imprimir dinero antes que recortar gasto.",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1)",
@@ -177,7 +177,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "mantenidos el 28 oct · 98,5 % subida el 9 dic (implícita 4,13 %), 95 % en enero y 95,5 % en marzo (Kalshi, 4 dic)",
+      "c": "mantenidos el 28 oct · 97,5 % subida el 9 dic (implícita 4,12 %), 95 % en enero y 96 % en marzo (Kalshi, 4 dic 19:10 UTC)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "3,75-4,00 %"
@@ -189,10 +189,10 @@
       "v": "+0,4 % mensual (oct.)"
     },
     {
-      "c": "octubre (BLS, 6 nov) · ADP nov. +76.000 (2 dic) · vacantes JOLTS 7,74 M en oct. (1 dic) · subsidios 181.000 (3 dic)",
-      "estado": "verde",
+      "c": "noviembre (BLS, 4 dic) · sep.-oct. revisados -78.000 · salarios por hora +0,2 % mensual y +3,0 % anual · subsidios 181.000 (3 dic)",
+      "estado": "amarillo",
       "n": "Empleo",
-      "v": "+165.000 · paro 4,1 %"
+      "v": "-6.000 · paro 4,0 %"
     },
     {
       "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · ISM servicios 55,8 y manufacturero 55,4 en nov. (3 y 1 dic)",
@@ -207,10 +207,10 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "4 dic (Trading Economics) · -2 pb en el día, +15 pb en 1 mes; 2 años 4,86 %, 10 años 5,07 %",
+      "c": "4 dic (Trading Economics) · -5 pb en el día, +12 pb en 1 mes; 2 años 4,80 %, 10 años 5,03 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
-      "v": "5,41 %"
+      "v": "5,37 %"
     },
     {
       "c": "3T 2026 (BLS, 30 oct) · +0,8 % trimestral",
@@ -223,9 +223,9 @@
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años sigue en el 5,41 % (4 dic, +61 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años sigue en el 5,37 % (4 dic, +58 pb en un año) y las subastas largas salen flojas: zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. está pasado el techo del ciclo corto, pero la economía sigue corriendo: ISM de servicios 55,8 y paro semanal de 181.000 (3 dic), PCE subyacente del 3,3 % y la Fed al 98,5 % de subir el 9 dic; hoy a las 13:30 UTC sale el empleo de noviembre (consenso ~86.000-90.000). En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,7 %), y el bono a 30 años se mantiene en el 5,41 % (4 dic).",
+  "lectura": "EE. UU. está pasado el techo del ciclo corto y empieza a frenarse: el empleo de noviembre cae en 6.000 puestos y los salarios suben solo un 3,0 % anual (4 dic), aunque el paro baja al 4,0 % y la Fed sigue al 97,5 % de subir el 9 dic. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años está en el 5,37 % (4 dic).",
   "palancas": [
     {
       "estado": "rojo",
@@ -248,22 +248,22 @@
     {
       "estado": "amarillo",
       "n": "Imprimir dinero",
-      "nota": "Hoy la Fed va en sentido contrario (98,5 % de subida el 9 dic), pero el Tesoro duplica las recompras de deuda larga (Bessent, 4 nov): si la caída de la IA se convierte en crisis, sigue siendo la salida más probable.",
+      "nota": "La Fed sigue en sentido contrario (97,5 % de subida el 9 dic), pero el empleo negativo de noviembre, la presión de Trump y las recompras de deuda larga del Tesoro mantienen abierta esa salida si la caída de la IA se convierte en crisis.",
       "valor": "Riesgo"
     }
   ],
   "reglas": [
     {
-      "dato": "Deuda +5,2 % anual frente a salarios por hora +3,7 %",
+      "dato": "Deuda +5,2 % anual frente a salarios por hora +3,0 % (nov.)",
       "estado": "rojo",
       "n": "Que la deuda no crezca más que los ingresos",
-      "nota": "La deuda sigue ganando a los ingresos y el déficit federal es del 6,2 % del PIB sin estar en recesión; la deuda negociable del Tesoro crece un 8 % anual (Dalio, 22 oct)."
+      "nota": "La deuda gana con holgura a los ingresos, que además se frenan (salarios 3,0 % en noviembre, desde 3,2 %), y el déficit federal es del 6,2 % del PIB sin estar en recesión; la deuda negociable crece un 8 % anual (Dalio, 22 oct)."
     },
     {
-      "dato": "Salarios por hora +3,7 % frente a productividad +2,2 %",
+      "dato": "Salarios por hora +3,0 % (nov.) frente a productividad +2,2 % (2T)",
       "estado": "amarillo",
       "n": "Que los ingresos no crezcan más que la productividad",
-      "nota": "Los costes laborales por unidad suben solo un 1,4 % y el índice de costes laborales se modera al 3,4 % anual (3T, BLS 30 oct): algo de presión, sin pérdida grave de competitividad."
+      "nota": "La brecha se estrecha con el frenazo salarial de noviembre; los costes laborales por unidad suben solo un 1,4 % y el ECI un 3,4 % (3T, BLS 30 oct): algo de presión, sin pérdida grave de competitividad."
     },
     {
       "dato": "Productividad +2,2 % interanual (2T 2026)",
@@ -607,6 +607,11 @@
       "corto": 0.66,
       "largo": 0.76,
       "ts": "2026-12-04T07:48:44Z"
+    },
+    {
+      "corto": 0.68,
+      "largo": 0.76,
+      "ts": "2026-12-04T19:45:51Z"
     }
   ]
 }
