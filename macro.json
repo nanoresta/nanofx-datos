@@ -277,15 +277,15 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-07T16:52:25Z",
+    "actualizado": "2026-12-07T20:19:19Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el miércoles 9 de diciembre se mantiene en el 97,5 % (Kalshi, tasa implícita 4,12 %), sin cambios frente a la actualización anterior, con la opción de mantener en el 2,0 %. Para enero de 2027 se mantiene en el 96,5 % y para marzo de 2027 en el 97,5 %, con la tasa implícita en 4,44 %.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el miércoles 9 de diciembre sube al 98,5 % (Kalshi, tasa implícita 4,12 %), frente al 97,5 % de la actualización anterior, con la opción de mantener cayendo al 1,0 %. Para enero de 2027 se mantiene en el 96,5 % (tasa implícita 4,24 %) y para marzo de 2027 en el 97,5 % (tasa implícita 4,44 %).",
     "reuniones": [
       {
         "bajar": 0.5,
         "fecha": "2026-12-09",
-        "mantener": 2,
-        "subir": 97.5,
+        "mantener": 1,
+        "subir": 98.5,
         "tasaImplicita": 4.12
       },
       {
@@ -293,7 +293,7 @@
         "fecha": "2027-01-27",
         "mantener": 0.5,
         "subir": 96.5,
-        "tasaImplicita": 4.25
+        "tasaImplicita": 4.24
       },
       {
         "bajar": 2.5,
@@ -478,26 +478,26 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 19:45 UTC: sesión de Nueva York, mínimos ampliándose a media tarde por Nvidia y la ruptura Tesla-SpaceX",
+      "changeNote": "cierre, 21:00 (hora de Canarias)",
       "changePct": -1.1,
       "claves": [
-        "Régimen de gamma NEGATIVO, estable: GEX total -6,0 mil M$ por 1 % (sin cambios).",
-        "Call wall en 7,745; put wall en 7,296; gamma flip en 7,395; max pain en 7,346.",
-        "Precio (≈7.211, -1,1%) cotiza por DEBAJO del put wall y del gamma flip: zona de máxima fragilidad, con la caída intradía intensificándose por el hundimiento de Nvidia y la ruptura Tesla-SpaceX.",
-        "Put/call OI en 1,35 (SPY, open interest del 2026-12-03); 0DTE de hoy (vence 7-dic): call wall 7,496, put wall 6,996, max pain 7,346, put/call OI 1,10."
+        "Régimen de gamma NEGATIVO, algo más negativo: GEX total -6,31 mil M$ por 1 % (antes -6,0).",
+        "Call wall en 7.745; put wall en 7.296; gamma flip en 7.393; max pain en 7.346.",
+        "Precio de cierre (7.217,07, -1,10%) sigue por DEBAJO del put wall y del gamma flip: zona de máxima fragilidad de cara al FOMC del miércoles.",
+        "Put/call OI en 1,37 (SPY, open interest del 2026-12-03); 0DTE de hoy (ya vencido): call wall 7.496, put wall 6.996, max pain 7.346, put/call OI 1,10."
       ],
       "gex": {
         "callWall": 775,
-        "contratos": 1756,
+        "contratos": 1726,
         "etf": "SPY",
-        "gammaFlip": 739.98,
-        "gexTotal": -6,
+        "gammaFlip": 739.72,
+        "gexTotal": -6.31,
         "indice": {
-          "callWall": 7745.4,
-          "gammaFlip": 7395.4,
-          "maxPain": 7345.6,
-          "precio": 7211,
-          "putWall": 7295.6
+          "callWall": 7745.35,
+          "gammaFlip": 7392.76,
+          "maxPain": 7345.59,
+          "precio": 7217.07,
+          "putWall": 7295.62
         },
         "maxPain": 735,
         "odte": {
@@ -509,7 +509,7 @@
           "indice": {
             "callWall": 7495.5,
             "gammaFlip": null,
-            "maxPain": 7345.6,
+            "maxPain": 7345.59,
             "putWall": 6995.8
           },
           "maxPain": 735,
@@ -518,8 +518,8 @@
           "vencimiento": "2026-12-07"
         },
         "oiFecha": "2026-12-03",
-        "pcrOI": 1.35,
-        "precio": 721.53,
+        "pcrOI": 1.37,
+        "precio": 720.25,
         "putWall": 730,
         "ratioFecha": "2026-12-07",
         "ratioIndice": 9.994,
@@ -527,42 +527,42 @@
         "vencimientoCercano": "2026-12-07"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 (≈7.211, -1,1%) amplía la caída a media tarde en Nueva York, lastrado por el hundimiento de Nvidia y el desplome de Tesla (-10,9%) tras romperse las conversaciones de fusión con SpaceX. La gamma sigue NEGATIVA (GEX -6,0 mil M$ por 1%), con el precio ya por debajo del put wall (7.297) y del gamma flip (7.397): zona de máxima fragilidad donde cualquier sorpresa amplifica el movimiento. Kevin Warsh, en blackout antes del FOMC del miércoles (97,5% Kalshi de subida), es quien más pesa hoy sobre el sesgo, seguido de la escalada en el estrecho de Ormuz (confirmada ya por UKMTO). El dato que más pesa de cara a la semana es el IPC de noviembre del jueves (previsto 3,8% a/a desde 4,0%), cuya moderación debilitaría al dólar y aliviaría la presión si se confirma.",
+      "lectura": "El S&P 500 cerró la sesión en 7.217,07 puntos (-1,10%), lastrado por el hundimiento de Nvidia y la ruptura de las conversaciones de fusión entre Tesla y SpaceX. La gamma sigue NEGATIVA y algo más marcada (GEX -6,31 mil M$ por 1%, desde -6,0), con el precio cerrando por debajo del put wall (7.296) y del gamma flip (7.393): zona de máxima fragilidad de cara al FOMC del miércoles, cuya probabilidad de subida sube al 98,5% (Kalshi, desde 97,5%). El dato que más pesa de cara a la semana sigue siendo el IPC de noviembre del jueves (previsto 3,8% a/a desde 4,0%), cuya moderación debilitaría al dólar y aliviaría la presión si se confirma.",
       "levels": {
-        "callWall": 7745.4,
-        "gammaFlip": 7395.4,
-        "maxPain": 7345.6,
-        "putWall": 7295.6
+        "callWall": 7745.35,
+        "gammaFlip": 7392.76,
+        "maxPain": 7345.59,
+        "putWall": 7295.62
       },
       "name": "S&P 500",
-      "netGex": "negativa (-6,0 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-03)",
-      "precio": 7211,
+      "netGex": "negativa (-6,31 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-03)",
+      "precio": 7217.07,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -62,
+      "score": -64,
       "sesgo": "bajista",
-      "spot": 7211
+      "spot": 7217.07
     },
     {
-      "changeNote": "en vivo, 19:45 UTC: liderando las pérdidas de Wall Street por Nvidia y Tesla",
+      "changeNote": "cierre aprox., 21:00 (hora de Canarias); dato oficial del Nasdaq 100 no confirmado, referencia Nasdaq Composite (-1,56%)",
       "changePct": -1.6,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,86 mil M$ por 1 % (sin cambios); sin gamma flip claro dentro del rango.",
-        "Call wall en 27,940; put wall en 26,708; max pain en 27,324.",
-        "Put/call OI en 1,90 (QQQ, open interest del 2026-12-03): sesgo defensivo muy marcado en puts.",
-        "Precio (≈26,471) cotiza ya por DEBAJO también del put wall (26,708) y del max pain (27,324): la fragilidad se extiende a todo el rango; 0DTE de hoy: call wall 27,529, put wall 27,160, max pain 27,324, put/call OI 1,95."
+        "Régimen de gamma NEGATIVO: GEX total -2,94 mil M$ por 1 % (antes -2,86); sin gamma flip claro dentro del rango.",
+        "Call wall en 27.940; put wall en 26.708; max pain en 27.324.",
+        "Put/call OI en 1,92 (QQQ, open interest del 2026-12-03): sesgo defensivo muy marcado en puts.",
+        "Precio (≈26.470, -1,6%) sigue por DEBAJO también del put wall y del max pain; 0DTE de hoy (ya vencido): call wall 27.529, put wall 27.160, max pain 27.324, put/call OI 1,95."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1745,
+        "contratos": 1707,
         "etf": "QQQ",
         "gammaFlip": null,
-        "gexTotal": -2.86,
+        "gexTotal": -2.94,
         "indice": {
           "callWall": 27940,
           "gammaFlip": null,
           "maxPain": 27324,
-          "precio": 26471,
+          "precio": 26470,
           "putWall": 26708
         },
         "maxPain": 665,
@@ -579,13 +579,13 @@
             "putWall": 27160
           },
           "maxPain": 665,
-          "pcrOI": 1.95,
+          "pcrOI": 1.98,
           "putWall": 661,
           "vencimiento": "2026-12-07"
         },
         "oiFecha": "2026-12-03",
-        "pcrOI": 1.9,
-        "precio": 644.25,
+        "pcrOI": 1.92,
+        "precio": 643.44,
         "putWall": 650,
         "ratioFecha": "2026-12-04",
         "ratioIndice": 41.0886,
@@ -593,7 +593,7 @@
         "vencimientoCercano": "2026-12-07"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 (≈26.471, -1,6%) sigue liderando las pérdidas de Wall Street: Nvidia se hunde por las dudas sobre sus envíos de chips y el retraso de su 10-Q, y Tesla se desploma con fuerza tras romperse las conversaciones de fusión con SpaceX. La gamma sigue NEGATIVA (GEX -2,86 mil M$ por 1%) y el precio ha caído ya por debajo también de su put wall (26.708), con un put/call OI muy elevado (1,90) que confirma una cobertura defensiva intensa. Pesa sobre el índice, por encima de todo, la Fed de Kevin Warsh (subida casi descontada el miércoles) y las dudas sobre el gasto en IA; de cara a la semana, el IPC subyacente del jueves (previsto 2,9% a/a, al alza desde 2,6%) es el dato que más pesa, porque una sorpresa alcista reforzaría los temores de una Fed más dura con el sector tecnológico.",
+      "lectura": "El Nasdaq 100 cerró en torno a 26.470 puntos (-1,6%, según referencia del Nasdaq Composite, -1,56%), liderando las pérdidas de Wall Street por el hundimiento de Nvidia y el desplome de Tesla tras romperse las conversaciones de fusión con SpaceX. La gamma sigue NEGATIVA (GEX -2,94 mil M$ por 1%, desde -2,86) y el precio sigue por debajo de su put wall (26.708), con un put/call OI muy elevado (1,92) que confirma una cobertura defensiva intensa. Pesa sobre el índice la Fed de Kevin Warsh, cuya probabilidad de subida el miércoles sube al 98,5% (Kalshi, desde 97,5%); de cara a la semana, el IPC subyacente del jueves (previsto 2,9% a/a, al alza desde 2,6%) es el dato que más pesa, porque una sorpresa alcista reforzaría los temores de una Fed más dura con el sector tecnológico.",
       "levels": {
         "callWall": 27940,
         "gammaFlip": null,
@@ -601,17 +601,17 @@
         "putWall": 26708
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-2,86 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-03)",
-      "precio": 26471,
+      "netGex": "negativa (-2,94 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-03)",
+      "precio": 26470,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -66,
+      "score": -67,
       "sesgo": "bajista",
-      "spot": 26471
+      "spot": 26470
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-07T16:52:25Z",
+    "actualizado": "2026-12-07T20:19:19Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -623,14 +623,14 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue mínimo (1 millón $), sin señales de tensión de caja. Sin cambios desde la última actualización; la Fed publica el próximo balance semanal el jueves 10 de diciembre, coincidiendo con el día después del FOMC.",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, y el uso del repo permanente sigue mínimo (3 millones $ hoy, 7 de diciembre), sin señales de tensión de caja. Sin cambios en las cifras semanales desde la última actualización; la Fed publica el próximo balance semanal el jueves 10 de diciembre, coincidiendo con el día después del FOMC.",
     "neta": 5774.2,
-    "repo": 0.001,
-    "repoFecha": "2026-12-04",
+    "repo": 0.003,
+    "repoFecha": "2026-12-07",
     "reservas": 2905.4,
     "rrp": 0.9,
-    "rrpFecha": "2026-12-04",
-    "rrpHoy": 0.504,
+    "rrpFecha": "2026-12-07",
+    "rrpHoy": 0.686,
     "serie": [
       {
         "fecha": "2026-06-03",
@@ -753,6 +753,22 @@
         "WTI": "neutral",
         "XAU": "neutral"
       },
+      "fuente": "Business Upturn",
+      "impacto": "alto",
+      "resumen": "El S&P 500 cerró en 7.217,07 puntos (-1,10%) y el Nasdaq Composite en 23.808,90 (-1,56%), con el Dow Jones cediendo un 0,71% hasta 50.398,15.",
+      "titular": "Wall Street cierra en rojo: el S&P 500 cae un 1,1% y el Nasdaq Composite un 1,56% antes de la Fed",
+      "ts": "2026-12-07T20:55:00Z",
+      "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-retreat-on-monday-as-tech-sells-off/"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
       "fuente": "24/7 Wall St. / Edge Consultancy",
       "impacto": "alto",
       "resumen": "La sesión se intensifica por la debilidad de Nvidia y el desplome de Tesla tras romperse la fusión con SpaceX, con el mercado ya mirando a la decisión de la Fed del miércoles.",
@@ -803,7 +819,7 @@
       },
       "fuente": "AP / Washington Times",
       "impacto": "alto",
-      "resumen": "El S&P 500 cae un 1,2% y el Nasdaq ronda -1,7% a mediodía en EE. UU., con Tesla desplomándose un 10,9% tras romper las negociaciones de fusión con SpaceX.",
+      "resumen": "El S&P 500 cae un 1,2% y el Nasdaq 100 ronda -1,7% a mediodía en EE. UU., con Tesla desplomándose un 10,9% tras romper las negociaciones de fusión con SpaceX.",
       "titular": "Wall Street profundiza la caída: el S&P 500 cae un 1,2% y Tesla se desploma un 10,9% tras romper con SpaceX",
       "ts": "2026-12-07T17:42:00Z",
       "url": "https://www.washingtontimes.com/news/2026/dec/7/market-turmoil-hitting-tech-nasdaq-slides-17-tesla-tumbles-10/"
@@ -967,58 +983,42 @@
       "titular": "La caída de IA se agrava: OpenAI no habría alcanzado sus objetivos de ingresos, según informes",
       "ts": "2026-12-07T09:00:00Z",
       "url": "https://www.cp24.com/news/money/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Saxo Bank / Tickmill",
-      "impacto": "medio",
-      "resumen": "Los futuros del S&P 500 caen un 0,11% y los del Nasdaq 100 un 0,44%, mientras el Stoxx 600 pierde un 0,2% y el Nikkei un 0,6%.",
-      "titular": "Los futuros de EE. UU. y las bolsas europeas abren la semana a la baja de cara a la Fed del miércoles",
-      "ts": "2026-12-07T08:00:00Z",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,10.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,10.",
         "valor": "7.496"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,10.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,10.",
         "valor": "6.996"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,10.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,10.",
         "valor": "7.346"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,95.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,95.",
         "valor": "27.529"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,95.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,95.",
         "valor": "27.160"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest. Put/call OI: 1,95.",
+        "nota": "Vencimiento de hoy, 7 de diciembre, base open interest, ya cerrado. Put/call OI: 1,95.",
         "valor": "27.324"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 7 de diciembre (base open interest, sin cambios en el open interest desde la actualización anterior). El S&P 500 (≈7.211) cotiza por debajo del max pain 0DTE (7,346) y en el tercio inferior del rango put wall (6,996) - call wall (7,496), con un put/call OI de 1,10. El Nasdaq 100 (≈26,471) cotiza por debajo del max pain (27,324), dentro del estrecho rango put wall 0DTE (27,160) - call wall (27,529), con un put/call OI muy elevado de 1,95 que confirma el sesgo defensivo marcado por la gamma negativa del índice."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 7 de diciembre (base open interest, sesión ya cerrada). El S&P 500 cerró en 7.217,07 por debajo del max pain 0DTE (7.346) y en el tercio inferior del rango put wall (6.996) - call wall (7.496), con un put/call OI de 1,10. El Nasdaq 100 cerró en torno a 26.470, por debajo del max pain (27.324), dentro del estrecho rango put wall 0DTE (27.160) - call wall (27.529), con un put/call OI muy elevado de 1,95 que confirma el sesgo defensivo marcado por la gamma negativa del índice."
   },
   "politica": {
     "actualizado": "2026-12-07T19:45:00Z",
@@ -1118,24 +1118,24 @@
       }
     ]
   },
-  "resumen": "Son las 19:45 UTC (20:45 en Canarias) del lunes 7 de diciembre de 2026, en plena sesión de Wall Street. El S&P 500 ha ampliado la caída hasta cotizar en torno a 7.211 (-1,1%) y el Nasdaq 100 en torno a 26.471 (-1,6%), lastrados por el hundimiento de Nvidia y la ruptura de las conversaciones de fusión entre Tesla y SpaceX (Tesla -10,9%), con el dólar cediendo ligeramente (euro en torno a 1,086 $) antes de la Fed del miércoles 9 de diciembre. La gamma sigue NEGATIVA en ambos índices (SPX -6,0 mil M$ por 1%; NDX -2,86), y el precio ya cotiza por debajo del put wall en los dos casos: zona de máxima fragilidad de cara al FOMC y al IPC de noviembre del jueves 10. El oro se mantiene firme y el petróleo WTI sigue sostenido por la escalada en el estrecho de Ormuz, ahora confirmada también por UKMTO, mientras bitcoin consolida el rebote por encima de los 47.000 $.",
+  "resumen": "Son las 21:15 UTC (21:15 en Canarias) del lunes 7 de diciembre de 2026, tras el cierre de Wall Street. El S&P 500 cerró en 7.217,07 (-1,10%) y el Nasdaq 100 en torno a 26.470 (-1,6%), lastrados por el hundimiento de Nvidia y la ruptura de las conversaciones de fusión entre Tesla y SpaceX (Tesla -10,9%), con el dólar cediendo ligeramente antes de la Fed del miércoles 9 de diciembre (ahora 98,5% Kalshi de probabilidad de subida, desde 97,5%). La gamma sigue NEGATIVA en ambos índices (SPX -6,31 mil M$ por 1%; NDX -2,94), y el precio cerró por debajo del put wall en los dos casos: zona de máxima fragilidad de cara al FOMC y al IPC de noviembre del jueves 10. El oro se mantiene firme y el petróleo WTI sigue sostenido por la escalada en el estrecho de Ormuz, mientras bitcoin consolida el rebote por encima de los 47.000 $.",
   "semana": {
     "activos": [
       {
-        "cambio": "Score baja de 23 a 19: la sesión profundiza aún más (-1,1% ya a media tarde) y el precio cae ya por debajo del put wall y del gamma flip, con Nvidia y la ruptura Tesla-SpaceX intensificando la presión, aunque el calendario sigue apoyando con fuerza al dólar débil.",
+        "cambio": "Score baja de 19 a 18: la sesión cerró con una caída confirmada del 1,10% y la probabilidad de subida de la Fed sube al 98,5% (desde 97,5%), aunque el calendario sigue apoyando con fuerza al dólar débil.",
         "expectativa": "El IPC general del jueves sigue siendo el dato clave: consenso en 3,8% a/a (desde 4,0%) y 0,2% m/m (desde 0,4%); una sorpresa a la baja reforzaría el sesgo alcista, mientras un tono más duro de Warsh el miércoles es el principal riesgo contrario.",
         "id": "SPX",
         "narrativa": "El calendario de esta semana sigue muy a favor del riesgo frente al dólar (-71 sobre -100/+100): el IPC general y mensual de noviembre (jueves 10-dic) deberían moderar con claridad frente a octubre. Pero la Fed de Kevin Warsh sigue dando casi por segura una subida de tipos el miércoles (97,5% Kalshi / ≈94,6% CME), y la liquidez neta volvió a caer (-55.500 millones $). La gamma de las opciones sigue NEGATIVA (GEX -6,0 mil M$ por 1%), con el precio ya por debajo del put wall y del gamma flip, dejando al mercado muy frágil ante sorpresas. El hundimiento de Nvidia y la ruptura de las negociaciones Tesla-SpaceX añaden presión inmediata, igual que la escalada en Ormuz, confirmada ahora de forma independiente por UKMTO.",
-        "score": 19,
+        "score": 18,
         "scoreInicial": 27,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Score baja de 19 a 17: el Nasdaq amplía pérdidas a media tarde (-1,6%) y el precio cae ya por debajo también del put wall, por el hundimiento de Nvidia y la ruptura Tesla-SpaceX; el calendario sigue compensando parte de la presión.",
+        "cambio": "Score baja de 17 a 16: el Nasdaq cerró con una caída de referencia del 1,56% (Nasdaq Composite) y la probabilidad de subida de la Fed sube al 98,5% (desde 97,5%); el calendario sigue compensando parte de la presión.",
         "expectativa": "El IPC subyacente del jueves (previsto 2,9% a/a, al alza desde 2,6%) y la rueda de prensa de Warsh del miércoles son los catalizadores clave; una sorpresa dovish en cualquiera de los dos aliviaría la presión, mientras nuevas dudas sobre el gasto en IA serían el principal riesgo bajista.",
         "id": "NQ",
         "narrativa": "El sesgo mecánico del calendario es igual al del SPX (-71 contra el dólar). El Nasdaq 100 añade el riesgo específico de los semiconductores: Nvidia sigue bajo presión por el retraso de su 10-Q, y Tesla y SpaceX rompen sus conversaciones de fusión, intensificando la presión sobre el índice. Su gamma sigue NEGATIVA (GEX -2,86 mil M$ por 1%), sin un gamma flip claro, con el put/call OI en máximos (1,90) confirmando una cobertura muy defensiva, y el precio ya por debajo también del put wall. La Fed hawkish de Warsh y la escalada en Ormuz añaden presión adicional sobre el riesgo tecnológico.",
-        "score": 17,
+        "score": 16,
         "scoreInicial": 23,
         "sesgo": "alcista"
       },
@@ -1185,7 +1185,7 @@
         "WTI": 36,
         "XAU": 71
       },
-      "actualizado": "2026-12-07T19:45:00Z",
+      "actualizado": "2026-12-07T21:15:43Z",
       "dolar": -71,
       "dolarEsperado": -71,
       "euro": -43
@@ -1238,7 +1238,7 @@
         "horaUtc": "19:00",
         "impacto": "alto",
         "pais": "EE. UU.",
-        "previsto": "sin consenso (mercado: 97,5% Kalshi / ≈94,6% CME FedWatch, prob. de subida)"
+        "previsto": "sin consenso (mercado: 98,5% Kalshi / ≈94,6% CME FedWatch, prob. de subida)"
       },
       {
         "anterior": "4,0% a/a (octubre)",
@@ -1344,5 +1344,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-07T20:20:00.000000Z"
+  "updatedAt": "2026-12-07T21:15:43Z"
 }
