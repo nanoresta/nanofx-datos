@@ -261,9 +261,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-07T09:12:40Z",
+    "actualizado": "2026-12-07T10:13:48Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios respecto a la última lectura; para enero de 2027 se mantiene en el 96,5 % y para marzo de 2027 en el 97,5 %, también sin cambios.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos el 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios; para enero de 2027 se mantiene en el 96,5 % y para marzo de 2027 en el 97,5 %, con la tasa implícita de marzo subiendo ligeramente a 4,44 % desde 4,42 %.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -284,7 +284,7 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 97.5,
-        "tasaImplicita": 4.42
+        "tasaImplicita": 4.44
       },
       {
         "bajar": 3,
@@ -434,20 +434,20 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 09:15 Canarias: futuros ES en torno a -0,35% en la sesión; los pedidos industriales alemanes (-3,1%) refuerzan al dólar antes de la Fed del miércoles",
-      "changePct": -1.46,
+      "changeNote": "en vivo, 10:15 Canarias: futuros ES en torno a -0,11% en la sesión, con los mercados cautelosos de cara a la decisión de la Fed del miércoles",
+      "changePct": -0.11,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -3,99 mil M$ por 1 %, con el gamma flip en 7.407.",
-        "Call wall en 7.516 (bajó desde 7.766); put wall en 7.315; max pain en 7.366.",
+        "Régimen de gamma NEGATIVO: GEX total -3,94 mil M$ por 1 %, con el gamma flip en 7.407.",
+        "Call wall en 7.516; put wall en 7.315; max pain en 7.366.",
         "Put/call OI 1,19 (SPY, open interest del 2026-12-03).",
         "0DTE de hoy (vence 7-dic, base open interest): call wall 7.516, put wall 7.015, max pain 7.366, put/call OI 1,06."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1830,
+        "contratos": 1823,
         "etf": "SPY",
-        "gammaFlip": 739.18,
-        "gexTotal": -3.99,
+        "gammaFlip": 739.1,
+        "gexTotal": -3.94,
         "indice": {
           "callWall": 7516,
           "gammaFlip": 7407,
@@ -483,7 +483,7 @@
         "vencimientoCercano": "2026-12-07"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 (futuros en torno a 7.298, -0,35 % en la sesión) sigue en régimen de gamma NEGATIVA (GEX -3,99 mil M$ por 1 %, algo menos negativo que antes), con el precio por debajo del put wall (7.315) y del gamma flip (7.407): zona de alta sensibilidad a sorpresas. El call wall bajó de 7.766 a 7.516, acercando el techo técnico al precio actual. Pesan sobre el sesgo la Fed de Kevin Warsh, que mantiene en el 98,5 % (Kalshi) la probabilidad de subir tipos el miércoles 9 de diciembre pese a la petición de Trump de un recorte 'gigante', la escalada en el estrecho de Ormuz y ahora también la sorpresa negativa de los pedidos industriales alemanes (-3,1 % frente a -1,0 % esperado), que refuerza al dólar. El IPC de noviembre del jueves 10 sigue siendo el dato que más puede mover el sesgo esta semana.",
+      "lectura": "El S&P 500 (futuros en torno a 7.290, -0,11 % en la sesión) sigue en régimen de gamma NEGATIVA (GEX -3,94 mil M$ por 1 %), con el precio por debajo del put wall (7.315) y del gamma flip (7.407): zona de alta sensibilidad a sorpresas. El call wall se mantiene en 7.516. Pesan sobre el sesgo la Fed de Kevin Warsh, que mantiene en el 98,5 % (Kalshi) la probabilidad de subir tipos el miércoles 9 de diciembre pese a la petición de Trump de un recorte 'gigante', la escalada en el estrecho de Ormuz y la sorpresa negativa de los pedidos industriales alemanes (-3,1 % frente a -1,0 % esperado), que refuerza al dólar. El IPC de noviembre del jueves 10 sigue siendo el dato que más puede mover el sesgo esta semana.",
       "levels": {
         "callWall": 7516,
         "gammaFlip": 7407,
@@ -491,32 +491,32 @@
         "putWall": 7315
       },
       "name": "S&P 500",
-      "netGex": "negativa (-3,99 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-03)",
-      "precio": 7297.91,
+      "netGex": "negativa (-3,94 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-03)",
+      "precio": 7289.9,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -45,
       "sesgo": "bajista",
-      "spot": 7297.91
+      "spot": 7289.9
     },
     {
-      "changeNote": "en vivo, 09:15 Canarias: futuros NQ en torno a -0,65% en la sesión, bajo presión por semiconductores a la espera de la Fed",
-      "changePct": -2.71,
+      "changeNote": "en vivo, 10:15 Canarias: futuros NQ en torno a -0,44% en la sesión, bajo presión por semiconductores a la espera de la Fed",
+      "changePct": -0.44,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -1,84 mil M$ por 1 %, con el gamma flip en 27.760 (subió desde 27.542).",
+        "Régimen de gamma NEGATIVO: GEX total -1,86 mil M$ por 1 %, con el gamma flip en 27.769 (subió desde 27.760).",
         "Call wall en 27.936; put wall en 26.703; max pain en 27.320.",
         "Put/call OI 1,43 (QQQ, open interest del 2026-12-03).",
         "0DTE de hoy (vence 7-dic, base open interest): call wall 27.525, put wall 27.155, max pain 27.320, put/call OI 1,67."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1791,
+        "contratos": 1775,
         "etf": "QQQ",
-        "gammaFlip": 675.71,
-        "gexTotal": -1.84,
+        "gammaFlip": 675.95,
+        "gexTotal": -1.86,
         "indice": {
           "callWall": 27936,
-          "gammaFlip": 27760,
+          "gammaFlip": 27769,
           "maxPain": 27320,
           "precio": 26905,
           "putWall": 26703
@@ -549,25 +549,25 @@
         "vencimientoCercano": "2026-12-07"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 (futuros en torno a 26.858, -0,65 % en la sesión) continúa en régimen de gamma NEGATIVA (GEX -1,84 mil M$ por 1 %), con el gamma flip subiendo de 27.542 a 27.760 y el precio todavía por debajo tanto del max pain (27.320) como del gamma flip. Pesan el riesgo específico de los semiconductores (retraso del 10-Q de Nvidia, dudas sobre el gasto en IA de OpenAI), la Fed hawkish de Warsh (98,5 % de probabilidad de subida el 9-dic, sin cambios) y la escalada en Ormuz. El IPC del jueves 10 y la rueda de prensa de Warsh del miércoles son los catalizadores clave.",
+      "lectura": "El Nasdaq 100 (futuros en torno a 26.740, -0,44 % en la sesión) continúa en régimen de gamma NEGATIVA (GEX -1,86 mil M$ por 1 %), con el gamma flip subiendo ligeramente a 27.769 y el precio todavía por debajo tanto del max pain (27.320) como del gamma flip. Pesan el riesgo específico de los semiconductores (retraso del 10-Q de Nvidia, dudas sobre el gasto en IA de OpenAI), la Fed hawkish de Warsh (98,5 % de probabilidad de subida el 9-dic, sin cambios) y la escalada en Ormuz. El IPC del jueves 10 y la rueda de prensa de Warsh del miércoles son los catalizadores clave.",
       "levels": {
         "callWall": 27936,
-        "gammaFlip": 27760,
+        "gammaFlip": 27769,
         "maxPain": 27320,
         "putWall": 26703
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-1,84 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-03)",
-      "precio": 26858,
+      "netGex": "negativa (-1,86 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-03)",
+      "precio": 26740,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -58,
       "sesgo": "bajista",
-      "spot": 26858
+      "spot": 26740
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-07T05:52:29Z",
+    "actualizado": "2026-12-07T10:13:48Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -719,6 +719,38 @@
     {
       "activos": {
         "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Saxo Bank / Tickmill",
+      "impacto": "medio",
+      "resumen": "Los futuros del S&P 500 caen un 0,11% y los del Nasdaq 100 un 0,44%, mientras el Stoxx 600 pierde un 0,2% y el Nikkei un 0,6%.",
+      "titular": "Los futuros de EE. UU. y las bolsas europeas abren la semana a la baja de cara a la Fed del miércoles",
+      "ts": "2026-12-07T08:00:00Z",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "alcista",
+        "XAU": "bajista"
+      },
+      "fuente": "ProfileNews",
+      "impacto": "medio",
+      "resumen": "El oro retrocede un 0,6% hasta 3.773,13 $/oz mientras el Brent avanza hacia 92,95 $/barril ante el temor a disrupciones en el estrecho de Ormuz.",
+      "titular": "El Brent sube hacia 93 $/barril por el riesgo de Ormuz y el oro cede a 3.773 $ antes de la Fed",
+      "ts": "2026-12-07T07:30:00Z",
+      "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
         "EURUSD": "bajista",
         "NQ": "neutral",
         "SPX": "neutral",
@@ -731,6 +763,22 @@
       "titular": "Los pedidos industriales alemanes caen un 3,1% en octubre, muy por debajo de lo esperado",
       "ts": "2026-12-07T07:01:00Z",
       "url": "https://tmgm.com/eng/analysis/market-news/article/31-germanys-factory-orders-unexpectedly-fall-in-october-missed-10-estimates-202612070701"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "bajista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "IC Markets / FXStreet",
+      "impacto": "medio",
+      "resumen": "El índice dólar (DXY) retrocede a 104,80 tras tocar un máximo de 21 meses en 105,31, mientras el euro se mantiene presionado cerca de 1,0825.",
+      "titular": "El euro cae hacia 1,0825 y el dólar cede desde máximos de 21 meses antes de la Fed",
+      "ts": "2026-12-07T07:00:00Z",
+      "url": "https://icmarkets.com.au/blog/europe-fundamental-forecast-07-december-2026-ic-markets"
     },
     {
       "activos": {
@@ -894,7 +942,7 @@
         "valor": "27.320"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 7 de diciembre (base open interest). El S&P 500 (en torno a 7.298) cotiza por debajo del max pain 0DTE (7.366), dentro del rango put wall (7.015) - call wall (7.516), con un put/call OI de 1,06. El Nasdaq 100 (en torno a 26.905) cotiza por debajo del max pain (27.320), entre el put wall 0DTE (27.155) y el call wall (27.525), con un put/call OI de 1,67 que confirma más peso de puts, en línea con la gamma negativa del índice."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, lunes 7 de diciembre (base open interest). El S&P 500 (en torno a 7.290) cotiza por debajo del max pain 0DTE (7.366), dentro del rango put wall (7.015) - call wall (7.516), con un put/call OI de 1,06. El Nasdaq 100 (en torno a 26.740) cotiza por debajo del max pain (27.320), entre el put wall 0DTE (27.155) y el call wall (27.525), con un put/call OI de 1,67 que confirma más peso de puts, en línea con la gamma negativa del índice."
   },
   "politica": {
     "actualizado": "2026-12-07T06:52:15Z",
@@ -1222,5 +1270,5 @@
     "updatedAt": "2026-12-07T09:18:54.000Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-07T09:18:54.000Z"
+  "updatedAt": "2026-12-07T10:15:53Z"
 }
