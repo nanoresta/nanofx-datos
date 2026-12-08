@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-08T07:45:25Z",
+  "actualizado": "2026-12-08T19:45:34Z",
   "alarmas": [
     {
       "estado": "amarillo",
       "nombre": "Bono EE. UU. 30 años",
-      "nota": "A 14 pb del umbral de atención (5,5 %): +1 pb en el día, +8 pb en un mes y +55 pb en un año; el Tesoro subasta 22.000 M$ a 30 años el 10 dic (Trading Economics, Newsquawk).",
-      "valor": "5,36 % (8 dic)"
+      "nota": "A 16 pb del umbral de atención (5,5 %): -1 pb en el día, +6 pb en un mes y +53 pb en un año; el Tesoro subasta 22.000 M$ a 30 años el 10 dic (Trading Economics, Newsquawk).",
+      "valor": "5,34 % (8 dic)"
     },
     {
-      "estado": "amarillo",
-      "nombre": "Subasta de 3 años (7 dic)",
-      "nota": "Adjudicada el 7 dic con más peso de los compradores directos (FXNX/investingLive); la cobertura y los indirectos no los encontré. Hoy 8 dic se subastan 39.000 M$ a 10 años y el 10 dic 22.000 M$ a 30 años; la de 7 años (25 nov) salió floja (cobertura 2,43, indirectos 58,2 %).",
-      "valor": "58.000 M$ al 4,932 %"
+      "estado": "verde",
+      "nombre": "Subasta de 10 años (8 dic)",
+      "nota": "Sale 0,9 pb por debajo del mercado gris (4,986 %), cobertura 2,64 frente a 2,60 de media, indirectos 73,4 % (media 76,2) y solo un 4 % para los creadores de mercado (investingLive, Helious); la de 3 años (7 dic) se adjudicó al 4,932 % y la de 30 años es el 10 dic.",
+      "valor": "39.000 M$ al 4,977 %; cobertura 2,64"
     },
     {
       "estado": "rojo",
@@ -37,13 +37,13 @@
       {
         "estado": "rojo",
         "n": "Precios caros frente a su valor",
-        "nota": "7 dic: el S&P 500 cierra en 7.217 (-1,1 %), un ~6 % bajo su récord del 6 oct; los futuros rebotan un 0,2 % el 8 dic, y el CAPE (~41, 8 oct) sigue cerca de los niveles de 2000.",
-        "valor": "CAPE ~41 (8 oct); S&P 500 7.217 (7 dic)"
+        "nota": "8 dic: el S&P 500 sube ~0,4 % en sesión hasta ~7.250 tras dos días de caídas, aún un ~5 % bajo su récord del 6 oct, y el CAPE (~41, 8 oct) sigue cerca de los niveles de 2000.",
+        "valor": "CAPE ~41 (8 oct); S&P 500 ~7.250 (8 dic)"
       },
       {
         "estado": "amarillo",
         "n": "El precio ya descuenta subidas rápidas",
-        "nota": "Con el S&P 500 en ~7.217 (7 dic) la rentabilidad por beneficios ronda el 5,5 % (estim.) frente a un bono a 10 años del 5,01 % (8 dic): la prima sigue casi a cero.",
+        "nota": "Con el S&P 500 en ~7.250 (8 dic) la rentabilidad por beneficios ronda el 5,5 % (estim.) frente a un bono a 10 años del 5,00 % (8 dic): la prima sigue casi a cero.",
         "valor": "Prima de riesgo ≈ 50 pb (estim.)"
       },
       {
@@ -71,14 +71,14 @@
         "valor": "Deuda IA ~600.000 M$ (2026); Nvidia retrasa 10-Q"
       }
     ],
-    "lectura": "La bolsa de EE. UU. y la IA siguen en 60/100 de burbuja, por debajo de los ~85 de 2000 y 1929: el S&P 500 cerró el lunes en 7.217 (-1,1 %, ~6 % bajo su récord) y los futuros apenas rebotan antes de la Fed. Lo que más pesa sigue siendo la sobreinversión en IA financiada con deuda (récord de ~600.000 M$ en 2026), justo cuando los ingresos que debían respaldarla generan dudas.",
+    "lectura": "La bolsa de EE. UU. y la IA siguen en 60/100 de burbuja, por debajo de los ~85 de 2000 y 1929: el S&P 500 rebota ~0,4 % hacia 7.250 el martes, pero Nvidia acumula un -16 % en cuatro sesiones y Tesla se hunde tras romperse la fusión con SpaceX. Lo que más pesa sigue siendo la sobreinversión en IA financiada con deuda (récord de ~600.000 M$ en 2026), justo cuando sus ingresos generan dudas.",
     "nivel": 60,
     "pinchazo": [
       {
         "estado": "amarillo",
         "n": "Curva 2 frente a 30 años",
-        "nota": "8 dic: en un mes el 2 años sube 24 pb y el 30 años 8 pb: curva plana, manda la Fed (Trading Economics).",
-        "valor": "+56 pb (4,81 % / 5,36 %)"
+        "nota": "8 dic: en un mes el 2 años sube 25 pb y el 30 años 6 pb: la curva se aplana, manda la Fed (Trading Economics).",
+        "valor": "+52 pb (4,82 % / 5,34 %)"
       },
       {
         "estado": "rojo",
@@ -89,24 +89,48 @@
       {
         "estado": "verde",
         "n": "Dólar (DXY)",
-        "nota": "8 dic: sube un 0,02 % y corta dos días de bajadas; +3,0 % en un mes y +5,5 % en un año: aún no hay huida del dólar (Trading Economics).",
+        "nota": "8 dic: +0,09 %, cerca de su máximo desde marzo de 2025; +3,0 % en un mes y +5,6 % en un año: no hay huida del dólar (Trading Economics).",
         "valor": "104,7 (8 dic)"
       },
       {
         "estado": "verde",
         "n": "Oro",
-        "nota": "8 dic: estable cerca de máximos de tres semanas, pero -8,7 % en un mes y -10,2 % en un año: todavía no señala huida del dinero papel (Trading Economics).",
-        "valor": "~3.779 $/oz (8 dic)"
+        "nota": "8 dic: -0,3 %, justo bajo máximos de tres semanas, pero -9,0 % en un mes y -10,5 % en un año: no señala huida del dinero papel (Trading Economics).",
+        "valor": "~3.768 $/oz (8 dic)"
       },
       {
         "estado": "rojo",
         "n": "Necesidad de liquidez",
-        "nota": "7 dic: la venta sigue en la tecnología (Nvidia, Tesla -10 %) tras liquidar 1.785 M$ en cripto el 4 dic; los bonos de CoreWeave rinden >17 % y su CDS supera 1.200 pb (TNW, 25 nov). Los futuros rebotan levemente el 8 dic.",
-        "valor": "Nasdaq -1,7 %; Tesla -10 % (7 dic)"
+        "nota": "8 dic: Nvidia acumula un -16 % en cuatro sesiones (10-Q retrasado y demanda de accionistas) y Tesla amplía su caída; mineras venden bitcoin para financiar IA (Ionic Digital, 175 M$). Los bonos de CoreWeave rinden >17 % (TNW, 25 nov).",
+        "valor": "Nvidia -16 % en 4 sesiones; Tesla ~-10 %"
       }
     ]
   },
   "fuentes": [
+    {
+      "nombre": "investingLive – Subasta de 10 años al 4,977 % (8 dic)",
+      "url": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/"
+    },
+    {
+      "nombre": "Helious – Subasta de 10 años, en línea (8 dic)",
+      "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
+    },
+    {
+      "nombre": "RTTNews – La subasta de 10 años atrae demanda superior a la media (8 dic)",
+      "url": "https://www.rttnews.com/3721477/ten-year-note-auction-attracts-above-average-demand.aspx"
+    },
+    {
+      "nombre": "FinScans – USD/JPY a 160,72 por la contracción del PIB japonés (8 dic)",
+      "url": "https://finscans.com/news/2026/12/08/usdjpy-rallies-to-16072-as-japan-gdp-contracts-and-fed"
+    },
+    {
+      "nombre": "Yahoo Finance – Mercado en directo 8 dic",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+      "nombre": "Motley Fool – Tesla amplía su caída antes de la Fed (8 dic)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+    },
     {
       "nombre": "Crypto Briefing – Récord de deuda ligada a la IA: 599.000 M$ (28 nov)",
       "url": "https://cryptobriefing.com/global-ai-debt-issuance-record-599-billion/"
@@ -242,45 +266,21 @@
     {
       "nombre": "CNBC – Testimonio de Jensen Huang ante el Senado (3 dic)",
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
-    },
-    {
-      "nombre": "Yahoo Finance – Bitcoin en mínimo de dos años (3 dic)",
-      "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
-    },
-    {
-      "nombre": "FXStreet – ISM de servicios 55,8 (3 dic)",
-      "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505"
-    },
-    {
-      "nombre": "Investing.com – Peticiones de paro 181.000 (3 dic)",
-      "url": "https://za.investing.com/news/stock-market-news/us-initial-jobless-claims-fall-surpassing-expectations-93CH-4608835"
-    },
-    {
-      "nombre": "Morningstar/Dow Jones – Ueda abre la puerta a subir en diciembre (30 nov)",
-      "url": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"
-    },
-    {
-      "nombre": "Reuters/The Star – La venta de deuda de IA divide a los prestatarios (2 dic)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth"
-    },
-    {
-      "nombre": "FinancialMarkets.com – La factura de deuda de la IA se parte en dos (2 dic)",
-      "url": "https://www.financialmarkets.com/article/ais-debt-bill-is-splitting-in-two-hyperscalers-barely-moved-while-data-center-pr"
     }
   ],
-  "lectura": "EE. UU. sigue siendo lo que más preocupa: el bono a 30 años está en el 5,36 % y el de 10 en el 5,01 % (8 dic), a 14 pb del umbral del 5,5 %, a un día de una subida de la Fed casi segura (98,5 % en Kalshi) y con las subastas de 10 años (hoy) y 30 años (10 dic) por delante. Desde anoche se relaja algo Japón: la subasta de JGB a 30 años atrae la mayor demanda en meses (cobertura 4,43) y el JGB a 10 años baja a 2,68 %, mínimo de una semana, aunque el yen sigue en 160,4. El riesgo baja de 53 a 52.",
+  "lectura": "EE. UU. sigue siendo lo que más preocupa: el bono a 30 años está en el 5,34 % y el de 10 en el 5,00 % (8 dic), a 16 pb del umbral del 5,5 %, a un día de una subida de la Fed casi segura (98,5 % en Kalshi) y con la subasta de 30 años el 10 dic. Desde esta mañana ha salido bien la subasta de 10 años (4,977 %, cobertura 2,64 sobre la media de 2,60 y sin cola), y Japón sigue algo más tranquilo (JGB a 30 años 3,91 %), aunque el yen vuelve a 160,8 tras un PIB que se contrae. El riesgo baja de 52 a 51.",
   "regiones": [
     {
       "datos": [
         {
-          "c": "8 dic, plano en el día, +11 pb en 1 mes, +82 pb en un año; tercera bajada intradía por refugio (Trading Economics)",
+          "c": "8 dic, plano en el día, +11 pb en 1 mes, +81 pb en un año; subasta de 10 años al 4,977 % sin cola (Trading Economics, investingLive)",
           "n": "Bono 10 años",
-          "v": "5,01 %"
+          "v": "5,00 %"
         },
         {
-          "c": "8 dic, +1 pb en el día, +8 pb en 1 mes, +55 pb en un año (Trading Economics)",
+          "c": "8 dic, -1 pb en el día, +6 pb en 1 mes, +53 pb en un año (Trading Economics)",
           "n": "Bono 30 años",
-          "v": "5,36 %"
+          "v": "5,34 %"
         },
         {
           "c": "fin AF2026 (CRFB, 1 oct)",
@@ -296,14 +296,14 @@
       "estado": "amarillo",
       "id": "US",
       "nombre": "EE. UU.",
-      "nota": "El S&P 500 cerró el lunes en 7.217 (-1,1 %) y el Nasdaq un 1,6 % abajo por Nvidia y Tesla; los futuros rebotan algo el martes y los bonos casi no se mueven (2 años 4,81 %, 30 años 5,36 %) antes de la subasta de 10 años (39.000 M$, 8 dic) y la Fed del 9 dic (98,5 % de subida)."
+      "nota": "La subasta de 10 años (39.000 M$, 8 dic) sale bien: 4,977 %, 0,9 pb por debajo del mercado gris y cobertura 2,64; el S&P 500 sube ~0,4 % hacia 7.250 en sesión pese a Tesla, y el 2 años (4,82 %) refleja la subida de la Fed del 9 dic (98,5 %)."
     },
     {
       "datos": [
         {
-          "c": "8 dic, -1 pb en el día, -6 pb en 1 mes, +36 pb en un año; mínimo desde agosto (Trading Economics)",
+          "c": "8 dic, -3 pb en el día, -8 pb en 1 mes, +33 pb en un año; mínimo desde finales de agosto (Trading Economics)",
           "n": "Bund 10 años",
-          "v": "3,21 %"
+          "v": "3,18 %"
         },
         {
           "c": "1T 2026 (Eurostat, 21 jul)",
@@ -324,12 +324,12 @@
       "estado": "amarillo",
       "id": "EU",
       "nombre": "Eurozona",
-      "nota": "El Bund baja al 3,21 % (8 dic), su mínimo desde agosto, con el BCE camino de subir 25 pb el 17 dic e inflación del 3,7 %: la eurozona es hoy refugio relativo."
+      "nota": "El Bund baja al 3,18 % (8 dic), su mínimo desde agosto, por la caída del petróleo y la búsqueda de refugio, con el BCE camino de subir 25 pb el 17 dic: la eurozona es hoy refugio relativo."
     },
     {
       "datos": [
         {
-          "c": "8 dic, -1 pb en el día, -3 pb en 1 mes, -29 pb en un año; junto a su mínimo histórico por estímulos tras el Politburó (Trading Economics)",
+          "c": "8 dic, plano en el día, -3 pb en 1 mes, -29 pb en un año; en mínimo histórico por datos flojos y espera de estímulos (Trading Economics)",
           "n": "Bono 10 años",
           "v": "1,56 %"
         },
@@ -339,9 +339,9 @@
           "v": "563.900 M$"
         },
         {
-          "c": "8 dic (6,673), +5,5 % para el yuan en un año; el offshore toca mínimo de dos semanas por un comercio de noviembre flojo (Trading Economics)",
+          "c": "8 dic (6,675), +0,1 % en el día; el yuan en su punto más débil en más de dos semanas por el dólar firme, aunque +5,5 % en un año (Trading Economics)",
           "n": "USD/CNY",
-          "v": "6,67"
+          "v": "6,68"
         },
         {
           "c": "24.º mes seguido, pese a la caída del precio (GKToday/China Daily, 8 nov)",
@@ -359,12 +359,12 @@
         {
           "c": "8 dic, -6 pb en el día, +1 pb en 1 mes, +72 pb en un año; mínimo de una semana (Trading Economics)",
           "n": "JGB 10 años",
-          "v": "2,68 %"
+          "v": "2,69 %"
         },
         {
-          "c": "8 dic, -6 pb en el día, +8 pb en 1 mes, +55 pb en un año; subasta a 30 años con cobertura 4,43 (media 12 meses 3,62); récord 4,25 % en octubre (Trading Economics)",
+          "c": "8 dic, -8 pb en el día, +6 pb en 1 mes, +52 pb en un año; subasta con cobertura 4,43 (media 3,62); récord 4,25 % en octubre (Trading Economics)",
           "n": "JGB 30 años",
-          "v": "3,93 %"
+          "v": "3,91 %"
         },
         {
           "c": "septiembre (TIC, 18 nov), -5.200 M$; 5.ª caída, mínimo desde dic-2024",
@@ -372,15 +372,15 @@
           "v": "1,063 bill. $"
         },
         {
-          "c": "8 dic, el yen cede un 1,6 % en 1 mes y un 2,3 % en un año; PIB del 3T revisado a una contracción mayor (Trading Economics)",
+          "c": "8 dic, +0,25 % en el día; PIB del 3T revisado a -0,8 % anualizado y salarios de octubre +3,6 % (FinScans, Trading Economics)",
           "n": "USD/JPY",
-          "v": "160,5"
+          "v": "160,8"
         }
       ],
       "estado": "amarillo",
       "id": "JP",
       "nombre": "Japón",
-      "nota": "La fuerte demanda en la subasta a 30 años (8 dic) baja los JGB, pero el yen sigue en 160,5 bajo amenaza de intervención conjunta con EE. UU. y el PIB del 3T se revisa a peor; el BoJ apunta a subir el 17-18 dic, y una intervención obligaría a vender Treasuries."
+      "nota": "Los JGB se relajan tras la buena subasta a 30 años, pero el yen vuelve a 160,8 con un PIB del 3T en contracción (-0,8 % anualizado); Katayama y Bessent pactan coordinarse ante una posible intervención y el BoJ apunta a subir el 17-18 dic."
     },
     {
       "datos": [
@@ -390,7 +390,7 @@
           "v": "14,00 %"
         },
         {
-          "c": "4 dic (último dato), +61 pb en 1 mes, +302 pb en un año; máximo desde marzo de 2022 (Trading Economics)",
+          "c": "7 dic (último dato), +3 pb en el día, +52 pb en 1 mes, +301 pb en un año; máximo desde marzo de 2022 (Trading Economics)",
           "n": "OFZ 10 años",
           "v": "17,16 %"
         },
@@ -411,7 +411,7 @@
       "nota": "El OFZ a 10 años marca un nuevo máximo desde 2022 (17,16 %, 4 dic) con el tipo oficial en el 14 % y la reunión de diciembre a la vista: el mercado descarta bajadas con un déficit que casi duplica el plan."
     }
   ],
-  "riesgo": 52,
+  "riesgo": 51,
   "serie": [
     {
       "riesgo": 64,
@@ -771,6 +771,11 @@
       "burbuja": 60,
       "riesgo": 52,
       "ts": "2026-12-08T07:45:25Z"
+    },
+    {
+      "burbuja": 60,
+      "riesgo": 51,
+      "ts": "2026-12-08T19:45:34Z"
     }
   ]
 }
