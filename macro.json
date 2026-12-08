@@ -39,7 +39,7 @@
       "fecha": "2026-12-08",
       "horaUtc": "07:00",
       "impacto": "medio",
-      "nota": "Previsión no confirmada directamente en Investing.com; aún no publicado.",
+      "nota": "Aún no confirmado el dato oficial de Destatis para octubre.",
       "pais": "Eurozona",
       "previsto": "0,2% m/m",
       "previstoNum": 0.2
@@ -1135,6 +1135,22 @@
     {
       "activos": {
         "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "The Motley Fool",
+      "impacto": "medio",
+      "resumen": "Tesla extiende sus pérdidas hasta cerca del 10 % en la sesión del martes, lastrando al Nasdaq mientras Wall Street espera la decisión de tipos de mañana.",
+      "titular": "Tesla amplía su caída a doble dígito en sesión; el Nasdaq duda antes de la Fed",
+      "ts": "2026-12-08T17:00:00Z",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
         "EURUSD": "bajista",
         "NQ": "neutral",
         "SPX": "neutral",
@@ -1355,22 +1371,6 @@
       "titular": "El oro cede a unos 3.786 $/oz mientras el mercado espera la decisión de la Fed",
       "ts": "2026-12-08T01:52:00Z",
       "url": "https://brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Business Upturn",
-      "impacto": "alto",
-      "resumen": "El S&P 500 cerró en 7.217,07 puntos (-1,10 %) y el Nasdaq Composite en 23.808,90 (-1,56 %), con el Dow Jones cediendo un 0,71 % hasta 50.398,15.",
-      "titular": "Wall Street cierra en rojo: el S&P 500 cae un 1,1 % y el Nasdaq Composite un 1,56 % antes de la Fed",
-      "ts": "2026-12-07T20:55:00Z",
-      "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-retreat-on-monday-as-tech-sells-off/"
     }
   ],
   "odte": {
@@ -1513,7 +1513,7 @@
         "cambio": "Sin cambios desde la última lectura (23): el mercado sigue a la espera del FOMC de mañana; la gamma negativa y la Fed hawkish compensan el calendario, muy favorable al dólar débil.",
         "expectativa": "El IPC general del jueves sigue siendo el dato clave: consenso en 3,8 % a/a (desde 4,0 %) y 0,2 % m/m (desde 0,4 %); una sorpresa a la baja reforzaría el sesgo alcista, mientras un tono más duro de Warsh mañana es el principal riesgo contrario.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana sigue muy a favor del dólar débil (-71 sobre -100/+100, dólar esperado también -71), con el IPC de noviembre del jueves como catalizador. Pero la Fed de Kevin Warsh sigue dando casi por segura una subida de tipos mañana (98,5 % Kalshi), la liquidez neta volvió a caer la semana pasada y la gamma del vencimiento de hoy se mantiene negativa, con el precio por debajo del put wall. El S&P 500 cotiza en sesión en torno a 7.235 (+0,25 % sobre el cierre de ayer), moderando el impulso del premarket; Bessent añade presión geopolítica sobre Irán mientras el petróleo sigue restando peso a Ormuz.",
+        "narrativa": "El calendario de esta semana sigue muy a favor del dólar débil (-71 sobre -100/+100, dólar esperado también -71), con el IPC de noviembre del jueves como catalizador. Pero la Fed de Kevin Warsh sigue dando casi por segura una subida de tipos mañana (98,5 % Kalshi), la liquidez neta volvió a caer la semana pasada y la gamma del vencimiento de hoy se mantiene negativa, con el precio por debajo del put wall. El S&P 500 cotiza en sesión en torno a 7.244 (+0,37 % sobre el cierre de ayer), con Tesla ampliando su caída a doble dígito y lastrando al conjunto; Bessent añade presión geopolítica sobre Irán mientras el petróleo sigue restando peso a Ormuz.",
         "score": 23,
         "scoreInicial": 27,
         "sesgo": "alcista"
@@ -1522,7 +1522,7 @@
         "cambio": "Sin cambios desde la última lectura (21): persisten los mismos riesgos de fondo (Fed hawkish, gamma negativa) y los coletazos de Nvidia/Tesla.",
         "expectativa": "El IPC subyacente del jueves (previsto 2,9 % a/a, al alza desde 2,6 %) y la rueda de prensa de Warsh de mañana son los catalizadores clave; una sorpresa dovish en cualquiera de los dos aliviaría la presión, mientras nuevas dudas sobre el gasto en IA serían el principal riesgo bajista.",
         "id": "NQ",
-        "narrativa": "El sesgo mecánico del calendario es igual al del SPX (-71 contra el dólar, dólar esperado -71). El Nasdaq añade el riesgo específico de los semiconductores tras el cierre bajista del lunes (Nvidia, ruptura Tesla-SpaceX). Su gamma sigue negativa (GEX -2,62 mil M$ por 1 %) con el put/call OI en 1,69, y el índice cotiza en sesión en torno a 26.586 (+0,48 % sobre el cierre aproximado de ayer), con la Fed hawkish y Ormuz como lastres de fondo.",
+        "narrativa": "El sesgo mecánico del calendario es igual al del SPX (-71 contra el dólar, dólar esperado -71). El Nasdaq añade el riesgo específico de los semiconductores y de Tesla, que amplía su caída a doble dígito en la sesión tras romperse la fusión con SpaceX. Su gamma sigue negativa (GEX -2,41 mil M$ por 1 %) con el put/call OI en 1,51, y el índice cotiza en sesión en torno a 26.669 (+0,79 % sobre el cierre aproximado de ayer), con la Fed hawkish y Ormuz como lastres de fondo.",
         "score": 21,
         "scoreInicial": 23,
         "sesgo": "alcista"
@@ -1732,5 +1732,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-08T18:30:00.000000Z"
+  "updatedAt": "2026-12-08T19:15:29.000000Z"
 }
