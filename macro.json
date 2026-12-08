@@ -277,9 +277,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-08T07:14:43Z",
+    "actualizado": "2026-12-08T07:45:11Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos mañana miércoles 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 se mantiene en el 97,0 %, con la tasa implícita subiendo ligeramente al 4,26 % (desde el 4,25 %).",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos mañana miércoles 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios desde la última actualización. Para la reunión de enero de 2027 también se mantiene en el 97,0 % (tasa implícita 4,26 %).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -521,17 +521,17 @@
       "changeNote": "indicativo futuros ES, sesión asiática, 07:15 UTC; cierre de ayer lunes 7.217,07 (-1,10%)",
       "changePct": 0.2,
       "claves": [
-        "Régimen de gamma NEGATIVO, algo más marcado: GEX total -4,21 mil M$ por 1 % (desde -4,04), con 1.685 contratos de OI (OI del 4-dic).",
+        "Régimen de gamma NEGATIVO, estable: GEX total -4,18 mil M$ por 1 % (desde -4,21), con 1.684 contratos de OI (OI del 4-dic).",
         "Call wall en 7.516; put wall en 7.316; gamma flip en 7.362; max pain en 7.316.",
         "El precio (≈7.230 en futuros) sigue por DEBAJO del put wall y del gamma flip: fragilidad de cara al FOMC de mañana miércoles.",
         "Put/call OI en 1,30 (SPY); 0DTE de hoy (vencimiento 8-dic, base open interest): call wall 7.436, put wall 7.115, max pain 7.316, put/call OI 1,07."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1685,
+        "contratos": 1684,
         "etf": "SPY",
-        "gammaFlip": 734.62,
-        "gexTotal": -4.21,
+        "gammaFlip": 734.59,
+        "gexTotal": -4.18,
         "indice": {
           "callWall": 7516,
           "gammaFlip": 7362,
@@ -567,7 +567,7 @@
         "vencimientoCercano": "2026-12-08"
       },
       "id": "SPX",
-      "lectura": "El S&P 500 cerró ayer lunes en 7.217,07 puntos (-1,10%), lastrado por el hundimiento de Nvidia y la ruptura Tesla-SpaceX, y los futuros ES cotizan esta madrugada con un ligero rebote antes de la apertura europea. La gamma sigue NEGATIVA y algo más marcada (GEX -4,21 mil M$ por 1%, desde -4,04), con el precio todavía por debajo del put wall (7.316) y del gamma flip (7.362): zona de fragilidad de cara al FOMC de mañana miércoles, cuya probabilidad de subida se mantiene en el 98,5% (Kalshi). Pesa sobre el índice la Fed de Kevin Warsh y la escalada en el estrecho de Ormuz; el dato que más pesa de cara a la semana sigue siendo el IPC de noviembre del jueves (previsto 3,8% a/a desde 4,0%), cuya moderación debilitaría al dólar y aliviaría la presión si se confirma.",
+      "lectura": "El S&P 500 cerró ayer lunes en 7.217,07 puntos (-1,10%), lastrado por el hundimiento de Nvidia y la ruptura Tesla-SpaceX, y los futuros ES cotizan esta madrugada con un ligero rebote antes de la apertura europea. La gamma sigue NEGATIVA y estable (GEX -4,18 mil M$ por 1%, desde -4,21), con el precio todavía por debajo del put wall (7.316) y del gamma flip (7.362): zona de fragilidad de cara al FOMC de mañana miércoles, cuya probabilidad de subida se mantiene en el 98,5% (Kalshi). Pesa sobre el índice la Fed de Kevin Warsh y la escalada en el estrecho de Ormuz; el dato que más pesa de cara a la semana sigue siendo el IPC de noviembre del jueves (previsto 3,8% a/a desde 4,0%), cuya moderación debilitaría al dólar y aliviaría la presión si se confirma.",
       "levels": {
         "callWall": 7516,
         "gammaFlip": 7362,
@@ -575,7 +575,7 @@
         "putWall": 7316
       },
       "name": "S&P 500",
-      "netGex": "negativa (-4,21 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-04)",
+      "netGex": "negativa (-4,18 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-04)",
       "precio": 7230,
       "regime": "negativa",
       "regimen": "negativa",
@@ -587,20 +587,20 @@
       "changeNote": "indicativo futuros NQ, sesión asiática, 07:15 UTC; cierre de ayer lunes ≈26.470 (-1,6% ref. Nasdaq Composite, -1,56%)",
       "changePct": 0.5,
       "claves": [
-        "Régimen de gamma NEGATIVO, algo más marcado: GEX total -1,63 mil M$ por 1 % (desde -1,54), con 1.683 contratos de OI (OI del 4-dic).",
-        "Call wall en 27.940; put wall en 26.708; gamma flip en 27.379; max pain en 27.119.",
+        "Régimen de gamma NEGATIVO, estable: GEX total -1,67 mil M$ por 1 % (desde -1,63), con 1.688 contratos de OI (OI del 4-dic).",
+        "Call wall en 27.940; put wall en 26.708; gamma flip en 27.391; max pain en 27.119.",
         "El precio (≈26.600 en futuros) sigue por DEBAJO del put wall y del gamma flip: fragilidad similar al S&P de cara al FOMC de mañana.",
         "Put/call OI en 1,80 (QQQ); 0DTE de hoy (vencimiento 8-dic, base open interest): call wall 27.735, put wall 24.448, max pain 27.119, put/call OI 2,27."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1683,
+        "contratos": 1688,
         "etf": "QQQ",
-        "gammaFlip": 666.34,
-        "gexTotal": -1.63,
+        "gammaFlip": 666.7,
+        "gexTotal": -1.67,
         "indice": {
           "callWall": 27940,
-          "gammaFlip": 27379,
+          "gammaFlip": 27391,
           "maxPain": 27119,
           "precio": 26460,
           "putWall": 26708
@@ -633,15 +633,15 @@
         "vencimientoCercano": "2026-12-08"
       },
       "id": "NDX",
-      "lectura": "El Nasdaq 100 cerró ayer lunes en torno a 26.470 puntos (-1,6% de referencia, Nasdaq Composite -1,56%), liderando las pérdidas por el hundimiento de Nvidia y el desplome de Tesla tras romperse las conversaciones de fusión con SpaceX; los futuros NQ rebotan ligeramente esta madrugada. La gamma sigue NEGATIVA y algo más marcada (GEX -1,63 mil M$ por 1%, desde -1,54) y el precio sigue por debajo de su put wall (26.708) y gamma flip (27.379), con un put/call OI todavía elevado (1,80) que confirma cobertura defensiva. Pesa sobre el índice la Fed de Kevin Warsh, cuya probabilidad de subida de mañana se mantiene en el 98,5% (Kalshi); de cara a la semana, el IPC subyacente del jueves (previsto 2,9% a/a, al alza desde 2,6%) es el dato que más pesa.",
+      "lectura": "El Nasdaq 100 cerró ayer lunes en torno a 26.470 puntos (-1,6% de referencia, Nasdaq Composite -1,56%), liderando las pérdidas por el hundimiento de Nvidia y el desplome de Tesla tras romperse las conversaciones de fusión con SpaceX; los futuros NQ rebotan ligeramente esta madrugada. La gamma sigue NEGATIVA y estable (GEX -1,67 mil M$ por 1%, desde -1,63) y el precio sigue por debajo de su put wall (26.708) y gamma flip (27.391), con un put/call OI todavía elevado (1,80) que confirma cobertura defensiva. Pesa sobre el índice la Fed de Kevin Warsh, cuya probabilidad de subida de mañana se mantiene en el 98,5% (Kalshi); de cara a la semana, el IPC subyacente del jueves (previsto 2,9% a/a, al alza desde 2,6%) es el dato que más pesa.",
       "levels": {
         "callWall": 27940,
-        "gammaFlip": 27379,
+        "gammaFlip": 27391,
         "maxPain": 27119,
         "putWall": 26708
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-1,63 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-04)",
+      "netGex": "negativa (-1,67 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-04)",
       "precio": 26600,
       "regime": "negativa",
       "regimen": "negativa",
@@ -1384,5 +1384,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-08T07:20:00Z"
+  "updatedAt": "2026-12-08T08:18:14Z"
 }
