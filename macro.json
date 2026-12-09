@@ -83,7 +83,7 @@
       "fecha": "2026-12-08",
       "horaUtc": "11:00",
       "impacto": "bajo",
-      "lectura": "Caída de 2,6 puntos muy por debajo de lo esperado: deterioro claro de la confianza de las pequeñas empresas, dato de bajo impacto pero coherente con el enfriamiento visto en otros indicadores.",
+      "lectura": "Caída de 2,6 puntos muy por debajo de lo esperado: deterioro claro de la confianza de las pequeñas empresas.",
       "nota": "Cae a mínimo de 2 años; el índice de incertidumbre sube 5 puntos hasta 89 y las expectativas de los propietarios caen a -9% neto (NFIB).",
       "ocurrido": true,
       "pais": "EE. UU.",
@@ -154,7 +154,7 @@
       "fecha": "2026-12-09",
       "horaUtc": "07:00",
       "impacto": "medio",
-      "nota": "Aún sin publicar por Destatis en las fuentes consultadas (comprobado de nuevo a las 15:50 UTC del 9-dic); el calendario de Destatis no muestra todavía la nota de prensa de octubre.",
+      "nota": "Aún sin publicar por Destatis en las fuentes consultadas (comprobado de nuevo a las 20:15 UTC del 9-dic).",
       "pais": "Eurozona",
       "previsto": "17,1 mil M€",
       "previstoNum": 17.1
@@ -169,7 +169,7 @@
       "fecha": "2026-12-09",
       "horaUtc": "12:00",
       "impacto": "bajo",
-      "nota": "Sin confirmar en las fuentes consultadas (comprobado a las 15:50 UTC del 9-dic).",
+      "nota": "Sin confirmar en las fuentes consultadas (comprobado de nuevo a las 20:15 UTC del 9-dic).",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -185,7 +185,9 @@
       "fecha": "2026-12-09",
       "horaUtc": "19:00",
       "impacto": "alto",
-      "nota": "Subida en línea con lo descontado por el mercado (Kalshi/CME). Rueda de prensa de Kevin Warsh a las 19:30 UTC.",
+      "lectura": "Sube en línea con lo esperado (25 pb, unánime) pero el dot plot proyecta dos subidas más en 2027 (mediana 4,6 %); en la rueda de prensa (19:30 UTC) Warsh insiste en que la inflación PCE (3,8 %) 'sigue siendo demasiado alta'.",
+      "nota": "Subida en línea con lo descontado por el mercado (Kalshi/CME). Rueda de prensa de Kevin Warsh a las 19:30 UTC ya celebrada.",
+      "ocurrido": true,
       "pais": "EE. UU.",
       "previsto": "sin consenso (mercado: 98,5% Kalshi / ≈95-96% CME FedWatch, prob. de subida de 25 pb a 4,00-4,25%)",
       "previstoNum": null
@@ -338,16 +340,16 @@
       "fecha": "2027-01-27",
       "horaUtc": "19:00",
       "impacto": "alto",
-      "nota": "Próxima reunión del FOMC tras la de hoy. Probabilidad de nueva subida del 98,0 % según Kalshi (motor de datos), tasa implícita 4,24 %.",
+      "nota": "Próxima reunión del FOMC tras la de hoy. Probabilidad de nueva subida del 98,0 % según Kalshi (motor de datos), tasa implícita 4,26 %.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
     }
   ],
   "fed": {
-    "actualizado": "2026-12-09T19:06:35Z",
+    "actualizado": "2026-12-09T20:07:38Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La Fed de Kevin Warsh ha subido tipos hoy, 9 de diciembre, 25 pb hasta el 4,00-4,25 % (por unanimidad), con un dot plot que proyecta dos subidas más en 2027 (mediana 4,6 %); el contrato de Kalshi para esta reunión ya se ha resuelto. Para la próxima reunión, el 27 de enero de 2027, Kalshi da un 98,0 % de probabilidad de nueva subida (tasa implícita 4,24 %), prácticamente sin cambios frente al 97,5 % de hace una hora.",
+    "lectura": "El mercado (Kalshi) da un 98,0 % de probabilidad a una nueva subida de tipos en la próxima reunión del FOMC, el 27 de enero de 2027 (tasa implícita 4,26 %), prácticamente sin cambios frente a la lectura de hace media hora; para la reunión de octubre de 2027 la probabilidad de subida baja algo, al 76,0 % (tasa implícita 4,09 %).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -357,11 +359,11 @@
         "tasaImplicita": 4.12
       },
       {
-        "bajar": 2,
+        "bajar": 1.5,
         "fecha": "2027-01-27",
-        "mantener": 0,
+        "mantener": 0.5,
         "subir": 98,
-        "tasaImplicita": 4.24
+        "tasaImplicita": 4.26
       },
       {
         "bajar": 3,
@@ -385,11 +387,11 @@
         "tasaImplicita": 3.72
       },
       {
-        "bajar": 14,
+        "bajar": 20,
         "fecha": "2027-10-27",
-        "mantener": 1,
-        "subir": 85,
-        "tasaImplicita": 4.12
+        "mantener": 4,
+        "subir": 76,
+        "tasaImplicita": 4.09
       }
     ]
   },
@@ -431,10 +433,6 @@
       "url": "https://kalkine.com/news/general-news/fed-december-preview-warsh-led-fomc-weighs-rate-hike-after-soft-jobs-data"
     },
     {
-      "nombre": "Nacionale · What time is the Fed interest rate decision, December 9 2026 (Warsh press conference)",
-      "url": "https://www.nacionale.com/en/articles/what-time-is-fed-interest-rate-decision-december-9-2026-warsh-press-conference"
-    },
-    {
       "nombre": "StockAnalysis · US third-quarter productivity revised up from 3.6% to 4.9%",
       "url": "https://stockanalysis.com/news/us-productivity-revised-up-q3-2026/"
     },
@@ -455,42 +453,6 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/boj-appropriate-rate-decision-including-012609942.html"
     },
     {
-      "nombre": "ABN AMRO · FOMC Preview - December's hike should be the last",
-      "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last"
-    },
-    {
-      "nombre": "Capital Markets Elite Group · Fed rate cut odds, December 2026 meetings",
-      "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/"
-    },
-    {
-      "nombre": "InvestingLive · October US advance goods trade balance -149.5B vs -133.0B expected",
-      "url": "https://investinglive.com/news/october-us-advance-goods-trade-balance-149-5b-vs-133-0b-expected/"
-    },
-    {
-      "nombre": "FinScans · Gold Slips to $3,780 as Markets Price in 25 bps Fed Rate Hike",
-      "url": "https://finscans.com/news/2026/12/08/gold-slips-to-3780-as-markets-price-in-25-bps-fed-rate-hike"
-    },
-    {
-      "nombre": "Saxo · The next nine days carry the premium - Options Brief - 8 December 2026",
-      "url": "https://www.home.saxo/content/articles/options/the-next-nine-days-carry-the-premium---options-brief---8-december-2026-08122026"
-    },
-    {
-      "nombre": "Yahoo Finance · Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands 'Lowest Interest Rate Of Any Country'",
-      "url": "https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html"
-    },
-    {
-      "nombre": "FXStreet · Dow Jones futures decline as traders brace for Fed rate decision",
-      "url": "https://fxstreet.com/news/dow-jones-futures-decline-as-traders-brace-for-fed-rate-decision-202612090846"
-    },
-    {
-      "nombre": "AOL · Gold Price Today on December 09, 2026",
-      "url": "https://aol.com/articles/gold-price-today-december-09-110913000.html"
-    },
-    {
-      "nombre": "Economies.com · Gold, Oil and Bitcoin Today (9 December 2026): Fed Decision at 19:00 GMT",
-      "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
-    },
-    {
       "nombre": "NFIB · New NFIB Survey: Small Business Optimism Declines in November",
       "url": "https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/"
     },
@@ -499,28 +461,24 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/lagarde-says-measured-response-on-rates-has-ecb-in-good-position"
     },
     {
-      "nombre": "Swingfolio · Nasdaq futures -1.01% as chips slide before the Fed",
-      "url": "https://swingfolio.com/daily/us/2026-12-09/morning"
+      "nombre": "CNBC · Fed hikes rates and signals two more coming in 2027",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
     },
     {
-      "nombre": "TipRanks · Stock Market Today, Dec. 9: Futures Waver Ahead of Fed's Interest Rate Decision",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+      "nombre": "MPA Magazine · Fed live blog: All the latest from the central bank's December decision",
+      "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fed-live-blog-all-the-latest-from-the-central-banks-december-decision/600472"
     },
     {
-      "nombre": "Morningstar · Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-      "url": "https://morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated"
+      "nombre": "Washington Post · Trump berates Fed governors ahead of likely interest-rate hike",
+      "url": "https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike/"
     },
     {
-      "nombre": "Kiplinger · November CPI Report: What the Inflation Data Is Expected to Show",
-      "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show"
+      "nombre": "Benzinga · Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Decline Ahead of Fed Rate Decision",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus"
     },
     {
-      "nombre": "24/7 Wall St. · Trump Blames The Fed For A Dead Housing Market And Demands A Giant Rate Cut",
-      "url": "https://247wallst.com/investing/2026/12/09/trump-blames-the-fed-for-a-dead-housing-market-and-demands-a-giant-rate-cut-before-his-own-fed-chair-kevin-warsh-is-expected-to-raise-rates/"
-    },
-    {
-      "nombre": "Marketalleys · US Premarket Brief, Wednesday, December 9, 2026",
-      "url": "https://www.marketalleys.com/post/marketalleys-premarket-brief-2026-12-09"
+      "nombre": "Economies.com · Gold, Oil and Bitcoin Today (9 December 2026): Fed Decision at 19:00 GMT",
+      "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
     },
     {
       "nombre": "FXStreet · Fed decision day showdown: Bitcoin holds above $48,100 and Gold reclaims $3,802",
@@ -529,25 +487,25 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo (estimado), hacia las 20:20 Canarias: el S&P 500 ronda los 7.204 tras la subida de tipos de la Fed, prácticamente plano en el día; Wall Street flaquea tras la decisión (Yahoo Finance)",
-      "changePct": -0.02,
+      "changeNote": "en vivo (estimado desde SPY), hacia las 21:15 Canarias: el S&P 500 ronda los 7.233, rebotando desde los 7.198 de hace media hora tras la rueda de prensa de Warsh, aunque CNBC sitúa la caída de la sesión en hasta un 0,7% frente al cierre del martes (7.256,93)",
+      "changePct": -0.33,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -5,8 mil M$ por 1 % (antes -4,91, más negativo), con 1.677 contratos de OI (OI del 7-dic).",
-        "Call wall en 7.512, put wall en 7.311 y gamma flip en 7.363, sin cambios; max pain se mantiene en 7.291.",
-        "El S&P 500 (≈7.204) sigue por DEBAJO de su put wall (7.311) y de su gamma flip (7.363), tras la subida de tipos de la Fed.",
-        "Put/call OI sube a 1,38 (antes 1,28); el 0DTE de hoy mantiene call wall 7.712 y put wall 7.061, con max pain 7.291 y put/call OI subiendo a 1,72 (antes 1,62)."
+        "Régimen de gamma NEGATIVO: GEX total -5,43 mil M$ por 1 % (antes -5,96, algo menos negativo), con 1.686 contratos de OI (OI del 7-dic).",
+        "Call wall en 7.512, put wall en 7.311 y gamma flip en 7.361, prácticamente sin cambios; max pain se mantiene en 7.291.",
+        "El S&P 500 (≈7.233) sigue por DEBAJO de su put wall (7.311) pero rebota tras la rueda de prensa de Warsh, acercándose al gamma flip (7.361).",
+        "Put/call OI en 1,28 (antes 1,39); el 0DTE de hoy sube a 1,62 (antes 1,73), con call wall 7.712 y put wall 7.061, y max pain en 7.291."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1677,
+        "contratos": 1686,
         "etf": "SPY",
-        "gammaFlip": 735.13,
-        "gexTotal": -5.8,
+        "gammaFlip": 734.96,
+        "gexTotal": -5.43,
         "indice": {
           "callWall": 7512,
-          "gammaFlip": 7363,
+          "gammaFlip": 7361,
           "maxPain": 7291,
-          "precio": 7204,
+          "precio": 7233,
           "putWall": 7311
         },
         "maxPain": 728,
@@ -564,13 +522,13 @@
             "putWall": 7061
           },
           "maxPain": 728,
-          "pcrOI": 1.72,
+          "pcrOI": 1.62,
           "putWall": 705,
           "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-07",
-        "pcrOI": 1.38,
-        "precio": 719.24,
+        "pcrOI": 1.28,
+        "precio": 722.18,
         "putWall": 730,
         "ratioFecha": "2026-12-08",
         "ratioIndice": 10.0157,
@@ -578,42 +536,42 @@
         "vencimientoCercano": "2026-12-09"
       },
       "id": "SPX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA y se vuelve más negativa (GEX -5,8 mil M$ por 1 %, desde -4,91), con call wall (7.512), put wall (7.311) y gamma flip (7.363) sin cambios; max pain se mantiene en 7.291. El S&P 500 ronda los 7.204 puntos tras la subida de tipos de la Fed (25 pb, al 4,00-4,25 %, con dot plot de dos subidas más en 2027) y sigue por DEBAJO de su put wall; la rueda de prensa de Warsh empieza a las 19:30 UTC y el IPC de noviembre de mañana sigue siendo el otro gran catalizador.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA pero algo menos negativa (GEX -5,43 mil M$ por 1 %, antes -5,96), con call wall (7.512), put wall (7.311) y gamma flip (7.361) prácticamente sin cambios; max pain se mantiene en 7.291. El S&P 500 ronda los 7.233 puntos, por debajo de su put wall pero rebotando desde los 7.198 de la lectura anterior tras la rueda de prensa de Kevin Warsh; el IPC de noviembre de mañana (13:30 UTC) sigue siendo el próximo gran catalizador.",
       "levels": {
         "callWall": 7512,
-        "gammaFlip": 7363,
+        "gammaFlip": 7361,
         "maxPain": 7291,
         "putWall": 7311
       },
       "name": "S&P 500",
-      "netGex": "negativa (-5,8 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-07)",
-      "precio": 7204,
+      "netGex": "negativa (-5,43 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-07)",
+      "precio": 7233,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -24,
+      "score": -26,
       "sesgo": "bajista",
-      "spot": 7204
+      "spot": 7233
     },
     {
-      "changeNote": "en vivo (estimado), hacia las 20:20 Canarias: el Nasdaq 100 ronda los 26.591 tras la decisión de la Fed, aún positivo en el día (+0,5 %); Wall Street flaquea tras la decisión (Yahoo Finance)",
-      "changePct": 0.53,
+      "changeNote": "en vivo (estimado desde QQQ), hacia las 21:15 Canarias: el Nasdaq 100 ronda los 26.735, rebotando desde los 26.576 de hace media hora, aunque CNBC sitúa la caída del Nasdaq Composite en la sesión en hasta un 0,6% frente al cierre del martes",
+      "changePct": 0.16,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,26 mil M$ por 1 % (antes -1,97, más negativo), con 1.707 contratos de OI (OI del 7-dic).",
-        "Call wall en 27.928 y put wall en 26.695 sin cambios; el gamma flip sube a 27.505 (antes 27.397) y max pain se mantiene en 27.024.",
-        "El Nasdaq 100 (≈26.591) vuelve a caer por DEBAJO de su put wall (26.695) tras la subida de tipos de la Fed.",
-        "Put/call OI sube a 1,56 (antes 1,39); el 0DTE de hoy sube a 1,02 (antes 0,96), con call wall 27.106, put wall 26.490 y max pain 27.024."
+        "Régimen de gamma NEGATIVO: GEX total -2,00 mil M$ por 1 % (antes -2,36, algo menos negativo), con 1.742 contratos de OI (OI del 7-dic).",
+        "Call wall en 27.928 y put wall en 26.695 sin cambios; gamma flip baja a 27.380 (antes 27.505) y max pain se mantiene en 27.024.",
+        "El Nasdaq 100 (≈26.735) rebota por encima de su put wall (26.695) tras la rueda de prensa de Warsh, aunque sigue por debajo de su gamma flip (27.380).",
+        "Put/call OI en 1,39 (antes 1,58); el 0DTE de hoy baja a 0,96 (antes 1,03), con call wall 27.106 y put wall 26.490, y max pain en 27.024."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1707,
+        "contratos": 1742,
         "etf": "QQQ",
-        "gammaFlip": 669.7,
-        "gexTotal": -2.26,
+        "gammaFlip": 666.67,
+        "gexTotal": -2,
         "indice": {
           "callWall": 27928,
-          "gammaFlip": 27505,
+          "gammaFlip": 27380,
           "maxPain": 27024,
-          "precio": 26591,
+          "precio": 26735,
           "putWall": 26695
         },
         "maxPain": 658,
@@ -630,13 +588,13 @@
             "putWall": 26490
           },
           "maxPain": 658,
-          "pcrOI": 1.02,
+          "pcrOI": 0.96,
           "putWall": 645,
           "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-07",
-        "pcrOI": 1.56,
-        "precio": 647.46,
+        "pcrOI": 1.39,
+        "precio": 650.96,
         "putWall": 650,
         "ratioFecha": "2026-12-08",
         "ratioIndice": 41.07,
@@ -644,25 +602,25 @@
         "vencimientoCercano": "2026-12-09"
       },
       "id": "NDX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA y se vuelve más negativa (GEX -2,26 mil M$ por 1 %, desde -1,97), con call wall (27.928) y put wall (26.695) sin cambios y el gamma flip subiendo a 27.505 (desde 27.397); max pain se mantiene en 27.024. El Nasdaq 100 ronda los 26.591 puntos y vuelve a quedar por debajo de su put wall tras la subida de tipos de la Fed (25 pb, dot plot de dos subidas más en 2027); la rueda de prensa de Warsh (19:30 UTC) y el IPC subyacente de mañana son los próximos catalizadores.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA pero algo menos negativa (GEX -2,00 mil M$ por 1 %, antes -2,36), con call wall (27.928) y put wall (26.695) sin cambios y gamma flip bajando a 27.380 (antes 27.505); max pain se mantiene en 27.024. El Nasdaq 100 ronda los 26.735 puntos, recuperando su put wall tras la rueda de prensa de Kevin Warsh, con el IPC subyacente de mañana (previsto 2,9 % a/a) como próximo catalizador.",
       "levels": {
         "callWall": 27928,
-        "gammaFlip": 27505,
+        "gammaFlip": 27380,
         "maxPain": 27024,
         "putWall": 26695
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-2,26 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
-      "precio": 26591,
+      "netGex": "negativa (-2,00 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
+      "precio": 26735,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -22,
+      "score": -24,
       "sesgo": "bajista",
-      "spot": 26591
+      "spot": 26735
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-09T19:06:35Z",
+    "actualizado": "2026-12-09T20:07:38Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -674,7 +632,7 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, sin cambios. El uso del repo permanente baja a 5 millones $ (RRP 281 millones $ el 9 de diciembre), sin señales de tensión de caja; próxima publicación del balance (H.4.1), jueves 10 de diciembre a las 22:30 (Canarias).",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $, sin cambios. El uso del repo permanente se mantiene en 5 millones $ (RRP 281 millones $ el 9 de diciembre), sin señales de tensión de caja; próxima publicación del balance (H.4.1), hoy jueves 10 de diciembre a las 22:30 (Canarias).",
     "neta": 5774.2,
     "repo": 0.005,
     "repoFecha": "2026-12-09",
@@ -797,6 +755,38 @@
   "noticias": [
     {
       "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "CNBC",
+      "impacto": "alto",
+      "resumen": "El S&P 500 cede hasta un 0,7 % y el Nasdaq Composite un 0,6 % en la sesión de tarde tras la Fed, aunque los rendimientos a largo plazo bajan ante la esperanza de que la subida frene la inflación.",
+      "titular": "Wall Street amplía caídas por la tarde tras la subida de tipos de la Fed",
+      "ts": "2026-12-09T20:00:00Z",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "alcista",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "MPA Magazine",
+      "impacto": "alto",
+      "resumen": "En su rueda de prensa tras la subida de tipos, el presidente de la Fed Kevin Warsh señala que la inflación PCE interanual está en 3,8% (subyacente 3,3%) y reitera que sigue siendo demasiado alta, reafirmando el tono duro del dot plot.",
+      "titular": "Warsh dice en rueda de prensa que la inflación PCE (3,8%) 'sigue siendo demasiado alta'",
+      "ts": "2026-12-09T19:30:00Z",
+      "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fed-live-blog-all-the-latest-from-the-central-banks-december-decision/600472"
+    },
+    {
+      "activos": {
         "BTC": "alcista",
         "EURUSD": "bajista",
         "NQ": "bajista",
@@ -893,10 +883,26 @@
     },
     {
       "activos": {
-        "BTC": "neutral",
+        "BTC": "bajista",
         "EURUSD": "neutral",
         "NQ": "bajista",
         "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "bajista"
+      },
+      "fuente": "Bloomberg (vía Mitrade)",
+      "impacto": "medio",
+      "resumen": "Un analista de Bloomberg advierte de que una corrección adicional del bitcoin podría arrastrar también al oro y a la renta variable si se acelera la salida de liquidez especulativa.",
+      "titular": "Un analista de Bloomberg avisa de que el bitcoin podría arrastrar también al oro y las bolsas",
+      "ts": "2026-12-09T11:23:00Z",
+      "url": "https://www.mitrade.com/au/insights/commodity-analysis/precious-metal/beincrypto-BTCUSDXAUUSD-202612091123"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "neutral",
         "WTI": "neutral",
         "XAU": "neutral"
       },
@@ -986,95 +992,55 @@
       "titular": "La Fed de Atlanta recorta su previsión de PIB del 4T a 1,6 % desde el 3,1 % anterior",
       "ts": "2026-12-09T08:45:00Z",
       "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--market-looking-for-fed-hike-late-today--9-december-2026-09122026"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "alcista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "FinScans",
-      "impacto": "medio",
-      "resumen": "El EUR/USD supera la resistencia técnica de 1,0875 $ mientras el mercado espera la decisión de la Fed de esta tarde.",
-      "titular": "El euro rompe al alza la resistencia de 1,0875 $ y busca ampliar la recuperación",
-      "ts": "2026-12-09T07:00:00Z",
-      "url": "https://finscans.com/news/2026/12/09/eurusd-eyes-further-recovery-after-breaking-10875-resistance"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Squawk News",
-      "impacto": "medio",
-      "resumen": "S&P 500 -0,55 % y Nasdaq 100 -0,96 % en los futuros, con el Nikkei y el Kospi cayendo más de un 1 %, ante la decisión de tipos de las 19:00 UTC.",
-      "titular": "Los futuros de EE. UU. amplían su caída en la sesión asiática horas antes de la Fed",
-      "ts": "2026-12-09T05:30:00Z",
-      "url": "https://squawknews.com/news/1032297-asian-session-market-picture-s-and-p-500-0-55-nasdaq-100-0-96-usd-jpy-0-09-wti-0-11-18"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Stock market today: Live updates",
-      "impacto": "medio",
-      "resumen": "El Kospi y el Nikkei caen más de un 1 % y los futuros del S&P 500 y el Nasdaq 100 fluctúan entre planos y bajistas (hasta -1,1 % según la fuente) antes del anuncio de tipos de las 19:00 UTC.",
-      "titular": "Los futuros de EE. UU. oscilan mixtos y Asia cae con fuerza horas antes de la decisión de la Fed",
-      "ts": "2026-12-09T05:00:00Z",
-      "url": "https://www.wol.com/2026/12/09/stock-market-today-live-updates-12/"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,72.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.712"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,72.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.061"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,72.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.291"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,02.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "27.106"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,02.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "26.490"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,02.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "27.024"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 9 de diciembre (base open interest). El S&P 500 (≈7.204) cae por debajo de su put wall 0DTE (7.061) hacia su max pain (7.291), con el put/call OI subiendo a 1,72. El Nasdaq 100 (≈26.591) se mantiene por encima de su put wall 0DTE (26.490), con el put/call OI en 1,02: la Fed ya ha subido tipos (25 pb) y la rueda de prensa de Warsh empieza a las 19:30 UTC."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 9 de diciembre (base open interest). El S&P 500 (≈7.233) sigue entre su put wall 0DTE (7.061) y su max pain (7.291), con el put/call OI bajando a 1,62 (antes 1,73). El Nasdaq 100 (≈26.735) se mantiene por encima de su put wall 0DTE (26.490) y cerca de su max pain (27.024), con el put/call OI bajando a 0,96 (antes 1,03): ambos índices rebotan tras la rueda de prensa de Warsh."
   },
   "politica": {
-    "actualizado": "2026-12-09T19:20:14Z",
-    "ajuste": -18,
+    "actualizado": "2026-12-09T19:48:30.000Z",
+    "ajuste": -19,
     "declaraciones": [
+      {
+        "dicho": "En rueda de prensa dice que la inflación PCE (3,8%, subyacente 3,3%) 'sigue siendo demasiado alta'.",
+        "efecto": "bajista",
+        "fuente": "MPA Magazine",
+        "quien": "Kevin Warsh",
+        "ts": "2026-12-09T19:30:00Z",
+        "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fed-live-blog-all-the-latest-from-the-central-banks-december-decision/600472"
+      },
       {
         "dicho": "El FOMC sube tipos 25 pb al 4,00-4,25 % (unánime) y proyecta dos subidas más en 2027 (mediana 4,6 %).",
         "efecto": "bajista",
@@ -1100,14 +1066,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-09/lagarde-says-measured-response-on-rates-has-ecb-in-good-position"
       },
       {
-        "dicho": "Dice que Warsh solo le llamó \"para saludar\", tras la presión por email de su asesora para bajar tipos.",
-        "efecto": "mixto",
-        "fuente": "CNBC",
-        "quien": "Trump",
-        "ts": "2026-12-08T22:00:00Z",
-        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
-      },
-      {
         "dicho": "Anuncia la 'Operación Economic Outcast': más sanciones financieras a Irán junto a varios países.",
         "efecto": "bajista",
         "fuente": "U.S. Treasury",
@@ -1117,7 +1075,7 @@
       }
     ],
     "efecto": "bajista",
-    "lectura": "La Fed de Kevin Warsh sube tipos al 4,00-4,25 % por unanimidad y proyecta dos subidas más en 2027 (mediana 4,6 %), confirmando el tono duro pese a la presión de Trump por bajar tipos; Lagarde mantiene el tono medido del BCE de cara al 17 de diciembre.",
+    "lectura": "La Fed de Kevin Warsh sube tipos al 4,00-4,25 % por unanimidad y, en su rueda de prensa, insiste en que la inflación PCE (3,8 % interanual, subyacente 3,3 %) sigue siendo 'demasiado alta', reafirmando el dot plot de dos subidas más en 2027 pese a la presión de Trump por bajar tipos; Lagarde mantiene el tono medido del BCE de cara al 17 de diciembre.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -1130,10 +1088,10 @@
       {
         "cargo": "Presidente de la Fed",
         "efecto": "bajista",
-        "postura": "Sube tipos 25 pb al 4,00-4,25 % (unánime) y su dot plot proyecta dos subidas más en 2027 (mediana 4,6 %).",
+        "postura": "Sube tipos 25 pb al 4,00-4,25% y dice en rueda de prensa que la inflación PCE (3,8%) 'sigue siendo demasiado alta'.",
         "quien": "Kevin Warsh",
-        "ts": "2026-12-09T19:00:00Z",
-        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        "ts": "2026-12-09T19:30:00Z",
+        "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/fed-live-blog-all-the-latest-from-the-central-banks-december-decision/600472"
       },
       {
         "cargo": "Secretario del Tesoro de EE. UU.",
@@ -1169,59 +1127,59 @@
       }
     ]
   },
-  "resumen": "Son las 19:20 UTC (20:20 en Canarias, 14:20 en Nueva York) del miércoles 9 de diciembre de 2026: la Fed de Kevin Warsh ha subido tipos 25 pb hasta el 4,00-4,25 % (por unanimidad) y su nuevo dot plot proyecta dos subidas más en 2027 (mediana 4,6 %); la rueda de prensa de Warsh empieza a las 19:30 UTC. Wall Street flaquea tras el anuncio: el S&P 500 ronda los 7.204 puntos (prácticamente plano en el día) y el Nasdaq 100 los 26.591 (+0,5 %), mientras el bitcoin supera los 50.000 $. La gamma de ambos índices sigue en régimen negativo y se vuelve algo más negativa. El IPC de noviembre de mañana jueves es el próximo gran catalizador.",
+  "resumen": "Son las 20:15 UTC (21:15 en Canarias, 15:15 en Nueva York) del miércoles 9 de diciembre de 2026: tras la rueda de prensa de Kevin Warsh (inflación PCE 3,8 %, 'sigue siendo demasiado alta'), Wall Street amplía caídas por la tarde según CNBC (S&P 500 hasta -0,7 %, Nasdaq Composite hasta -0,6 %), aunque los rendimientos a largo plazo bajan. El S&P 500 ronda los 7.233 puntos y el Nasdaq 100 los 26.735, ambos rebotando ligeramente frente a la lectura de hace media hora. La gamma de ambos índices sigue en régimen negativo pero algo menos negativo que antes. El oro se mantiene cerca de 3.800 $ y el bitcoin por encima de 48.000 $, aunque un analista de Bloomberg advierte de riesgo de caída conjunta de bitcoin, oro y bolsas. El IPC de noviembre de mañana jueves (13:30 UTC) sigue siendo el próximo gran catalizador.",
   "semana": {
     "activos": [
       {
-        "cambio": "Baja ligeramente a 11: la Fed sube tipos en línea (25 pb, al 4,00-4,25 %) pero el dot plot confirma dos subidas más en 2027, un tono algo más duro de lo ya descontado.",
-        "expectativa": "El IPC general de mañana jueves sigue siendo el dato clave: consenso en 3,8 % a/a (desde 4,0 %), con riesgo a la baja hacia 3,7 % por la caída de la gasolina, y 0,2 % m/m (con riesgo hacia 0,0 %/-0,1 %). Una sorpresa a la baja reforzaría el sesgo alcista, mientras una lectura del dot plot más dura de lo esperado o una sorpresa al alza en el IPC son el principal riesgo contrario.",
+        "cambio": "Baja a 10 (desde 27 al inicio de semana, 11 en la última lectura): la Fed ya ha subido tipos como se esperaba, pero Warsh refuerza el tono duro en rueda de prensa insistiendo en que la inflación 'sigue siendo demasiado alta'.",
+        "expectativa": "El IPC general de mañana jueves sigue siendo el dato clave: consenso en 3,8 % a/a (desde 4,0 %), con riesgo a la baja hacia 3,7 % por la caída de la gasolina, y 0,2 % m/m (con riesgo hacia 0,0 %/-0,1 %). Una sorpresa a la baja reforzaría el sesgo alcista, mientras el tono ya duro de Warsh y una sorpresa al alza en el IPC son el principal riesgo contrario.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana favorece algo a un dólar más débil (balance -40, esperado -47), pero la Fed de Kevin Warsh ya ha subido tipos (25 pb, al 4,00-4,25 %, por unanimidad) con un dot plot que proyecta dos subidas más en 2027 (mediana 4,6 %), un mensaje algo más duro de lo ya descontado. La gamma de hoy sigue negativa y se vuelve más negativa (-5,8 mil M$ por 1 %), con el S&P 500 (≈7.204) cotizando por debajo de su put wall (7.311). La liquidez neta volvió a caer la semana pasada (-55.500 millones $) y la presión de Bessent sobre Irán sigue siendo un lastre de fondo.",
-        "score": 11,
+        "narrativa": "El calendario de esta semana favorece algo a un dólar más débil (balance -40, esperado -47), pero la Fed de Kevin Warsh ya ha subido tipos (25 pb, al 4,00-4,25 %, por unanimidad) con un dot plot que proyecta dos subidas más en 2027, y en su rueda de prensa reforzó el tono duro sobre la inflación (PCE 3,8 %). La gamma de hoy sigue negativa y algo más negativa (-5,96 mil M$ por 1 %), con el S&P 500 (≈7.198) cotizando por debajo de su put wall (7.311). La liquidez neta volvió a caer la semana pasada (-55.500 millones $) y la presión de Bessent sobre Irán sigue siendo un lastre de fondo.",
+        "score": 10,
         "scoreInicial": 27,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja ligeramente a 9: el mismo mensaje de la Fed (25 pb, dot plot con dos subidas más en 2027) añade algo de presión sobre el Nasdaq.",
+        "cambio": "Baja a 8 (desde 23 al inicio de semana, 9 en la última lectura): el tono duro de Warsh en rueda de prensa añade algo más de presión sobre el Nasdaq.",
         "expectativa": "El IPC subyacente de mañana (previsto 2,9 % a/a, al alza desde 2,6 %) es el catalizador clave que queda esta semana; una sorpresa dovish aliviaría la presión, mientras nuevas dudas sobre el gasto en IA o una escalada arancelaria con China serían el principal riesgo bajista.",
         "id": "NQ",
-        "narrativa": "El sesgo mecánico del calendario es igual al del S&P 500 (balance -40, esperado -47). La Fed de Kevin Warsh ya ha subido tipos (25 pb, por unanimidad) con un dot plot que proyecta dos subidas más en 2027, un mensaje algo más duro de lo descontado. Su gamma de hoy (-2,26 mil M$ por 1 %) deja al índice (≈26.591) de nuevo por debajo de su put wall (26.695). El Nasdaq añade el riesgo específico de los semiconductores y la tensión comercial con China sigue siendo un lastre de fondo.",
-        "score": 9,
+        "narrativa": "El sesgo mecánico del calendario es igual al del S&P 500 (balance -40, esperado -47). La Fed de Kevin Warsh ya ha subido tipos (25 pb, por unanimidad) con un dot plot que proyecta dos subidas más en 2027, y en rueda de prensa insistió en que la inflación sigue siendo demasiado alta. Su gamma de hoy (-2,36 mil M$ por 1 %) deja al índice (≈26.576) por debajo de su put wall (26.695). El Nasdaq añade el riesgo específico de los semiconductores y la tensión comercial con China sigue siendo un lastre de fondo.",
+        "score": 8,
         "scoreInicial": 23,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja ligeramente a 29: la confirmación de la subida de tipos y el tono duro del dot plot pesan algo sobre el oro, que se mantiene con sesgo alcista.",
-        "expectativa": "Un IPC suave el jueves reforzaría el sesgo alcista al debilitar al dólar; una sorpresa al alza en inflación combinada con el tono ya duro de la Fed sería el principal riesgo bajista para el oro esta semana.",
+        "cambio": "Sube ligeramente a 30 (desde 59 al inicio de semana, 29 en la última lectura): el oro se mantiene cerca de 3.800 $ pese al tono duro de Warsh, sostenido por la demanda de refugio.",
+        "expectativa": "Un IPC suave el jueves reforzaría el sesgo alcista al debilitar al dólar; una sorpresa al alza en inflación combinada con el tono ya duro de Warsh sería el principal riesgo bajista para el oro esta semana.",
         "id": "XAU",
-        "narrativa": "El oro combina un calendario que favorece algo a un dólar más débil con la demanda de refugio por la escalada en el estrecho de Ormuz, reforzada por las sanciones de Bessent a Irán ('Operación Economic Outcast'). La Fed de Kevin Warsh ya ha subido tipos (25 pb) con un dot plot que proyecta dos subidas más en 2027, y el guiño de Ueda a una subida del Banco de Japón el 17-18 de diciembre limita el margen alcista, pero el oro se mantiene cerca de 3.800 $.",
-        "score": 29,
+        "narrativa": "El oro combina un calendario que favorece algo a un dólar más débil con la demanda de refugio por la escalada en el estrecho de Ormuz, reforzada por las sanciones de Bessent a Irán ('Operación Economic Outcast'). La Fed de Kevin Warsh ya ha subido tipos (25 pb) y en rueda de prensa reafirmó el tono duro sobre la inflación, y el guiño de Ueda a una subida del Banco de Japón el 17-18 de diciembre limita el margen alcista, pero el oro se mantiene cerca de 3.800 $.",
+        "score": 30,
         "scoreInicial": 59,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Sube a 14: el bitcoin supera los 50.000 $ pese a la subida de tipos de la Fed, divergiendo de la caída de las bolsas.",
-        "expectativa": "El calendario macro pesa poco; lo decisivo sigue siendo si el rebote técnico se sostiene sin nuevas noticias de seguridad cuántica, y cómo digiere el mercado el tono del dot plot de la Fed en las próximas horas.",
+        "cambio": "Sube a 15 (desde 32 al inicio de semana, 14 en la última lectura): el bitcoin se mantiene por encima de 50.000 $ pese al tono duro de Warsh, divergiendo de la caída de las bolsas.",
+        "expectativa": "El calendario macro pesa poco; lo decisivo sigue siendo si el rebote técnico se sostiene sin nuevas noticias de seguridad cuántica, y cómo digiere el mercado el tono duro de la rueda de prensa de Warsh en las próximas horas.",
         "id": "BTC",
-        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar ofrece un contexto de fondo algo menos desfavorable que a principios de semana. Domina la continuidad del rebote: el bitcoin supera los 50.000 $ pese a que la Fed de Kevin Warsh ya ha subido tipos (25 pb) con un dot plot que proyecta dos subidas más en 2027, una divergencia frente a la caída de las bolsas que mantiene el sesgo en zona neutral.",
-        "score": 14,
+        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar ofrece un contexto de fondo algo menos desfavorable que a principios de semana. Domina la continuidad del rebote: el bitcoin se mantiene por encima de 50.000 $ pese a que la Fed de Kevin Warsh ya ha subido tipos (25 pb) y reafirmado el tono duro en rueda de prensa, una divergencia frente a la caída de las bolsas que mantiene el sesgo ligeramente alcista.",
+        "score": 15,
         "scoreInicial": 32,
-        "sesgo": "neutral"
+        "sesgo": "alcista"
       },
       {
-        "cambio": "Baja a 0: el dólar se refuerza tras la subida de tipos y el tono duro del dot plot de la Fed.",
-        "expectativa": "Un IPC de EE. UU. suave combinado con un tono más duro de Lagarde de cara al 17-dic sería lo más alcista para el par; una lectura muy hawkish del dot plot de hoy o más datos alemanes débiles serían el principal riesgo bajista.",
+        "cambio": "Baja a -1 (desde 25 al inicio de semana, 0 en la última lectura): el dólar se refuerza tras el tono duro de Warsh en rueda de prensa.",
+        "expectativa": "Un IPC de EE. UU. suave combinado con un tono más duro de Lagarde de cara al 17-dic sería lo más alcista para el par; una lectura muy hawkish de Warsh o más datos alemanes débiles serían el principal riesgo bajista.",
         "id": "EURUSD",
-        "narrativa": "El balance del calendario sigue casi neutro para el euro frente al dólar (euro -64, muy débil por la debilidad industrial alemana y el hundimiento del Sentix). La Fed de Kevin Warsh ya ha subido tipos (25 pb) con un dot plot que proyecta dos subidas más en 2027, lo que refuerza al dólar, mientras Lagarde reafirma un tono medido pese a la probable subida del BCE el 17-dic. El par se mantiene en torno a 1,086 $.",
-        "score": 0,
+        "narrativa": "El balance del calendario sigue casi neutro para el euro frente al dólar (euro -64, muy débil por la debilidad industrial alemana y el hundimiento del Sentix). La Fed de Kevin Warsh ya ha subido tipos (25 pb) y en rueda de prensa reafirmó el tono duro sobre la inflación, lo que refuerza al dólar, mientras Lagarde reafirma un tono medido pese a la probable subida del BCE el 17-dic. El par se mantiene en torno a 1,086-1,088 $.",
+        "score": -1,
         "scoreInicial": 25,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sin cambios relevantes, en 6: el WTI se mantiene en torno a 82,5 $.",
+        "cambio": "Sin cambios relevantes, en 6: el WTI se mantiene en torno a 82,3 $.",
         "expectativa": "Mientras el mercado siga restando peso a la prima geopolítica, el exceso de oferta dominará; una desescalada clara en Ormuz o un IPC muy frío en EE. UU. podrían mover el precio en direcciones opuestas.",
         "id": "WTI",
-        "narrativa": "El petróleo entra con un calendario que pesa algo más a favor del riesgo alcista que a principios de semana (balance del dólar -40), con el IPC del jueves como referencia. El factor dominante sigue siendo que el mercado resta importancia a la escalada en el estrecho de Ormuz y a la presión de sanciones de Bessent sobre Irán, ante las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+. El WTI cotiza en torno a 82,5 $, prácticamente sin cambios.",
+        "narrativa": "El petróleo entra con un calendario que pesa algo más a favor del riesgo alcista que a principios de semana (balance del dólar -40), con el IPC del jueves como referencia. El factor dominante sigue siendo que el mercado resta importancia a la escalada en el estrecho de Ormuz y a la presión de sanciones de Bessent sobre Irán, ante las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+. El WTI cotiza en torno a 82,3 $, prácticamente sin cambios.",
         "score": 6,
         "scoreInicial": 44,
         "sesgo": "neutral"
@@ -1236,7 +1194,7 @@
         "WTI": 20,
         "XAU": 40
       },
-      "actualizado": "2026-12-09T19:20:14Z",
+      "actualizado": "2026-12-09T19:48:30.000Z",
       "dolar": -40,
       "dolarEsperado": -47,
       "euro": -64
@@ -1289,7 +1247,7 @@
         "fecha": "2026-12-09",
         "horaUtc": "19:00",
         "impacto": "alto",
-        "lectura": "Sube en línea con lo esperado (25 pb, unánime) pero el dot plot proyecta dos subidas más en 2027 (mediana 4,6 %), confirmando el tono duro.",
+        "lectura": "Sube en línea con lo esperado (25 pb, unánime) pero el dot plot proyecta dos subidas más en 2027 (mediana 4,6 %); en rueda de prensa Warsh insistió en que la inflación PCE (3,8 %) sigue siendo demasiado alta, confirmando el tono duro.",
         "ocurrido": true,
         "pais": "EE. UU.",
         "previsto": "sin consenso (mercado: 98,5 % Kalshi / ≈95-96 % CME FedWatch, prob. de subida de 25 pb a 4,00-4,25%)"
@@ -1398,5 +1356,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-09T19:20:14Z"
+  "updatedAt": "2026-12-09T20:15:24Z"
 }
