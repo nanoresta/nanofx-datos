@@ -344,9 +344,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-09T16:03:19Z",
+    "actualizado": "2026-12-09T17:04:27Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos hoy, miércoles 9 de diciembre (decisión a las 19:00 UTC), se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 tampoco varía (97,5 %, tasa implícita 4,24 %).",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos hoy, miércoles 9 de diciembre (decisión a las 19:00 UTC), se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 tampoco varía de forma relevante (97,5 %, tasa implícita 4,23 %, antes 4,24 %).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -360,7 +360,7 @@
         "fecha": "2027-01-27",
         "mantener": 0.5,
         "subir": 97.5,
-        "tasaImplicita": 4.24
+        "tasaImplicita": 4.23
       },
       {
         "bajar": 3,
@@ -528,25 +528,25 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 17:15 Canarias: el S&P 500 ronda los 7.260 puntos (+0,1 %), girando al alza tras la apertura negativa, a menos de 3 horas de la decisión de la Fed (19:00 UTC)",
-      "changePct": 0.1,
+      "changeNote": "en vivo, 18:15 Canarias: el S&P 500 ronda los 7.242 puntos (+0,45 %), a menos de 2 horas de la decisión de la Fed (19:00 UTC)",
+      "changePct": 0.45,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -4,16 mil M$ por 1 % (antes -4,4, algo menos negativo), con 1.730 contratos de OI (OI del 7-dic).",
-        "Call wall en 7.512, put wall en 7.311 (antes 7.312) y gamma flip en 7.363, prácticamente sin cambios; max pain baja a 7.291 (antes 7.292).",
-        "El S&P 500 (≈7.260) sigue por DEBAJO de su put wall (7.311) y de su gamma flip (7.363): la fragilidad técnica se mantiene a menos de 3 horas de la Fed.",
-        "Put/call OI en 1,23 (antes 1,25); el 0DTE de hoy mantiene call wall 7.712 y put wall 7.061, con max pain 7.291 y put/call OI 1,61."
+        "Régimen de gamma NEGATIVO: GEX total -4,85 mil M$ por 1 % (antes -4,16, más negativo), con 1.730 contratos de OI (OI del 7-dic).",
+        "Call wall en 7.512, put wall en 7.311 y gamma flip en 7.365 (antes 7.363), sin cambios relevantes; max pain se mantiene en 7.291.",
+        "El S&P 500 (≈7.242) sigue por DEBAJO de su put wall (7.311) y de su gamma flip (7.365): la fragilidad técnica se mantiene a menos de 2 horas de la Fed.",
+        "Put/call OI sube a 1,28 (antes 1,23); el 0DTE de hoy mantiene call wall 7.712 y put wall 7.061, con max pain 7.291 y put/call OI subiendo a 1,62 (antes 1,61)."
       ],
       "gex": {
         "callWall": 750,
         "contratos": 1730,
         "etf": "SPY",
-        "gammaFlip": 735.15,
-        "gexTotal": -4.16,
+        "gammaFlip": 735.32,
+        "gexTotal": -4.85,
         "indice": {
           "callWall": 7512,
-          "gammaFlip": 7363,
+          "gammaFlip": 7365,
           "maxPain": 7291,
-          "precio": 7260,
+          "precio": 7242,
           "putWall": 7311
         },
         "maxPain": 728,
@@ -563,13 +563,13 @@
             "putWall": 7061
           },
           "maxPain": 728,
-          "pcrOI": 1.61,
+          "pcrOI": 1.62,
           "putWall": 705,
           "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-07",
-        "pcrOI": 1.23,
-        "precio": 724.87,
+        "pcrOI": 1.28,
+        "precio": 723.02,
         "putWall": 730,
         "ratioFecha": "2026-12-08",
         "ratioIndice": 10.0157,
@@ -577,42 +577,42 @@
         "vencimientoCercano": "2026-12-09"
       },
       "id": "SPX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -4,16 mil M$ por 1 %, algo menos negativa que -4,4), con call wall (7.512), put wall (7.311) y gamma flip (7.363) prácticamente sin cambios; max pain baja a 7.291. El S&P 500 ronda los 7.260 puntos (girando al alza tras la apertura) y sigue por DEBAJO de su put wall: la fragilidad técnica se mantiene a menos de 3 horas de la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida, 19:00 UTC) y de su rueda de prensa (19:30 UTC); el IPC de noviembre de mañana sigue siendo el otro gran catalizador de la semana.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA y se vuelve algo más negativa (GEX -4,85 mil M$ por 1 %, desde -4,16), con call wall (7.512), put wall (7.311) y gamma flip (7.365) prácticamente sin cambios; max pain se mantiene en 7.291. El S&P 500 ronda los 7.242 puntos (+0,45 %) y sigue por DEBAJO de su put wall: la fragilidad técnica se mantiene a menos de 2 horas de la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida, 19:00 UTC) y de su rueda de prensa (19:30 UTC); el IPC de noviembre de mañana sigue siendo el otro gran catalizador de la semana.",
       "levels": {
         "callWall": 7512,
-        "gammaFlip": 7363,
+        "gammaFlip": 7365,
         "maxPain": 7291,
         "putWall": 7311
       },
       "name": "S&P 500",
-      "netGex": "negativa (-4,16 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-07)",
-      "precio": 7260,
+      "netGex": "negativa (-4,85 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-07)",
+      "precio": 7242,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -22,
       "sesgo": "bajista",
-      "spot": 7260
+      "spot": 7242
     },
     {
-      "changeNote": "en vivo, 17:15 Canarias: el Nasdaq 100 ronda los 26.845 puntos (+0,1 %), girando al alza con el resto del mercado, a menos de 3 horas de la decisión de la Fed",
-      "changePct": 0.1,
+      "changeNote": "en vivo, 18:15 Canarias: el Nasdaq 100 ronda los 26.730 puntos (+1,06 %), recortando parte de la caída de ayer, a menos de 2 horas de la decisión de la Fed",
+      "changePct": 1.06,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -1,41 mil M$ por 1 % (antes -1,89, mejora), con 1.775 contratos de OI (OI del 7-dic).",
-        "Call wall en 27.928, put wall en 26.695 y max pain en 27.024, sin cambios; gamma flip baja a 27.322 (antes 27.407).",
-        "El Nasdaq 100 (≈26.845) se mantiene por ENCIMA de su put wall (26.695) y se acerca a su gamma flip (27.322).",
-        "Put/call OI en 1,25 (antes 1,39); el 0DTE de hoy baja a 0,82 (antes 0,96), con call wall 27.106, put wall 26.490 y max pain 27.024."
+        "Régimen de gamma NEGATIVO: GEX total -1,92 mil M$ por 1 % (antes -1,41, algo más negativo), con 1.757 contratos de OI (OI del 7-dic).",
+        "Call wall en 27.928, put wall en 26.695 y max pain en 27.024, sin cambios; gamma flip sube a 27.408 (antes 27.322).",
+        "El Nasdaq 100 (≈26.730) se mantiene por ENCIMA de su put wall (26.695) pero se aleja de su gamma flip (27.408).",
+        "Put/call OI sube a 1,39 (antes 1,25); el 0DTE de hoy sube a 0,96 (antes 0,82), con call wall 27.106, put wall 26.490 y max pain 27.024."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1775,
+        "contratos": 1757,
         "etf": "QQQ",
-        "gammaFlip": 665.25,
-        "gexTotal": -1.41,
+        "gammaFlip": 667.36,
+        "gexTotal": -1.92,
         "indice": {
           "callWall": 27928,
-          "gammaFlip": 27322,
+          "gammaFlip": 27408,
           "maxPain": 27024,
-          "precio": 26845,
+          "precio": 26730,
           "putWall": 26695
         },
         "maxPain": 658,
@@ -629,13 +629,13 @@
             "putWall": 26490
           },
           "maxPain": 658,
-          "pcrOI": 0.82,
+          "pcrOI": 0.96,
           "putWall": 645,
           "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-07",
-        "pcrOI": 1.25,
-        "precio": 653.64,
+        "pcrOI": 1.39,
+        "precio": 650.83,
         "putWall": 650,
         "ratioFecha": "2026-12-08",
         "ratioIndice": 41.07,
@@ -643,21 +643,21 @@
         "vencimientoCercano": "2026-12-09"
       },
       "id": "NDX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA pero mejora algo (GEX -1,41 mil M$ por 1 %, desde -1,89), con call wall (27.928), put wall (26.695) y max pain (27.024) sin cambios; el gamma flip baja a 27.322 (desde 27.407). El Nasdaq 100 ronda los 26.845 puntos (+0,1 %) y se mantiene por encima de su put wall, con el put/call OI bajando a 1,25 (desde 1,39). Quedan menos de 3 horas para la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida) y su rueda de prensa; el IPC subyacente de mañana es el otro gran catalizador.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA y se vuelve algo más negativa (GEX -1,92 mil M$ por 1 %, desde -1,41), con call wall (27.928), put wall (26.695) y max pain (27.024) sin cambios; el gamma flip sube a 27.408 (desde 27.322). El Nasdaq 100 ronda los 26.730 puntos (+1,06 %) y se mantiene por encima de su put wall, con el put/call OI subiendo a 1,39 (desde 1,25). Quedan menos de 2 horas para la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida) y su rueda de prensa; el IPC subyacente de mañana es el otro gran catalizador.",
       "levels": {
         "callWall": 27928,
-        "gammaFlip": 27322,
+        "gammaFlip": 27408,
         "maxPain": 27024,
         "putWall": 26695
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-1,41 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
-      "precio": 26845,
+      "netGex": "negativa (-1,92 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
+      "precio": 26730,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -20,
       "sesgo": "bajista",
-      "spot": 26845
+      "spot": 26730
     }
   ],
   "liquidez": {
@@ -809,6 +809,22 @@
       "titular": "Wall Street gira al alza antes de la Fed; el bitcoin recupera los 50.000 $",
       "ts": "2026-12-09T15:30:00Z",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "alcista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "El EUR/USD cotiza cerca de 1,0883 $ (+0,14 %) y el índice dólar (DXY) retrocede a 104,62 mientras el mercado espera la decisión de tipos de las 19:00 UTC.",
+      "titular": "El euro se mantiene firme en 1,0883 $ con el dólar replegándose antes de la Fed",
+      "ts": "2026-12-09T14:25:00Z",
+      "url": "https://www.fxstreet.com/news/euro-holds-firm-as-traders-brace-for-fed-interest-rate-decision-202612091425"
     },
     {
       "activos": {
@@ -1017,58 +1033,42 @@
       "titular": "Bitcoin repunta hacia 47.700 $ tras un doble test de soporte en 46.300 $",
       "ts": "2026-12-09T02:58:00Z",
       "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-may-have-hit-cycle-bottom-as-capitulation-signals-reach-historic-extremes-k33-202612090258"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "alcista",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "FXStreet",
-      "impacto": "medio",
-      "resumen": "El EUR/USD se mueve en torno a 1,0860 $ mientras el índice dólar permanece firme cerca de su máximo de 21 meses (105,31) a la espera de la decisión de tipos.",
-      "titular": "El dólar se mantiene cerca de máximos de 21 meses; el euro cotiza plano ante la Fed",
-      "ts": "2026-12-09T00:31:00Z",
-      "url": "https://www.fxstreet.com/news/euro-flatlines-above-10850-as-traders-await-fed-rate-decision-202612090031"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,61.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.712"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,61.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.061"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,61.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,62.",
         "valor": "7.291"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,82.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "27.106"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,82.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "26.490"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,82.",
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,96.",
         "valor": "27.024"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 9 de diciembre (base open interest). El S&P 500 (≈7.260) cotiza entre su put wall 0DTE (7.061) y su max pain (7.291), con el put/call OI en 1,61. El Nasdaq 100 (≈26.845) se mantiene por encima de su put wall 0DTE (26.490), con el put/call OI bajando a 0,82 (antes 0,96): algo menos de presión vendedora en el 0DTE, a menos de 3 horas de la decisión de la Fed."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 9 de diciembre (base open interest). El S&P 500 (≈7.242) cotiza entre su put wall 0DTE (7.061) y su max pain (7.291), con el put/call OI subiendo a 1,62 (antes 1,61). El Nasdaq 100 (≈26.730) se mantiene por encima de su put wall 0DTE (26.490), con el put/call OI subiendo a 0,96 (antes 0,82): algo más de presión vendedora en el 0DTE, a menos de 2 horas de la decisión de la Fed."
   },
   "politica": {
     "actualizado": "2026-12-09T15:52:00Z",
@@ -1168,7 +1168,7 @@
       }
     ]
   },
-  "resumen": "Son las 16:15 UTC (17:15 en Canarias, 11:15 en Nueva York) del miércoles 9 de diciembre de 2026, a menos de 3 horas de la decisión de la Fed (19:00 UTC, rueda de prensa de Warsh a las 19:30 UTC); la probabilidad de subida se mantiene en el 98,5 % (Kalshi) / ≈94-96 % (CME FedWatch), sin cambios. Wall Street gira al alza tras la apertura: el S&P 500 ronda los 7.260 puntos (+0,1 %) y el Nasdaq 100 los 26.845 (+0,1 %). La gamma del vencimiento de hoy sigue negativa en ambos índices pero mejora algo (SPX -4,16 mil M$ por 1 %, desde -4,4; NDX -1,41, desde -1,89), aunque el S&P 500 sigue por debajo de su put wall (7.311). El bitcoin recupera los 50.000 $ (máximo intradía sobre 50.700 $, +5 % en 24 h) tras el rebote de esta madrugada; el oro y el petróleo se mantienen estables. Sin declaraciones políticas nuevas de peso desde la última hora: Trump sigue presionando por tipos más bajos y la Fed de Warsh permanece en blackout total antes de la decisión.",
+  "resumen": "Son las 17:15 UTC (18:15 en Canarias, 12:15 en Nueva York) del miércoles 9 de diciembre de 2026, a menos de 2 horas de la decisión de la Fed (19:00 UTC, rueda de prensa de Warsh a las 19:30 UTC); la probabilidad de subida se mantiene en el 98,5 % (Kalshi), sin cambios. Wall Street extiende el giro al alza: el S&P 500 ronda los 7.242 puntos (+0,45 %) y el Nasdaq 100 los 26.730 (+1,06 %), recuperando parte de la fuerte caída de ayer (-1,20 % y -1,7 % respectivamente, lastrada por Tesla y Nvidia). La gamma del vencimiento de hoy sigue negativa en ambos índices y se vuelve algo más negativa (SPX -4,85 mil M$ por 1 %, desde -4,16; NDX -1,92, desde -1,41), con el S&P 500 todavía por debajo de su put wall (7.311). El euro se mantiene firme en torno a 1,0883 $ (DXY ≈104,62) a la espera del anuncio. Sin declaraciones políticas nuevas de peso desde la última hora.",
   "semana": {
     "activos": [
       {
@@ -1394,5 +1394,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-09T16:20:00.000000Z"
+  "updatedAt": "2026-12-09T17:21:00.000000Z"
 }
