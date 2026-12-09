@@ -344,9 +344,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-09T14:01:04Z",
+    "actualizado": "2026-12-09T15:02:12Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos hoy, miércoles 9 de diciembre (decisión a las 19:00 UTC), se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios. Para enero de 2027 tampoco cambia (97,5 %, tasa implícita 4,24 %); la única variación es un ligero repunte en la probabilidad de subida de octubre de 2027, hasta el 85,0 % desde el 84,5 % anterior.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos hoy, miércoles 9 de diciembre (decisión a las 19:00 UTC), se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios respecto a la actualización anterior. Para la reunión de enero de 2027 tampoco varía (97,5 %, tasa implícita 4,24 %).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -516,12 +516,12 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 15:16 Canarias: los futuros ES ceden en torno a un 0,6 % antes de la decisión de la Fed (19:00 UTC), con el bono a 10 años retrocediendo a 4,98 %",
-      "changePct": -0.6,
+      "changeNote": "en vivo, 16:15 Canarias: el S&P 500 ronda los 7.231 puntos (-0,35 %) cerca de la apertura, a la espera de la decisión de la Fed (19:00 UTC)",
+      "changePct": -0.35,
       "claves": [
         "Régimen de gamma NEGATIVO: GEX total -4,63 mil M$ por 1 % (antes -4,83), con 1.631 contratos de OI (OI del 7-dic).",
         "Call wall en 7.512, put wall en 7.312 y gamma flip en 7.371 (antes 7.375); max pain en 7.292.",
-        "Los futuros ES (≈7.247) cotizan por DEBAJO del gamma flip (7.371), a unas 5 horas de la decisión de la Fed.",
+        "El S&P 500 (≈7.231) cotiza por DEBAJO del gamma flip (7.371), a unas 4 horas de la decisión de la Fed.",
         "Put/call OI en 1,25 (antes 1,28); el 0DTE de hoy mantiene call wall 7.712, put wall 7.061, max pain 7.292, put/call OI 1,61."
       ],
       "gex": {
@@ -565,7 +565,7 @@
         "vencimientoCercano": "2026-12-09"
       },
       "id": "SPX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -4,63 mil M$ por 1 %, mejorando algo desde -4,83), con call wall (7.512), put wall (7.312), gamma flip (7.371, antes 7.375) y max pain (7.292) casi sin cambios. Los futuros ES (≈7.247) ceden en torno a un 0,6 % a unas 5 horas de la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida, 19:00 UTC) y de su rueda de prensa (19:30 UTC); el IPC de noviembre de mañana (previsto 3,8 % a/a, con riesgo a la baja hacia 3,7 % por la gasolina) sigue siendo el segundo gran catalizador. Una asesora de Trump presionó hoy por email al consejo de la Fed para que baje tipos, mientras Bessent mantiene la presión de sanciones sobre Irán como lastre geopolítico de fondo.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -4,63 mil M$ por 1 %, sin cambios relevantes), con call wall (7.512), put wall (7.312), gamma flip (7.371) y max pain (7.292) estables. El S&P 500 ronda los 7.231 puntos (-0,35 %) cerca de la apertura, a unas 4 horas de la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida, 19:00 UTC) y de su rueda de prensa (19:30 UTC); el IPC de noviembre de mañana (previsto 3,8 % a/a, con riesgo a la baja hacia 3,7 % por la gasolina) sigue siendo el segundo gran catalizador.",
       "levels": {
         "callWall": 7512,
         "gammaFlip": 7371,
@@ -574,33 +574,33 @@
       },
       "name": "S&P 500",
       "netGex": "negativa (-4,63 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-07)",
-      "precio": 7247,
+      "precio": 7231,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -18,
       "sesgo": "bajista",
-      "spot": 7247
+      "spot": 7231
     },
     {
-      "changeNote": "en vivo, 15:16 Canarias: los futuros NQ ceden en torno a un 1,0 % antes de la decisión de la Fed (19:00 UTC), con los semiconductores lastrando de nuevo",
+      "changeNote": "en vivo, 16:15 Canarias: el Nasdaq 100 sigue cediendo en torno a un 1,0 % antes de la decisión de la Fed (19:00 UTC), con los semiconductores lastrando de nuevo",
       "changePct": -1,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,26 mil M$ por 1 % (antes -2,32), con 1.714 contratos de OI (OI del 7-dic).",
-        "Call wall en 27.927, put wall en 26.695 y max pain en 27.024, sin cambios; gamma flip baja a 27.433 (antes 27.477).",
-        "Los futuros NQ (≈26.648) siguen por DEBAJO de su put wall (26.695): fragilidad técnica a unas 5 horas del FOMC.",
-        "Put/call OI en 1,41 (sin cambios); el 0DTE de hoy mantiene call wall 27.106, put wall 26.490, max pain 27.024, put/call OI 0,99."
+        "Régimen de gamma NEGATIVO: GEX total -1,38 mil M$ por 1 % (antes -2,26, mejora clara), con 1.777 contratos de OI (OI del 7-dic).",
+        "Call wall en 27.928, put wall en 26.695 y max pain en 27.024, sin cambios; gamma flip baja a 27.320 (antes 27.433).",
+        "El Nasdaq 100 (≈26.648) sigue por DEBAJO de su put wall (26.695): fragilidad técnica a unas 4 horas del FOMC.",
+        "Put/call OI en 1,25 (antes 1,41, menos sesgo bajista); el 0DTE de hoy mantiene call wall 27.106, put wall 26.490, max pain 27.024, put/call OI 0,99."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1714,
+        "contratos": 1777,
         "etf": "QQQ",
-        "gammaFlip": 667.96,
-        "gexTotal": -2.26,
+        "gammaFlip": 665.2,
+        "gexTotal": -1.38,
         "indice": {
-          "callWall": 27927,
-          "gammaFlip": 27433,
+          "callWall": 27928,
+          "gammaFlip": 27320,
           "maxPain": 27024,
-          "precio": 26648,
+          "precio": 26846,
           "putWall": 26695
         },
         "maxPain": 658,
@@ -622,24 +622,24 @@
           "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-07",
-        "pcrOI": 1.41,
-        "precio": 648.84,
+        "pcrOI": 1.25,
+        "precio": 653.66,
         "putWall": 650,
-        "ratioFecha": "2026-12-07",
-        "ratioIndice": 41.0696,
+        "ratioFecha": "2026-12-08",
+        "ratioIndice": 41.07,
         "regimen": "negativa",
         "vencimientoCercano": "2026-12-09"
       },
       "id": "NDX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -2,26 mil M$ por 1 %, mejorando algo desde -2,32), con el gamma flip bajando a 27.433 (desde 27.477); call wall (27.927), put wall (26.695) y max pain (27.024) no cambian. Los futuros NQ (≈26.648) ceden en torno a un 1,0 % y siguen por debajo de su put wall: fragilidad técnica a unas 5 horas de la Fed. La Fed hawkish de Kevin Warsh, la presión de una asesora de Trump sobre el consejo para bajar tipos, y la debilidad persistente de semiconductores y Tesla siguen siendo el principal lastre antes de la decisión.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA pero mejora con claridad (GEX -1,38 mil M$ por 1 %, desde -2,26), con el gamma flip bajando a 27.320 (desde 27.433); call wall (27.928), put wall (26.695) y max pain (27.024) no cambian. El Nasdaq 100 (≈26.648) sigue por debajo de su put wall, con el put/call OI aflojando a 1,25 (desde 1,41). Quedan unas 4 horas para la decisión de la Fed de Kevin Warsh (98,5 % Kalshi de subida, 19:00 UTC) y su rueda de prensa (19:30 UTC).",
       "levels": {
-        "callWall": 27927,
-        "gammaFlip": 27433,
+        "callWall": 27928,
+        "gammaFlip": 27320,
         "maxPain": 27024,
         "putWall": 26695
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-2,26 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
+      "netGex": "negativa (-1,38 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-07)",
       "precio": 26648,
       "regime": "negativa",
       "regimen": "negativa",
@@ -1156,7 +1156,7 @@
       }
     ]
   },
-  "resumen": "Son las 14:16 UTC (15:16 en Canarias, 09:16 en Nueva York) del miércoles 9 de diciembre de 2026, a unas 5 horas de la decisión de la Fed (19:00 UTC, rueda de prensa de Warsh a las 19:30 UTC); la probabilidad de subida se mantiene en el 98,5 % (Kalshi) / ≈95-96 % (CME FedWatch), sin cambios. Los futuros estadounidenses amplían ligeramente las pérdidas: el Nasdaq 100 cede en torno a un 1,0 % (≈26.648) y el S&P 500 un 0,6 % (≈7.247), con el bono a 10 años retrocediendo a 4,98 % y los semiconductores y Tesla lastrando de nuevo. Una asesora de Trump presionó hoy por email al consejo de la Fed para que baje tipos. El dólar sigue firme cerca de máximos de 21 meses, bitcoin rebota con fuerza hasta superar los 49.800 $ (pese a ventas corporativas, como GameStop cerrando con pérdidas su posición de 500 millones $), el oro ronda 3.800 $ y el petróleo WTI cotiza en torno a 82 $. La gamma del vencimiento de hoy sigue NEGATIVA en ambos índices (SPX -4,63 mil M$ por 1 %; NDX -2,26 mil M$ por 1 %), mientras el calendario de la semana sigue favoreciendo algo a un dólar más débil de cara al IPC de mañana.",
+  "resumen": "Son las 15:18 UTC (16:18 en Canarias, 10:18 en Nueva York) del miércoles 9 de diciembre de 2026, a unas 4 horas de la decisión de la Fed (19:00 UTC, rueda de prensa de Warsh a las 19:30 UTC); la probabilidad de subida se mantiene en el 98,5 % (Kalshi) / ≈94-96 % (CME FedWatch), sin cambios. El S&P 500 ronda los 7.231 puntos (-0,35 %) cerca de la apertura y el Nasdaq 100 sigue cediendo en torno a un 1,0 % (≈26.648), con el bono a 10 años en 4,98 %. La gamma del vencimiento de hoy sigue NEGATIVA en ambos índices, mejorando con claridad en el Nasdaq (-1,38 mil M$ por 1 %, desde -2,26) y sin cambios relevantes en el S&P (-4,63 mil M$ por 1 %). Bitcoin se mueve entre 47.000 y 49.800 $ según la fuente (GameStop cerró con pérdidas su posición de 500 millones $), el oro ronda 3.800 $ y el petróleo WTI cotiza en torno a 82 $. Sin noticias ni declaraciones políticas nuevas de peso en la última hora: el mercado sigue en modo de espera ante el FOMC.",
   "semana": {
     "activos": [
       {
@@ -1382,5 +1382,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-09T14:16:00.000000Z"
+  "updatedAt": "2026-12-09T15:18:54.000000Z"
 }
