@@ -37,15 +37,19 @@
       "previstoNum": 1.8
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "+1,4% (anualizado)",
+      "actualNum": 1.4,
       "anterior": "sin dato confirmado",
       "anteriorNum": null,
       "divisaSiSube": "+",
+      "estado": "publicado",
       "evento": "Crédito al consumo (octubre)",
       "fecha": "2026-12-07",
       "horaUtc": "20:00",
       "impacto": "bajo",
+      "lectura": "Subida anualizada del 1,4 %, con el crédito revolving cayendo (-2,6 %) y el no revolving subiendo (+2,8 %): dato de bajo impacto, dentro de lo reciente.",
+      "nota": "Fed G.19, publicado el 7-dic. Revolving -2,6 % anualizado, no revolving +2,8 % anualizado.",
+      "ocurrido": true,
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -78,7 +82,7 @@
       "fecha": "2026-12-08",
       "horaUtc": "11:00",
       "impacto": "bajo",
-      "nota": "Aún sin confirmar en las fuentes consultadas a esta hora.",
+      "nota": "Aún sin confirmar en las fuentes consultadas a esta hora (madrugada del 9-dic).",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -313,9 +317,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-08T19:16:27Z",
+    "actualizado": "2026-12-09T05:57:03Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos mañana miércoles 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios. Para enero de 2027 la probabilidad de subida se mantiene en el 96,5 % (tasa implícita 4,25 %, antes 4,26 %); el mercado ahora también da un 70,0 % de probabilidad de subida adicional para la reunión de octubre de 2027 (tasa implícita 4,08 %), con un 15,5 % de probabilidad de bajada y un 14,5 % de mantener. El mercado sigue dando la subida de mañana prácticamente descontada, con Warsh aún en blackout total.",
+    "lectura": "La probabilidad de que la Fed de Kevin Warsh suba tipos hoy miércoles 9 de diciembre se mantiene en el 98,5 % (Kalshi, tasa implícita 4,12 %), sin cambios, con la decisión a las 19:00 UTC y la rueda de prensa de Warsh a las 19:30 UTC. Para enero de 2027 la probabilidad de subida repunta al 97,5 % (antes 96,5 %, tasa implícita 4,24 %), y para octubre de 2027 se mantiene en el 70,0 % de probabilidad de subida pero con más peso en una bajada (20,0 %, antes 15,5 %) y menos en mantener (10,0 %, antes 14,5 %).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -327,9 +331,9 @@
       {
         "bajar": 2,
         "fecha": "2027-01-27",
-        "mantener": 1.5,
-        "subir": 96.5,
-        "tasaImplicita": 4.25
+        "mantener": 0.5,
+        "subir": 97.5,
+        "tasaImplicita": 4.24
       },
       {
         "bajar": 3,
@@ -353,11 +357,11 @@
         "tasaImplicita": 3.72
       },
       {
-        "bajar": 15.5,
+        "bajar": 20,
         "fecha": "2027-10-27",
-        "mantener": 14.5,
+        "mantener": 10,
         "subir": 70,
-        "tasaImplicita": 4.08
+        "tasaImplicita": 4.07
       }
     ]
   },
@@ -445,64 +449,242 @@
   ],
   "indices": [
     {
-      "changeNote": "cierre (vía gamma/Alpaca, ~15 min de retraso), 16:15 ET / 21:15 UTC; S&P 500 ≈7.262 (+0,55% sobre el cierre del lunes 7.222,54), con Nvidia recuperando terreno tras el retraso de su 10-Q y Tesla ampliando caídas tras romperse la fusión con SpaceX, en la víspera del FOMC",
+      "changeNote": "cierre del martes (vía gamma/Alpaca, ~15 min de retraso), 16:15 ET / 21:15 UTC; S&P 500 ≈7.262 (+0,55% sobre el cierre del lunes); futuros mixtos y Asia a la baja (Nikkei y Kospi, más de un 1%) en la madrugada del miércoles, antes del FOMC de hoy a las 19:00 UTC",
       "changePct": 0.55,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -5,39 mil M$ por 1 % (antes -5,51), con 1.788 contratos de OI (OI del 4-dic).",
-        "Call wall en 7.512; put wall en 7.312; gamma flip en 7.385 (sin cambios); max pain en 7.312.",
-        "El precio de referencia de la gamma (SPY→≈7.262) sube ligeramente y recorta algo más de distancia al gamma flip (7.385), aunque sigue por debajo de él y del put wall (7.312): fragilidad de cara al FOMC de mañana.",
-        "Put/call OI se mantiene en 1,20; el 0DTE de hoy (vencimiento 8-dic, base open interest) mantiene call wall 7.432, put wall 7.111, max pain 7.312, put/call OI 1,05."
+        "Régimen de gamma NEGATIVO: GEX total -6,06 mil M$ por 1 % (antes -5,39), con 1.394 contratos de OI (OI del 4-dic).",
+        "Call wall en 7.512 (sin cambios); put wall en 7.162 (antes 7.312); gamma flip en 7.361 (antes 7.385); max pain en 7.362 (antes 7.312).",
+        "El precio de referencia de la gamma (SPY→≈7.257) sigue por debajo del gamma flip (7.361) y ahora algo más alejado del put wall (7.162): persiste la fragilidad de cara al FOMC de hoy.",
+        "Put/call OI sube a 1,21 (antes 1,20); el 0DTE de hoy (vencimiento 9-dic, base open interest) marca call wall 7.712, put wall 6.861, max pain 7.362, put/call OI 0,87 (antes 1,05)."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1788,
+        "contratos": 1394,
+        "escalera": [
+          {
+            "gex": -42,
+            "strike": 703
+          },
+          {
+            "gex": -112.3,
+            "strike": 704
+          },
+          {
+            "gex": -390.5,
+            "strike": 705
+          },
+          {
+            "gex": -168.3,
+            "strike": 706
+          },
+          {
+            "gex": -12.9,
+            "strike": 707
+          },
+          {
+            "gex": -104.4,
+            "strike": 708
+          },
+          {
+            "gex": -54.9,
+            "strike": 709
+          },
+          {
+            "gex": -650.9,
+            "strike": 710
+          },
+          {
+            "gex": -32.2,
+            "strike": 711
+          },
+          {
+            "gex": -268.1,
+            "strike": 712
+          },
+          {
+            "gex": -101.4,
+            "strike": 713
+          },
+          {
+            "gex": -99.2,
+            "strike": 714
+          },
+          {
+            "gex": -930.5,
+            "strike": 715
+          },
+          {
+            "gex": -66.5,
+            "strike": 716
+          },
+          {
+            "gex": -36.7,
+            "strike": 717
+          },
+          {
+            "gex": -147.6,
+            "strike": 718
+          },
+          {
+            "gex": -43.5,
+            "strike": 719
+          },
+          {
+            "gex": -694.5,
+            "strike": 720
+          },
+          {
+            "gex": -12.2,
+            "strike": 721
+          },
+          {
+            "gex": -66.8,
+            "strike": 722
+          },
+          {
+            "gex": -276.2,
+            "strike": 723
+          },
+          {
+            "gex": -118,
+            "strike": 724
+          },
+          {
+            "gex": -770.1,
+            "strike": 725
+          },
+          {
+            "gex": -100.5,
+            "strike": 726
+          },
+          {
+            "gex": -84.9,
+            "strike": 727
+          },
+          {
+            "gex": -125.7,
+            "strike": 728
+          },
+          {
+            "gex": -42.3,
+            "strike": 729
+          },
+          {
+            "gex": -419.4,
+            "strike": 730
+          },
+          {
+            "gex": 37.8,
+            "strike": 731
+          },
+          {
+            "gex": 57.7,
+            "strike": 732
+          },
+          {
+            "gex": 28,
+            "strike": 733
+          },
+          {
+            "gex": 74.7,
+            "strike": 734
+          },
+          {
+            "gex": -100.6,
+            "strike": 735
+          },
+          {
+            "gex": 110.4,
+            "strike": 736
+          },
+          {
+            "gex": 21.7,
+            "strike": 737
+          },
+          {
+            "gex": 52.1,
+            "strike": 738
+          },
+          {
+            "gex": 65,
+            "strike": 739
+          },
+          {
+            "gex": 73.5,
+            "strike": 740
+          },
+          {
+            "gex": 85.5,
+            "strike": 741
+          },
+          {
+            "gex": 73.7,
+            "strike": 742
+          },
+          {
+            "gex": 68.4,
+            "strike": 743
+          },
+          {
+            "gex": 45.3,
+            "strike": 744
+          },
+          {
+            "gex": 145.7,
+            "strike": 745
+          },
+          {
+            "gex": 24.6,
+            "strike": 746
+          }
+        ],
         "etf": "SPY",
-        "gammaFlip": 737.26,
-        "gexTotal": -5.39,
+        "gammaFlip": 734.95,
+        "gexTotal": -6.06,
         "indice": {
           "callWall": 7512,
-          "gammaFlip": 7385,
-          "maxPain": 7312,
-          "precio": 7262,
-          "putWall": 7312
+          "gammaFlip": 7361,
+          "maxPain": 7362,
+          "precio": 7257,
+          "putWall": 7162
         },
-        "maxPain": 730,
+        "maxPain": 735,
         "odte": {
           "base": "open interest",
-          "callWall": 742,
+          "callWall": 770,
           "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7432,
+            "callWall": 7712,
             "gammaFlip": null,
-            "maxPain": 7312,
-            "putWall": 7111
+            "maxPain": 7362,
+            "putWall": 6861
           },
-          "maxPain": 730,
-          "pcrOI": 1.05,
-          "putWall": 710,
-          "vencimiento": "2026-12-08"
+          "maxPain": 735,
+          "pcrOI": 0.87,
+          "putWall": 685,
+          "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-04",
-        "pcrOI": 1.2,
-        "precio": 725.01,
-        "putWall": 730,
+        "pcrOI": 1.21,
+        "precio": 724.57,
+        "putWall": 715,
         "ratioFecha": "2026-12-07",
         "ratioIndice": 10.0161,
         "regimen": "negativa",
-        "vencimientoCercano": "2026-12-08"
+        "vencimientoCercano": "2026-12-09"
       },
       "id": "SPX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA aunque se modera algo más (GEX -5,39 mil M$ por 1 %, desde -5,51, con 1.788 contratos de OI del 4-dic). El precio de referencia de la gamma (SPY, 725,01 $ → ≈7.262 en índice) sigue por debajo del put wall (7.312) y del gamma flip (7.385): zona de fragilidad de cara al FOMC de mañana (98,5 % Kalshi de subida, con Kevin Warsh en blackout total) y al IPC de noviembre del jueves (previsto 3,8 % a/a desde 4,0 %). Sin cambios relevantes en el resto de catalizadores desde la última hora.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA y se amplía (GEX -6,06 mil M$ por 1 %, desde -5,39, con 1.394 contratos de OI del 4-dic). El precio de referencia de la gamma (SPY, 724,57 $ → ≈7.257 en índice) sigue por debajo del gamma flip (7.361) y del put wall, ahora más bajo (7.162): zona de fragilidad de cara al FOMC de hoy (98,5 % Kalshi de subida, decisión a las 19:00 UTC y rueda de prensa de Warsh a las 19:30 UTC) y al IPC de noviembre de mañana jueves (previsto 3,8 % a/a desde 4,0 %).",
       "levels": {
         "callWall": 7512,
-        "gammaFlip": 7385,
-        "maxPain": 7312,
-        "putWall": 7312
+        "gammaFlip": 7361,
+        "maxPain": 7362,
+        "putWall": 7162
       },
       "name": "S&P 500",
-      "netGex": "negativa (-5,39 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-04)",
+      "netGex": "negativa (-6,06 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-04)",
       "precio": 7262,
       "regime": "negativa",
       "regimen": "negativa",
@@ -511,64 +693,222 @@
       "spot": 7262
     },
     {
-      "changeNote": "cierre (vía gamma/Alpaca, ~15 min de retraso), 16:15 ET / 21:15 UTC; Nasdaq 100 ≈26.712 (+0,97% sobre el cierre del lunes 26.454,18), con los chips mixtos antes del FOMC de mañana",
+      "changeNote": "cierre del martes (vía gamma/Alpaca, ~15 min de retraso), 16:15 ET / 21:15 UTC; Nasdaq 100 ≈26.712 (+0,97% sobre el cierre del lunes); futuros mixtos antes del FOMC de hoy, con los chips pendientes de confirmar dirección",
       "changePct": 0.97,
       "claves": [
-        "Régimen de gamma NEGATIVO: GEX total -2,38 mil M$ por 1 % (antes -2,44), con 1.796 contratos de OI (OI del 4-dic).",
-        "Call wall en 27.927; put wall en 26.695; gamma flip en 27.550 (antes 27.541); max pain en 27.106.",
-        "El precio de referencia de la gamma (QQQ→≈26.712) sigue prácticamente pegado al put wall (26.695), sin margen de maniobra.",
-        "Put/call OI se mantiene en 1,51; el 0DTE de hoy mantiene call wall 27.722, put wall 26.490, max pain 27.106, put/call OI 1,69 (sin cambios)."
+        "Régimen de gamma NEGATIVO: GEX total -2,84 mil M$ por 1 % (antes -2,38), con 1.360 contratos de OI (OI del 4-dic).",
+        "Call wall en 27.927 (sin cambios); put wall en 26.695 (sin cambios); gamma flip en 27.363 (antes 27.550); max pain en 27.311 (antes 27.106).",
+        "El precio de referencia de la gamma (QQQ→≈26.648) sigue prácticamente pegado al put wall (26.695), sin margen de maniobra antes de la decisión de la Fed de hoy.",
+        "Put/call OI sube a 1,51 (sin cambios); el 0DTE de hoy (vencimiento 9-dic, base open interest) marca call wall 27.311, put wall 24.642, max pain 27.311, put/call OI 1,43 (antes 1,69)."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1796,
+        "contratos": 1360,
+        "escalera": [
+          {
+            "gex": -378,
+            "strike": 630
+          },
+          {
+            "gex": -5,
+            "strike": 631
+          },
+          {
+            "gex": -25,
+            "strike": 632
+          },
+          {
+            "gex": -7.2,
+            "strike": 633
+          },
+          {
+            "gex": -28.1,
+            "strike": 634
+          },
+          {
+            "gex": -459.5,
+            "strike": 635
+          },
+          {
+            "gex": -16.9,
+            "strike": 636
+          },
+          {
+            "gex": -14.7,
+            "strike": 637
+          },
+          {
+            "gex": -13.9,
+            "strike": 638
+          },
+          {
+            "gex": -8.8,
+            "strike": 639
+          },
+          {
+            "gex": -503.8,
+            "strike": 640
+          },
+          {
+            "gex": -9.2,
+            "strike": 641
+          },
+          {
+            "gex": -14.9,
+            "strike": 642
+          },
+          {
+            "gex": -11.6,
+            "strike": 643
+          },
+          {
+            "gex": -9.7,
+            "strike": 644
+          },
+          {
+            "gex": -309.4,
+            "strike": 645
+          },
+          {
+            "gex": -44.5,
+            "strike": 646
+          },
+          {
+            "gex": -9.3,
+            "strike": 647
+          },
+          {
+            "gex": -9.6,
+            "strike": 648
+          },
+          {
+            "gex": -24,
+            "strike": 649
+          },
+          {
+            "gex": -633.9,
+            "strike": 650
+          },
+          {
+            "gex": -0.6,
+            "strike": 651
+          },
+          {
+            "gex": -7.1,
+            "strike": 652
+          },
+          {
+            "gex": 0.1,
+            "strike": 653
+          },
+          {
+            "gex": -10.4,
+            "strike": 654
+          },
+          {
+            "gex": -201.4,
+            "strike": 655
+          },
+          {
+            "gex": 2.3,
+            "strike": 656
+          },
+          {
+            "gex": 10.4,
+            "strike": 657
+          },
+          {
+            "gex": -13.8,
+            "strike": 658
+          },
+          {
+            "gex": -0.7,
+            "strike": 659
+          },
+          {
+            "gex": -183.8,
+            "strike": 660
+          },
+          {
+            "gex": -1.8,
+            "strike": 661
+          },
+          {
+            "gex": -1.7,
+            "strike": 662
+          },
+          {
+            "gex": 1.3,
+            "strike": 663
+          },
+          {
+            "gex": -0.6,
+            "strike": 664
+          },
+          {
+            "gex": 41.3,
+            "strike": 665
+          },
+          {
+            "gex": 5.2,
+            "strike": 666
+          },
+          {
+            "gex": 7.6,
+            "strike": 667
+          },
+          {
+            "gex": 9.5,
+            "strike": 668
+          }
+        ],
         "etf": "QQQ",
-        "gammaFlip": 670.8,
-        "gexTotal": -2.38,
+        "gammaFlip": 666.27,
+        "gexTotal": -2.84,
         "indice": {
           "callWall": 27927,
-          "gammaFlip": 27550,
-          "maxPain": 27106,
-          "precio": 26712,
+          "gammaFlip": 27363,
+          "maxPain": 27311,
+          "precio": 26648,
           "putWall": 26695
         },
-        "maxPain": 660,
+        "maxPain": 665,
         "odte": {
           "base": "open interest",
-          "callWall": 675,
+          "callWall": 665,
           "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 27722,
+            "callWall": 27311,
             "gammaFlip": null,
-            "maxPain": 27106,
-            "putWall": 26490
+            "maxPain": 27311,
+            "putWall": 24642
           },
-          "maxPain": 660,
-          "pcrOI": 1.69,
-          "putWall": 645,
-          "vencimiento": "2026-12-08"
+          "maxPain": 665,
+          "pcrOI": 1.43,
+          "putWall": 600,
+          "vencimiento": "2026-12-09"
         },
         "oiFecha": "2026-12-04",
         "pcrOI": 1.51,
-        "precio": 650.41,
+        "precio": 648.84,
         "putWall": 650,
         "ratioFecha": "2026-12-07",
         "ratioIndice": 41.0696,
         "regimen": "negativa",
-        "vencimientoCercano": "2026-12-08"
+        "vencimientoCercano": "2026-12-09"
       },
       "id": "NDX",
-      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -2,38 mil M$ por 1 %, casi sin cambios desde -2,44, con 1.796 contratos de OI del 4-dic). El precio de referencia (QQQ, 650,41 $ → ≈26.712 en índice) sigue prácticamente pegado al put wall (26.695), sin margen de maniobra antes del FOMC de mañana; la Fed hawkish de Kevin Warsh (98,5 % Kalshi de probabilidad de subida) sigue siendo el principal lastre, junto con el ruido específico de los chips (Nvidia) y Tesla.",
+      "lectura": "La gamma del vencimiento de hoy sigue NEGATIVA (GEX -2,84 mil M$ por 1 %, desde -2,38, con 1.360 contratos de OI del 4-dic). El precio de referencia (QQQ, 648,84 $ → ≈26.648 en índice) sigue prácticamente pegado al put wall (26.695), sin margen de maniobra antes del FOMC de hoy (decisión a las 19:00 UTC); la Fed hawkish de Kevin Warsh (98,5 % Kalshi de subida) sigue siendo el principal lastre, junto con el ruido específico de los chips y Tesla.",
       "levels": {
         "callWall": 27927,
-        "gammaFlip": 27550,
-        "maxPain": 27106,
+        "gammaFlip": 27363,
+        "maxPain": 27311,
         "putWall": 26695
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-2,38 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-04)",
+      "netGex": "negativa (-2,84 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-04)",
       "precio": 26712,
       "regime": "negativa",
       "regimen": "negativa",
@@ -711,6 +1051,54 @@
     "tga": 962.7
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Stock market today: Live updates",
+      "impacto": "medio",
+      "resumen": "El Kospi y el Nikkei caen más de un 1 % y los futuros del S&P 500 y el Nasdaq 100 fluctúan entre planos y bajistas (hasta -1,1 % según la fuente) antes del anuncio de tipos de las 19:00 UTC.",
+      "titular": "Los futuros de EE. UU. oscilan mixtos y Asia cae con fuerza horas antes de la decisión de la Fed",
+      "ts": "2026-12-09T05:00:00Z",
+      "url": "https://www.wol.com/2026/12/09/stock-market-today-live-updates-12/"
+    },
+    {
+      "activos": {
+        "BTC": "alcista",
+        "EURUSD": "neutral",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "Un análisis de K33 apunta a un posible suelo de ciclo tras el mayor volumen de liquidaciones largas del año y una financiación negativa.",
+      "titular": "Bitcoin repunta hacia 47.700 $ tras un doble test de soporte en 46.300 $",
+      "ts": "2026-12-09T02:58:00Z",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-may-have-hit-cycle-bottom-as-capitulation-signals-reach-historic-extremes-k33-202612090258"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "bajista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "El EUR/USD se mueve en torno a 1,0860 $ mientras el índice dólar permanece firme cerca de su máximo de 21 meses (105,31) a la espera de la decisión de tipos.",
+      "titular": "El dólar se mantiene cerca de máximos de 21 meses; el euro cotiza plano ante la Fed",
+      "ts": "2026-12-09T00:31:00Z",
+      "url": "https://www.fxstreet.com/news/euro-flatlines-above-10850-as-traders-await-fed-rate-decision-202612090031"
+    },
     {
       "activos": {
         "BTC": "neutral",
@@ -902,90 +1290,42 @@
       "titular": "La producción industrial alemana se desploma un 2,8 % en octubre, muy por debajo de lo esperado",
       "ts": "2026-12-08T07:00:00Z",
       "url": "https://www.fxstreet.com/news/28-germanys-industrial-production-falls-faster-than-expected-in-october-202612080702"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "The Block",
-      "impacto": "medio",
-      "resumen": "Matt Corallo y Pieter Wuille presentan un nuevo tipo de salida con firmas SHRINCS y una vía P-521, ante la pérdida de confianza en la curva secp256k1.",
-      "titular": "Desarrolladores de Bitcoin proponen una actualización resistente a la computación cuántica",
-      "ts": "2026-12-08T06:00:00Z",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
-    },
-    {
-      "activos": {
-        "BTC": "bajista",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Cointelegraph / CoinDesk",
-      "impacto": "medio",
-      "resumen": "El miedo a la computación cuántica dispara las retiradas de los ETF spot de bitcoin, con activos totales en 56.000 millones $.",
-      "titular": "Los ETF de bitcoin al contado caen a 56.000 millones $ tras salidas semanales de 1.800 millones $",
-      "ts": "2026-12-08T05:00:00Z",
-      "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
-    },
-    {
-      "activos": {
-        "BTC": "alcista",
-        "EURUSD": "neutral",
-        "NQ": "alcista",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Squawk News / AnalyticsInsight",
-      "impacto": "medio",
-      "resumen": "Los futuros del S&P 500 y el Nasdaq 100 cotizan con ligeras subidas (en torno a +0,2 % y +0,5 %) tras el cierre bajista de ayer, mientras bitcoin consolida el rebote del fin de semana antes del FOMC.",
-      "titular": "Bitcoin se estabiliza cerca de 47.300-48.000 $ y los futuros de EE. UU. rebotan ligeramente en la sesión asiática",
-      "ts": "2026-12-08T04:00:00Z",
-      "url": "https://analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-at-usd-182-trillion-as-bitcoin-trades-near-usd-47300"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,05 (antes 1,06).",
-        "valor": "7.432"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,87 (antes 1,05).",
+        "valor": "7.712"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,05 (antes 1,06).",
-        "valor": "7.111"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,87 (antes 1,05).",
+        "valor": "6.861"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,05 (antes 1,06).",
-        "valor": "7.312"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 0,87 (antes 1,05).",
+        "valor": "7.362"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,69 (sin cambios).",
-        "valor": "27.722"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,43 (antes 1,69).",
+        "valor": "27.311"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,69 (sin cambios).",
-        "valor": "26.490"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,43 (antes 1,69).",
+        "valor": "24.642"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 8 de diciembre, base open interest. Put/call OI: 1,69 (sin cambios).",
-        "valor": "27.106"
+        "nota": "Vencimiento de hoy, 9 de diciembre, base open interest. Put/call OI: 1,43 (antes 1,69).",
+        "valor": "27.311"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, martes 8 de diciembre (base open interest). El S&P 500 (≈7.259) cotiza por encima de su put wall 0DTE (7.111) y se acerca a su max pain (7.312), dentro de un rango put wall-call wall (7.111-7.432) sin cambios, con el put/call OI prácticamente igual (1,05, antes 1,06). El Nasdaq 100 (≈26.694) cotiza prácticamente en su put wall 0DTE (26.490) y su max pain (27.106), dentro del rango 26.490-27.722, con el put/call OI sin cambios (1,69)."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, miércoles 9 de diciembre (base open interest). El S&P 500 (≈7.257) cotiza entre su put wall 0DTE (6.861) y su max pain (7.362), en un rango put wall-call wall mucho más amplio que ayer (6.861-7.712), con el put/call OI cayendo a 0,87 (antes 1,05). El Nasdaq 100 (≈26.648) cotiza entre su put wall 0DTE (24.642) y su max pain (27.311), acercándose a este último, con el put/call OI subiendo a 1,43 (antes 1,69)."
   },
   "politica": {
     "actualizado": "2026-12-08T19:46:00Z",
@@ -1085,75 +1425,75 @@
       }
     ]
   },
-  "resumen": "Son las 21:50 UTC (22:50 en Canarias, 16:50 en Nueva York) del martes 8 de diciembre de 2026, al cierre de la sesión de EE. UU. El S&P 500 cierra en torno a 7.262 (+0,55 % sobre el cierre del lunes, 7.222,54) y el Nasdaq 100 en torno a 26.712 (+0,97 %), con Nvidia recuperando terreno tras el retraso de su 10-Q y Tesla ampliando pérdidas tras romperse la fusión con SpaceX. La gamma del vencimiento de hoy sigue NEGATIVA en ambos índices (SPX -5,39 mil M$ por 1 %; NDX -2,38 mil M$ por 1 %), calculada por NanoFx con datos de Alpaca (OI del 4-dic), con el precio de referencia aún por debajo del put wall en ambos casos: zona de fragilidad de cara al FOMC de mañana. La Fed de Kevin Warsh mantiene en el 98,5 % (Kalshi) la probabilidad de subir tipos mañana miércoles (rueda de prensa a las 19:30 UTC), con el IPC de noviembre del jueves como segundo gran catalizador. Bessent amplía hoy las sanciones a Irán ('Operación Economic Outcast') en medio de la escalada de ataques a petroleros en el estrecho de Ormuz. El motor de datos no pudo traer esta vez las probabilidades de Fed actualizadas (timeout); se conservan las últimas leídas (19:16 UTC). Sin datos económicos de EE. UU. nuevos confirmados con dos fuentes desde la producción industrial alemana de esta mañana (NFIB, balanza comercial y crédito al consumo de octubre siguen pendientes de confirmar).",
+  "resumen": "Son las 06:21 UTC (07:21 en Canarias, 01:21 en Nueva York) del miércoles 9 de diciembre de 2026, antes de la apertura europea y horas antes de la decisión de la Fed (19:00 UTC, rueda de prensa de Warsh a las 19:30 UTC). La probabilidad de subida de tipos se mantiene en el 98,5 % (Kalshi), sin cambios, mientras que para enero de 2027 repunta al 97,5 % (antes 96,5 %). La gamma del vencimiento de hoy sigue NEGATIVA y se amplía en ambos índices (SPX -6,06 mil M$ por 1 %, desde -5,39; NDX -2,84, desde -2,38), con el precio de referencia aún por debajo del gamma flip/put wall: persiste la fragilidad de cara al FOMC. Los futuros de EE. UU. oscilan mixtos y las bolsas asiáticas caen con fuerza (Nikkei y Kospi, más de un 1 %), mientras el dólar se mantiene firme cerca de máximos de 21 meses y el euro cotiza plano en torno a 1,0860 $. Bitcoin rebota hacia 47.700 $ tras un doble test de soporte en 46.300 $. El calendario de la semana sigue favoreciendo algo al dólar débil (-37, desde -40) tras confirmarse sin sorpresas el crédito al consumo de octubre (+1,4 % anualizado). El IPC de noviembre de mañana jueves sigue siendo el segundo gran catalizador de la semana.",
   "semana": {
     "activos": [
       {
-        "cambio": "Baja de 27 (inicio de semana) a 18: sigue alcista pero con menos margen, porque el calendario pesa menos a favor del dólar débil tras el dato de productividad fuerte de hoy y la producción industrial alemana.",
-        "expectativa": "El IPC general del jueves sigue siendo el dato clave: consenso en 3,8 % a/a (desde 4,0 %) y 0,2 % m/m (desde 0,4 %); una sorpresa a la baja reforzaría el sesgo alcista, mientras un tono más duro de Warsh mañana o una sorpresa al alza en el IPC son el principal riesgo contrario.",
+        "cambio": "Baja de 18 a 16: sigue alcista pero con margen mínimo, porque la confirmación sin sorpresas del crédito al consumo de octubre (+1,4 % anualizado) diluye algo el peso del calendario a favor del dólar débil.",
+        "expectativa": "El IPC general del jueves sigue siendo el dato clave: consenso en 3,8 % a/a (desde 4,0 %) y 0,2 % m/m (desde 0,4 %); una sorpresa a la baja reforzaría el sesgo alcista, mientras un tono más duro de Warsh hoy o una sorpresa al alza en el IPC son el principal riesgo contrario.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana ahora favorece algo menos al dólar débil (-40 sobre -100/+100, dólar esperado -50): el repunte sorpresa de la productividad del T3 (revisada a +4,9 %, con costes laborales unitarios cayendo -2,0 %) ha dado soporte al dólar hoy, aunque el IPC de noviembre del jueves sigue siendo el catalizador clave. La Fed de Kevin Warsh da casi por segura una subida de tipos mañana (98,5 % Kalshi), la liquidez neta volvió a caer la semana pasada (-55.500 millones $) y la gamma del vencimiento de hoy se mantiene negativa, con el precio aún por debajo del put wall. El S&P 500 cotiza en sesión en torno a 7.259 (+0,50 % sobre el cierre de ayer), con Tesla ampliando su caída y Bessent añadiendo presión geopolítica sobre Irán.",
-        "score": 18,
+        "narrativa": "El calendario de esta semana favorece algo menos al dólar débil tras confirmarse sin sorpresas el crédito al consumo de octubre (+1,4 % anualizado): el repunte de la productividad del T3 (revisada a +4,9 %, con costes laborales unitarios cayendo -2,0 %) sigue dando soporte al dólar, aunque el IPC de noviembre de mañana jueves sigue siendo el catalizador clave. La Fed de Kevin Warsh da casi por segura una subida de tipos hoy (98,5 % Kalshi, decisión a las 19:00 UTC), la liquidez neta volvió a caer la semana pasada y la gamma del vencimiento de hoy se mantiene negativa y se amplía, con el precio aún por debajo del put wall. Los futuros oscilan mixtos y Asia cae con fuerza antes de la decisión.",
+        "score": 16,
         "scoreInicial": 27,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Baja de 23 a 16: sigue alcista con menos margen, mismos motivos que el S&P 500 más los coletazos de Nvidia/Tesla.",
-        "expectativa": "El IPC subyacente del jueves (previsto 2,9 % a/a, al alza desde 2,6 %) y la rueda de prensa de Warsh de mañana son los catalizadores clave; una sorpresa dovish en cualquiera de los dos aliviaría la presión, mientras nuevas dudas sobre el gasto en IA o una escalada arancelaria con China serían el principal riesgo bajista.",
+        "cambio": "Baja de 16 a 14 y pasa a neutral: mismo motivo que el S&P 500 (dilución leve del calendario tras el crédito al consumo) más los coletazos de Nvidia/Tesla.",
+        "expectativa": "El IPC subyacente del jueves (previsto 2,9 % a/a, al alza desde 2,6 %) y la decisión de la Fed de hoy son los catalizadores clave; una sorpresa dovish en cualquiera de los dos aliviaría la presión, mientras nuevas dudas sobre el gasto en IA o una escalada arancelaria con China serían el principal riesgo bajista.",
         "id": "NQ",
-        "narrativa": "El sesgo mecánico del calendario es igual al del SPX (-40 contra el dólar, dólar esperado -50). El Nasdaq añade el riesgo específico de los semiconductores y de Tesla, que amplía su caída tras romperse la fusión con SpaceX. Su gamma sigue negativa (GEX -2,44 mil M$ por 1 %) con el precio prácticamente pegado al put wall, y el índice cotiza en sesión en torno a 26.694 (+0,91 % sobre el cierre de ayer), con la Fed hawkish de Warsh y la tensión comercial con China (He Lifeng) como lastres de fondo.",
-        "score": 16,
+        "narrativa": "El sesgo mecánico del calendario es igual al del SPX, ahora algo menos favorable al dólar débil tras el dato de crédito al consumo. El Nasdaq añade el riesgo específico de los semiconductores y de Tesla, que amplía su caída tras romperse la fusión con SpaceX. Su gamma sigue negativa y se amplía (GEX -2,84 mil M$ por 1 %) con el precio prácticamente pegado al put wall, con la Fed hawkish de Warsh y la tensión comercial con China como lastres de fondo.",
+        "score": 14,
         "scoreInicial": 23,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       },
       {
-        "cambio": "Baja de 59 a 32: sigue alcista con menos margen, porque el calendario pesa menos a favor del oro tras los datos de productividad e industria alemana de hoy, aunque la demanda de refugio por Ormuz sigue dando soporte.",
+        "cambio": "Baja de 32 a 30: sigue alcista, con el mismo ajuste leve del calendario; la demanda de refugio por Ormuz sigue dando soporte.",
         "expectativa": "Un IPC suave el jueves reforzaría el sesgo alcista al debilitar al dólar; una sorpresa al alza en inflación combinada con una Fed muy hawkish sería el principal riesgo bajista para el oro esta semana.",
         "id": "XAU",
-        "narrativa": "El oro combina un calendario que ahora favorece algo menos a un dólar débil (-40, con el euro en -64 por la debilidad alemana) con la demanda de refugio por la escalada en el estrecho de Ormuz, reforzada por las nuevas sanciones de Bessent a Irán. El metal cotiza en torno a 3.780 $/oz, cerca del máximo intradía del lunes (3.822,83 $), a la espera del FOMC de mañana. La Fed hawkish de Warsh (98,5 % Kalshi) limita el alcance alcista, mientras Trump sigue presionando por un recorte de tipos y Ueda abre la puerta a una subida del Banco de Japón.",
-        "score": 32,
+        "narrativa": "El oro combina un calendario que favorece algo menos a un dólar débil con la demanda de refugio por la escalada en el estrecho de Ormuz, reforzada por las sanciones de Bessent a Irán. La Fed hawkish de Warsh (98,5 % Kalshi de subida, decisión hoy) limita el alcance alcista, mientras Trump sigue presionando por un recorte de tipos y Ueda abre la puerta a una subida del Banco de Japón.",
+        "score": 30,
         "scoreInicial": 59,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Baja de 48 a 15: pasa a alcista con poco margen, porque el contexto de dólar algo más firme y las salidas de ETF pesan algo más, aunque el rebote técnico se mantiene.",
-        "expectativa": "El calendario macro pesa poco; lo decisivo sigue siendo si el rebote técnico se sostiene sin nuevas noticias de seguridad cuántica, y si la Fed de mañana sorprende con un tono muy hawkish.",
+        "cambio": "Baja de 15 a 14 y pasa a neutral por el mismo ajuste leve del calendario; domina la consolidación técnica tras el rebote desde el pánico del fin de semana.",
+        "expectativa": "El calendario macro pesa poco; lo decisivo sigue siendo si el rebote técnico se sostiene sin nuevas noticias de seguridad cuántica, y si la Fed de hoy sorprende con un tono muy hawkish.",
         "id": "BTC",
-        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar (-40) ofrece un contexto de fondo algo menos favorable que a inicios de semana. Domina la consolidación del rebote (en torno a 47.000-48.000 $) tras el pánico del fin de semana por temores de seguridad cuántica; los ETF spot acumulan salidas semanales de 1.800 millones $, y la Fed hawkish de mañana añade un riesgo adicional para los activos de riesgo.",
-        "score": 15,
+        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar ofrece un contexto de fondo algo menos favorable. Domina el rebote hacia 47.700 $ tras un doble test de soporte en 46.300 $, con un análisis de K33 apuntando a un posible suelo de ciclo; la Fed hawkish de hoy añade un riesgo adicional para los activos de riesgo.",
+        "score": 14,
         "scoreInicial": 32,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       },
       {
-        "cambio": "Baja de 34 a -1: pasa a neutral, porque el calendario ya no favorece claramente al euro tras los datos alemanes de hoy, que compensan la mejora relativa de antes de la semana.",
-        "expectativa": "Un IPC de EE. UU. suave combinado con un tono más duro de Lagarde de cara al 17-dic sería lo más alcista para el par; una Fed muy hawkish mañana o más datos alemanes débiles serían el principal riesgo bajista.",
+        "cambio": "Baja de -1 a -2: sigue neutral, sin cambios relevantes de fondo.",
+        "expectativa": "Un IPC de EE. UU. suave combinado con un tono más duro de Lagarde de cara al 17-dic sería lo más alcista para el par; una Fed muy hawkish hoy o más datos alemanes débiles serían el principal riesgo bajista.",
         "id": "EURUSD",
-        "narrativa": "El balance del calendario ahora es prácticamente neutro para el euro frente al dólar (dólar -40, euro -64): la fuerte caída de la producción industrial alemana (-2,8 %) y el hundimiento del Sentix (0,7, muy por debajo de lo esperado) lastran al euro, mientras el dato de productividad de EE. UU. da soporte al dólar. La Fed hawkish de Warsh refuerza al dólar de cara al FOMC de mañana, mientras Lagarde mantiene un tono medido ante una probable subida del BCE el 17-dic. El par cotiza en torno a 1,0855 $, sin impulso claro.",
-        "score": -1,
+        "narrativa": "El balance del calendario sigue prácticamente neutro para el euro frente al dólar: la fuerte caída de la producción industrial alemana y el hundimiento del Sentix lastran al euro, mientras el dato de productividad de EE. UU. da soporte al dólar, que se mantiene cerca de máximos de 21 meses. La Fed hawkish de Warsh refuerza al dólar de cara a la decisión de hoy, mientras Lagarde mantiene un tono medido ante una probable subida del BCE el 17-dic. El par cotiza en torno a 1,0860 $, sin impulso claro.",
+        "score": -2,
         "scoreInicial": 25,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja de 28 a 2: pasa a neutral, porque el exceso de oferta sigue dominando sobre la prima geopolítica, y el calendario ya aporta menos soporte al crudo que a inicio de semana.",
+        "cambio": "Baja de 2 a 1: sigue neutral, sin cambios relevantes de fondo.",
         "expectativa": "Mientras el mercado siga restando peso a la prima geopolítica, el exceso de oferta dominará; una desescalada clara en Ormuz o un IPC muy frío en EE. UU. podrían mover el precio en direcciones opuestas.",
         "id": "WTI",
-        "narrativa": "El petróleo entra con un calendario que ahora pesa menos a favor del riesgo alcista (dólar -40, frente a -71 antes), con el IPC del jueves como referencia. El factor dominante sigue siendo que el mercado resta importancia a la escalada en el estrecho de Ormuz y a la nueva presión de sanciones de Bessent sobre Irán, ante las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+: el WTI cotiza en torno a 81 $/barril, encadenando su quinta sesión de caídas.",
-        "score": 2,
+        "narrativa": "El petróleo entra con un calendario que pesa aún menos a favor del riesgo alcista, con el IPC del jueves como referencia. El factor dominante sigue siendo que el mercado resta importancia a la escalada en el estrecho de Ormuz y a la presión de sanciones de Bessent sobre Irán, ante las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+.",
+        "score": 1,
         "scoreInicial": 44,
         "sesgo": "neutral"
       }
     ],
     "calendarioSesgo": {
       "activos": {
-        "BTC": 32,
-        "EURUSD": 9,
-        "NQ": 40,
-        "SPX": 40,
-        "WTI": 20,
-        "XAU": 40
+        "BTC": 30,
+        "EURUSD": 7,
+        "NQ": 37,
+        "SPX": 37,
+        "WTI": 18,
+        "XAU": 37
       },
-      "actualizado": "2026-12-08T19:50:00Z",
-      "dolar": -40,
+      "actualizado": "2026-12-09T06:21:47Z",
+      "dolar": -37,
       "dolarEsperado": -50,
       "euro": -64
     },
@@ -1310,6 +1650,6 @@
     "pesoMotivo": "Semana con el mayor catalizador del año en días consecutivos: la decisión de tipos del FOMC (9-dic, con el mercado dando casi por segura la subida al 98 %, Kalshi) y el IPC de noviembre al día siguiente (10-dic), con el general moderando con claridad (3,8 % desde 4,0 %) pero el subyacente repuntando (2,9 % desde 2,6 %); el peso es alto-medio porque la subida de la Fed ya está casi completamente descontada y las señales de inflación están mezcladas entre el dato general y el subyacente.",
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
-  "slot": "cierre",
-  "updatedAt": "2026-12-08T21:50:00Z"
+  "slot": "rapida",
+  "updatedAt": "2026-12-09T06:21:47Z"
 }
