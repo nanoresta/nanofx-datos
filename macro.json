@@ -363,9 +363,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-10T20:56:32Z",
+    "actualizado": "2026-12-10T21:30:12Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) mantiene sin cambios la probabilidad de una nueva subida en la próxima reunión del FOMC (27 de enero de 2027): 98,5 % (tasa implícita 4,28 %). Para la de junio de 2027 sube algo la probabilidad de bajada (12,0 % desde 10,5 %) y la tasa implícita repunta a 4,47 % (desde 4,30 %); la de octubre de 2027 se mantiene en 66,0 % de probabilidad de subida (tasa implícita 4,04 %).",
+    "lectura": "El mercado (Kalshi) mantiene sin cambios la probabilidad de una nueva subida en la próxima reunión del FOMC (27 de enero de 2027): 98,5 % (tasa implícita 4,28 %). Para la de junio de 2027 cae con fuerza la probabilidad de subida (64,0 % desde 83,0 %) y sube la de mantener (24,0 % desde 5,0 %), con la tasa implícita bajando a 4,40 % (desde 4,47 %): el mercado empieza a dudar de que lleguen más subidas tan pronto. La de octubre de 2027 se mantiene en 66,0 % de probabilidad de subida (tasa implícita 4,04 %).",
     "reuniones": [
       {
         "bajar": 1.5,
@@ -391,9 +391,9 @@
       {
         "bajar": 12,
         "fecha": "2027-06-09",
-        "mantener": 5,
-        "subir": 83,
-        "tasaImplicita": 4.47
+        "mantener": 24,
+        "subir": 64,
+        "tasaImplicita": 4.4
       },
       {
         "bajar": 100,
@@ -587,51 +587,63 @@
     {
       "nombre": "Tribune (Pakistan) · Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
       "url": "https://tribune.com.pk/story/2644878/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-high"
+    },
+    {
+      "nombre": "CNBC · Trump says Fed Chairman Warsh 'doesn't want to take on the board'",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+    },
+    {
+      "nombre": "The Company Chronicle · Stocks close down 2.9% on AI funding fears, S&P 500 ends 10 points from a correction",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-10-points-above-correction-ai-funding-december-10-2026"
+    },
+    {
+      "nombre": "24/7 Wall St · Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears",
+      "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears/"
     }
   ],
   "indices": [
     {
-      "changeNote": "cierre, 21:00 Canarias, vía motor de datos y fuentes de mercado (SPY)",
-      "changePct": -2.87,
+      "changeNote": "cierre, vía fuentes de mercado (close oficial) y motor de datos (SPY) para gamma",
+      "changePct": -2.91,
       "claves": [
-        "Régimen de gamma sigue NEGATIVO: GEX total -7,41 mil M$ por 1 %, con 1.502 contratos de OI (OI del 8 de diciembre).",
-        "Call wall 7.212, put wall 7.012, gamma flip 7.338, max pain 7.312 (niveles del motor).",
-        "Put/call OI sube a 2,01; vencimiento más cercano es el de hoy, 10 de diciembre."
+        "Régimen de gamma sigue NEGATIVO: GEX total -7,11 mil M$ por 1 %, con 1.404 contratos de OI (OI del 8 de diciembre).",
+        "Call wall 7.212, put wall 7.012, gamma flip 7.308, max pain 7.312 (niveles del motor).",
+        "Put/call OI en 2,14; vencimiento más cercano es el de hoy, 10 de diciembre."
       ],
       "gex": {
         "callWall": 720,
-        "contratos": 1502,
+        "contratos": 1404,
         "etf": "SPY",
-        "gammaFlip": 732.58,
-        "gexTotal": -7.41,
+        "gammaFlip": 729.55,
+        "gexTotal": -7.11,
         "indice": {
           "callWall": 7212,
-          "gammaFlip": 7338,
+          "gammaFlip": 7308,
           "maxPain": 7312,
-          "precio": 7051,
+          "precio": 7047,
           "putWall": 7012
         },
         "maxPain": 730,
         "odte": {
           "base": "open interest",
-          "callWall": 760,
+          "callWall": 750,
           "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7613,
+            "callWall": 7512,
             "gammaFlip": null,
             "maxPain": 7312,
             "putWall": 7312
           },
           "maxPain": 730,
-          "pcrOI": 1.27,
+          "pcrOI": 1.45,
           "putWall": 730,
           "vencimiento": "2026-12-10"
         },
         "oiFecha": "2026-12-08",
-        "pcrOI": 2.01,
-        "precio": 703.96,
+        "pcrOI": 2.14,
+        "precio": 702.47,
         "putWall": 700,
         "ratioFecha": "2026-12-09",
         "ratioIndice": 10.0165,
@@ -639,41 +651,41 @@
         "vencimientoCercano": "2026-12-10"
       },
       "id": "SPX",
-      "lectura": "Gamma sigue NEGATIVA (GEX -7,41 mil M$ por 1 %) y el S&P 500 cierra en torno a 7.049 (-2,87 %), cada vez más cerca de su put wall (7.012) y lejos de su gamma flip (7.338) y max pain (7.312); la gamma negativa amplificó la caída de hoy. Pesan el tono duro de Warsh tras el dot plot (dos subidas más en 2027), el repunte del IPC subyacente a 2,9 % interanual y la caída de cerca del 5 % de Nvidia; el cierre de Gobierno del 11-dic sigue como riesgo de cola inmediato.",
+      "lectura": "Gamma sigue NEGATIVA (GEX -7,11 mil M$ por 1 %) y el S&P 500 cierra en 7.046,57 (-2,91 %), lejos de su gamma flip (7.308) y max pain (7.312) y acercándose a su put wall (7.012); la gamma negativa amplificó la caída de hoy. Pesa más el tono duro de Kevin Warsh tras el dot plot (dos subidas más de tipos en 2027) y el repunte del IPC subyacente a 2,9 % interanual; el cierre de Gobierno del 11 de diciembre sigue como riesgo de cola inmediato.",
       "levels": {
         "callWall": 7212,
-        "gammaFlip": 7338,
+        "gammaFlip": 7308,
         "maxPain": 7312,
         "putWall": 7012
       },
       "name": "S&P 500",
-      "netGex": "negativa (-7,41 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-08)",
-      "precio": 7049,
+      "netGex": "negativa (-7,11 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-08)",
+      "precio": 7047,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -68,
+      "score": -72,
       "sesgo": "bajista",
-      "spot": 7049
+      "spot": 7047
     },
     {
-      "changeNote": "cierre (aprox.), 21:00 Canarias, vía motor de datos (QQQ)",
-      "changePct": -3.22,
+      "changeNote": "cierre, vía fuentes de mercado (close oficial) y motor de datos (QQQ) para gamma",
+      "changePct": -3.42,
       "claves": [
-        "Régimen de gamma sigue NEGATIVO: GEX total -4,03 mil M$ por 1 %, con 1.444 contratos de OI (OI del 8 de diciembre).",
-        "Call wall 27.937, put wall baja a 25.472 (desde 26.088), max pain 26.704; el motor sigue sin gamma flip fiable en este rango.",
-        "Put/call OI sube a 2,19; vencimiento más cercano es el de hoy, 10 de diciembre."
+        "Régimen de gamma sigue NEGATIVO: GEX total -3,86 mil M$ por 1 %, con 1.361 contratos de OI (OI del 8 de diciembre).",
+        "Call wall 27.937, put wall 25.472, gamma flip 27.259, max pain 26.704 (niveles del motor).",
+        "Put/call OI en 2,19; vencimiento más cercano es el de hoy, 10 de diciembre."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1444,
+        "contratos": 1361,
         "etf": "QQQ",
-        "gammaFlip": null,
-        "gexTotal": -4.03,
+        "gammaFlip": 663.51,
+        "gexTotal": -3.86,
         "indice": {
           "callWall": 27937,
-          "gammaFlip": null,
+          "gammaFlip": 27259,
           "maxPain": 26704,
-          "precio": 25995,
+          "precio": 25975,
           "putWall": 25472
         },
         "maxPain": 650,
@@ -696,7 +708,7 @@
         },
         "oiFecha": "2026-12-08",
         "pcrOI": 2.19,
-        "precio": 632.73,
+        "precio": 632.55,
         "putWall": 620,
         "ratioFecha": "2026-12-09",
         "ratioIndice": 41.0833,
@@ -704,25 +716,25 @@
         "vencimientoCercano": "2026-12-10"
       },
       "id": "NDX",
-      "lectura": "Gamma sigue NEGATIVA (GEX -4,03 mil M$ por 1 %) y el Nasdaq 100 cierra en torno a 25.995 (-3,2 %), ya por debajo de su put wall, que baja a 25.472 (desde 26.088): el soporte de los dealers se desplaza a la baja, con riesgo de 'agujero de aire' si no aguanta. Pesan la pausa de financiación del centro de datos de Nscale (respaldado por Nvidia), la caída de cerca del 5 % de Nvidia en la sesión y el tono duro de Warsh tras el dot plot con dos subidas más en 2027.",
+      "lectura": "Gamma sigue NEGATIVA (GEX -3,86 mil M$ por 1 %) y el Nasdaq 100 cierra en unos 25.975 (-3,42 %), la mayor caída de los dos índices, con el soporte de los dealers en el put wall (25.472) cada vez más cerca. Pesan la pausa de financiación del centro de datos de Nscale (respaldado por Nvidia), el aviso de Nvidia sobre posibles multas 'materiales' antes de la comparecencia de Jensen Huang ante el Congreso, y el mismo tono duro de Warsh que lastra al S&P 500.",
       "levels": {
         "callWall": 27937,
-        "gammaFlip": null,
+        "gammaFlip": 27259,
         "maxPain": 26704,
         "putWall": 25472
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-4,03 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-08)",
-      "precio": 25995,
+      "netGex": "negativa (-3,86 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-08)",
+      "precio": 25975,
       "regime": "negativa",
       "regimen": "negativa",
-      "score": -75,
+      "score": -80,
       "sesgo": "bajista",
-      "spot": 25995
+      "spot": 25975
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-10T19:24:11Z",
+    "actualizado": "2026-12-10T21:30:12Z",
     "balance": 6737.8,
     "d4": -16.5,
     "dBalance": 5.8,
@@ -734,7 +746,7 @@
     "fecha4": "2026-11-04",
     "fechaPrev": "2026-11-25",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $. Hoy, en plena jornada de ventas en bolsa, el uso del repo inverso (RRP) sube a 2.645 millones $ (desde 281 millones $) y el repo permanente baja a 2 millones $: movimientos pequeños, sin señales de tensión de caja; la Fed publicará el próximo dato semanal (H.4.1) hoy jueves a las 22:30 (hora de Canarias).",
+    "lectura": "En la semana del 25 de noviembre al 2 de diciembre la liquidez neta cayó 55.500 millones $ hasta 5.774.200 millones $: el balance de la Fed inyectó ligeramente (+5.800 millones $, hasta 6.737.800 millones $), pero la cuenta del Tesoro (TGA) retiró con fuerza (+60.700 millones $, hasta 962.700 millones $) y el repo inverso (RRP) retiró de forma leve (+600 millones $, hasta 900 millones $). La tendencia de las últimas cuatro semanas (del 4 de noviembre al 2 de diciembre) sigue ligeramente negativa, -16.500 millones $. Hoy, en plena jornada de ventas en bolsa, el uso del repo inverso (RRP) sube a 2.645 millones $ (desde 281 millones $) y el repo permanente baja a 2 millones $: movimientos pequeños, sin señales de tensión de caja; la Fed publica el próximo dato semanal (H.4.1) hoy jueves a las 22:30 (hora de Canarias).",
     "neta": 5774.2,
     "repo": 0.002,
     "repoFecha": "2026-12-10",
@@ -860,6 +872,30 @@
         "NQ": "bajista",
         "SPX": "bajista"
       },
+      "fuente": "The Company Chronicle / 24/7 Wall St",
+      "impacto": "alto",
+      "resumen": "Cierre final de la sesión: S&P 500 en 7.046,57 puntos (-2,91%), Nasdaq 100 en unos 25.975 puntos (-3,42%) y Dow Jones en 49.148,59 (-3,13%); el dólar (DXY) sube a unos 105,7, máximos de 21 meses, mientras el oro cede a 3.709 $ y bitcoin cae cerca de un 5% a unos 47.430 $.",
+      "titular": "Wall Street cierra la sesión con fuertes pérdidas: S&P 500 -2,91%, Nasdaq 100 -3,42%",
+      "ts": "2026-12-10T21:30:00Z",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-10-points-above-correction-ai-funding-december-10-2026"
+    },
+    {
+      "activos": {
+        "NQ": "neutral",
+        "SPX": "neutral"
+      },
+      "fuente": "CNBC / UPI",
+      "impacto": "medio",
+      "resumen": "Trump dice que no ha hablado con Warsh desde la subida de tipos, lo califica de 'buen hombre' pero afirma que 'no quiere enfrentarse a su Junta'; reitera que está 'decepcionado' y pide tipos más bajos.",
+      "titular": "Trump: Warsh 'no quiere enfrentarse a su Junta' tras la subida de tipos",
+      "ts": "2026-12-10T19:30:00Z",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+    },
+    {
+      "activos": {
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
       "fuente": "Bloomingbit",
       "impacto": "alto",
       "resumen": "El S&P 500 cerró en 7.049,49 puntos (-2,87%), el Nasdaq Composite en 23.334,34 (-3,03%) y el Dow en 49.148,41 (-3,13%), con Nvidia cayendo cerca de un 5% y casi el 94% de los valores del S&P 500 en rojo.",
@@ -901,18 +937,6 @@
       "titular": "El euro cae a mínimos desde abril de 2025, en torno a 1,0785 $, con el dólar cerca de máximos de 21 meses",
       "ts": "2026-12-10T17:06:00Z",
       "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "StockTitan",
-      "impacto": "alto",
-      "resumen": "El ETF SPY, que replica al S&P 500, llegó a caer un 1,74% hacia las 11:03 de la mañana en Nueva York, ampliando las pérdidas iniciales tras el IPC de noviembre.",
-      "titular": "Wall Street amplía las pérdidas: el SPY cae un 1,74% a media mañana en Nueva York",
-      "ts": "2026-12-10T17:00:00Z",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
     },
     {
       "activos": {
@@ -976,17 +1000,6 @@
     },
     {
       "activos": {
-        "XAU": "bajista"
-      },
-      "fuente": "Fortune",
-      "impacto": "medio",
-      "resumen": "El oro cotizaba en torno a 3.782 $ hacia las 9:00 de la mañana en Nueva York, cediendo terreno frente a un dólar fuerte en plena venta de bolsas.",
-      "titular": "El oro ronda los 3.780-3.800 $ mientras el dólar toca máximos de 21 meses",
-      "ts": "2026-12-10T14:00:00Z",
-      "url": "https://fortune.com/article/current-price-of-gold-12-10-2026"
-    },
-    {
-      "activos": {
         "NQ": "bajista"
       },
       "fuente": "Yahoo Finance / Eurasia Business News",
@@ -1041,17 +1054,17 @@
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,27.",
-        "valor": "7.613"
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,45.",
+        "valor": "7.512"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,27.",
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,45.",
         "valor": "7.312"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,27.",
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,45.",
         "valor": "7.312"
       },
       {
@@ -1070,19 +1083,19 @@
         "valor": "26.704"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 10 de diciembre (base open interest, con el OI del 8 de diciembre). El S&P 500 (~7.049, cierre) cotiza muy por debajo de su put wall 0DTE (7.312), con el put/call OI subiendo a 1,27: el vencimiento de hoy refleja presión vendedora dominante. El Nasdaq 100 (~25.995, cierre) se sitúa por encima de su put wall 0DTE (25.759) pero muy por debajo de su max pain/call wall (26.704), con el put/call OI subiendo a 1,76."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 10 de diciembre (base open interest, con el OI del 8 de diciembre). El S&P 500 (~7.047, cierre) cotiza por debajo de su put wall 0DTE (7.312), con el put/call OI en 1,45: el vencimiento de hoy refleja presión vendedora dominante. El Nasdaq 100 (~25.975, cierre) se sitúa por debajo de su max pain/call wall 0DTE (26.704) pero aún por encima de su put wall 0DTE (25.759), con el put/call OI en 1,76."
   },
   "politica": {
-    "actualizado": "2026-12-10T19:51:00Z",
-    "ajuste": -10,
+    "actualizado": "2026-12-10T21:50:00Z",
+    "ajuste": -12,
     "declaraciones": [
       {
-        "dicho": "Decepcionado con la subida de Warsh, pero extenderá la tregua con China y comprará más soja.",
+        "dicho": "Dice que Warsh 'no quiere enfrentarse a su Junta'; sigue 'decepcionado' y pide bajar tipos.",
         "efecto": "mixto",
-        "fuente": "CNBC / Investing.com",
+        "fuente": "CNBC / UPI",
         "quien": "Trump",
-        "ts": "2026-12-10T14:30:00Z",
-        "url": "https://www.investing.com/news/economy-news/trump-signals-extended-china-trade-truce-soybean-purchases-and-fed-frustration-5079730"
+        "ts": "2026-12-10T19:30:00Z",
+        "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
       },
       {
         "dicho": "La inflación no se está deteriorando, pero sigue siendo demasiado alta.",
@@ -1118,15 +1131,15 @@
       }
     ],
     "efecto": "bajista",
-    "lectura": "Trump se declara 'decepcionado' con la subida de tipos de Warsh pero suaviza el tono al extender la tregua comercial con China (más compras de soja); Warsh responde insistiendo en que la inflación 'no se está deteriorando' y defendiendo la independencia de la Fed. Bessent intensifica la presión sobre Irán ('fase de aceleración' de su colapso económico) con nuevas sanciones petroleras, mientras Ueda (BOJ) y la expectativa de un BCE más duro el 17-dic refuerzan el tono de endurecimiento monetario global. El riesgo de cierre de Gobierno del 11-dic sigue sin resolverse.",
+    "lectura": "Trump insiste en estar 'decepcionado' con la subida de Warsh y dice que éste 'no quiere enfrentarse a su Junta', aunque suaviza el tono comercial extendiendo la tregua con China; Warsh defiende la independencia de la Fed insistiendo en que la inflación 'sigue siendo demasiado alta'. Bessent mantiene la presión sobre Irán ('fase de aceleración' de su colapso económico) con nuevas sanciones petroleras, mientras Ueda (BOJ) y la expectativa de un BCE más duro el 17 de diciembre refuerzan el tono de endurecimiento monetario global. El riesgo de cierre de Gobierno del 11 de diciembre sigue sin resolverse.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
         "efecto": "mixto",
-        "postura": "Se dice 'decepcionado' por la subida de tipos de Warsh, pero extiende la tregua comercial con China (más soja).",
+        "postura": "Dice que Warsh 'no quiere enfrentarse a su Junta' tras la subida; sigue 'decepcionado' y pide bajar tipos.",
         "quien": "Trump",
-        "ts": "2026-12-10T14:30:00Z",
-        "url": "https://www.investing.com/news/economy-news/trump-signals-extended-china-trade-truce-soybean-purchases-and-fed-frustration-5079730"
+        "ts": "2026-12-10T19:30:00Z",
+        "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
       },
       {
         "cargo": "Presidente de la Fed",
@@ -1134,7 +1147,7 @@
         "postura": "Dice que la inflación 'no se está deteriorando' pero 'sigue siendo demasiado alta'; defiende la independencia de la Fed.",
         "quien": "Kevin Warsh",
         "ts": "2026-12-10T14:45:00Z",
-        "url": "https://www.morungexpress.com/kevin-warsh-defends-fed-independence-amid-trump-calls"
+        "url": "https://tribune.com.pk/story/2644878/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-high"
       },
       {
         "cargo": "Secretario del Tesoro de EE. UU.",
@@ -1170,62 +1183,62 @@
       }
     ]
   },
-  "resumen": "Son las 21:19 UTC (21:19 en Canarias, 16:19 en Nueva York) del jueves 10 de diciembre de 2026, con Wall Street ya cerrado tras una sesión de fuertes pérdidas: el S&P 500 cayó un 2,87% (7.049,49 puntos) y el Nasdaq Composite un 3,03% (23.334,34), con el Dow cayendo un 3,13% hasta 49.148,41 y casi el 94% de los valores del S&P 500 en rojo; Nvidia cayó cerca de un 5%. La gamma de ambos índices sigue en régimen negativo (GEX -7,41 y -4,03 mil M$ por 1%), con el Nasdaq 100 ya por debajo de su put wall. El dólar se mantiene cerca de máximos de 21 meses por el refugio durante la venta de bolsa, con el euro en mínimos desde abril de 2025 (~1,078-1,085 $); el oro cotiza en torno a 3.780-3.800 $ y bitcoin ronda los 47.600-48.900 $ tras haber tocado brevemente 50.000 $ ayer. Trump se dice 'decepcionado' con la subida de tipos de Warsh pero extiende la tregua comercial con China; Warsh insiste en que la inflación 'no se está deteriorando' pero 'sigue siendo demasiado alta'. Sigue como foco de riesgo inmediato el plazo del 11 de diciembre para que el Congreso evite un cierre del Gobierno.",
+  "resumen": "Son las 21:55 UTC (21:55 en Canarias, 16:55 en Nueva York) del jueves 10 de diciembre de 2026, con Wall Street ya cerrado tras una sesión de fuertes pérdidas: el S&P 500 cayó un 2,91 % hasta 7.046,57 puntos y el Nasdaq 100 un 3,42 % hasta unos 25.975 puntos, con el Dow Jones cayendo un 3,13 % hasta 49.148,59 y Nvidia retrocediendo cerca de un 5 %; casi el 94 % de los valores del S&P 500 cerraron en rojo. La gamma de ambos índices sigue en régimen NEGATIVO (GEX -7,11 y -3,86 mil M$ por 1 %), amplificando el movimiento. El dólar se fortaleció con fuerza como refugio (DXY en torno a 105,7, máximos de 21 meses), con el euro cayendo a mínimos desde abril de 2025 (~1,0785); el oro cedió hasta unos 3.709 $ (-2,4 %) a pesar de la escalada sobre Irán, y bitcoin cayó cerca de un 5 % hasta unos 47.430 $. El petróleo WTI se mantuvo casi plano, en torno a 81,50 $. Kevin Warsh reafirmó un tono duro tras el dot plot del FOMC (dos subidas más de tipos previstas en 2027), mientras Trump volvió a decirse 'decepcionado' y afirmó que Warsh 'no quiere enfrentarse a su Junta', aunque extenderá la tregua comercial con China. El plazo del 11 de diciembre para evitar un cierre de Gobierno sigue como riesgo de cola inmediato.",
   "semana": {
     "activos": [
       {
-        "cambio": "Baja levemente a 7 (desde 11 hace media hora, 27 al inicio de semana): la sesión de tarde profundiza las pérdidas (-2,5%) con la gamma negativa amplificando el movimiento.",
+        "cambio": "Cae de 27 al inicio de semana a 3 al cierre de hoy: la sesión de tarde profundizó las pérdidas (-2,91%) con la gamma negativa amplificando el movimiento tras el dot plot hawkish y el repunte del IPC subyacente.",
         "expectativa": "El catalizador de la semana (FOMC + IPC) ya está resuelto sin sorpresas; el riesgo que queda es que el tono hawkish de Warsh siga pesando sobre el múltiplo, con el cierre de Gobierno del 11-dic como riesgo de cola inmediato.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana sigue pesando algo a favor de un dólar más débil (balance -35), sobre todo por las peticiones de subsidio algo peor de lo esperado; pero la Fed de Kevin Warsh ya subió tipos el miércoles con un dot plot que proyecta dos subidas más en 2027, y ni el IPC ni las peticiones han aliviado ese tono. La liquidez neta volvió a caer (-55.500 M$) y la gamma del S&P 500 sigue negativa, con el índice (~7.077, -2,5% hoy) acercándose a su put wall (7.012). Entre los personajes pesa más Warsh insistiendo en que la inflación 'sigue siendo demasiado alta', con Trump presionando sin éxito por bajadas y moderando algo el tono al extender la tregua con China.",
-        "score": 7,
+        "narrativa": "El calendario de esta semana sigue pesando a favor de un dólar algo más débil (balance -35), sobre todo por las peticiones de subsidio algo peor de lo esperado, pero la Fed de Kevin Warsh ya subió tipos el miércoles con un dot plot que proyecta dos subidas más en 2027, y ni el IPC ni las peticiones han aliviado ese tono. La liquidez neta volvió a caer (-55.500 M$) y la gamma del S&P 500 sigue negativa, con el índice cerrando (-2,91 %) cerca de su put wall (7.012). Entre los personajes pesa más Warsh insistiendo en que la inflación 'sigue siendo demasiado alta', con Trump presionando sin éxito por bajadas y moderando algo el tono al extender la tregua con China.",
+        "score": 3,
         "scoreInicial": 27,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja levemente a 5 (desde 9 hace media hora, 23 al inicio de semana): la tarde profundiza la caída por el riesgo específico de Nvidia/Nscale sobre el capex de IA.",
+        "cambio": "Cae de 23 al inicio de semana a -1 al cierre de hoy: la tarde profundizó la caída (-3,42%) por el riesgo específico de Nvidia/Nscale sobre el capex de IA, sumado al tono duro de la Fed.",
         "expectativa": "El IPC subyacente ya resuelto sin sorpresa; el riesgo que queda esta semana es específico de Nvidia (multas 'materiales' en el 10-Q) y una posible escalada arancelaria con China (la tregua expira el 10-ene-2027).",
         "id": "NQ",
-        "narrativa": "El balance del calendario se mantiene en -35 (algo a favor de un dólar más débil) tras las peticiones de subsidio. La Fed de Warsh reafirmó el tono duro en rueda de prensa, y el Nasdaq 100 (~26.113, -2,8% hoy) cotiza ya pegado a su put wall (26.088) con gamma negativa, lastrado además por la pausa de financiación del centro de datos de Nscale (respaldado por Nvidia) y el aviso de Nvidia de multas 'materiales' en su 10-Q antes de la comparecencia de Jensen Huang ante el Congreso. Warsh sigue siendo el personaje que más pesa.",
-        "score": 5,
+        "narrativa": "El balance del calendario se mantiene en -35 (algo a favor de un dólar más débil) tras las peticiones de subsidio. La Fed de Warsh reafirmó el tono duro en rueda de prensa, y el Nasdaq 100 (-3,42 % hoy) cotiza con gamma negativa, lastrado además por la pausa de financiación del centro de datos de Nscale (respaldado por Nvidia) y el aviso de Nvidia de multas 'materiales' en su 10-Q antes de la comparecencia de Jensen Huang ante el Congreso. Warsh sigue siendo el personaje que más pesa.",
+        "score": -1,
         "scoreInicial": 23,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja levemente a 29 (desde 27 hace media hora, 59 al inicio de semana): el oro retrocede un 1,7% hoy pese al contexto geopolítico, lastrado por la fortaleza puntual del dólar.",
-        "expectativa": "El balance del calendario sigue a favor del oro a medio plazo; el riesgo inmediato es que la demanda de refugio en dólares (no en oro) durante la venta de bolsa de hoy limite el margen alcista a corto plazo.",
+        "cambio": "Cae de 59 al inicio de semana a 29 al cierre de hoy: el oro retrocede un 2,4% pese al contexto geopolítico, lastrado por la fortaleza del dólar durante la venta de bolsa.",
+        "expectativa": "El balance del calendario sigue a favor del oro a medio plazo; el riesgo inmediato es que la demanda de refugio en dólares (no en oro) durante la venta de bolsa de hoy siga limitando el margen alcista a corto plazo.",
         "id": "XAU",
-        "narrativa": "El calendario sigue favoreciendo a un dólar algo más débil (balance -35), lo que en teoría respalda al oro, reforzado por la demanda de refugio ante la escalada de Bessent sobre Irán ('fase de aceleración' de su colapso económico, con nuevas sanciones petroleras) y la tensión en el estrecho de Ormuz. Pero el dólar cotiza hoy cerca de máximos de 21 meses por el masivo flujo de refugio hacia activos en dólares durante la venta de bolsa, lo que limita el alza del oro (-1,7% hoy, hacia 3.770 $); el guiño de Ueda a una subida del Banco de Japón el 17-18 de diciembre añade algo de presión adicional sobre el oro vía tipos reales.",
+        "narrativa": "El calendario sigue favoreciendo a un dólar algo más débil (balance -35), lo que en teoría respalda al oro, reforzado por la demanda de refugio ante la escalada de Bessent sobre Irán ('fase de aceleración' de su colapso económico, con nuevas sanciones petroleras). Pero el dólar cotiza hoy cerca de máximos de 21 meses por el masivo flujo de refugio hacia activos en dólares durante la venta de bolsa, lo que limita el alza del oro (-2,4 % hoy, hacia 3.709 $); el guiño de Ueda a una subida del Banco de Japón el 17-18 de diciembre añade algo de presión adicional sobre el oro vía tipos reales.",
         "score": 29,
         "scoreInicial": 59,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Baja a 11 (desde 19 hace media hora, 32 al inicio de semana): pasa de alcista a neutral por el aumento del miedo y la reversión tras tocar 50.000 $.",
+        "cambio": "Cae de 32 al inicio de semana a 7 al cierre de hoy: pasa de alcista a neutral por el aumento del miedo y la reversión tras tocar 50.000 $.",
         "expectativa": "El calendario macro pesa poco; lo decisivo sigue siendo si las entradas de ETF compensan la presión de venta de holders de largo plazo y el tono duro de la Fed, con el soporte de 47.809 $ como nivel clave a vigilar.",
         "id": "BTC",
-        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar (-35) ofrece un contexto de fondo algo menos desfavorable a medio plazo. Hoy domina el tono duro de la Fed (dot plot) y el 'miedo extremo' del mercado: bitcoin tocó brevemente 50.000 $ tras un estudio de Google sobre riesgo cuántico, pero revirtió a la zona de 47.700-48.200 $ y pone a prueba el soporte de 47.809 $, pese a entradas netas de 809 millones $ en ETF en tres días.",
-        "score": 11,
+        "narrativa": "El calendario apenas afecta directamente a bitcoin, pero el saldo contra el dólar (-35) ofrece un contexto de fondo algo menos desfavorable a medio plazo. Hoy domina el tono duro de la Fed (dot plot) y el 'miedo extremo' del mercado: bitcoin tocó brevemente 50.000 $ tras un estudio de Google sobre riesgo cuántico, pero revirtió a la zona de 47.400-48.200 $ (-5 % en 24 h), pese a entradas netas de 809 millones $ en ETF en tres días.",
+        "score": 7,
         "scoreInicial": 32,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Baja a -10 (desde 0 hace media hora, 25 al inicio de semana): el euro profundiza su caída a mínimos desde abril de 2025 por la fortaleza generalizada del dólar.",
+        "cambio": "Cae de 25 al inicio de semana a -6 al cierre de hoy: el euro profundiza su caída a mínimos desde abril de 2025 por la fortaleza generalizada del dólar.",
         "expectativa": "Con el IPC y las peticiones de EE. UU. ya resueltos, lo que queda es el tono de Lagarde de cara al BCE del 17-dic frente a más datos alemanes débiles y la demanda de refugio en dólares.",
         "id": "EURUSD",
-        "narrativa": "El balance del calendario sigue siendo mixto para el euro: el dólar se debilitaría algo por el lado de los datos de EE. UU. (-35), pero el euro pesa aún más en contra (-67) por el deterioro alemán de esta semana (producción industrial, balanza comercial y Sentix, todos muy por debajo de lo esperado). Hoy domina sobre todo el dólar, que cotiza cerca de máximos de 21 meses por el refugio durante la venta de bolsa: el euro cae a mínimos desde abril de 2025, en torno a 1,078-1,088 $. La Fed de Warsh reafirmó el tono duro, mientras Lagarde mantiene un tono medido de cara a la probable subida del BCE del 17-dic.",
-        "score": -10,
+        "narrativa": "El balance del calendario sigue siendo mixto para el euro: el dólar se debilitaría algo por el lado de los datos de EE. UU. (-35), pero el euro pesa aún más en contra (-67) por el deterioro alemán de esta semana (producción industrial, balanza comercial y Sentix, todos muy por debajo de lo esperado). Hoy domina sobre todo el dólar, que cotiza cerca de máximos de 21 meses por el refugio durante la venta de bolsa: el euro cae a mínimos desde abril de 2025, en torno a 1,0785 $. La Fed de Warsh reafirmó el tono duro, mientras Lagarde mantiene un tono medido de cara a la probable subida del BCE del 17-dic.",
+        "score": -6,
         "scoreInicial": 25,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sube ligeramente a 13 (desde 7 hace media hora, 44 al inicio de semana): la escalada verbal de Bessent sobre Irán compensa algo la fortaleza del dólar.",
+        "cambio": "Cae de 44 al inicio de semana a 17 al cierre de hoy: la fortaleza puntual del dólar pesa más que la escalada verbal de Bessent sobre Irán.",
         "expectativa": "Mientras el mercado siga restando peso a la prima geopolítica, el exceso de oferta dominará; una escalada clara en Ormuz movería el precio al alza y una desescalada, a la baja.",
         "id": "WTI",
-        "narrativa": "El petróleo entra con un calendario que pesa algo a favor del riesgo alcista por el dólar algo más débil en los datos de EE. UU. (-35). El factor dominante sigue siendo la tensión entre la escalada de Bessent sobre Irán (sanciones a su red petrolera, 'fase de aceleración' de su colapso) y el estrecho de Ormuz, frente a las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+; el dólar fuerte de hoy es un lastre adicional. El WTI cotiza en torno a 82 $, con el Brent cerca de 90 $.",
-        "score": 13,
+        "narrativa": "El petróleo entra con un calendario que pesa algo a favor del riesgo alcista por el dólar algo más débil en los datos de EE. UU. (-35). El factor dominante sigue siendo la tensión entre la escalada de Bessent sobre Irán (sanciones a su red petrolera, 'fase de aceleración' de su colapso) y el estrecho de Ormuz, frente a las previsiones de superávit de oferta global (AIE) y el mantenimiento de cuotas de la OPEP+; el dólar fuerte de hoy es un lastre adicional. El WTI cierra casi plano, en torno a 81,50 $.",
+        "score": 17,
         "scoreInicial": 44,
-        "sesgo": "neutral"
+        "sesgo": "alcista"
       }
     ],
     "calendarioSesgo": {
@@ -1237,7 +1250,7 @@
         "WTI": 18,
         "XAU": 35
       },
-      "actualizado": "2026-12-10T19:51:00Z",
+      "actualizado": "2026-12-10T21:55:00Z",
       "dolar": -35,
       "dolarEsperado": -47,
       "euro": -67
@@ -1404,6 +1417,6 @@
     "pesoMotivo": "Semana con el mayor catalizador del año en días consecutivos: la decisión de tipos del FOMC (9-dic, ya resuelta con una subida de 25 pb y un dot plot que proyecta dos subidas más en 2027) y el IPC de noviembre al día siguiente (10-dic), con el general moderando con claridad (3,7% desde 4,0%) pero el subyacente repuntando (2,9% desde 2,6%); el peso es alto-medio porque la subida de la Fed ya estaba casi completamente descontada y las señales de inflación están mezcladas entre el dato general y el subyacente.",
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
-  "slot": "rapida",
-  "updatedAt": "2026-12-10T21:19:01Z"
+  "slot": "cierre",
+  "updatedAt": "2026-12-10T21:55:00Z"
 }
