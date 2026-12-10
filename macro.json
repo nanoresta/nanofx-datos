@@ -318,17 +318,17 @@
     {
       "actual": null,
       "actualNum": null,
-      "anterior": "sin cambios (29 de octubre)",
-      "anteriorNum": null,
+      "anterior": "2,50% (sin cambios, 29 de octubre)",
+      "anteriorNum": 2.5,
       "divisaSiSube": "+",
       "evento": "Decisión de tipos del BCE",
       "fecha": "2026-12-17",
       "horaUtc": "13:15",
       "impacto": "alto",
-      "nota": "Semana siguiente (14-18 de diciembre); Lagarde dijo el 9-dic que el BCE está 'bien posicionado' con su respuesta medida ante un shock energético más duradero de lo previsto. El mercado ve casi segura una subida a 2,75% (~91%, encuesta Reuters). Última decisión de Lagarde como presidenta antes de dejar el cargo el 7-feb-2027.",
+      "nota": "Semana siguiente (14-18 de diciembre); Lagarde dijo el 9-dic que el BCE está 'bien posicionado' con su respuesta medida ante un shock energético más duradero de lo previsto. Encuesta Reuters (7-9 dic): los 73 economistas consultados esperan una subida de 25 pb a 2,75%; 34 de 73 ven el fin del ciclo de subidas en diciembre, pero la mayoría ve riesgos sesgados al alza y una mayoría espera otra subida en el primer trimestre de 2027. Pablo Hernández de Cos, nominado para suceder a Lagarde como presidenta del BCE en febrero de 2027, respaldó el enfoque 'medido' actual. Última decisión de Lagarde como presidenta antes de dejar el cargo el 7-feb-2027.",
       "pais": "Eurozona",
-      "previsto": "sin consenso confirmado",
-      "previstoNum": null
+      "previsto": "Sube 25 pb a 2,75% (encuesta Reuters, 73/73 economistas)",
+      "previstoNum": 2.75
     },
     {
       "actual": null,
@@ -363,9 +363,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-10T15:14:49Z",
+    "actualizado": "2026-12-10T15:45:22Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) mantiene en el 98,5 % la probabilidad de una nueva subida en la próxima reunión del FOMC (27 de enero de 2027), sin cambios respecto a la última lectura; tasa implícita 4,28 %. Para la de octubre de 2027 tampoco hay cambios: 66 % de probabilidad de subida, tasa implícita 4,04 %.",
+    "lectura": "El mercado (Kalshi) mantiene en el 98,5 % la probabilidad de una nueva subida en la próxima reunión del FOMC (27 de enero de 2027), sin cambios frente a la última lectura; tasa implícita 4,28 %. Para la de octubre de 2027 tampoco hay cambios: 66 % de probabilidad de subida, tasa implícita 4,04 %.",
     "reuniones": [
       {
         "bajar": 1.5,
@@ -551,12 +551,16 @@
     {
       "nombre": "WJLA · Congress faces Dec. 11 deadline to avoid another government shutdown",
       "url": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+    },
+    {
+      "nombre": "Reuters (vía Investing.com) · ECB to hike rates on December 17 and again next quarter, economists say",
+      "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229"
     }
   ],
   "indices": [
     {
-      "changeNote": "futuros ES, tras el IPC y las peticiones de subsidio por desempleo, antes de la apertura de Nueva York",
-      "changePct": -0.9,
+      "changeNote": "en vivo, 16:15 Canarias, tras el IPC y las peticiones de subsidio, con el S&P 500 ampliando pérdidas en la media mañana de Nueva York",
+      "changePct": -1.08,
       "claves": [
         "Régimen de gamma sigue NEGATIVO: GEX total -5,77 mil M$ por 1 %, con 1.657 contratos de OI (OI del 8-dic).",
         "Call wall 7.362, put wall 7.011, gamma flip 7.344, max pain 7.311 (niveles del motor).",
@@ -603,7 +607,7 @@
         "vencimientoCercano": "2026-12-10"
       },
       "id": "SPX",
-      "lectura": "Gamma sigue NEGATIVA (GEX -5,77 mil M$ por 1 %), con el S&P 500 (futuros ~7.191) por debajo de su gamma flip (7.344) y camino de su put wall (7.011); max pain en 7.311. Trump vuelve a criticar a Warsh por la subida de tipos pero suaviza el tono con la tregua comercial con China, sin cambiar el régimen negativo de gamma.",
+      "lectura": "Gamma sigue NEGATIVA (GEX -5,77 mil M$ por 1 %), con el S&P 500 (~7.179) por debajo de su gamma flip (7.344) y camino de su put wall (7.011); max pain en 7.311. El mercado amplía pérdidas a media mañana tras el IPC, con el dólar más fuerte lastrando también al euro, sin cambiar el régimen negativo de gamma.",
       "levels": {
         "callWall": 7362,
         "gammaFlip": 7344,
@@ -612,32 +616,32 @@
       },
       "name": "S&P 500",
       "netGex": "negativa (-5,77 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-08)",
-      "precio": 7191,
+      "precio": 7189,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -18,
       "sesgo": "bajista",
-      "spot": 7191
+      "spot": 7179
     },
     {
-      "changeNote": "futuros NQ, tras el IPC y las peticiones de subsidio por desempleo, antes de la apertura de Nueva York",
+      "changeNote": "en sesión, tras el IPC y las peticiones de subsidio por desempleo, con Wall Street ya abierta",
       "changePct": -1.1,
       "claves": [
-        "Régimen de gamma sigue NEGATIVO: GEX total -2,28 mil M$ por 1 %, con 1.661 contratos de OI (OI del 8-dic).",
-        "Call wall 27.937, put wall 26.704 (coincide con el max pain), gamma flip 27.285 (niveles del motor).",
-        "Put/call OI sube a 1,44 (antes 1,29); vencimiento más cercano es el de hoy, 10 de diciembre."
+        "Régimen de gamma sigue NEGATIVO: GEX total -2,84 mil M$ por 1 %, con 1.681 contratos de OI (OI del 8-dic).",
+        "Call wall 27.937, put wall 26.704 (coincide con el max pain), gamma flip 27.499 (niveles del motor).",
+        "Put/call OI sube a 1,63 (antes 1,44); vencimiento más cercano es el de hoy, 10 de diciembre."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1661,
+        "contratos": 1681,
         "etf": "QQQ",
-        "gammaFlip": 664.14,
-        "gexTotal": -2.28,
+        "gammaFlip": 669.34,
+        "gexTotal": -2.84,
         "indice": {
           "callWall": 27937,
-          "gammaFlip": 27285,
+          "gammaFlip": 27499,
           "maxPain": 26704,
-          "precio": 26658,
+          "precio": 26567,
           "putWall": 26704
         },
         "maxPain": 650,
@@ -654,13 +658,13 @@
             "putWall": 25759
           },
           "maxPain": 650,
-          "pcrOI": 1.36,
+          "pcrOI": 1.42,
           "putWall": 627,
           "vencimiento": "2026-12-10"
         },
         "oiFecha": "2026-12-08",
-        "pcrOI": 1.44,
-        "precio": 648.88,
+        "pcrOI": 1.63,
+        "precio": 646.65,
         "putWall": 650,
         "ratioFecha": "2026-12-09",
         "ratioIndice": 41.0833,
@@ -668,16 +672,16 @@
         "vencimientoCercano": "2026-12-10"
       },
       "id": "NDX",
-      "lectura": "Gamma sigue NEGATIVA (GEX -2,28 mil M$ por 1 %), con el Nasdaq 100 (futuros ~26.658) por debajo de su gamma flip (27.285) y cerca de su put wall/max pain (26.704). Nvidia sigue bajo presión por su aviso de multas en el 10-Q, mientras Trump suaviza algo el tono con la tregua comercial con China.",
+      "lectura": "Gamma sigue NEGATIVA (GEX -2,84 mil M$ por 1 %), con el Nasdaq 100 (~26.549-26.567) por debajo de su gamma flip (27.499) y cerca de su put wall/max pain (26.704). Nscale pausa su proyecto de centro de datos de IA en Virginia Occidental por un retraso de financiación, añadiendo presión sobre los valores de chips, mientras Trump suaviza algo el tono con la tregua comercial con China.",
       "levels": {
         "callWall": 27937,
-        "gammaFlip": 27285,
+        "gammaFlip": 27499,
         "maxPain": 26704,
         "putWall": 26704
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-2,28 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-08)",
-      "precio": 26658,
+      "netGex": "negativa (-2,84 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-08)",
+      "precio": 26567,
       "regime": "negativa",
       "regimen": "negativa",
       "score": -21,
@@ -821,6 +825,40 @@
   "noticias": [
     {
       "activos": {
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
+      "fuente": "Yahoo Finance",
+      "impacto": "alto",
+      "resumen": "El S&P 500 cae un 1,08% hasta unos 7.179 puntos en la media mañana de Nueva York, con el Dow retrocediendo cerca de un 2% tras el IPC de noviembre.",
+      "titular": "El S&P 500 amplía su caída a cerca de 7.179 puntos tras el IPC, el Dow pierde casi un 2%",
+      "ts": "2026-12-10T16:00:00Z",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+      "activos": {
+        "EURUSD": "bajista"
+      },
+      "fuente": "dpa-AFX / FinScans",
+      "impacto": "alto",
+      "resumen": "El euro pierde un 0,43% frente al dólar y cae bajo 1,08 $ después de que el IPC subyacente de EE. UU. repuntara a 2,9% interanual en noviembre.",
+      "titular": "El euro cae por debajo de 1,08 $, mínimo desde abril de 2025, tras el IPC subyacente al 2,9%",
+      "ts": "2026-12-10T15:30:00Z",
+      "url": "https://de.investing.com/news/forex-news/devisen-eurokurs-sinkt-unter-108-usdollar-3807512"
+    },
+    {
+      "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "Cryptonomist",
+      "impacto": "medio",
+      "resumen": "Bitcoin cotiza cerca de 48.000 $ y pone a prueba el soporte de 47.809 $; un cierre diario por debajo abriría la puerta a los 43.234 $, con el índice de miedo y codicia en 'miedo extremo'.",
+      "titular": "Bitcoin pone a prueba el soporte de 47.809 $ tras la subida de tipos de la Fed",
+      "ts": "2026-12-10T15:00:00Z",
+      "url": "https://en.cryptonomist.ch/2026/12/10/bitcoin-price-tests-support-break-could-expose-december-10-2026/"
+    },
+    {
+      "activos": {
         "BTC": "neutral",
         "EURUSD": "neutral",
         "NQ": "alcista",
@@ -833,6 +871,17 @@
       "titular": "Trump dice que Warsh 'no quiere enfrentarse a la junta' de la Fed y extenderá la tregua con China",
       "ts": "2026-12-10T14:30:00Z",
       "url": "https://www.investing.com/news/economy-news/trump-signals-extended-china-trade-truce-soybean-purchases-and-fed-frustration-5079730"
+    },
+    {
+      "activos": {
+        "NQ": "bajista"
+      },
+      "fuente": "Yahoo Finance / Eurasia Business News",
+      "impacto": "medio",
+      "resumen": "El desarrollador de centros de datos de IA respaldado por Nvidia detiene las obras del proyecto en Virginia Occidental por un retraso en la financiación, arrastrando a Intel y Micron en premercado.",
+      "titular": "Nscale pausa su proyecto de centro de datos de IA en Virginia Occidental por retraso de financiación",
+      "ts": "2026-12-10T14:00:00Z",
+      "url": "https://eurasiabusinessnews.com/2026/12/10/stock-market-today-december-10-2026-stocks-set-to-open-lower-as-nscale-pause-rattles-ai-trade/"
     },
     {
       "activos": {
@@ -931,73 +980,6 @@
       "titular": "El consenso del IPC de noviembre baja a 3,7% interanual y -0,1% mensual",
       "ts": "2026-12-10T12:00:00Z",
       "url": "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156"
-    },
-    {
-      "activos": {
-        "NQ": "alcista"
-      },
-      "fuente": "Upstox / TipRanks",
-      "impacto": "medio",
-      "resumen": "Los futuros tecnológicos se mueven mixtos: Broadcom repunta en premercado tras superar las previsiones de ingresos y beneficios de su cuarto trimestre.",
-      "titular": "Broadcom sube en premercado tras batir previsiones trimestrales",
-      "ts": "2026-12-10T11:15:00Z",
-      "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-signal-weak-open-on-dec-10-ahead-of-us-cpi-inflation-data-release-key-factors-in-focus/article-204834"
-    },
-    {
-      "activos": {
-        "NQ": "bajista"
-      },
-      "fuente": "Upstox / TipRanks",
-      "impacto": "medio",
-      "resumen": "Adobe retrocede en premercado tras ofrecer una previsión de ventas para el ejercicio 2027 por debajo de las estimaciones del mercado.",
-      "titular": "Adobe cae cerca de un 5% en premercado por una guía de ventas 2027 débil",
-      "ts": "2026-12-10T11:15:00Z",
-      "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-signal-weak-open-on-dec-10-ahead-of-us-cpi-inflation-data-release-key-factors-in-focus/article-204834"
-    },
-    {
-      "activos": {
-        "WTI": "alcista"
-      },
-      "fuente": "Upstox / TipRanks",
-      "impacto": "bajo",
-      "resumen": "El Brent avanza un 0,55 % hasta 90,17 $ por barril mientras el mercado espera el IPC de noviembre de EE. UU. (13:30 UTC).",
-      "titular": "El petróleo Brent sube un 0,55% antes del IPC de EE. UU.",
-      "ts": "2026-12-10T11:15:00Z",
-      "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-signal-weak-open-on-dec-10-ahead-of-us-cpi-inflation-data-release-key-factors-in-focus/article-204834"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "CNBC",
-      "impacto": "alto",
-      "resumen": "CNBC señala que los futuros del Nasdaq 100 caen más de un 1% mientras el mercado sigue digiriendo el tono duro de la Fed, horas antes del IPC de noviembre.",
-      "titular": "El Nasdaq 100 amplía su caída por encima del 1% antes del IPC de noviembre",
-      "ts": "2026-12-10T10:30:00Z",
-      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-    },
-    {
-      "activos": {
-        "EURUSD": "bajista"
-      },
-      "fuente": "FXStreet / Mitrade",
-      "impacto": "medio",
-      "resumen": "El EUR/USD no logra superar 1,0900 en la sesión asiática, con el dólar estabilizado tras la Fed, a la espera del IPC de las 13:30 UTC.",
-      "titular": "El euro se queda corto en 1,0900 a la espera del IPC de EE. UU.",
-      "ts": "2026-12-10T09:46:00Z",
-      "url": "https://www.mitrade.com/insights/forex-analysis/more/fxstreet-EURUSDUSDOLLARFXAUUSD-202612100946"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "Bloomberg",
-      "impacto": "alto",
-      "resumen": "Bitcoin retrocede a cerca de 48.600 $ en la sesión de Londres tras la señal de la Fed de más subidas de tipos en 2027.",
-      "titular": "Bitcoin cae hasta un 3% y pierde los 50.000 $ tras el tono duro de la Fed",
-      "ts": "2026-12-10T07:10:00Z",
-      "url": "https://bloomberg.com/news/articles/2026-12-10/bitcoin-s-rebound-to-50-000-falters-as-fed-signals-more-hikes"
     }
   ],
   "odte": {
@@ -1019,24 +1001,24 @@
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,36.",
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,42.",
         "valor": "26.704"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,36.",
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,42.",
         "valor": "25.759"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,36.",
+        "nota": "Vencimiento de hoy, 10 de diciembre, base open interest. Put/call OI: 1,42.",
         "valor": "26.704"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 10 de diciembre (base open interest, con el OI del 8 de diciembre). El S&P 500 (futuros ~7.191) cotiza por debajo de su put wall 0DTE (7.311) y lejos de su call wall (7.612), con el put/call OI en 1,09 (sin cambios). El Nasdaq 100 (futuros ~26.549) se mantiene justo por debajo de su max pain/call wall 0DTE (26.704) y por encima de su put wall (25.759), con el put/call OI subiendo a 1,36 (antes 1,24)."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 10 de diciembre (base open interest, con el OI del 8 de diciembre). El S&P 500 (futuros ~7.179) cotiza por debajo de su put wall 0DTE (7.311) y lejos de su call wall (7.612), con el put/call OI en 1,09 (sin cambios). El Nasdaq 100 (futuros ~26.549-26.567) se mantiene justo por debajo de su max pain/call wall 0DTE (26.704) y por encima de su put wall (25.759), con el put/call OI subiendo a 1,42 (antes 1,36)."
   },
   "politica": {
-    "actualizado": "2026-12-10T15:20:43Z",
+    "actualizado": "2026-12-10T15:47:00Z",
     "ajuste": -10,
     "declaraciones": [
       {
@@ -1133,7 +1115,7 @@
       }
     ]
   },
-  "resumen": "Son las 15:20 UTC (15:20 en Canarias, 10:20 en Nueva York) del jueves 10 de diciembre de 2026. Tras el IPC de noviembre (en línea, 3,7 % a/a) y las peticiones de subsidio (193.000, algo por encima de lo esperado), los futuros del S&P 500 (~7.191, -0,9 %) y del Nasdaq 100 (~26.549, -1,1 %) siguen con pérdidas, con la gamma de ambos índices en régimen negativo. Trump ha vuelto a criticar a Kevin Warsh por la subida de tipos del miércoles, diciendo que 'no quiere enfrentarse a la junta', mientras Warsh defiende la independencia de la Fed; Trump también señala que extenderá la tregua comercial con China y que Pekín comprará 'mucha más' soja, lo que suaviza algo el tono bajista de la política esta semana. Sigue como foco de riesgo el plazo del 11 de diciembre para que el Congreso evite un cierre del Gobierno.",
+  "resumen": "Son las 16:15 UTC (11:15 en Nueva York) del jueves 10 de diciembre de 2026, en plena sesión de Wall Street. Tras el IPC de noviembre (en línea, 3,7 % a/a y -0,1 % m/m) y las peticiones de subsidio (193.000, algo por encima de lo esperado), el S&P 500 amplía sus pérdidas a cerca de 7.179 puntos (-1,08 %) y el Nasdaq 100 sigue con pérdidas de entre el 1 % y el 1,2 %, con la gamma de ambos índices en régimen negativo. El euro cae por debajo de 1,08 $ (mínimo desde abril de 2025) tras el repunte del IPC subyacente a 2,9 %. Nscale pausa su proyecto de centro de datos de IA en Virginia Occidental por un retraso de financiación, añadiendo presión sobre los valores de chips. Trump insiste en que Kevin Warsh 'no quiere enfrentarse a la junta' de la Fed, pero suaviza el tono al señalar que extenderá la tregua comercial con China; Warsh defiende la independencia de la Fed. Bitcoin pone a prueba el soporte de 47.809 $ tras la subida de tipos, con el índice de miedo y codicia en 'miedo extremo'. Sigue como foco de riesgo el plazo del 11 de diciembre para que el Congreso evite un cierre del Gobierno.",
   "semana": {
     "activos": [
       {
@@ -1200,7 +1182,7 @@
         "WTI": 18,
         "XAU": 35
       },
-      "actualizado": "2026-12-10T14:20:34Z",
+      "actualizado": "2026-12-10T15:47:00Z",
       "dolar": -35,
       "dolarEsperado": -47,
       "euro": -67
@@ -1368,5 +1350,5 @@
     "rango": "7 de diciembre a 11 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-10T15:20:43Z"
+  "updatedAt": "2026-12-10T16:20:00Z"
 }
