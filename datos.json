@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:51:58Z",
+ "generado": "2026-12-14T21:25:38Z",
  "errores": [],
  "fed": [
   {
@@ -21,7 +21,7 @@
    "subir": 93.0,
    "bajar": 2.5,
    "mantener": 4.5,
-   "tasaImplicita": 4.47
+   "tasaImplicita": 4.46
   }
  ],
  "liquidez": {
@@ -158,27 +158,39 @@
  "opciones": {
   "SPX": {
    "etf": "SPY",
-   "precio": 699.71,
+   "precio": 696.84,
    "oiFecha": "2026-12-10",
-   "contratos": 1345,
+   "contratos": 1337,
    "ratioIndice": 10.018,
    "ratioFecha": "2026-12-11",
    "regimen": "negativa",
    "gexTotal": -8.45,
-   "pcrOI": 1.97,
+   "pcrOI": 2.04,
    "callWall": 710.0,
    "putWall": 700.0,
-   "gammaFlip": 726.97,
+   "gammaFlip": 728.16,
    "maxPain": 712.0,
    "vencimientoCercano": "2026-12-14",
    "escalera": [
+    {
+     "strike": 676.0,
+     "gex": -0.9
+    },
+    {
+     "strike": 677.0,
+     "gex": -1.4
+    },
+    {
+     "strike": 678.0,
+     "gex": -4.9
+    },
     {
      "strike": 679.0,
      "gex": -4.6
     },
     {
      "strike": 680.0,
-     "gex": -686.5
+     "gex": -699.1
     },
     {
      "strike": 681.0,
@@ -186,7 +198,7 @@
     },
     {
      "strike": 682.0,
-     "gex": -26.8
+     "gex": -26.5
     },
     {
      "strike": 683.0,
@@ -198,11 +210,11 @@
     },
     {
      "strike": 685.0,
-     "gex": -505.3
+     "gex": -509.2
     },
     {
      "strike": 686.0,
-     "gex": -44.6
+     "gex": -44.7
     },
     {
      "strike": 687.0,
@@ -210,142 +222,130 @@
     },
     {
      "strike": 688.0,
-     "gex": -20.3
+     "gex": -20.4
     },
     {
      "strike": 689.0,
-     "gex": -7.6
+     "gex": -7.7
     },
     {
      "strike": 690.0,
-     "gex": -720.2
+     "gex": -727.0
     },
     {
      "strike": 691.0,
-     "gex": -64.3
+     "gex": -66.6
     },
     {
      "strike": 692.0,
-     "gex": -136.5
+     "gex": -138.6
     },
     {
      "strike": 693.0,
-     "gex": -119.8
+     "gex": -122.6
     },
     {
      "strike": 694.0,
-     "gex": -29.1
+     "gex": -29.2
     },
     {
      "strike": 695.0,
-     "gex": -672.1
+     "gex": -666.4
     },
     {
      "strike": 696.0,
-     "gex": -76.8
+     "gex": -77.6
     },
     {
      "strike": 697.0,
-     "gex": -67.8
+     "gex": -67.5
     },
     {
      "strike": 698.0,
-     "gex": -192.0
+     "gex": -191.7
     },
     {
      "strike": 699.0,
-     "gex": -8.8
+     "gex": -8.9
     },
     {
      "strike": 700.0,
-     "gex": -1039.0
+     "gex": -1014.3
     },
     {
      "strike": 701.0,
-     "gex": -33.8
-    },
-    {
-     "strike": 702.0,
-     "gex": -223.0
-    },
-    {
-     "strike": 703.0,
-     "gex": 35.6
-    },
-    {
-     "strike": 704.0,
-     "gex": -171.2
-    },
-    {
-     "strike": 705.0,
-     "gex": -182.9
-    },
-    {
-     "strike": 706.0,
-     "gex": -181.2
-    },
-    {
-     "strike": 707.0,
-     "gex": 47.7
-    },
-    {
-     "strike": 708.0,
-     "gex": -31.0
-    },
-    {
-     "strike": 709.0,
-     "gex": -18.7
-    },
-    {
-     "strike": 710.0,
-     "gex": -443.8
-    },
-    {
-     "strike": 711.0,
-     "gex": -6.7
-    },
-    {
-     "strike": 712.0,
-     "gex": -108.5
-    },
-    {
-     "strike": 713.0,
-     "gex": -2.4
-    },
-    {
-     "strike": 714.0,
-     "gex": -24.9
-    },
-    {
-     "strike": 715.0,
-     "gex": -108.0
-    },
-    {
-     "strike": 716.0,
-     "gex": -7.4
-    },
-    {
-     "strike": 717.0,
      "gex": -33.7
     },
     {
-     "strike": 718.0,
-     "gex": -117.9
+     "strike": 702.0,
+     "gex": -216.6
     },
     {
-     "strike": 719.0,
-     "gex": 21.7
+     "strike": 703.0,
+     "gex": 35.0
     },
     {
-     "strike": 720.0,
-     "gex": -187.9
+     "strike": 704.0,
+     "gex": -160.9
+    },
+    {
+     "strike": 705.0,
+     "gex": -184.3
+    },
+    {
+     "strike": 706.0,
+     "gex": -173.0
+    },
+    {
+     "strike": 707.0,
+     "gex": 43.9
+    },
+    {
+     "strike": 708.0,
+     "gex": -32.6
+    },
+    {
+     "strike": 709.0,
+     "gex": -19.2
+    },
+    {
+     "strike": 710.0,
+     "gex": -440.7
+    },
+    {
+     "strike": 711.0,
+     "gex": -5.8
+    },
+    {
+     "strike": 712.0,
+     "gex": -100.7
+    },
+    {
+     "strike": 713.0,
+     "gex": -3.1
+    },
+    {
+     "strike": 714.0,
+     "gex": -26.4
+    },
+    {
+     "strike": 715.0,
+     "gex": -106.7
+    },
+    {
+     "strike": 716.0,
+     "gex": -9.4
+    },
+    {
+     "strike": 717.0,
+     "gex": -36.0
     }
    ],
    "indice": {
-    "precio": 7010,
+    "precio": 6981,
     "callWall": 7113,
     "putWall": 7013,
-    "gammaFlip": 7283,
+    "gammaFlip": 7295,
     "maxPain": 7133
    },
    "odte": {
@@ -357,7 +357,7 @@
     "putWall": 680.0,
     "gammaFlip": null,
     "maxPain": 712.0,
-    "pcrOI": 0.92,
+    "pcrOI": 0.95,
     "indice": {
      "callWall": 7243,
      "putWall": 6812,
@@ -368,59 +368,75 @@
   },
   "NDX": {
    "etf": "QQQ",
-   "precio": 635.26,
+   "precio": 631.77,
    "oiFecha": "2026-12-10",
-   "contratos": 1401,
+   "contratos": 1348,
    "ratioIndice": 41.1016,
    "ratioFecha": "2026-12-11",
    "regimen": "negativa",
-   "gexTotal": -4.27,
-   "pcrOI": 1.96,
+   "gexTotal": -4.35,
+   "pcrOI": 2.08,
    "callWall": 650.0,
    "putWall": 640.0,
-   "gammaFlip": 670.17,
+   "gammaFlip": null,
    "maxPain": 646.0,
    "vencimientoCercano": "2026-12-14",
    "escalera": [
     {
+     "strike": 613.0,
+     "gex": -1.0
+    },
+    {
+     "strike": 614.0,
+     "gex": -0.4
+    },
+    {
+     "strike": 615.0,
+     "gex": -159.3
+    },
+    {
+     "strike": 616.0,
+     "gex": -5.1
+    },
+    {
      "strike": 617.0,
-     "gex": -18.4
+     "gex": -19.0
     },
     {
      "strike": 618.0,
-     "gex": -2.8
+     "gex": -2.9
     },
     {
      "strike": 619.0,
-     "gex": -4.8
+     "gex": -5.1
     },
     {
      "strike": 620.0,
-     "gex": -499.7
+     "gex": -502.5
     },
     {
      "strike": 621.0,
-     "gex": -4.2
+     "gex": -4.5
     },
     {
      "strike": 622.0,
-     "gex": -24.5
+     "gex": -25.4
     },
     {
      "strike": 623.0,
-     "gex": -8.5
+     "gex": -8.9
     },
     {
      "strike": 624.0,
-     "gex": -9.5
+     "gex": -9.8
     },
     {
      "strike": 625.0,
-     "gex": -451.1
+     "gex": -454.8
     },
     {
      "strike": 626.0,
-     "gex": -6.5
+     "gex": -6.9
     },
     {
      "strike": 627.0,
@@ -428,15 +444,15 @@
     },
     {
      "strike": 628.0,
-     "gex": -10.2
+     "gex": -10.3
     },
     {
      "strike": 629.0,
-     "gex": -5.9
+     "gex": -6.1
     },
     {
      "strike": 630.0,
-     "gex": -496.7
+     "gex": -498.9
     },
     {
      "strike": 631.0,
@@ -444,39 +460,39 @@
     },
     {
      "strike": 632.0,
-     "gex": -27.5
+     "gex": -27.6
     },
     {
      "strike": 633.0,
-     "gex": 0.6
+     "gex": 0.4
     },
     {
      "strike": 634.0,
-     "gex": -10.3
+     "gex": -10.4
     },
     {
      "strike": 635.0,
-     "gex": -522.5
+     "gex": -521.0
     },
     {
      "strike": 636.0,
-     "gex": -9.4
+     "gex": -8.8
     },
     {
      "strike": 637.0,
-     "gex": -9.0
+     "gex": -8.8
     },
     {
      "strike": 638.0,
-     "gex": -15.1
+     "gex": -14.8
     },
     {
      "strike": 639.0,
-     "gex": -6.4
+     "gex": -6.5
     },
     {
      "strike": 640.0,
-     "gex": -554.1
+     "gex": -556.0
     },
     {
      "strike": 641.0,
@@ -484,62 +500,46 @@
     },
     {
      "strike": 642.0,
-     "gex": 14.3
+     "gex": 13.7
     },
     {
      "strike": 643.0,
-     "gex": -3.7
+     "gex": -3.6
     },
     {
      "strike": 644.0,
-     "gex": 0.9
+     "gex": 0.8
     },
     {
      "strike": 645.0,
-     "gex": -185.1
+     "gex": -173.6
     },
     {
      "strike": 646.0,
-     "gex": -28.0
+     "gex": -28.3
     },
     {
      "strike": 647.0,
-     "gex": -3.5
+     "gex": -3.1
     },
     {
      "strike": 648.0,
-     "gex": 4.2
+     "gex": 3.5
     },
     {
      "strike": 649.0,
-     "gex": 1.8
+     "gex": 2.1
     },
     {
      "strike": 650.0,
-     "gex": -259.8
-    },
-    {
-     "strike": 651.0,
-     "gex": 41.1
-    },
-    {
-     "strike": 652.0,
-     "gex": 8.1
-    },
-    {
-     "strike": 653.0,
-     "gex": 10.0
-    },
-    {
-     "strike": 654.0,
-     "gex": -0.3
+     "gex": -249.3
     }
    ],
    "indice": {
-    "precio": 26110,
+    "precio": 25967,
     "callWall": 26716,
     "putWall": 26305,
-    "gammaFlip": 27545,
+    "gammaFlip": null,
     "maxPain": 26552
    },
    "odte": {
@@ -551,7 +551,7 @@
     "putWall": 600.0,
     "gammaFlip": null,
     "maxPain": 646.0,
-    "pcrOI": 1.22,
+    "pcrOI": 1.3,
     "indice": {
      "callWall": 27127,
      "putWall": 24661,
@@ -561,10 +561,10 @@
    }
   },
   "fuente": "Calculado por NanoFx con Alpaca: open interest diario (OCC) y gamma del feed indicativo (≈15 min de retraso). Niveles del índice convertidos desde SPY/QQQ.",
-  "calculado": "2026-12-14T20:53:21Z"
+  "calculado": "2026-12-14T21:27:01Z"
  },
  "ciclo": {
-  "actualizado": "2026-12-14T20:55:33Z",
+  "actualizado": "2026-12-14T21:29:07Z",
   "total": 30,
   "fase": "Expansión",
   "cambio4": -11,
@@ -575,8 +575,8 @@
     "id": "pib_bono",
     "n": "PIB nominal frente al bono a 10 años",
     "peso": 3,
-    "score": 54,
-    "valor": "PIB nominal 6,0 % · bono 10 años 4,93 %",
+    "score": 57,
+    "valor": "PIB nominal 6,0 % · bono 10 años 4,88 %",
     "nota": "Si la economía crece en dinero más rápido que lo que cuesta financiarse a 10 años, no hay recesión. Hoy el PIB nominal va por delante: expansivo.",
     "fecha": "2026-07-01",
     "frec": "cada trimestre (PIB) y a diario (bono)"
@@ -588,7 +588,7 @@
     "score": 63,
     "valor": "Fed 4,14 % · PIB nominal 6,0 %",
     "nota": "La recesión la provocan los bancos centrales: si el tipo de la Fed supera al PIB nominal, la política ahoga. Hoy el tipo está por debajo: no ahoga.",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "frec": "cada trimestre (PIB) y a diario (Fed)"
    },
    {
