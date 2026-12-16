@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-16T07:45:44Z",
+  "actualizado": "2026-12-16T19:45:50Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
-    "fase": 0.73,
-    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado espera otra subida en enero (implícita 4,31 % en Kalshi, 16 dic), mientras el empleo cae (-6.000 en noviembre), el GDPNow del 4T baja al 1,5 % y los bonos basura están en 385 pb: pasado el techo, con la desaceleración asomando."
+    "fase": 0.74,
+    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado espera otra subida en enero, mientras la economía se frena: empleo -6.000 en noviembre, producción industrial -0,1 % y PMI compuesto en 51,3, mínimo de nueve meses (16 dic). El consumo aún aguanta y el GDPNow del 4T sube al 1,7 %: pasado el techo, con la desaceleración asomando."
   },
   "fuentes": [
     {
@@ -42,10 +42,6 @@
     {
       "nombre": "MLQ – PIB del 3T revisado al 4,3 % (25 nov)",
       "url": "https://mlq.ai/news/us-gdp-growth-is-revised-up-to-a-43-annual-rate-in-the-third-quarter-on-investment-and-consumer-spending/"
-    },
-    {
-      "nombre": "Trading Economics – GDPNow 4T 1,5 % (9 dic)",
-      "url": "https://tradingeconomics.com/united-states/gdpnow"
     },
     {
       "nombre": "ABC News – Trump firma la prórroga hasta el 19 de marzo (12 dic)",
@@ -88,11 +84,23 @@
       "url": "https://closinglook.substack.com/p/tuesday-december-15-2026"
     },
     {
-      "nombre": "Swingfolio – Cierre, VIX y futuros de la Fed (15 dic)",
-      "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+      "nombre": "investingLive – GDPNow 4T 1,7 % (16 dic)",
+      "url": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/"
+    },
+    {
+      "nombre": "StockAnalysis – PMI compuesto 51,3 (16 dic)",
+      "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+    },
+    {
+      "nombre": "ROIC.ai – Producción industrial -0,1 % (16 dic)",
+      "url": "https://www.roic.ai/news/us-industrial-production-slips-01-in-november-missing-forecasts-12-16-2026"
+    },
+    {
+      "nombre": "Trading Economics – Dólar, ventas minoristas de fondo y futuros de la Fed (16 dic)",
+      "url": "https://tradingeconomics.com/united-states/currency"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses, y Goldman sube su probabilidad del 15 % al 20 % (15 dic). La acercan una Fed que sigue subiendo (entre un 83 % según los futuros y un 99 % según Kalshi de otra subida en enero) con el empleo ya negativo, una bolsa casi un 12 % bajo su récord, la curva 2-10 años casi plana y un bono a 30 años que pasara del 5,5 % (hoy 5,24 %). La retrasan la productividad fuerte (+4,9 %) y el paro bajo (4,0 %); las próximas pistas son las ventas minoristas (16 dic, 13:30 UTC, se espera un 0,0 %) y el PCE (23 dic).",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; Goldman le da un 20 % de probabilidad (15 dic). La acercan una Fed que sigue subiendo (entre un 78 % y un 99 % de otra subida en enero) con el empleo ya negativo, unos PMI en caída, una bolsa alrededor de un 11 % bajo su récord y un bono a 30 años que pasara del 5,5 % (hoy 5,30 %). La retrasan la productividad fuerte (+4,9 %), el paro bajo (4,0 %) y el consumo (ventas minoristas de fondo +0,7 % en noviembre); las próximas pistas son el subsidio de paro (17 dic) y el PIB y el PCE (23 dic).",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1) · deuda de centros de datos de IA 680.000 M$ (Fed, informe de estabilidad nov.)",
@@ -101,7 +109,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: Kalshi 99 % (impl. 4,31 %, 16 dic), futuros ~83 % (15 dic)",
+      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: Kalshi 99 % (impl. 4,31 %), futuros 78-83 % (16 dic)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "4,00-4,25 %"
@@ -119,7 +127,7 @@
       "v": "-6.000 · paro 4,0 %"
     },
     {
-      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · GDPNow 4T 1,5 % (Fed de Atlanta, 9 dic) · 3.ª estimación el 23 dic",
+      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · GDPNow 4T 1,7 % (16 dic, antes 1,5 %) · PMI compuesto 51,3 en dic. (antes 53,7) · 3.ª estimación el 23 dic",
       "estado": "amarillo",
       "n": "Crecimiento (PIB real)",
       "v": "+4,3 % anual"
@@ -137,19 +145,19 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "16 dic (Trading Economics) · -22 pb en 1 mes, +40 pb en un año · 10 años 4,85 %",
+      "c": "16 dic (Trading Economics) · +6 pb en el día, -16 pb en 1 mes, +46 pb en un año · 10 años 4,89 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
-      "v": "5,24 %"
+      "v": "5,30 %"
     }
   ],
   "largo": {
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,24 % (16 dic, +40 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,30 % (16 dic, +46 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: el empleo de noviembre cae en 6.000 puestos, la Fed sigue subiendo (4,00-4,25 %) con el IPC en el 3,7 %, y el crédito se tensa (bonos basura en 385 pb, deuda de margen con su mayor recorte mensual en dólares). En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años está en el 5,24 %. La buena noticia sigue siendo la productividad (4,9 % anualizado en el 3T).",
+  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: el empleo de noviembre cayó en 6.000 puestos, la industria baja por segundo mes y el PMI de diciembre cae a 51,3, con la Fed todavía subiendo (4,00-4,25 %) y el IPC en el 3,7 %. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años está en el 5,30 %. Lo mejor sigue siendo la productividad (4,9 % anualizado en el 3T).",
   "palancas": [
     {
       "estado": "rojo",
@@ -172,7 +180,7 @@
     {
       "estado": "amarillo",
       "n": "Imprimir dinero",
-      "nota": "La Fed va en sentido contrario (subió el 9 dic y prevé dos subidas más), pero Trump sigue pidiendo tipos mucho más bajos y la tensión en bancos y crédito mantiene abierta esa salida si la IA se convierte en crisis.",
+      "nota": "La Fed va en sentido contrario (subió el 9 dic y prevé dos subidas más), pero Trump sigue pidiendo tipos mucho más bajos y la tensión en el crédito de la IA mantiene abierta esa salida si se convierte en crisis.",
       "valor": "Riesgo"
     }
   ],
@@ -611,6 +619,11 @@
       "corto": 0.73,
       "largo": 0.76,
       "ts": "2026-12-16T07:45:44Z"
+    },
+    {
+      "corto": 0.74,
+      "largo": 0.76,
+      "ts": "2026-12-16T19:45:50Z"
     }
   ]
 }

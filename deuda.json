@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-16T07:45:44Z",
+  "actualizado": "2026-12-16T19:45:50Z",
   "alarmas": [
     {
       "estado": "amarillo",
       "nombre": "Bono EE. UU. 30 años",
-      "nota": "A 26 pb del umbral de atención (5,5 %); baja 22 pb en un mes por la huida a refugio, pero sube 40 pb en un año (Trading Economics).",
-      "valor": "5,24 % (16 dic)"
+      "nota": "A 20 pb del umbral de atención (5,5 %); sube 6 pb hoy, aunque baja 16 pb en un mes y sube 46 pb en un año (Trading Economics).",
+      "valor": "5,30 % (16 dic)"
     },
     {
       "estado": "amarillo",
@@ -16,7 +16,7 @@
     {
       "estado": "rojo",
       "nombre": "Deuda de IA (hyperscalers)",
-      "nota": "El seguro contra impago de Oracle (CDS a 5 años) bajó a unos 374 pb el 15 dic tras sus resultados, todavía cerca del récord; los cinco grandes emitieron 279.000 M$ en bonos en 2026 y Nscale mantiene parada la obra de su campus para Anthropic por falta de financiación.",
+      "nota": "El seguro contra impago de Oracle (CDS a 5 años) se relaja a unos 374-376 pb el 15 dic, pero el de CoreWeave sube a 1.294 pb, +123 pb en una semana, pese a cerrar un préstamo de 4.300 M$; los cinco grandes emitieron 279.000 M$ en bonos en 2026 y casi no emiten desde mediados de noviembre.",
       "valor": "Oracle: caja libre -24.400 M$ en el trimestre; deuda 134.900 M$"
     },
     {
@@ -37,25 +37,25 @@
       {
         "estado": "rojo",
         "n": "Precios caros frente a su valor",
-        "nota": "Datos anteriores al cierre del 15 dic (S&P 500 -1,3 %), así que hoy deberían ser algo más bajos; el CAPE de noviembre fue 38,4, más del doble de su media histórica (~18), y el pico de 2000 fue 44,2.",
-        "valor": "CAPE 38,3 (dic.); PER adelantado ≈17 (2 dic)"
+        "nota": "El CAPE es la media provisional de diciembre, más del doble de su mediana histórica (16,6), y el pico de 2000 fue 44,2; el PER adelantado varía según la fuente (16,5 en StreetStats, unas 21 veces en otras a principios de mes).",
+        "valor": "CAPE 38,3 (dic.); PER adelantado 16,5 (14 dic)"
       },
       {
         "estado": "amarillo",
         "n": "El precio ya descuenta subidas rápidas",
-        "nota": "Rentabilidad por beneficios en torno al 6 % frente a un bono a 10 años del 4,85 % (16 dic); las 10 mayores pesan un 36 % del S&P 500 (Palanor, 11 dic).",
-        "valor": "Prima de riesgo ≈ 110-120 pb (estim.); top 10 = 36 %"
+        "nota": "Rentabilidad por beneficios en torno al 6,1 % (PER 16,5, 14 dic) frente a un bono a 10 años del 4,89 % (16 dic); las 10 mayores pesan un 36 % del S&P 500 (Palanor, 11 dic).",
+        "valor": "Prima de riesgo ≈ 115-120 pb (estim.); top 10 = 36 %"
       },
       {
         "estado": "amarillo",
         "n": "Muchos compradores nuevos",
-        "nota": "Bitcoin cae un 31 % en 30 días y el miedo cripto es extremo (índice en 5, 16 dic): el comprador minorista se retira, aunque siguen en marcha OPV grandes (DeepSeek, 11 dic).",
-        "valor": "BTC ~45.000 $; DeepSeek prepara OPV"
+        "nota": "Bitcoin perdió hoy los 43.000 $ por momentos (CoinDesk, 16 dic) y ayer salieron 582 M$ de sus ETF: el comprador minorista se retira, aunque siguen en marcha OPV grandes (DeepSeek, 11 dic).",
+        "valor": "BTC ~43.000-44.000 $; DeepSeek prepara OPV"
       },
       {
         "estado": "verde",
         "n": "Sentimiento eufórico",
-        "nota": "El público tiene miedo (VIX 25,4 al cierre del 15 dic), pero los gestores de BofA van confiados: caja en el 3,5 % (señal de venta), 51 % neto sobreponderado en bolsa y el dólar como operación más concurrida (15 dic).",
+        "nota": "El público tiene miedo (VIX 25,4 al cierre del 15 dic y 24,3 hoy antes de la apertura), pero los gestores de BofA van confiados: caja en el 3,5 % (señal de venta), 51 % neto sobreponderado en bolsa y el dólar como operación más concurrida (15 dic).",
         "valor": "Fear & Greed 23; caja de gestores 3,5 % (15 dic)"
       },
       {
@@ -71,37 +71,37 @@
         "valor": "Oracle: capex 30.800 M$ frente a 6.400 M$ de flujo operativo"
       }
     ],
-    "lectura": "La bolsa de EE. UU. y la IA están en 56/100 de burbuja, lejos de los ~85 de 2000 y 1929: el S&P 500 cerró ayer en 6.893 puntos, su nivel más bajo desde abril y casi un 12 % bajo su récord, y Nvidia ha perdido la mitad de su valor desde octubre. Lo que más pesa son los precios caros (CAPE ~38) y la sobreinversión en IA; baja un punto porque el aire sigue saliendo de los precios.",
+    "lectura": "La bolsa de EE. UU. y la IA siguen en 56/100 de burbuja, lejos de los ~85 de 2000 y 1929: hoy el S&P 500 rebota en torno a un 1 % a media tarde, pero ayer cerró en su nivel más bajo desde abril y Nvidia vale cerca de la mitad que en su máximo. Lo que más pesa son los precios caros (CAPE ~38) y la sobreinversión en IA.",
     "nivel": 56,
     "pinchazo": [
       {
         "estado": "amarillo",
         "n": "Curva 2 frente a 30 años",
-        "nota": "Sin cambios desde ayer y muy plana: no hay huida de los bonos largos, sí señal de freno económico.",
-        "valor": "≈ +54 pb (4,70 % / 5,24 %, 16 dic)"
+        "nota": "Unos 4 pb más que esta mañana porque los tipos largos suben más que los cortos; sigue bastante plana, pero conviene vigilarla.",
+        "valor": "≈ +58 pb (4,72 % / 5,30 %, 16 dic)"
       },
       {
         "estado": "rojo",
         "n": "Fed y tipos reales",
-        "nota": "La Fed subió el 9 dic y prevé dos subidas más en 2027; para el 27 de enero Kalshi da un 99 % (16 dic) y los futuros en torno a un 83 % (15 dic).",
-        "valor": "4,00-4,25 %; 83-99 % otra subida en enero; TIPS 10 años 2,77 %"
+        "nota": "La Fed subió el 9 dic y prevé dos subidas más en 2027; para el 27 de enero Kalshi da un 99 % y los futuros entre un 78 % y un 83 % (16 dic), y Williams (Fed de Nueva York) ve necesarios tipos más altos en 2027.",
+        "valor": "4,00-4,25 %; 78-99 % otra subida en enero; TIPS 10 años 2,79 %"
       },
       {
         "estado": "verde",
         "n": "Dólar (DXY)",
-        "nota": "Sube un 0,3 % hoy y un 7,8 % en un año, cerca de su máximo desde mayo de 2025 (Trading Economics): no hay huida del dólar.",
-        "valor": "~106,05; euro 1,074 (16 dic)"
+        "nota": "Sube un 0,9 % hoy y un 8,4 % en un año, en su máximo desde marzo de 2025 (Trading Economics): no hay huida del dólar.",
+        "valor": "~106,6; euro ~1,07 (16 dic)"
       },
       {
         "estado": "verde",
         "n": "Oro",
-        "nota": "Baja un 0,6 % hoy, un 4,4 % en un mes y un 15,1 % en un año (Trading Economics): no hay huida al oro, aunque un 33 % neto de gestores lo ve barato, récord de BofA (15 dic).",
-        "valor": "~3.680 $/oz (16 dic)"
+        "nota": "Baja un 1,7 % hoy, un 5,4 % en un mes y un 16,1 % en un año (Trading Economics): no hay huida al oro, aunque un 33 % neto de gestores lo ve barato, récord de BofA (15 dic).",
+        "valor": "~3.640 $/oz (16 dic)"
       },
       {
         "estado": "rojo",
         "n": "Necesidad de liquidez",
-        "nota": "El diferencial de los bonos basura sube cada día desde 360 pb el 8 dic (FRED) y Nscale retrasa el cierre de su financiación al 1T 2027.",
+        "nota": "El diferencial de los bonos basura subió cada día desde 360 pb el 8 dic (último dato de FRED, 14 dic), el CDS de CoreWeave está en 1.294 pb (15 dic) y Nscale retrasa el cierre de su financiación al 1T 2027.",
         "valor": "High yield 385 pb (14 dic); emisión de IA casi parada"
       }
     ]
@@ -164,10 +164,6 @@
       "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
     },
     {
-      "nombre": "FXStreet – Expectativas sobre el Banco de Japón (16 dic)",
-      "url": "https://www.fxstreet.com/news/japanese-yen-gathers-strength-on-boj-hike-expectations-intervention-risks-202612160155"
-    },
-    {
       "nombre": "Interfax – Fondo soberano ruso a 1 dic (8 dic)",
       "url": "https://www.interfax.ru/business/1134036"
     },
@@ -192,10 +188,6 @@
       "url": "https://aistockwire.com/blog/oracle-orcl-q2-fy2027-earnings-638-billion-rpo-free-cash-flow-december-2026"
     },
     {
-      "nombre": "HK MoneyClub/Bloomberg – Baja el CDS de Oracle (15 dic)",
-      "url": "https://www.hkmoneyclub.com/en/2026/12/16/oracle-earnings-ease-wall-street-concerns-over-ai-debt/"
-    },
-    {
       "nombre": "CNBC – Nscale busca financiación y para su campus (11 dic)",
       "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
     },
@@ -216,16 +208,8 @@
       "url": "https://ycharts.com/indicators/cyclically_adjusted_pe_ratio"
     },
     {
-      "nombre": "Snowball Analytics – CAPE de Shiller (nov.)",
-      "url": "https://snowball-analytics.com/tools/calculator/sp500/shiller-cape"
-    },
-    {
       "nombre": "Palanor – Peso de las 10 mayores del S&P 500 (11 dic)",
       "url": "https://palanor.com/schemas/shiller-cape"
-    },
-    {
-      "nombre": "Devdiscourse/Reuters – S&P 500 a 17 veces beneficios (2 dic)",
-      "url": "https://www.devdiscourse.com/article/international/4014877-us-stocks-wall-st-ends-higher-as-bruised-ai-trade-steadies"
     },
     {
       "nombre": "Closing Look – Cierre de Wall Street (15 dic)",
@@ -234,14 +218,6 @@
     {
       "nombre": "247 Wall St. – Récord de cierre del S&P 500 (15 dic)",
       "url": "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/"
-    },
-    {
-      "nombre": "Swingfolio – Cierre, VIX y futuros de la Fed (15 dic)",
-      "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
-    },
-    {
-      "nombre": "ChainCatcher – Bitcoin y miedo extremo (16 dic)",
-      "url": "https://www.chaincatcher.com/en/article/2313312"
     },
     {
       "nombre": "World Monitor – Fear & Greed de CNN (15 dic)",
@@ -278,21 +254,73 @@
     {
       "nombre": "Fed de Nueva York – Deuda de los hogares 3T 2026 (10 nov)",
       "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110"
+    },
+    {
+      "nombre": "CNBC – Suben los tipos tras las ventas minoristas (16 dic)",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+    },
+    {
+      "nombre": "Reuters/GV Wire – Bolsa, bonos, dólar y Fed (16 dic)",
+      "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/"
+    },
+    {
+      "nombre": "Yahoo Finance – S&P 500 en la sesión (16 dic)",
+      "url": "https://finance.yahoo.com/quote/^GSPC/"
+    },
+    {
+      "nombre": "Yahoo Finance – Directo de Wall Street (16 dic)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    },
+    {
+      "nombre": "Jiji/Nippon.com – El Banco de Japón, a punto de subir (16 dic)",
+      "url": "https://nippon.com/en/articles/-/59054"
+    },
+    {
+      "nombre": "Stablecoin Insider – Encuesta de Reuters sobre el Banco de Japón (14 dic)",
+      "url": "https://stablecoininsider.org/bank-of-japan-rate-hike/"
+    },
+    {
+      "nombre": "Oninvest/Bloomberg – CDS de Oracle (15 dic)",
+      "url": "https://en.oninvest.com/article/protection-against-defaults-by-it-giants-has-become-cheaper-thanks-to-oracle-coreweave-was-not-affected-by-this"
+    },
+    {
+      "nombre": "Kotak Neo/Bloomberg – CDS de CoreWeave (15 dic)",
+      "url": "https://www.kotakneo.com/news/global-markets/coreweave-debt-concerns-deepen-as-cds-spreads-jump-149-basis-points-despite-a-43-billion-loan-facility/"
+    },
+    {
+      "nombre": "StreetStats – PER adelantado del S&P 500 (14 dic)",
+      "url": "https://streetstats.finance/valuation/market"
+    },
+    {
+      "nombre": "The Trading Tools – CAPE de Shiller (dic.)",
+      "url": "https://www.thetrading.tools/shiller-cape"
+    },
+    {
+      "nombre": "Chartrow – Mediana histórica del CAPE (15 dic)",
+      "url": "https://chartrow.com/sp500/shiller-pe"
+    },
+    {
+      "nombre": "Pluang/Motley Fool – PER adelantado de 21 (4 dic)",
+      "url": "https://pluang.com/en/news-feed/penurunan-saham-teknologi-sinyal-indikator-pasar"
+    },
+    {
+      "nombre": "CoinDesk – Bitcoin bajo 43.000 $ (16 dic)",
+      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
     }
   ],
-  "lectura": "EE. UU. sigue siendo lo que más preocupa, por la deuda ligada a la IA y un bono a 30 años en el 5,24 %, cerca del umbral de atención (5,5 %). La novedad es el informe TIC de octubre: los extranjeros tienen más deuda de EE. UU. (9,326 billones $), pero solo porque subió de precio, ya que en neto vendieron 13.300 M$, y China baja a su mínimo desde 2008. El riesgo se mantiene en 50, con los bonos tranquilos a la espera del BCE (jueves) y del Banco de Japón (viernes).",
+  "lectura": "EE. UU. sigue siendo lo que más preocupa, por la deuda ligada a la IA y un bono a 30 años que hoy rebota 6 pb, hasta el 5,30 %, a 20 pb del umbral de atención (5,5 %). Desde esta mañana los bonos han caído de precio: el consumo de fondo salió más fuerte de lo previsto, sube el petróleo y la bolsa se recupera. El riesgo se mantiene en 50, a la espera del BCE (mañana) y del Banco de Japón (viernes).",
   "regiones": [
     {
       "datos": [
         {
-          "c": "16 dic, +1 pb en el día; -27 pb en 1 mes, +68 pb en un año (Trading Economics)",
+          "c": "16 dic, +5 pb en el día; -23 pb en 1 mes, +73 pb en un año (Trading Economics)",
           "n": "Bono 10 años",
-          "v": "4,85 %"
+          "v": "4,89 %"
         },
         {
-          "c": "16 dic, casi plano; -22 pb en 1 mes, +40 pb en un año (Trading Economics)",
+          "c": "16 dic, +6 pb en el día; -16 pb en 1 mes, +46 pb en un año (Trading Economics)",
           "n": "Bono 30 años",
-          "v": "5,24 %"
+          "v": "5,30 %"
         },
         {
           "c": "fin AF2026 (CRFB, 1 oct)",
@@ -308,12 +336,12 @@
       "estado": "amarillo",
       "id": "US",
       "nombre": "EE. UU.",
-      "nota": "Las caídas de la bolsa llevan dinero a los bonos y frenan los tipos largos, pese a unos precios de producción subyacentes más altos de lo previsto (15 dic); la diferencia entre 2 y 10 años sigue en unos 15 pb, casi plana."
+      "nota": "Los tipos largos suben más que los cortos (2 años en el 4,72 %) tras unas ventas minoristas de fondo del +0,7 % en noviembre, frente al 0,4 % previsto, aunque la industria y los PMI de diciembre salieron flojos (16 dic)."
     },
     {
       "datos": [
         {
-          "c": "16 dic, estable; -27 pb en 1 mes, +25 pb en un año (Trading Economics)",
+          "c": "16 dic, estable, cerca de su mínimo desde mediados de julio; -27 pb en 1 mes, +24 pb en un año (Trading Economics)",
           "n": "Bund 10 años",
           "v": "3,11 %"
         },
@@ -328,20 +356,20 @@
           "v": "2,50 %"
         },
         {
-          "c": "16 dic, OAT 4,41 % frente a Bund 3,11 % (Trading Economics; cálculo propio)",
+          "c": "16 dic, OAT 4,46 % (+5 pb en el día) frente a Bund 3,11 % (Trading Economics; cálculo propio)",
           "n": "Prima Francia (OAT-Bund)",
-          "v": "≈130 pb"
+          "v": "≈135 pb"
         }
       ],
       "estado": "amarillo",
       "id": "EU",
       "nombre": "Eurozona",
-      "nota": "El mercado da por hecha la subida del BCE de mañana, jueves 17, mientras el euro sigue cerca de mínimos de 21 meses (unos 1,074 $, 16 dic) por la fuerza del dólar."
+      "nota": "El mercado da por hecha la subida del BCE de mañana, jueves 17, pero los PMI de diciembre muestran el menor crecimiento en seis meses y el euro toca mínimos desde marzo de 2025 (unos 1,07 $, 16 dic)."
     },
     {
       "datos": [
         {
-          "c": "16 dic, en torno a su mínimo histórico; -10 pb en 1 mes, -34 pb en un año (Trading Economics)",
+          "c": "16 dic, nuevo mínimo histórico; -10 pb en 1 mes, -34 pb en un año (Trading Economics)",
           "n": "Bono 10 años",
           "v": "1,51 %"
         },
@@ -351,9 +379,9 @@
           "v": "558.700 M$"
         },
         {
-          "c": "16 dic, estable; el yuan cede un 0,6 % en 1 mes y gana un 4,8 % en un año (Trading Economics)",
+          "c": "16 dic, +0,2 % en el día; el yuan cede un 0,8 % en 1 mes y gana un 4,6 % en un año (Trading Economics)",
           "n": "USD/CNY",
-          "v": "6,71"
+          "v": "6,72"
         },
         {
           "c": "25.º mes seguido; reservas de 2.455 t (PBOC, 7 dic)",
@@ -364,19 +392,19 @@
       "estado": "amarillo",
       "id": "CN",
       "nombre": "China",
-      "nota": "China sigue cambiando deuda de EE. UU. por oro; la cena Trump-Xi acabó sin acuerdos formales, aunque Trump dice que la tregua comercial se prorrogará antes del 10 de enero (SCMP, 16 dic)."
+      "nota": "La economía floja (industria, vivienda e inversión) lleva el bono a mínimos y alimenta la idea de más estímulos; China sigue cambiando deuda de EE. UU. por oro, y Trump dice que la tregua comercial se prorrogará antes del 10 de enero (SCMP, 16 dic)."
     },
     {
       "datos": [
         {
-          "c": "16 dic, -1 pb en el día; -31 pb en 1 mes, +58 pb en un año (Trading Economics)",
+          "c": "16 dic, -1 pb en el día; -32 pb en 1 mes, +58 pb en un año (Trading Economics)",
           "n": "JGB 10 años",
           "v": "2,57 %"
         },
         {
-          "c": "16 dic, -1,5 pb en el día; -25 pb en 1 mes, +44 pb en un año; récord 4,25 % en octubre (Trading Economics)",
+          "c": "16 dic, -1 pb en el día; -25 pb en 1 mes, +44 pb en un año; récord 4,25 % en octubre (Trading Economics)",
           "n": "JGB 30 años",
-          "v": "3,79 %"
+          "v": "3,80 %"
         },
         {
           "c": "octubre (TIC, 15 dic), +30.900 M$; primera subida en seis meses, 11.400 M$ por compras netas",
@@ -384,15 +412,15 @@
           "v": "1,094 bill. $"
         },
         {
-          "c": "16 dic, +0,1 % en el día (Trading Economics); el yen, cerca de su nivel más débil en más de cuatro meses",
+          "c": "16 dic, +0,2 % en el día (Trading Economics); el yen, en su nivel más débil en más de cuatro meses",
           "n": "USD/JPY",
-          "v": "162,07"
+          "v": "162,2"
         }
       ],
       "estado": "amarillo",
       "id": "JP",
       "nombre": "Japón",
-      "nota": "Se espera que el Banco de Japón suba del 1,25 % al 1,5 % el viernes 18, máximo en 31 años, con riesgo de intervención si el yen cae más; de momento no hay repatriación: Japón compró Treasuries en octubre."
+      "nota": "Se espera que el Banco de Japón suba del 1,25 % al 1,5 % el viernes 18, máximo en 31 años (los 70 economistas de Reuters lo prevén), con riesgo de intervención si el yen cae más; de momento no hay repatriación: Japón compró Treasuries en octubre."
     },
     {
       "datos": [
@@ -843,6 +871,11 @@
       "burbuja": 56,
       "riesgo": 50,
       "ts": "2026-12-16T07:45:44Z"
+    },
+    {
+      "burbuja": 56,
+      "riesgo": 50,
+      "ts": "2026-12-16T19:45:50Z"
     }
   ]
 }
