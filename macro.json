@@ -52,7 +52,7 @@
       "fecha": "2026-12-16",
       "horaUtc": "15:00",
       "impacto": "medio",
-      "nota": "Publicación prevista a las 15:00 UTC (10:00 hora de Nueva York); sin confirmar con dos fuentes en el momento de esta actualización (16:15 UTC).",
+      "nota": "Publicación prevista a las 15:00 UTC (10:00 hora de Nueva York); sin confirmar con dos fuentes en el momento de esta actualización (17:15 UTC).",
       "pais": "EE. UU.",
       "previsto": "33 (estimación, FXEmpire)",
       "previstoNum": 33
@@ -199,7 +199,7 @@
       "fecha": "2026-12-16",
       "horaUtc": "09:30",
       "impacto": "medio",
-      "nota": "Cifra aún no confirmada con dos fuentes en el momento de esta actualización (16:15 UTC).",
+      "nota": "Cifra aún no confirmada con dos fuentes en el momento de esta actualización (17:15 UTC).",
       "pais": "Eurozona",
       "previsto": "51,5 (estimación)",
       "previstoNum": 51.5
@@ -309,9 +309,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-16T15:35:12Z",
+    "actualizado": "2026-12-16T16:42:19Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) mantiene la probabilidad de una nueva subida de la Fed en la próxima reunión, el 27 de enero de 2027, en el 99,0% (tasa implícita 4,31%); la de marzo se mantiene en el 98,0% (tasa implícita 4,46%) y la de abril de 2027 sigue en el 96,5% (tasa implícita 4,48%). Sin cambios relevantes frente a la revisión anterior.",
+    "lectura": "El mercado (Kalshi) mantiene la probabilidad de una nueva subida de la Fed en la próxima reunión, el 27 de enero de 2027, en el 99,0% (tasa implícita 4,31%); la de marzo se mantiene en el 98,0% (tasa implícita 4,45%, frente al 4,46% anterior) y la de abril de 2027 sigue en el 96,5% (tasa implícita 4,47%, frente al 4,48% anterior). Sin cambios relevantes en las probabilidades, solo un ligero ajuste a la baja en la tasa implícita.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -325,14 +325,14 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 98,
-        "tasaImplicita": 4.46
+        "tasaImplicita": 4.45
       },
       {
         "bajar": 3,
         "fecha": "2027-04-28",
         "mantener": 0.5,
         "subir": 96.5,
-        "tasaImplicita": 4.48
+        "tasaImplicita": 4.47
       }
     ]
   },
@@ -460,25 +460,25 @@
   ],
   "indices": [
     {
-      "changeNote": "cierre oficial del martes 15-dic, 21:00 UTC (CNBC, 6.893,46, -1,3%); a media sesión de hoy (15:55 UTC / 10:55 ET) el índice sube en torno a un 0,4% (Bloomberg/Yahoo Finance Live, lectura ~15:14 UTC); niveles de opciones vía motor NanoFx/Alpaca (SPY, OI del 14-dic), actualizados a las 15:36 UTC (precio estimado del motor 6.913).",
+      "changeNote": "cierre oficial del martes 15-dic, 21:00 UTC (CNBC, 6.893,46, -1,3%); a media sesión de hoy (15:55 UTC / 10:55 ET) el índice sube en torno a un 0,4% (Bloomberg/Yahoo Finance Live, lectura ~15:14 UTC); niveles de opciones vía motor NanoFx/Alpaca (SPY, OI del 14-dic), actualizados a las 16:43 UTC (precio estimado del motor 6.916).",
       "changePct": -1.3,
       "claves": [
         "Call wall y put wall coinciden en 7.008 (SPY 700), de cara al vencimiento mensual de hoy.",
-        "Gamma flip en 7.254 (SPY 724,5), muy por encima del precio: régimen de gamma negativo y potencialmente más volátil.",
-        "Régimen de gamma negativo: GEX total -9,09 mil M$ por 1 %, con 1.538 contratos de OI (open interest del 14 de diciembre).",
-        "Max pain en 7.078 (SPY 707). Put/call OI en 2,27. 0DTE de hoy: call wall 7.159, put wall 6.808, max pain 7.078, put/call OI 1,30."
+        "Gamma flip en 7.245 (SPY 723,6), muy por encima del precio: régimen de gamma negativo y potencialmente más volátil.",
+        "Régimen de gamma negativo: GEX total -9,21 mil M$ por 1 %, con 1.490 contratos de OI (open interest del 14 de diciembre).",
+        "Max pain en 7.078 (SPY 707). Put/call OI en 2,21. 0DTE de hoy: call wall 7.159, put wall 6.808, max pain 7.078, put/call OI 1,25."
       ],
       "gex": {
         "callWall": 700,
-        "contratos": 1538,
+        "contratos": 1490,
         "etf": "SPY",
-        "gammaFlip": 724.5,
-        "gexTotal": -9.09,
+        "gammaFlip": 723.6,
+        "gexTotal": -9.21,
         "indice": {
           "callWall": 7008,
-          "gammaFlip": 7254,
+          "gammaFlip": 7245,
           "maxPain": 7078,
-          "precio": 6913,
+          "precio": 6916,
           "putWall": 7008
         },
         "maxPain": 707,
@@ -495,13 +495,13 @@
             "putWall": 6808
           },
           "maxPain": 707,
-          "pcrOI": 1.3,
+          "pcrOI": 1.25,
           "putWall": 680,
           "vencimiento": "2026-12-16"
         },
         "oiFecha": "2026-12-14",
-        "pcrOI": 2.27,
-        "precio": 690.44,
+        "pcrOI": 2.21,
+        "precio": 690.81,
         "putWall": 700,
         "ratioFecha": "2026-12-15",
         "ratioIndice": 10.012,
@@ -509,15 +509,15 @@
         "vencimientoCercano": "2026-12-16"
       },
       "id": "SPX",
-      "lectura": "Son las 15:55 UTC del miércoles 16 de diciembre y el S&P 500 rebota en torno a un 0,4% a media sesión tras cerrar ayer en 6.893,46 (-1,3%, quinta caída seguida del Dow), impulsado por Oracle (+9,9% por resultados) y el respaldo público de Trump a Jensen Huang (Nvidia) tras la suspensión de envíos de chips a China. Las ventas minoristas de noviembre salieron planas, en línea con lo esperado, sin sorpresa que mueva la aguja. El motor de opciones mantiene la gamma negativa (GEX -9,09 mil M$ por 1 %, OI del 14-dic) con el gamma flip en 7.254, muy por encima del precio, y un fuerte pin en 7.008 (call/put wall) de cara al vencimiento mensual de hoy; precio estimado del motor en 6.913. Kevin Warsh (Fed) sigue pesando con el 99,0% de probabilidad (Kalshi) de otra subida en enero, el factor que más lastra el sesgo, mientras el tono conciliador de Trump-Xi tras el G20 de Miami añade algo de soporte. Dato pendiente: NAHB (15:00 UTC), aún sin confirmar con dos fuentes. Sesgo de hoy: bajista (-29), algo menos marcado que a primera hora gracias al rebote de los semiconductores.",
+      "lectura": "Son las 16:45 UTC del miércoles 16 de diciembre y el S&P 500 rebota en torno a un 0,4% a media sesión tras cerrar ayer en 6.893,46 (-1,3%, quinta caída seguida del Dow), impulsado por Oracle (+9,9% por resultados) y el respaldo público de Trump a Jensen Huang (Nvidia) tras la suspensión de envíos de chips a China. Las ventas minoristas de noviembre salieron planas, en línea con lo esperado, sin sorpresa que mueva la aguja. El motor de opciones mantiene la gamma negativa (GEX -9,21 mil M$ por 1 %, OI del 14-dic) con el gamma flip en 7.245, muy por encima del precio, y un fuerte pin en 7.008 (call/put wall) de cara al vencimiento mensual de hoy; precio estimado del motor en 6.916. Kevin Warsh (Fed) sigue pesando con el 99,0% de probabilidad (Kalshi) de otra subida en enero, el factor que más lastra el sesgo, mientras el tono conciliador de Trump-Xi tras el G20 de Miami añade algo de soporte. Dato pendiente: NAHB (15:00 UTC), aún sin confirmar con dos fuentes. Sesgo de hoy: bajista (-29), algo menos marcado que a primera hora gracias al rebote de los semiconductores.",
       "levels": {
         "callWall": 7008,
-        "gammaFlip": 7254,
+        "gammaFlip": 7245,
         "maxPain": 7078,
         "putWall": 7008
       },
       "name": "S&P 500",
-      "netGex": "negativa (-9,09 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-14)",
+      "netGex": "negativa (-9,21 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-14)",
       "odte": {
         "callWall": 715,
         "gammaFlip": null,
@@ -532,25 +532,25 @@
       "spot": 6893.46
     },
     {
-      "changeNote": "en vivo (estimado) vía opciones del motor (Alpaca/QQQ, OI del 14-dic, actualizado a las 15:36 UTC, precio estimado del motor 25.967); Nasdaq Composite cerró ayer en 23.106,43 (-0,87%, CNBC); a media sesión de hoy el Nasdaq 100 llegó a subir hasta un 1,5% (Bloomberg/Yahoo Finance Live, lectura ~15:14 UTC), el mayor avance intradía de los tres grandes índices.",
+      "changeNote": "en vivo (estimado) vía opciones del motor (Alpaca/QQQ, OI del 14-dic, actualizado a las 16:43 UTC, precio estimado del motor 25.964); Nasdaq Composite cerró ayer en 23.106,43 (-0,87%, CNBC); a media sesión de hoy el Nasdaq 100 llegó a subir hasta un 1,5% (Bloomberg/Yahoo Finance Live, lectura ~15:14 UTC), el mayor avance intradía de los tres grandes índices.",
       "changePct": -0.9,
       "claves": [
         "Call wall en 26.699 y put wall en 25.877 (niveles del motor desde QQQ, OI del 14 de diciembre).",
-        "Gamma flip en 27.194, muy por encima del precio: régimen de gamma negativo, con mayor potencial de volatilidad.",
-        "Régimen de gamma negativo: GEX total -4,54 mil M$ por 1 %, con 1.309 contratos de OI.",
+        "Gamma flip en 27.162, muy por encima del precio: régimen de gamma negativo, con mayor potencial de volatilidad.",
+        "Régimen de gamma negativo: GEX total -4,62 mil M$ por 1 %, con 1.316 contratos de OI.",
         "Max pain en 26.411. Put/call OI en 1,87. 0DTE de hoy: call wall 26.699, put wall 24.440, max pain 26.411, put/call OI 1,25."
       ],
       "gex": {
         "callWall": 650,
-        "contratos": 1309,
+        "contratos": 1316,
         "etf": "QQQ",
-        "gammaFlip": 662.06,
-        "gexTotal": -4.54,
+        "gammaFlip": 661.27,
+        "gexTotal": -4.62,
         "indice": {
           "callWall": 26699,
-          "gammaFlip": 27194,
+          "gammaFlip": 27162,
           "maxPain": 26411,
-          "precio": 25967,
+          "precio": 25964,
           "putWall": 25877
         },
         "maxPain": 643,
@@ -573,7 +573,7 @@
         },
         "oiFecha": "2026-12-14",
         "pcrOI": 1.87,
-        "precio": 632.18,
+        "precio": 632.12,
         "putWall": 630,
         "ratioFecha": "2026-12-15",
         "ratioIndice": 41.0749,
@@ -581,15 +581,15 @@
         "vencimientoCercano": "2026-12-16"
       },
       "id": "NDX",
-      "lectura": "Son las 15:55 UTC del miércoles 16 de diciembre y el Nasdaq 100 lidera el rebote del mercado (hasta +1,5% intradía hacia las 15:14 UTC, el mayor de los tres grandes índices), tras el desplome de Nvidia de ayer (-3,6%, tras suspender envíos de chips a China) tirando del Nasdaq Composite un -0,87% en el cierre. Empujan el rebote Oracle (+9,9% por resultados), el respaldo público de Trump a Jensen Huang y la especulación sobre el próximo modelo de IA de Anthropic. El motor de opciones mantiene el GEX en -4,54 mil M$ por 1 % con el gamma flip en 27.194, call wall en 26.699 y put wall en 25.877; precio estimado del motor en 25.967. Kevin Warsh (Fed) sigue pesando con el 99,0% de probabilidad de nueva subida en enero. Dato pendiente: NAHB (15:00 UTC), aún sin confirmar. Sesgo de hoy: bajista (-18), notablemente menos marcado que a primera hora gracias al fuerte rebote de los semiconductores.",
+      "lectura": "Son las 16:45 UTC del miércoles 16 de diciembre y el Nasdaq 100 lidera el rebote del mercado (hasta +1,5% intradía hacia las 15:14 UTC, el mayor de los tres grandes índices), tras el desplome de Nvidia de ayer (-3,6%, tras suspender envíos de chips a China) tirando del Nasdaq Composite un -0,87% en el cierre. Empujan el rebote Oracle (+9,9% por resultados), el respaldo público de Trump a Jensen Huang y la especulación sobre el próximo modelo de IA de Anthropic. El motor de opciones mantiene el GEX en -4,62 mil M$ por 1 % con el gamma flip en 27.162, call wall en 26.699 y put wall en 25.877; precio estimado del motor en 25.964. Kevin Warsh (Fed) sigue pesando con el 99,0% de probabilidad de nueva subida en enero. Dato pendiente: NAHB (15:00 UTC), aún sin confirmar. Sesgo de hoy: bajista (-18), notablemente menos marcado que a primera hora gracias al fuerte rebote de los semiconductores.",
       "levels": {
         "callWall": 26699,
-        "gammaFlip": 27194,
+        "gammaFlip": 27162,
         "maxPain": 26411,
         "putWall": 25877
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-4,54 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-14)",
+      "netGex": "negativa (-4,62 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-14)",
       "precio": 25759,
       "regime": "negativa",
       "regimen": "negativa",
@@ -732,6 +732,17 @@
     "tga": 867.5
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "Yahoo Finance",
+      "impacto": "medio",
+      "resumen": "Bitcoin sigue cayendo por debajo de 44.000 $ mientras continúan las salidas de los fondos cotizados al contado y el índice de miedo y codicia marca miedo extremo.",
+      "titular": "Bitcoin sigue cayendo: el índice de miedo y codicia marca mínimos de miedo extremo",
+      "ts": "2026-12-16T16:30:00Z",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"
+    },
     {
       "activos": {
         "NQ": "alcista",
@@ -896,35 +907,23 @@
       "titular": "Los futuros de EE. UU. bajan y Asia se hunde: el Nikkei cae más del 2% y el Kospi un 1,82%",
       "ts": "2026-12-16T05:00:00Z",
       "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
-    },
-    {
-      "activos": {
-        "WTI": "bajista",
-        "XAU": "bajista"
-      },
-      "fuente": "TMGM",
-      "impacto": "medio",
-      "resumen": "Los productores del Golfo bajan precios y el tráfico naviero mejora en el estrecho de Ormuz, lo que reduce la prima de riesgo geopolítico que sostenía al crudo cerca de 78 $.",
-      "titular": "El petróleo WTI retrocede hacia 76 $ al mejorar los flujos en el estrecho de Ormuz",
-      "ts": "2026-12-16T04:12:00Z",
-      "url": "https://tmgm.com/eng/analysis/market-news/article/wti-rises-above-7600-as-strait-of-hormuz-flows-improve-gulf-producers-cut-prices-202612160412"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,30.",
+        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,25.",
         "valor": "7159"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,30.",
+        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,25.",
         "valor": "6808"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,30.",
+        "nota": "Vencimiento del 16 de diciembre, base open interest (OI del 14 de diciembre). Put/call OI: 1,25.",
         "valor": "7078"
       },
       {
@@ -943,7 +942,7 @@
         "valor": "26411"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento mensual de hoy, miércoles 16 de diciembre (base open interest, con el OI actualizado al 14 de diciembre). El S&P 500 (estimado por el motor en 6.913) se mueve entre su put wall 0DTE (6.808) y su call wall 0DTE (7.159), con el put/call OI en 1,30. El Nasdaq 100 (estimado en 25.967) se mueve entre su put wall 0DTE (24.440) y su call wall 0DTE (26.699), con el put/call OI en 1,25. En ambos índices la gamma de fondo sigue negativa y el gamma flip (7.254 SPX, 27.194 NDX) queda muy por encima del precio, lo que puede amplificar el movimiento hacia el cierre del vencimiento de hoy; con las ventas minoristas ya publicadas sin sorpresa y un rebote intradía liderado por Oracle y el respaldo de Trump a Jensen Huang, el NAHB (15:00 UTC, aún sin confirmar) es el siguiente catalizador de la sesión."
+    "lectura": "Niveles 0DTE del vencimiento mensual de hoy, miércoles 16 de diciembre (base open interest, con el OI actualizado al 14 de diciembre). El S&P 500 (estimado por el motor en 6.916) se mueve entre su put wall 0DTE (6.808) y su call wall 0DTE (7.159), con el put/call OI en 1,25. El Nasdaq 100 (estimado en 25.964) se mueve entre su put wall 0DTE (24.440) y su call wall 0DTE (26.699), con el put/call OI en 1,25. En ambos índices la gamma de fondo sigue negativa y el gamma flip (7.245 SPX, 27.162 NDX) queda muy por encima del precio, lo que puede amplificar el movimiento hacia el cierre del vencimiento de hoy; con las ventas minoristas ya publicadas sin sorpresa y un rebote intradía liderado por Oracle y el respaldo de Trump a Jensen Huang, el NAHB (15:00 UTC, aún sin confirmar) sigue siendo el siguiente catalizador de la sesión."
   },
   "politica": {
     "actualizado": "2026-12-16T15:55:00Z",
@@ -1043,7 +1042,7 @@
       }
     ]
   },
-  "resumen": "Son las 15:55 UTC (16:55 en España peninsular, 15:55 en Canarias) del miércoles 16 de diciembre de 2026, en plena sesión de Nueva York (10:55 ET). Wall Street extiende el rebote tras el cierre de ayer (S&P 500 6.893,46, -1,3%; Nasdaq Composite 23.106,43, -0,87%; Dow -1,6%, quinta caída seguida): a media sesión el S&P 500 sube en torno a un 0,4% y el Nasdaq 100 lidera con cerca de un 1% (llegó a +1,5% hacia las 15:14 UTC), con el Dow casi plano. Empuja el rebote la especulación sobre el próximo modelo de IA de Anthropic, el respaldo público de Trump a Jensen Huang (Nvidia) tras la suspensión de envíos de chips a China, y Oracle (+9,9% por resultados). Las ventas minoristas de noviembre salieron planas, en línea con lo esperado, sin sorpresa que mueva la aguja; el NAHB (15:00 UTC) y el PMI compuesto flash de la eurozona siguen sin confirmar con dos fuentes. El dólar se mantiene fuerte frente al euro (en torno a 1,0736-1,0738, mínimos de 20-21 meses, índice dólar por encima de 106) a la espera de la subida de 25 puntos básicos del BCE mañana; bitcoin sigue débil, en torno a 44.000-45.000 $, con el índice de miedo y codicia en mínimos de miedo extremo tras fuertes salidas de los ETF al contado (IBIT, -541 millones $ en un día). El oro cotiza débil (en torno a 3.650-3.700 $/oz) por la fortaleza del dólar y la Fed más dura; el WTI intenta un rebote leve hacia 76-77 $ tras la mejora de los flujos en el estrecho de Ormuz. El motor de opciones (Alpaca, OI del 14-dic) mantiene la gamma negativa en ambos índices y ya calcula el gamma flip (SPX 7.254-7.259; NDX 27.071-27.194), con fuerte pin en el call/put wall (SPX 7.008) de cara al vencimiento mensual de hoy. Kevin Warsh (Fed) sigue marcando el tono con el 99% de probabilidad (Kalshi) de otra subida en enero; Trump y Xi Jinping cerraron el G20 de Miami con tono conciliador (más chips a China, tregua a prorrogar antes del 10 de enero) sin acuerdos formales. Sesgo de hoy: bajista en ambos índices, algo menos marcado que a primera hora gracias al rebote liderado por semiconductores.",
+  "resumen": "Son las 17:15 UTC (18:15 en España peninsular, 17:15 en Canarias) del miércoles 16 de diciembre de 2026, en plena sesión de Nueva York (12:15 ET). Wall Street extiende el rebote tras el cierre de ayer (S&P 500 6.893,46, -1,3%; Nasdaq Composite 23.106,43, -0,87%; Dow -1,6%, quinta caída seguida): a media sesión el S&P 500 sube en torno a un 0,4% y el Nasdaq 100 lidera con cerca de un 1% (llegó a +1,5% hacia las 15:14 UTC), con el Dow casi plano. Empuja el rebote la especulación sobre el próximo modelo de IA de Anthropic, el respaldo público de Trump a Jensen Huang (Nvidia) tras la suspensión de envíos de chips a China, y Oracle (+9,9% por resultados). Las ventas minoristas de noviembre salieron planas, en línea con lo esperado, sin sorpresa que mueva la aguja; el NAHB (15:00 UTC) y el PMI compuesto flash de la eurozona siguen sin confirmar con dos fuentes. El dólar se mantiene fuerte frente al euro (en torno a 1,0736-1,0738, mínimos de 20-21 meses, índice dólar por encima de 106) a la espera de la subida de 25 puntos básicos del BCE mañana; bitcoin sigue débil, en torno a 43.000-45.000 $, con el índice de miedo y codicia en mínimos de miedo extremo tras nuevas salidas de los ETF al contado. El oro cotiza débil (en torno a 3.650-3.700 $/oz) por la fortaleza del dólar y la Fed más dura; el WTI intenta un rebote leve hacia 76-77 $ tras la mejora de los flujos en el estrecho de Ormuz. El motor de opciones (Alpaca, OI del 14-dic) mantiene la gamma negativa en ambos índices con el gamma flip en 7.245 (SPX) y 27.162 (NDX), con fuerte pin en el call/put wall (SPX 7.008) de cara al vencimiento mensual de hoy. Kevin Warsh (Fed) sigue marcando el tono con el 99% de probabilidad (Kalshi) de otra subida en enero; Trump y Xi Jinping cerraron el G20 de Miami con tono conciliador (más chips a China, tregua a prorrogar antes del 10 de enero) sin acuerdos formales. Sesgo de hoy: bajista en ambos índices, algo menos marcado que a primera hora gracias al rebote liderado por semiconductores.",
   "semana": {
     "activos": [
       {
@@ -1077,7 +1076,7 @@
         "cambio": "Sin cambios relevantes (se mantiene en -20): el miedo extremo y las salidas de ETF siguen dominando pese al rebote de las acciones tecnológicas.",
         "expectativa": "Sin un catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general y de la Fed.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto algo menor (-24 frente al -50 esperado antes de los datos calientes del martes), con las ventas minoristas de hoy sin sorpresa relevante. Bitcoin sigue débil, en torno a 44.000-45.000 $ (índice de miedo y codicia en mínimos de miedo extremo), con nuevas salidas de los ETF al contado (IBIT, BlackRock, -541 millones $ en el día) pese a que el apetito por el riesgo mejora hoy en renta variable gracias al rebote de los semiconductores. El tono duro de la Fed y el regreso del apetito por el dólar siguen pesando mucho más que el calendario o el tono conciliador del G20.",
+        "narrativa": "El calendario ofrece un soporte indirecto algo menor (-24 frente al -50 esperado antes de los datos calientes del martes), con las ventas minoristas de hoy sin sorpresa relevante. Bitcoin sigue débil, en torno a 43.000-45.000 $ (índice de miedo y codicia en mínimos de miedo extremo), con nuevas salidas de los ETF al contado (IBIT, BlackRock) pese a que el apetito por el riesgo mejora hoy en renta variable gracias al rebote de los semiconductores. El tono duro de la Fed y el regreso del apetito por el dólar siguen pesando mucho más que el calendario o el tono conciliador del G20.",
         "score": -20,
         "scoreInicial": -10,
         "sesgo": "bajista"
@@ -1110,7 +1109,7 @@
         "WTI": 12,
         "XAU": 24
       },
-      "actualizado": "2026-12-16T15:50:00Z",
+      "actualizado": "2026-12-16T17:15:29Z",
       "dolar": -24,
       "dolarEsperado": -50,
       "euro": -20
@@ -1220,8 +1219,8 @@
     "pesoMotivo": "Semana sin los grandes catalizadores (no hay IPC, nóminas, PCE ni FOMC): el dato de mayor peso en EE. UU., las ventas minoristas del miércoles, llega sin previsión de consenso confirmada, y en la eurozona domina una subida de tipos del BCE ya casi completamente descontada; el resto son datos secundarios (IPP, Empire State, vivienda, Míchigan) con señales mixtas.",
     "rango": "14 de diciembre a 18 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-16T15:55:00.000000Z"
+    "updatedAt": "2026-12-16T17:15:29.000000Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-16T16:15:48.000000Z"
+  "updatedAt": "2026-12-16T17:15:29.000000Z"
 }
