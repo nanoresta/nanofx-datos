@@ -303,9 +303,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-16T06:45:15Z",
+    "actualizado": "2026-12-16T08:40:53Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) mantiene en el 99,0% la probabilidad de una nueva subida de la Fed en la próxima reunión, el 27 de enero de 2027, con la tasa implícita sin cambios en el 4,31%. No hay reunión en diciembre. Las probabilidades de marzo se mantienen en el 98,0% (tasa implícita 4,46%) y las de abril de 2027 en el 96,5% (tasa implícita 4,48%), sin cambios frente a la última actualización.",
+    "lectura": "El mercado (Kalshi) mantiene sin cambios la probabilidad de una nueva subida de la Fed en la próxima reunión, el 27 de enero de 2027, en el 99,0% (tasa implícita 4,31%). Para marzo se mantiene en el 98,0% (tasa implícita 4,46%) y para abril de 2027 en el 96,5% (tasa implícita 4,48%), todas sin variación frente a la última actualización.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -418,23 +418,23 @@
   ],
   "indices": [
     {
-      "changeNote": "cierre oficial del martes 15-dic, 21:00 UTC (CNBC); en el premercado de hoy 16-dic los futuros del Dow bajan un 0,2% y Asia se hunde (Nikkei -2%, Kospi -1,82%, Hang Seng -1,56%), y Europa ya cotiza en rojo (STOXX 600 -1,2%) arrastrados por Nvidia, pese al tono conciliador de la cena Trump-Xi de anoche (sin acuerdos formales); niveles de opciones (callWall/putWall/gammaFlip/maxPain) vía motor NanoFx/Alpaca (SPY, ~15 min de retraso, OI del 14-dic), actualizados a las 08:08 UTC",
+      "changeNote": "cierre oficial del martes 15-dic, 21:00 UTC (CNBC); en la apertura europea de hoy 16-dic Europa cotiza en rojo por cuarta sesión consecutiva (STOXX 600 -1,2%, mínimos de casi tres semanas), arrastrada por Nvidia, tras la cena Trump-Xi de anoche en el G20 de Miami (sin acuerdos formales, tono conciliador); niveles de opciones (callWall/putWall/gammaFlip/maxPain) vía motor NanoFx/Alpaca (SPY, ~15 min de retraso, OI del 14-dic), actualizados a las 08:42 UTC",
       "changePct": -1.3,
       "claves": [
         "Call wall y put wall del motor siguen pinchados en 7.011 (SPY 700) de cara al vencimiento mensual de hoy, con el precio por debajo.",
-        "Régimen de gamma negativo: GEX total -7,07 mil M$ por 1%, con 1.405 contratos de OI (OI actualizado al 14 de diciembre, antes era del 11).",
-        "Gamma flip baja a 7.208 (desde 7.289), acercándose al precio (6.905); sigue en zona de gamma negativa amplificadora. Max pain en 7.081 (desde 7.151).",
-        "Put/call OI baja a 2,28 (desde 2,57): predominio de puts algo menor. 0DTE de hoy: call wall 7.161, put wall 6.810, max pain 7.081, put/call OI 1,31."
+        "Régimen de gamma negativo: GEX total -6,97 mil M$ por 1%, con 1.403 contratos de OI (OI del 14 de diciembre).",
+        "Gamma flip baja ligeramente a 7.205 (desde 7.208), aún por encima del precio (6.905); sigue en zona de gamma negativa amplificadora. Max pain se mantiene en 7.081.",
+        "Put/call OI se mantiene en 2,28. 0DTE de hoy: call wall 7.161, put wall 6.810, max pain 7.081, put/call OI 1,31."
       ],
       "gex": {
         "callWall": 700,
-        "contratos": 1405,
+        "contratos": 1403,
         "etf": "SPY",
-        "gammaFlip": 719.72,
-        "gexTotal": -7.07,
+        "gammaFlip": 719.38,
+        "gexTotal": -6.97,
         "indice": {
           "callWall": 7011,
-          "gammaFlip": 7208,
+          "gammaFlip": 7205,
           "maxPain": 7081,
           "precio": 6905,
           "putWall": 7011
@@ -467,38 +467,38 @@
         "vencimientoCercano": "2026-12-16"
       },
       "id": "SPX",
-      "lectura": "Son las 08:18 UTC y el S&P 500 sigue en corrección tras cerrar ayer en 6.893,46 (-1,3%, CNBC), lastrado por el desplome de Nvidia (-50% desde octubre) y ahora también por la caída del STOXX 600 (-1,2%) en la apertura europea. Sigue en gamma negativa (GEX -7,07 mil M$ por 1%, OI actualizado al 14-dic), con call wall y put wall del motor pinchados en 7.011 de cara al vencimiento mensual de hoy y el gamma flip bajando a 7.208, aún por encima del precio. Kevin Warsh (Fed) sigue siendo quien más pesa, con el 99,0% de probabilidad (Kalshi) de otra subida en enero; la cena Trump-Xi de anoche en el G20 de Miami terminó sin acuerdos formales pero con tono conciliador (más chips a China, tregua a prorrogar). El dólar sigue cerca de máximos de 21 meses (EUR/USD en 1,0743). El dato que más pesa hoy son las ventas minoristas de EE. UU. (13:30 UTC, previsión plana 0,0%). Sesgo de hoy: bajista (-39).",
+      "lectura": "Son las 09:15 UTC y el S&P 500 sigue en corrección tras cerrar ayer en 6.893,46 (-1,3%, CNBC), lastrado por el desplome de Nvidia (-50% desde octubre) y ahora también por la caída del STOXX 600 (-1,2%) en la apertura europea, su cuarta sesión consecutiva en rojo. Sigue en gamma negativa (GEX -6,97 mil M$ por 1%, OI del 14-dic), con call wall y put wall del motor pinchados en 7.011 de cara al vencimiento mensual de hoy y el gamma flip en 7.205, aún por encima del precio. Kevin Warsh (Fed) sigue siendo quien más pesa, con el 99,0% de probabilidad (Kalshi) de otra subida en enero, sin cambios; la cena Trump-Xi de anoche en el G20 de Miami terminó sin acuerdos formales pero con tono conciliador (más chips a China, tregua a prorrogar). El dólar sigue cerca de máximos de 21 meses (EUR/USD en torno a 1,0743). El dato que más pesa hoy son las ventas minoristas de EE. UU. (13:30 UTC, previsión plana 0,0%), aún pendiente. Sesgo de hoy: bajista (-39).",
       "levels": {
         "callWall": 7011,
-        "gammaFlip": 7208,
+        "gammaFlip": 7205,
         "maxPain": 7081,
         "putWall": 7011
       },
       "name": "S&P 500",
-      "netGex": "negativa (-7,07 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-14)",
+      "netGex": "negativa (-6,97 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-14)",
       "precio": 6893.46,
       "regime": "negativa",
       "regimen": "negativa",
-      "regimen_nota": "sin cambios de régimen desde el motor (calculado 08:08 UTC, <3h; OI actualizado al 14 de diciembre)",
+      "regimen_nota": "sin cambios de régimen desde el motor (calculado a las 08:42 UTC, <3h; OI actualizado al 14 de diciembre)",
       "score": -39,
       "sesgo": "bajista",
       "spot": 6893.46
     },
     {
-      "changeNote": "en vivo (estimado) vía opciones del motor (Alpaca/QQQ, ~15 min de retraso, OI del 14-dic, actualizado a las 08:08 UTC); sin cierre oficial propio del Nasdaq 100 disponible; en el premercado de hoy 16-dic los futuros apuntan a la baja en línea con el Dow (-0,2%), Asia (Nikkei -2%, Kospi -1,82%) y ahora Europa (STOXX 600 -1,2%), lastrados por Nvidia, pese al tono conciliador de la cena Trump-Xi de anoche",
+      "changeNote": "en vivo (estimado) vía opciones del motor (Alpaca/QQQ, ~15 min de retraso, OI del 14-dic, actualizado a las 08:42 UTC); sin cierre oficial propio del Nasdaq 100 disponible; Europa cotiza en rojo por cuarta sesión consecutiva (STOXX 600 -1,2%) y Asia cerró en rojo (Nikkei -2%, Kospi -1,82%), lastrados por Nvidia, pese al tono conciliador de la cena Trump-Xi de anoche",
       "changePct": -1.1,
       "claves": [
-        "Call wall 26.700, put wall 25.879 y max pain 26.413 (niveles del motor desde QQQ, OI actualizado al 14 de diciembre).",
-        "Régimen de gamma negativo: GEX total -3,53 mil M$ por 1%, con 1.202 contratos de OI.",
+        "Call wall 26.700, put wall 25.879 y max pain 26.413 (niveles del motor desde QQQ, OI del 14 de diciembre).",
+        "Régimen de gamma negativo: GEX total -3,52 mil M$ por 1%, con 1.200 contratos de OI.",
         "El gamma flip sigue sin estar disponible (null); el precio estimado (25.759) queda por debajo de las resistencias de gamma.",
-        "Put/call OI en 2,45 (desde 2,73): sigue el predominio de puts. 0DTE de hoy: call wall 26.700, put wall 24.441, max pain 26.413, put/call OI 1,33."
+        "Put/call OI se mantiene en 2,45. 0DTE de hoy: call wall 26.700, put wall 24.441, max pain 26.413, put/call OI 1,33."
       ],
       "gex": {
         "callWall": 650,
-        "contratos": 1202,
+        "contratos": 1200,
         "etf": "QQQ",
         "gammaFlip": null,
-        "gexTotal": -3.53,
+        "gexTotal": -3.52,
         "indice": {
           "callWall": 26700,
           "gammaFlip": null,
@@ -534,7 +534,7 @@
         "vencimientoCercano": "2026-12-16"
       },
       "id": "NDX",
-      "lectura": "Son las 08:18 UTC y el Nasdaq 100 ronda los 25.932 puntos (vía opciones del motor, QQQ; sin cierre oficial disponible), en corrección en línea con el S&P 500, lastrado por el desplome de Nvidia a mínimos de 2026 (-50% desde octubre) y ahora también por la apertura en rojo de Europa. Sigue en gamma negativa (GEX -3,53 mil M$ por 1%, OI actualizado al 14-dic), con el gamma flip no disponible y el precio por debajo de las resistencias de gamma. Kevin Warsh vuelve a ser quien más pesa (99,0% de probabilidad de nueva subida en enero); la cena Trump-Xi de anoche terminó sin acuerdos formales pero EE. UU. ofrece más chips a China, lo que da un pequeño respiro al sector IA. El dato que más pesa hoy son las ventas minoristas de EE. UU. Sesgo de hoy: bajista (-44).",
+      "lectura": "Son las 09:15 UTC y el Nasdaq 100 ronda los 25.932 puntos (vía opciones del motor, QQQ; sin cierre oficial disponible), en corrección en línea con el S&P 500, lastrado por el desplome de Nvidia a mínimos de 2026 (-50% desde octubre) y por la cuarta sesión roja consecutiva del STOXX 600. Sigue en gamma negativa (GEX -3,52 mil M$ por 1%, OI del 14-dic), con el gamma flip no disponible y el precio por debajo de las resistencias de gamma. Kevin Warsh vuelve a ser quien más pesa (99,0% de probabilidad de nueva subida en enero, sin cambios); la cena Trump-Xi de anoche terminó sin acuerdos formales pero EE. UU. ofrece más chips a China, lo que da un pequeño respiro al sector IA. El dato que más pesa hoy son las ventas minoristas de EE. UU., aún pendiente. Sesgo de hoy: bajista (-44).",
       "levels": {
         "callWall": 26700,
         "gammaFlip": null,
@@ -542,7 +542,7 @@
         "putWall": 25879
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (-3,53 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-14)",
+      "netGex": "negativa (-3,52 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-14)",
       "precio": 25932,
       "regime": "negativa",
       "regimen": "negativa",
@@ -552,7 +552,7 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-16T06:45:15Z",
+    "actualizado": "2026-12-16T08:40:53Z",
     "balance": 6743.1,
     "d4": 31,
     "dBalance": 5.3,
@@ -697,6 +697,17 @@
       "titular": "El STOXX 600 cae a mínimos de casi tres semanas, cuarta sesión consecutiva en rojo",
       "ts": "2026-12-16T07:30:00Z",
       "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+      "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "CoinGabbar",
+      "impacto": "alto",
+      "resumen": "El conjunto de ETF de bitcoin al contado en EE. UU. registra 582,3 millones $ de salidas netas en el día, 541,1 millones $ solo del IBIT de BlackRock.",
+      "titular": "Salida récord de los ETF de bitcoin: IBIT pierde 541 millones $ en un día",
+      "ts": "2026-12-16T07:00:00Z",
+      "url": "https://www.coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
     },
     {
       "activos": {
@@ -853,18 +864,6 @@
       "titular": "El IPP de EE. UU. sorprende al alza: -0,1% general y +0,4% la subyacente en noviembre",
       "ts": "2026-12-15T13:30:00Z",
       "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "StockAnalysis / New York Fed",
-      "impacto": "medio",
-      "resumen": "El índice manufacturero de la Fed de Nueva York subió de 7,8 a 15,9 en diciembre, muy por encima de los 10,3 previstos, con el empleo en máximo histórico.",
-      "titular": "El Empire State de diciembre bate fuerte: 15,9 frente a 10,3 esperado",
-      "ts": "2026-12-15T13:30:00Z",
-      "url": "https://stockanalysis.com/news/empire-state-manufacturing-index-december-2026/"
     }
   ],
   "odte": {
@@ -1000,7 +999,7 @@
       }
     ]
   },
-  "resumen": "Son las 08:18 UTC (09:18 en España peninsular, 08:18 en Canarias) del miércoles 16 de diciembre de 2026, con Europa ya abierta y en rojo: el STOXX 600 cae a mínimos de casi tres semanas (-1,2%, 634,71 puntos), cuarta sesión consecutiva de pérdidas, arrastrado por el desplome de Nvidia. La cena entre Trump y Xi en Miami terminó sin acuerdos formales pero con tono conciliador (más chips a China, tregua a prorrogar antes del 10 de enero) y el G20 aprobó la 'Declaración de Doral' sobre soberanía en IA. Los futuros de EE. UU. siguen flojos y Asia cerró en rojo (Nikkei -2%, Kospi -1,82%, Hang Seng -1,56%), tras el cierre de ayer en corrección del S&P 500 (6.893,46, -1,3%) y el Nasdaq Composite (23.106,43, -0,87%). El motor ha actualizado la gamma con open interest del 14 de diciembre: SPX y NDX siguen en régimen negativo, con el call/put wall del S&P pinchado en 7.011 de cara al vencimiento mensual de hoy y el gamma flip bajando a 7.208. El dólar sigue cerca de máximos de 21 meses (EUR/USD en 1,0743), a la espera de las ventas minoristas de EE. UU. (13:30 UTC, previsión plana 0,0%) y de la decisión del BCE de mañana jueves (sube 25 pb a 2,75%, casi descontado). Bitcoin sigue por debajo de 45.000 $, aunque una señal de compra semanal (TD Sequential) alimenta esperanzas de que la corrección esté cerca de agotarse.",
+  "resumen": "Son las 09:15 UTC (10:15 en España peninsular, 09:15 en Canarias) del miércoles 16 de diciembre de 2026, con Europa en rojo por cuarta sesión consecutiva (STOXX 600 -1,2%, mínimos de casi tres semanas), arrastrada por el desplome de Nvidia. La cena Trump-Xi en Miami terminó sin acuerdos formales pero con tono conciliador (más chips a China, tregua a prorrogar antes del 10 de enero) y el G20 cerró con la 'Declaración de Doral' sobre soberanía en IA. Wall Street cerró ayer en corrección (S&P 500 6.893,46, -1,3%; Nasdaq Composite 23.106,43, -0,87%) y el Dow encadenó su quinta caída consecutiva (-1,6%, primer cierre en negativo del año). El dólar sigue cerca de máximos de 21 meses (EUR/USD en 1,0743) a la espera de las ventas minoristas de EE. UU. (13:30 UTC, previsión plana 0,0%) y de la decisión del BCE de mañana (sube 25 pb a 2,75%, casi descontado). Bitcoin sigue débil, por debajo de 45.000 $, con nuevas salidas de los ETF al contado (IBIT: -541 millones $; conjunto de ETF: -582 millones $ en el día), aunque una señal de compra semanal (TD Sequential) alimenta esperanzas de que la corrección esté cerca de agotarse. El motor ha vuelto a calcular la gamma (OI del 14-dic): SPX y NDX siguen en régimen negativo, con el call/put wall del S&P pinchado en 7.011 de cara al vencimiento mensual de hoy.",
   "semana": {
     "activos": [
       {
@@ -1179,5 +1178,5 @@
     "updatedAt": "2026-12-15T15:48:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-16T08:18:38.000000Z"
+  "updatedAt": "2026-12-16T09:16:00Z"
 }
