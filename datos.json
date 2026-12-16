@@ -1,6 +1,8 @@
 {
- "generado": "2026-12-16T16:08:46Z",
- "errores": [],
+ "generado": "2026-12-16T16:42:19Z",
+ "errores": [
+  "ciclo: FRED vacío: DGS10"
+ ],
  "fed": [
   {
    "fecha": "2027-01-27",
@@ -14,14 +16,14 @@
    "subir": 98.0,
    "bajar": 2.0,
    "mantener": 0,
-   "tasaImplicita": 4.46
+   "tasaImplicita": 4.45
   },
   {
    "fecha": "2027-04-28",
    "subir": 96.5,
    "bajar": 3.0,
    "mantener": 0.5,
-   "tasaImplicita": 4.48
+   "tasaImplicita": 4.47
   }
  ],
  "liquidez": {
@@ -158,190 +160,190 @@
  "opciones": {
   "SPX": {
    "etf": "SPY",
-   "precio": 688.83,
+   "precio": 690.81,
    "oiFecha": "2026-12-14",
-   "contratos": 1500,
+   "contratos": 1490,
    "ratioIndice": 10.012,
    "ratioFecha": "2026-12-15",
    "regimen": "negativa",
-   "gexTotal": -9.23,
-   "pcrOI": 2.34,
+   "gexTotal": -9.21,
+   "pcrOI": 2.21,
    "callWall": 700.0,
    "putWall": 700.0,
-   "gammaFlip": 725.17,
+   "gammaFlip": 723.6,
    "maxPain": 707.0,
    "vencimientoCercano": "2026-12-16",
    "escalera": [
     {
-     "strike": 669.0,
-     "gex": -9.9
-    },
-    {
-     "strike": 670.0,
-     "gex": -536.1
-    },
-    {
      "strike": 671.0,
-     "gex": -11.9
+     "gex": -11.0
     },
     {
      "strike": 672.0,
-     "gex": -6.7
+     "gex": -6.2
     },
     {
      "strike": 673.0,
-     "gex": -4.8
+     "gex": -4.5
     },
     {
      "strike": 674.0,
-     "gex": -9.4
+     "gex": -8.9
     },
     {
      "strike": 675.0,
-     "gex": -412.9
+     "gex": -396.0
     },
     {
      "strike": 676.0,
-     "gex": -10.3
+     "gex": -9.0
     },
     {
      "strike": 677.0,
-     "gex": -10.8
+     "gex": -10.3
     },
     {
      "strike": 678.0,
-     "gex": -105.1
+     "gex": -95.5
     },
     {
      "strike": 679.0,
-     "gex": -15.1
+     "gex": -14.3
     },
     {
      "strike": 680.0,
-     "gex": -771.4
+     "gex": -748.7
     },
     {
      "strike": 681.0,
-     "gex": -8.2
+     "gex": -7.8
     },
     {
      "strike": 682.0,
-     "gex": -76.3
+     "gex": -74.3
     },
     {
      "strike": 683.0,
-     "gex": -24.3
+     "gex": -23.6
     },
     {
      "strike": 684.0,
-     "gex": -87.0
+     "gex": -87.9
     },
     {
      "strike": 685.0,
-     "gex": -618.8
+     "gex": -605.6
     },
     {
      "strike": 686.0,
-     "gex": -84.1
+     "gex": -85.5
     },
     {
      "strike": 687.0,
-     "gex": -20.3
+     "gex": -20.6
     },
     {
      "strike": 688.0,
-     "gex": -115.3
+     "gex": -119.7
     },
     {
      "strike": 689.0,
-     "gex": -20.8
+     "gex": -21.2
     },
     {
      "strike": 690.0,
-     "gex": -648.3
+     "gex": -652.2
     },
     {
      "strike": 691.0,
-     "gex": -31.5
+     "gex": -33.0
     },
     {
      "strike": 692.0,
-     "gex": -128.2
+     "gex": -136.3
     },
     {
      "strike": 693.0,
-     "gex": -69.6
+     "gex": -68.8
     },
     {
      "strike": 694.0,
-     "gex": -29.0
+     "gex": -31.1
     },
     {
      "strike": 695.0,
-     "gex": -691.1
+     "gex": -709.8
     },
     {
      "strike": 696.0,
-     "gex": -73.8
+     "gex": -80.4
     },
     {
      "strike": 697.0,
-     "gex": -60.9
+     "gex": -63.1
     },
     {
      "strike": 698.0,
-     "gex": -121.4
+     "gex": -124.1
     },
     {
      "strike": 699.0,
-     "gex": 5.0
+     "gex": 8.8
     },
     {
      "strike": 700.0,
-     "gex": -951.8
+     "gex": -993.9
     },
     {
      "strike": 701.0,
-     "gex": -15.8
+     "gex": -13.6
     },
     {
      "strike": 702.0,
-     "gex": -144.9
+     "gex": -158.2
     },
     {
      "strike": 703.0,
-     "gex": 3.0
+     "gex": 8.0
     },
     {
      "strike": 704.0,
-     "gex": -111.3
+     "gex": -120.4
     },
     {
      "strike": 705.0,
-     "gex": -161.2
+     "gex": -165.4
     },
     {
      "strike": 706.0,
-     "gex": -111.1
+     "gex": -114.8
     },
     {
      "strike": 707.0,
-     "gex": 15.6
+     "gex": 15.5
     },
     {
      "strike": 708.0,
-     "gex": -20.8
+     "gex": -21.1
     },
     {
      "strike": 709.0,
-     "gex": -10.6
+     "gex": -27.9
+    },
+    {
+     "strike": 710.0,
+     "gex": -302.1
+    },
+    {
+     "strike": 711.0,
+     "gex": -9.5
     }
    ],
    "indice": {
-    "precio": 6897,
+    "precio": 6916,
     "callWall": 7008,
     "putWall": 7008,
-    "gammaFlip": 7260,
+    "gammaFlip": 7245,
     "maxPain": 7078
    },
    "odte": {
@@ -353,7 +355,7 @@
     "putWall": 680.0,
     "gammaFlip": null,
     "maxPain": 707.0,
-    "pcrOI": 1.32,
+    "pcrOI": 1.25,
     "indice": {
      "callWall": 7159,
      "putWall": 6808,
@@ -364,174 +366,178 @@
   },
   "NDX": {
    "etf": "QQQ",
-   "precio": 629.06,
+   "precio": 632.12,
    "oiFecha": "2026-12-14",
-   "contratos": 1259,
+   "contratos": 1316,
    "ratioIndice": 41.0749,
    "ratioFecha": "2026-12-15",
    "regimen": "negativa",
-   "gexTotal": -4.95,
-   "pcrOI": 2.39,
+   "gexTotal": -4.62,
+   "pcrOI": 1.87,
    "callWall": 650.0,
    "putWall": 630.0,
-   "gammaFlip": null,
+   "gammaFlip": 661.27,
    "maxPain": 643.0,
    "vencimientoCercano": "2026-12-16",
    "escalera": [
     {
-     "strike": 611.0,
-     "gex": -1.3
-    },
-    {
-     "strike": 612.0,
-     "gex": -3.2
-    },
-    {
-     "strike": 613.0,
-     "gex": -2.9
-    },
-    {
      "strike": 614.0,
-     "gex": -8.4
+     "gex": -7.5
     },
     {
      "strike": 615.0,
-     "gex": -217.4
+     "gex": -202.9
     },
     {
      "strike": 616.0,
-     "gex": -6.9
-    },
-    {
-     "strike": 617.0,
-     "gex": -32.7
-    },
-    {
-     "strike": 618.0,
-     "gex": -4.3
-    },
-    {
-     "strike": 619.0,
-     "gex": -6.7
-    },
-    {
-     "strike": 620.0,
-     "gex": -631.2
-    },
-    {
-     "strike": 621.0,
-     "gex": -10.1
-    },
-    {
-     "strike": 622.0,
-     "gex": -15.1
-    },
-    {
-     "strike": 623.0,
-     "gex": -19.0
-    },
-    {
-     "strike": 624.0,
-     "gex": -14.5
-    },
-    {
-     "strike": 625.0,
-     "gex": -550.5
-    },
-    {
-     "strike": 626.0,
-     "gex": -7.8
-    },
-    {
-     "strike": 627.0,
-     "gex": -15.8
-    },
-    {
-     "strike": 628.0,
-     "gex": -17.5
-    },
-    {
-     "strike": 629.0,
-     "gex": -13.7
-    },
-    {
-     "strike": 630.0,
-     "gex": -689.7
-    },
-    {
-     "strike": 631.0,
-     "gex": -14.8
-    },
-    {
-     "strike": 632.0,
-     "gex": -30.2
-    },
-    {
-     "strike": 633.0,
-     "gex": 3.0
-    },
-    {
-     "strike": 634.0,
-     "gex": -130.4
-    },
-    {
-     "strike": 635.0,
-     "gex": -439.3
-    },
-    {
-     "strike": 636.0,
-     "gex": 31.2
-    },
-    {
-     "strike": 637.0,
-     "gex": -9.0
-    },
-    {
-     "strike": 638.0,
      "gex": -6.3
     },
     {
+     "strike": 617.0,
+     "gex": -29.2
+    },
+    {
+     "strike": 618.0,
+     "gex": -4.0
+    },
+    {
+     "strike": 619.0,
+     "gex": -6.2
+    },
+    {
+     "strike": 620.0,
+     "gex": -597.4
+    },
+    {
+     "strike": 621.0,
+     "gex": -9.7
+    },
+    {
+     "strike": 622.0,
+     "gex": -14.4
+    },
+    {
+     "strike": 623.0,
+     "gex": -18.8
+    },
+    {
+     "strike": 624.0,
+     "gex": -14.2
+    },
+    {
+     "strike": 625.0,
+     "gex": -540.4
+    },
+    {
+     "strike": 626.0,
+     "gex": -7.6
+    },
+    {
+     "strike": 627.0,
+     "gex": -15.5
+    },
+    {
+     "strike": 628.0,
+     "gex": -17.9
+    },
+    {
+     "strike": 629.0,
+     "gex": -13.9
+    },
+    {
+     "strike": 630.0,
+     "gex": -700.1
+    },
+    {
+     "strike": 631.0,
+     "gex": -14.9
+    },
+    {
+     "strike": 632.0,
+     "gex": -30.4
+    },
+    {
+     "strike": 633.0,
+     "gex": 3.1
+    },
+    {
+     "strike": 634.0,
+     "gex": -136.0
+    },
+    {
+     "strike": 635.0,
+     "gex": -467.1
+    },
+    {
+     "strike": 636.0,
+     "gex": 32.9
+    },
+    {
+     "strike": 637.0,
+     "gex": -9.5
+    },
+    {
+     "strike": 638.0,
+     "gex": -6.9
+    },
+    {
      "strike": 639.0,
-     "gex": -5.8
+     "gex": -6.6
     },
     {
      "strike": 640.0,
-     "gex": -531.3
+     "gex": -574.7
     },
     {
      "strike": 641.0,
-     "gex": -11.2
+     "gex": -11.8
     },
     {
      "strike": 642.0,
-     "gex": 9.1
+     "gex": 11.8
     },
     {
      "strike": 643.0,
-     "gex": 3.4
+     "gex": 3.0
     },
     {
      "strike": 644.0,
-     "gex": 6.6
+     "gex": 5.7
     },
     {
      "strike": 645.0,
-     "gex": -146.6
+     "gex": -178.5
     },
     {
      "strike": 646.0,
-     "gex": 8.8
+     "gex": 9.8
     },
     {
      "strike": 647.0,
-     "gex": 4.2
+     "gex": 3.2
+    },
+    {
+     "strike": 648.0,
+     "gex": 10.2
+    },
+    {
+     "strike": 649.0,
+     "gex": 4.3
+    },
+    {
+     "strike": 650.0,
+     "gex": -193.4
+    },
+    {
+     "strike": 651.0,
+     "gex": 21.4
     }
    ],
    "indice": {
-    "precio": 25839,
+    "precio": 25964,
     "callWall": 26699,
     "putWall": 25877,
-    "gammaFlip": null,
+    "gammaFlip": 27162,
     "maxPain": 26411
    },
    "odte": {
@@ -543,7 +549,7 @@
     "putWall": 595.0,
     "gammaFlip": null,
     "maxPain": 643.0,
-    "pcrOI": 1.32,
+    "pcrOI": 1.25,
     "indice": {
      "callWall": 26699,
      "putWall": 24440,
@@ -553,773 +559,7 @@
    }
   },
   "fuente": "Calculado por NanoFx con Alpaca: open interest diario (OCC) y gamma del feed indicativo (≈15 min de retraso). Niveles del índice convertidos desde SPY/QQQ.",
-  "calculado": "2026-12-16T16:10:09Z"
- },
- "ciclo": {
-  "actualizado": "2026-12-16T16:12:15Z",
-  "total": 25,
-  "fase": "Expansión",
-  "cambio4": -16,
-  "cambio13": -50,
-  "lectura": "Expansión (+25). Lo que más empuja a expansión: beneficios empresariales (EE. UU.). Lo más débil: S&P 500 frente a su media de 50 semanas.",
-  "indicadores": [
-   {
-    "id": "pib_bono",
-    "n": "PIB nominal frente al bono a 10 años",
-    "peso": 3,
-    "score": 58,
-    "valor": "PIB nominal 6,0 % · bono 10 años 4,86 %",
-    "nota": "Si la economía crece en dinero más rápido que lo que cuesta financiarse a 10 años, no hay recesión. Hoy el PIB nominal va por delante: expansivo.",
-    "fecha": "2026-07-01",
-    "frec": "cada trimestre (PIB) y a diario (bono)"
-   },
-   {
-    "id": "pib_fed",
-    "n": "Tipo de la Fed frente al PIB nominal",
-    "peso": 2,
-    "score": 63,
-    "valor": "Fed 4,14 % · PIB nominal 6,0 %",
-    "nota": "La recesión la provocan los bancos centrales: si el tipo de la Fed supera al PIB nominal, la política ahoga. Hoy el tipo está por debajo: no ahoga.",
-    "fecha": "2026-12-14",
-    "frec": "cada trimestre (PIB) y a diario (Fed)"
-   },
-   {
-    "id": "balance",
-    "n": "Balance de la Fed (3 meses)",
-    "peso": 2,
-    "score": 4,
-    "valor": "6,74 billones $ · 0,04 % en 13 semanas",
-    "nota": "Si la Fed reduce el balance, retira dinero y puede provocar la recesión. Ahora está estable.",
-    "fecha": "2026-12-09",
-    "frec": "cada semana (jueves)"
-   },
-   {
-    "id": "reservas",
-    "n": "Reservas de los bancos",
-    "peso": 1,
-    "score": 23,
-    "valor": "2,99 billones $",
-    "nota": "Lo que les sobra a los bancos. Con unos 3 billones, sobra dinero en el sistema.",
-    "fecha": "2026-12-09",
-    "frec": "cada semana (jueves)"
-   },
-   {
-    "id": "hy_prima",
-    "n": "Prima de riesgo de los bonos basura",
-    "peso": 3,
-    "score": -32,
-    "valor": "3,91 % (+1,21 en 3 meses)",
-    "nota": "Si falta dinero, la burbuja pincha primero en los bonos basura. Prima baja = tranquilidad; si se dispara, alarma.",
-    "fecha": "2026-12-15",
-    "frec": "a diario"
-   },
-   {
-    "id": "hy_tend",
-    "n": "Bonos basura: tendencia",
-    "peso": 2,
-    "score": -39,
-    "valor": "-1,2 % sobre su media de 1 año",
-    "nota": "Si los bonos basura suben con fuerza es que entra dinero: sobra liquidez.",
-    "fecha": "2026-12-15",
-    "frec": "a diario"
-   },
-   {
-    "id": "spx_m50",
-    "n": "S&P 500 frente a su media de 50 semanas",
-    "peso": 2,
-    "score": -59,
-    "valor": "6.893 · -4,7 % sobre la media",
-    "nota": "Regla de largo plazo: por encima de la media exponencial de 50 semanas, tranquilidad; si la pierde, señal de salida.",
-    "fecha": "2026-12-15",
-    "frec": "a diario"
-   },
-   {
-    "id": "beneficios",
-    "n": "Beneficios empresariales (EE. UU.)",
-    "peso": 2,
-    "score": 100,
-    "valor": "+23,1 % en un año",
-    "nota": "Si los beneficios crecen con fuerza, lo lógico es que la bolsa y la economía sigan arriba.",
-    "fecha": "2026-07-01",
-    "frec": "cada trimestre"
-   },
-   {
-    "id": "credito",
-    "n": "Crédito de los bancos",
-    "peso": 1,
-    "score": 100,
-    "valor": "+6,8 % en un año",
-    "nota": "Si los bancos dan más crédito, el dinero circula; cuando lo restringen, la economía se frena.",
-    "fecha": "2026-12-02",
-    "frec": "cada semana"
-   },
-   {
-    "id": "deficit",
-    "n": "Déficit público (impulso fiscal)",
-    "peso": 1,
-    "score": 92,
-    "valor": "5,8 % del PIB",
-    "nota": "Un déficit grande empuja el PIB y obliga a degradar la moneda: a corto plazo es expansivo.",
-    "fecha": "2025",
-    "frec": "cada año"
-   },
-   {
-    "id": "cobre",
-    "n": "Cobre",
-    "peso": 1,
-    "score": 100,
-    "valor": "14.508 $/t · +10,3 % sobre su media de 1 año",
-    "nota": "Demanda de centros de datos y redes eléctricas: cobre al alza = economía tirando.",
-    "fecha": "2026-10",
-    "frec": "cada mes"
-   },
-   {
-    "id": "petroleo",
-    "n": "Petróleo (WTI)",
-    "peso": 1,
-    "score": -13,
-    "valor": "84,21 $ · -1,9 % sobre su media de 1 año",
-    "nota": "Petróleo firme = demanda. (Un pico muy brusco también puede frenar el consumo.)",
-    "fecha": "2026-12-08",
-    "frec": "a diario"
-   }
-  ],
-  "serie": [
-   {
-    "fecha": "2023-12-15",
-    "v": 32
-   },
-   {
-    "fecha": "2023-12-22",
-    "v": 38
-   },
-   {
-    "fecha": "2023-12-29",
-    "v": 40
-   },
-   {
-    "fecha": "2024-01-05",
-    "v": 36
-   },
-   {
-    "fecha": "2024-01-12",
-    "v": 40
-   },
-   {
-    "fecha": "2024-01-19",
-    "v": 39
-   },
-   {
-    "fecha": "2024-01-26",
-    "v": 41
-   },
-   {
-    "fecha": "2024-02-02",
-    "v": 41
-   },
-   {
-    "fecha": "2024-02-09",
-    "v": 42
-   },
-   {
-    "fecha": "2024-02-16",
-    "v": 44
-   },
-   {
-    "fecha": "2024-02-23",
-    "v": 46
-   },
-   {
-    "fecha": "2024-03-01",
-    "v": 49
-   },
-   {
-    "fecha": "2024-03-08",
-    "v": 51
-   },
-   {
-    "fecha": "2024-03-15",
-    "v": 52
-   },
-   {
-    "fecha": "2024-03-22",
-    "v": 54
-   },
-   {
-    "fecha": "2024-03-29",
-    "v": 53
-   },
-   {
-    "fecha": "2024-04-05",
-    "v": 57
-   },
-   {
-    "fecha": "2024-04-12",
-    "v": 58
-   },
-   {
-    "fecha": "2024-04-19",
-    "v": 53
-   },
-   {
-    "fecha": "2024-04-26",
-    "v": 53
-   },
-   {
-    "fecha": "2024-05-03",
-    "v": 48
-   },
-   {
-    "fecha": "2024-05-10",
-    "v": 51
-   },
-   {
-    "fecha": "2024-05-17",
-    "v": 52
-   },
-   {
-    "fecha": "2024-05-24",
-    "v": 52
-   },
-   {
-    "fecha": "2024-05-31",
-    "v": 48
-   },
-   {
-    "fecha": "2024-06-07",
-    "v": 50
-   },
-   {
-    "fecha": "2024-06-14",
-    "v": 50
-   },
-   {
-    "fecha": "2024-06-21",
-    "v": 51
-   },
-   {
-    "fecha": "2024-06-28",
-    "v": 52
-   },
-   {
-    "fecha": "2024-07-05",
-    "v": 50
-   },
-   {
-    "fecha": "2024-07-12",
-    "v": 54
-   },
-   {
-    "fecha": "2024-07-19",
-    "v": 55
-   },
-   {
-    "fecha": "2024-07-26",
-    "v": 54
-   },
-   {
-    "fecha": "2024-08-02",
-    "v": 56
-   },
-   {
-    "fecha": "2024-08-09",
-    "v": 49
-   },
-   {
-    "fecha": "2024-08-16",
-    "v": 55
-   },
-   {
-    "fecha": "2024-08-23",
-    "v": 56
-   },
-   {
-    "fecha": "2024-08-30",
-    "v": 57
-   },
-   {
-    "fecha": "2024-09-06",
-    "v": 52
-   },
-   {
-    "fecha": "2024-09-13",
-    "v": 49
-   },
-   {
-    "fecha": "2024-09-20",
-    "v": 55
-   },
-   {
-    "fecha": "2024-09-27",
-    "v": 54
-   },
-   {
-    "fecha": "2024-10-04",
-    "v": 52
-   },
-   {
-    "fecha": "2024-10-11",
-    "v": 58
-   },
-   {
-    "fecha": "2024-10-18",
-    "v": 60
-   },
-   {
-    "fecha": "2024-10-25",
-    "v": 57
-   },
-   {
-    "fecha": "2024-11-01",
-    "v": 49
-   },
-   {
-    "fecha": "2024-11-08",
-    "v": 48
-   },
-   {
-    "fecha": "2024-11-15",
-    "v": 49
-   },
-   {
-    "fecha": "2024-11-22",
-    "v": 48
-   },
-   {
-    "fecha": "2024-11-29",
-    "v": 46
-   },
-   {
-    "fecha": "2024-12-06",
-    "v": 42
-   },
-   {
-    "fecha": "2024-12-13",
-    "v": 47
-   },
-   {
-    "fecha": "2024-12-20",
-    "v": 47
-   },
-   {
-    "fecha": "2024-12-27",
-    "v": 46
-   },
-   {
-    "fecha": "2025-01-03",
-    "v": 44
-   },
-   {
-    "fecha": "2025-01-10",
-    "v": 46
-   },
-   {
-    "fecha": "2025-01-17",
-    "v": 48
-   },
-   {
-    "fecha": "2025-01-24",
-    "v": 48
-   },
-   {
-    "fecha": "2025-01-31",
-    "v": 45
-   },
-   {
-    "fecha": "2025-02-07",
-    "v": 44
-   },
-   {
-    "fecha": "2025-02-14",
-    "v": 43
-   },
-   {
-    "fecha": "2025-02-21",
-    "v": 44
-   },
-   {
-    "fecha": "2025-02-28",
-    "v": 45
-   },
-   {
-    "fecha": "2025-03-07",
-    "v": 42
-   },
-   {
-    "fecha": "2025-03-14",
-    "v": 31
-   },
-   {
-    "fecha": "2025-03-21",
-    "v": 40
-   },
-   {
-    "fecha": "2025-03-28",
-    "v": 39
-   },
-   {
-    "fecha": "2025-04-04",
-    "v": 16
-   },
-   {
-    "fecha": "2025-04-11",
-    "v": -5
-   },
-   {
-    "fecha": "2025-04-18",
-    "v": 7
-   },
-   {
-    "fecha": "2025-04-25",
-    "v": 21
-   },
-   {
-    "fecha": "2025-05-02",
-    "v": 21
-   },
-   {
-    "fecha": "2025-05-09",
-    "v": 25
-   },
-   {
-    "fecha": "2025-05-16",
-    "v": 38
-   },
-   {
-    "fecha": "2025-05-23",
-    "v": 36
-   },
-   {
-    "fecha": "2025-05-30",
-    "v": 39
-   },
-   {
-    "fecha": "2025-06-06",
-    "v": 33
-   },
-   {
-    "fecha": "2025-06-13",
-    "v": 37
-   },
-   {
-    "fecha": "2025-06-20",
-    "v": 39
-   },
-   {
-    "fecha": "2025-06-27",
-    "v": 45
-   },
-   {
-    "fecha": "2025-07-04",
-    "v": 41
-   },
-   {
-    "fecha": "2025-07-11",
-    "v": 44
-   },
-   {
-    "fecha": "2025-07-18",
-    "v": 44
-   },
-   {
-    "fecha": "2025-07-25",
-    "v": 44
-   },
-   {
-    "fecha": "2025-08-01",
-    "v": 43
-   },
-   {
-    "fecha": "2025-08-08",
-    "v": 45
-   },
-   {
-    "fecha": "2025-08-15",
-    "v": 43
-   },
-   {
-    "fecha": "2025-08-22",
-    "v": 42
-   },
-   {
-    "fecha": "2025-08-29",
-    "v": 40
-   },
-   {
-    "fecha": "2025-09-05",
-    "v": 39
-   },
-   {
-    "fecha": "2025-09-12",
-    "v": 40
-   },
-   {
-    "fecha": "2025-09-19",
-    "v": 39
-   },
-   {
-    "fecha": "2025-09-26",
-    "v": 40
-   },
-   {
-    "fecha": "2025-10-03",
-    "v": 40
-   },
-   {
-    "fecha": "2025-10-10",
-    "v": 39
-   },
-   {
-    "fecha": "2025-10-17",
-    "v": 39
-   },
-   {
-    "fecha": "2025-10-24",
-    "v": 37
-   },
-   {
-    "fecha": "2025-10-31",
-    "v": 47
-   },
-   {
-    "fecha": "2025-11-07",
-    "v": 46
-   },
-   {
-    "fecha": "2025-11-14",
-    "v": 47
-   },
-   {
-    "fecha": "2025-11-21",
-    "v": 44
-   },
-   {
-    "fecha": "2025-11-28",
-    "v": 59
-   },
-   {
-    "fecha": "2025-12-05",
-    "v": 56
-   },
-   {
-    "fecha": "2025-12-12",
-    "v": 58
-   },
-   {
-    "fecha": "2025-12-19",
-    "v": 59
-   },
-   {
-    "fecha": "2025-12-26",
-    "v": 62
-   },
-   {
-    "fecha": "2026-01-02",
-    "v": 74
-   },
-   {
-    "fecha": "2026-01-09",
-    "v": 64
-   },
-   {
-    "fecha": "2026-01-16",
-    "v": 67
-   },
-   {
-    "fecha": "2026-01-23",
-    "v": 67
-   },
-   {
-    "fecha": "2026-01-30",
-    "v": 65
-   },
-   {
-    "fecha": "2026-02-06",
-    "v": 69
-   },
-   {
-    "fecha": "2026-02-13",
-    "v": 71
-   },
-   {
-    "fecha": "2026-02-20",
-    "v": 73
-   },
-   {
-    "fecha": "2026-02-27",
-    "v": 77
-   },
-   {
-    "fecha": "2026-03-06",
-    "v": 73
-   },
-   {
-    "fecha": "2026-03-13",
-    "v": 70
-   },
-   {
-    "fecha": "2026-03-20",
-    "v": 66
-   },
-   {
-    "fecha": "2026-03-27",
-    "v": 61
-   },
-   {
-    "fecha": "2026-04-03",
-    "v": 62
-   },
-   {
-    "fecha": "2026-04-10",
-    "v": 76
-   },
-   {
-    "fecha": "2026-04-17",
-    "v": 80
-   },
-   {
-    "fecha": "2026-04-24",
-    "v": 77
-   },
-   {
-    "fecha": "2026-05-01",
-    "v": 83
-   },
-   {
-    "fecha": "2026-05-08",
-    "v": 84
-   },
-   {
-    "fecha": "2026-05-15",
-    "v": 84
-   },
-   {
-    "fecha": "2026-05-22",
-    "v": 83
-   },
-   {
-    "fecha": "2026-05-29",
-    "v": 84
-   },
-   {
-    "fecha": "2026-06-05",
-    "v": 87
-   },
-   {
-    "fecha": "2026-06-12",
-    "v": 87
-   },
-   {
-    "fecha": "2026-06-19",
-    "v": 87
-   },
-   {
-    "fecha": "2026-06-26",
-    "v": 84
-   },
-   {
-    "fecha": "2026-07-03",
-    "v": 77
-   },
-   {
-    "fecha": "2026-07-10",
-    "v": 77
-   },
-   {
-    "fecha": "2026-07-17",
-    "v": 78
-   },
-   {
-    "fecha": "2026-07-24",
-    "v": 77
-   },
-   {
-    "fecha": "2026-07-31",
-    "v": 83
-   },
-   {
-    "fecha": "2026-08-07",
-    "v": 86
-   },
-   {
-    "fecha": "2026-08-14",
-    "v": 83
-   },
-   {
-    "fecha": "2026-08-21",
-    "v": 83
-   },
-   {
-    "fecha": "2026-08-28",
-    "v": 84
-   },
-   {
-    "fecha": "2026-09-04",
-    "v": 81
-   },
-   {
-    "fecha": "2026-09-11",
-    "v": 77
-   },
-   {
-    "fecha": "2026-09-18",
-    "v": 75
-   },
-   {
-    "fecha": "2026-09-25",
-    "v": 70
-   },
-   {
-    "fecha": "2026-10-02",
-    "v": 62
-   },
-   {
-    "fecha": "2026-10-09",
-    "v": 68
-   },
-   {
-    "fecha": "2026-10-16",
-    "v": 67
-   },
-   {
-    "fecha": "2026-10-23",
-    "v": 61
-   },
-   {
-    "fecha": "2026-10-30",
-    "v": 62
-   },
-   {
-    "fecha": "2026-11-06",
-    "v": 51
-   },
-   {
-    "fecha": "2026-11-13",
-    "v": 58
-   },
-   {
-    "fecha": "2026-11-20",
-    "v": 41
-   },
-   {
-    "fecha": "2026-11-27",
-    "v": 33
-   },
-   {
-    "fecha": "2026-12-04",
-    "v": 42
-   },
-   {
-    "fecha": "2026-12-11",
-    "v": 30
-   },
-   {
-    "fecha": "2026-12-16",
-    "v": 25
-   }
-  ],
-  "fuente": "FRED (Reserva Federal de St. Louis): GDP, DGS10, DFF, WALCL, WRESBAL, BAMLH0A0HYM2, BAMLHYH0A0HYM2TRIV, SP500, CP, TOTBKCR, FYFSGDA188S, PCOPPUSDM, DCOILWTICO",
-  "metodo": "Cada indicador puntúa de -100 (recesión) a +100 (expansión); la línea es la media ponderada. Histórico semanal con los datos que ya estaban publicados cada semana."
+  "calculado": "2026-12-16T16:43:39Z"
  },
  "letras": {
   "fuente": "Tesoro Público (tesoro.es), resultado de la última subasta",
