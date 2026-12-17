@@ -135,8 +135,8 @@
       "horaUtc": "13:30",
       "impacto": "medio",
       "pais": "EE. UU.",
-      "previsto": "sin consenso confirmado",
-      "previstoNum": null
+      "previsto": "18 (estimación, FXEmpire)",
+      "previstoNum": 18
     },
     {
       "actual": null,
@@ -318,9 +318,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-17T09:05:50Z",
+    "actualizado": "2026-12-17T09:39:19Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) recorta ligeramente al 98,5% (antes 99,0%) la probabilidad de una nueva subida en la próxima reunión, el 27 de enero de 2027, con la tasa implícita bajando a 4,30% (antes 4,32%); para la reunión de marzo baja al 97,0% (antes 98,0%, tasa implícita 4,42%) y para la de abril al 96,0% (antes 96,5%, tasa implícita 4,48%).",
+    "lectura": "El mercado (Kalshi) mantiene estable al 98,5% la probabilidad de una nueva subida en la próxima reunión, el 27 de enero de 2027 (tasa implícita 4,30%), sin cambios desde la última actualización; para marzo se mantiene en el 97,0% (tasa implícita 4,42%) y para abril en el 96,0% (tasa implícita 4,48%).",
     "reuniones": [
       {
         "bajar": 1,
@@ -533,23 +533,193 @@
   ],
   "indices": [
     {
-      "changeNote": "Cierre real del miércoles 16-dic (CNBC/Kiplinger): 6.974,08 (+1,17% frente al cierre anterior, 6.893,46). Los futuros ES de hoy jueves suben un +0,5% en el premercado europeo (CNBC, MarketDown Today), muy por debajo del +1,5% citado por una única fuente (Goodreturns) y no confirmado por el resto.",
+      "changeNote": "en vivo, 10:15 Canarias",
       "changePct": 0.5,
       "claves": [
-        "Call wall y put wall coinciden en 7.008 (SPY 700).",
-        "Gamma flip baja a 7.111 (antes 7.120), por encima del precio: régimen de gamma negativo.",
-        "GEX total mejora a -2,70 mil M$ por 1 % (antes -3,82), con 1.415 contratos de OI (open interest del 15 de diciembre).",
+        "Call wall sube a 7.058 (antes 7.008) y put wall en 7.008: ya no coinciden (SPY 705/700).",
+        "Gamma flip baja a 7.096 (antes 7.111), por encima del precio: la gamma negativa se mantiene pero se modera.",
+        "GEX total mejora a -2,01 mil M$ por 1 % (antes -2,70), con 1.367 contratos de OI (open interest del 15 de diciembre).",
         "Max pain en 7.018 (SPY 701). Put/call OI en 1,72. 0DTE de hoy: call wall 7.119, put wall 7.189, max pain 7.018, put/call OI 0,48."
       ],
       "gex": {
-        "callWall": 700,
-        "contratos": 1415,
+        "callWall": 705,
+        "contratos": 1367,
+        "escalera": [
+          {
+            "gex": -18.6,
+            "strike": 676
+          },
+          {
+            "gex": -16.1,
+            "strike": 677
+          },
+          {
+            "gex": -33.2,
+            "strike": 678
+          },
+          {
+            "gex": -17.1,
+            "strike": 679
+          },
+          {
+            "gex": -494.3,
+            "strike": 680
+          },
+          {
+            "gex": -11.7,
+            "strike": 681
+          },
+          {
+            "gex": -53.5,
+            "strike": 682
+          },
+          {
+            "gex": -19.9,
+            "strike": 683
+          },
+          {
+            "gex": -155.8,
+            "strike": 684
+          },
+          {
+            "gex": -413.9,
+            "strike": 685
+          },
+          {
+            "gex": -66.3,
+            "strike": 686
+          },
+          {
+            "gex": -26.1,
+            "strike": 687
+          },
+          {
+            "gex": -68.3,
+            "strike": 688
+          },
+          {
+            "gex": -17.8,
+            "strike": 689
+          },
+          {
+            "gex": -452.5,
+            "strike": 690
+          },
+          {
+            "gex": -33.2,
+            "strike": 691
+          },
+          {
+            "gex": -87.8,
+            "strike": 692
+          },
+          {
+            "gex": -52.4,
+            "strike": 693
+          },
+          {
+            "gex": -23,
+            "strike": 694
+          },
+          {
+            "gex": -484.4,
+            "strike": 695
+          },
+          {
+            "gex": -51.7,
+            "strike": 696
+          },
+          {
+            "gex": -48.8,
+            "strike": 697
+          },
+          {
+            "gex": -164.4,
+            "strike": 698
+          },
+          {
+            "gex": -8.3,
+            "strike": 699
+          },
+          {
+            "gex": -700.3,
+            "strike": 700
+          },
+          {
+            "gex": -14.4,
+            "strike": 701
+          },
+          {
+            "gex": -139.8,
+            "strike": 702
+          },
+          {
+            "gex": 327.9,
+            "strike": 703
+          },
+          {
+            "gex": 74.6,
+            "strike": 704
+          },
+          {
+            "gex": 748.3,
+            "strike": 705
+          },
+          {
+            "gex": 38.1,
+            "strike": 706
+          },
+          {
+            "gex": 290,
+            "strike": 707
+          },
+          {
+            "gex": 347.7,
+            "strike": 708
+          },
+          {
+            "gex": 159,
+            "strike": 709
+          },
+          {
+            "gex": 383,
+            "strike": 710
+          },
+          {
+            "gex": 98.3,
+            "strike": 711
+          },
+          {
+            "gex": 27.3,
+            "strike": 712
+          },
+          {
+            "gex": 191,
+            "strike": 713
+          },
+          {
+            "gex": 108.9,
+            "strike": 714
+          },
+          {
+            "gex": 130.1,
+            "strike": 715
+          },
+          {
+            "gex": 52.4,
+            "strike": 716
+          },
+          {
+            "gex": 16.6,
+            "strike": 717
+          }
+        ],
         "etf": "SPY",
-        "gammaFlip": 710.22,
-        "gexTotal": -2.7,
+        "gammaFlip": 708.75,
+        "gexTotal": -2.01,
         "indice": {
-          "callWall": 7008,
-          "gammaFlip": 7111,
+          "callWall": 7058,
+          "gammaFlip": 7096,
           "maxPain": 7018,
           "precio": 6970,
           "putWall": 7008
@@ -560,6 +730,7 @@
           "callWall": 711,
           "esHoy": true,
           "gammaFlip": null,
+          "gexTotal": null,
           "indice": {
             "callWall": 7119,
             "gammaFlip": null,
@@ -581,20 +752,21 @@
         "vencimientoCercano": "2026-12-17"
       },
       "id": "SPX",
-      "lectura": "Son las 09:15 UTC del jueves 17 de diciembre, antes de la apertura de Londres y de Wall Street. El S&P 500 cerró ayer en 6.974,08 (+1,17%) y los futuros ES se mantienen en torno a +0,5% (unos 7.009 puntos). El motor de opciones mantiene el open interest al 15 de diciembre: el GEX total mejora en terreno negativo, en -2,70 mil M$ por 1 % (antes -3,82), con el gamma flip bajando ligeramente a 7.111 (antes 7.120), aún por encima del precio: la gamma negativa se modera pero sigue amplificando el movimiento. Pesa en contra la advertencia de la vicepresidenta de la Fed Bowman sobre la financiación circular de los centros de datos de IA, frente al tono conciliador de Trump y Xi tras el G20 y la confianza en el dólar expresada por Bessent. Hoy no hay datos de alto impacto en EE. UU. (solo vivienda, Fed de Filadelfia y paro semanal, impacto medio), pero sí la decisión del BCE (13:15 UTC) y el IPC final de la eurozona (10:00 UTC), que pueden mover el apetito de riesgo global. Sesgo: alcista (17).",
+      "lectura": "Son las 10:15 UTC del jueves 17 de diciembre, antes de la apertura de Londres y de Wall Street. El S&P 500 cerró ayer en 6.974,08 (+1,17%) y los futuros ES se mantienen en torno a +0,5% (unos 7.009 puntos). El motor de opciones mantiene el open interest al 15 de diciembre: el GEX total mejora en terreno negativo, en -2,01 mil M$ por 1 % (antes -2,70), con el gamma flip bajando a 7.096 (antes 7.111) y el call wall subiendo a 7.058 (antes 7.008), que ya no coincide con el put wall (7.008): la gamma negativa sigue moderándose. Un proyectil ha impactado un petrolero cerca del estrecho de Ormuz (tripulación a salvo) y dispara el Brent hacia 88 $, mientras Apollo y Goldman Sachs preparan una financiación de 500.000 millones $ para chips de Nvidia que sigue dando soporte a la renta variable. Hoy no hay datos de alto impacto en EE. UU. (solo vivienda, Fed de Filadelfia y paro semanal, impacto medio), pero sí la decisión del BCE (13:15 UTC) y el IPC final de la eurozona (10:00 UTC), que pueden mover el apetito de riesgo global. Sesgo: alcista (17).",
       "levels": {
-        "callWall": 7008,
-        "gammaFlip": 7111,
+        "callWall": 7058,
+        "gammaFlip": 7096,
         "maxPain": 7018,
         "putWall": 7008
       },
       "name": "S&P 500",
-      "netGex": "negativa (-2,70 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-15)",
+      "netGex": "negativa (-2,01 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-15)",
       "odte": {
         "base": "open interest",
         "callWall": 711,
         "esHoy": true,
         "gammaFlip": null,
+        "gexTotal": null,
         "indice": {
           "callWall": 7119,
           "gammaFlip": null,
@@ -614,23 +786,181 @@
       "spot": 7009.04
     },
     {
-      "changeNote": "Estimación de cierre del motor de opciones (QQQ) para el miércoles 16-dic: 26.246 (+1,89% frente al cierre anterior, 25.759). Los futuros NQ de hoy jueves suben un +0,95% en el premercado europeo (CNBC, MarketDown Today), muy por debajo del +3% citado por una única fuente (Goodreturns) y no confirmado por el resto.",
+      "changeNote": "en vivo, 10:15 Canarias",
       "changePct": 0.95,
       "claves": [
-        "Call wall en 26.699 y put wall en 25.877 (niveles del motor desde QQQ, OI del 15 de diciembre).",
-        "Gamma flip baja a 26.435 (antes 26.518), por encima del precio: el motor mantiene el régimen en negativo.",
-        "GEX total sube a +1,16 mil M$ por 1 % (antes +0,12), con 1.201 contratos de OI.",
+        "Call wall en 26.699 y put wall en 25.877 (niveles del motor desde QQQ, OI del 15 de diciembre), sin cambios.",
+        "Gamma flip sube a 26.524 (antes 26.435), por encima del precio: el motor mantiene el régimen en negativo.",
+        "GEX total sube a +2,27 mil M$ por 1 % (antes +1,16), con 1.148 contratos de OI.",
         "Max pain en 26.288. Put/call OI en 1,42. 0DTE de hoy: call wall 27.520, put wall 24.234, max pain 26.288, put/call OI 0,73."
       ],
       "gex": {
         "callWall": 650,
-        "contratos": 1201,
+        "contratos": 1148,
+        "escalera": [
+          {
+            "gex": -15.4,
+            "strike": 621
+          },
+          {
+            "gex": -8.1,
+            "strike": 622
+          },
+          {
+            "gex": -9.9,
+            "strike": 623
+          },
+          {
+            "gex": -21.2,
+            "strike": 624
+          },
+          {
+            "gex": -297.9,
+            "strike": 625
+          },
+          {
+            "gex": -5.7,
+            "strike": 626
+          },
+          {
+            "gex": -10,
+            "strike": 627
+          },
+          {
+            "gex": -12.4,
+            "strike": 628
+          },
+          {
+            "gex": -7.1,
+            "strike": 629
+          },
+          {
+            "gex": -440.7,
+            "strike": 630
+          },
+          {
+            "gex": -12.6,
+            "strike": 631
+          },
+          {
+            "gex": -21.6,
+            "strike": 632
+          },
+          {
+            "gex": -15.3,
+            "strike": 633
+          },
+          {
+            "gex": -78.7,
+            "strike": 634
+          },
+          {
+            "gex": -275.1,
+            "strike": 635
+          },
+          {
+            "gex": -21.2,
+            "strike": 636
+          },
+          {
+            "gex": -7.5,
+            "strike": 637
+          },
+          {
+            "gex": -12.1,
+            "strike": 638
+          },
+          {
+            "gex": -7.9,
+            "strike": 639
+          },
+          {
+            "gex": -357.6,
+            "strike": 640
+          },
+          {
+            "gex": -11.6,
+            "strike": 641
+          },
+          {
+            "gex": -12.5,
+            "strike": 642
+          },
+          {
+            "gex": -6.6,
+            "strike": 643
+          },
+          {
+            "gex": 2,
+            "strike": 644
+          },
+          {
+            "gex": -45.8,
+            "strike": 645
+          },
+          {
+            "gex": -17.1,
+            "strike": 646
+          },
+          {
+            "gex": 7.4,
+            "strike": 647
+          },
+          {
+            "gex": 16.5,
+            "strike": 648
+          },
+          {
+            "gex": 50,
+            "strike": 649
+          },
+          {
+            "gex": 1720.3,
+            "strike": 650
+          },
+          {
+            "gex": 172.3,
+            "strike": 651
+          },
+          {
+            "gex": 92.5,
+            "strike": 652
+          },
+          {
+            "gex": 69.2,
+            "strike": 653
+          },
+          {
+            "gex": 38,
+            "strike": 654
+          },
+          {
+            "gex": 529.3,
+            "strike": 655
+          },
+          {
+            "gex": 50.1,
+            "strike": 656
+          },
+          {
+            "gex": 66.6,
+            "strike": 657
+          },
+          {
+            "gex": 32.6,
+            "strike": 658
+          },
+          {
+            "gex": 34.1,
+            "strike": 659
+          }
+        ],
         "etf": "QQQ",
-        "gammaFlip": 643.59,
-        "gexTotal": 1.16,
+        "gammaFlip": 645.74,
+        "gexTotal": 2.27,
         "indice": {
           "callWall": 26699,
-          "gammaFlip": 26435,
+          "gammaFlip": 26524,
           "maxPain": 26288,
           "precio": 26288,
           "putWall": 25877
@@ -641,6 +971,7 @@
           "callWall": 670,
           "esHoy": true,
           "gammaFlip": null,
+          "gexTotal": null,
           "indice": {
             "callWall": 27520,
             "gammaFlip": null,
@@ -662,20 +993,21 @@
         "vencimientoCercano": "2026-12-17"
       },
       "id": "NDX",
-      "lectura": "Son las 09:15 UTC del jueves 17 de diciembre, antes de la apertura de Londres y de Wall Street. El motor de opciones estimó el cierre de ayer del Nasdaq 100 en 26.246 (+1,89%) y los futuros NQ siguen subiendo un +0,95% en el premercado, con Micron y Accenture como catalizador. Con el open interest actualizado al 15 de diciembre, el gamma flip baja a 26.435 (antes 26.518), por encima del precio, y el GEX total sube hacia terreno positivo (+1,16 mil M$ por 1 %, antes +0,12): el motor sigue clasificando el régimen como negativo, pero la capacidad de amplificar el movimiento bajista se reduce aún más. Pesa en contra la advertencia de la gobernadora de la Fed Bowman sobre la financiación circular de los centros de datos de IA, el mayor riesgo específico para el Nasdaq esta semana, frente al optimismo por los resultados de Micron y Accenture. Sesgo: alcista (16).",
+      "lectura": "Son las 10:15 UTC del jueves 17 de diciembre, antes de la apertura de Londres y de Wall Street. El motor de opciones estimó el cierre de ayer del Nasdaq 100 en 26.246 (+1,89%) y los futuros NQ siguen subiendo un +0,95% en el premercado, apoyados por la financiación de 500.000 millones $ que preparan Apollo y Goldman Sachs para chips de Nvidia y la nueva planta de TSMC en Texas. Con el open interest actualizado al 15 de diciembre, el gamma flip sube a 26.524 (antes 26.435), por encima del precio, y el GEX total sube hacia terreno más positivo (+2,27 mil M$ por 1 %, antes +1,16): el motor sigue clasificando el régimen como negativo, pero la capacidad de amplificar el movimiento bajista se reduce aún más. El ataque a un petrolero cerca de Ormuz, que dispara el petróleo, añade algo de riesgo geopolítico de fondo. Sesgo: alcista (16).",
       "levels": {
         "callWall": 26699,
-        "gammaFlip": 26435,
+        "gammaFlip": 26524,
         "maxPain": 26288,
         "putWall": 25877
       },
       "name": "Nasdaq 100",
-      "netGex": "negativa (1,16 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-15)",
+      "netGex": "negativa (2,27 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-15)",
       "odte": {
         "base": "open interest",
         "callWall": 670,
         "esHoy": true,
         "gammaFlip": null,
+        "gexTotal": null,
         "indice": {
           "callWall": 27520,
           "gammaFlip": null,
@@ -696,7 +1028,7 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-17T09:05:50Z",
+    "actualizado": "2026-12-17T09:39:19Z",
     "balance": 6743.1,
     "d4": 31,
     "dBalance": 5.3,
@@ -708,7 +1040,7 @@
     "fecha4": "2026-11-11",
     "fechaPrev": "2026-12-02",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "Sin cambios desde la última revisión: la semana del 2 al 9 de diciembre la liquidez neta subió 101.100 millones $ hasta 5.875.300 millones $, con el Tesoro inyectando con fuerza al reducir su cuenta (TGA) en 95.200 millones $ hasta 867.500 millones $, el balance de la Fed inyectando ligeramente (+5.300 millones $, hasta 6.743.100 millones $) y el repo inverso (RRP) inyectando de forma leve (-600 millones $, hasta 300 millones $); las reservas bancarias se mantienen en torno a 2.992.300 millones $. La tendencia de las últimas cuatro semanas (del 11 de noviembre al 9 de diciembre) sigue siendo positiva, +31.000 millones $. El próximo dato semanal de la Fed (H.4.1) se publica esta noche, jueves 17 de diciembre a las 22:30 (hora de Canarias). El uso del repo permanente sigue prácticamente nulo (1 millón $, 16 de diciembre) y el RRP diario se mantiene en 9.871 millones $ (16 de diciembre): sin señales de tensión de caja.",
+    "lectura": "Sin cambios desde la última revisión: en la semana del 2 al 9 de diciembre la liquidez neta subió 101.100 millones $ hasta 5.875.300 millones $, con el Tesoro inyectando con fuerza al reducir su cuenta (TGA) en 95.200 millones $ hasta 867.500 millones $, el balance de la Fed inyectando ligeramente (+5.300 millones $, hasta 6.743.100 millones $) y el repo inverso (RRP) inyectando de forma leve (-600 millones $, hasta 300 millones $); las reservas bancarias se mantienen en torno a 2.992.300 millones $. La tendencia de las últimas cuatro semanas (del 11 de noviembre al 9 de diciembre) sigue siendo positiva, +31.000 millones $. El próximo dato semanal de la Fed (H.4.1) se publica esta noche, jueves 17 de diciembre a las 22:30 (hora de Canarias); hasta entonces no hay cambios. El uso del repo permanente sigue prácticamente nulo (1 millón $, 16 de diciembre) y el RRP diario se mantiene en 9.871 millones $ (16 de diciembre): sin señales de tensión de caja.",
     "neta": 5875.3,
     "repo": 0.001,
     "repoFecha": "2026-12-16",
@@ -831,6 +1163,54 @@
   "noticias": [
     {
       "activos": {
+        "BTC": "neutral",
+        "EURUSD": "bajista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "bajista"
+      },
+      "fuente": "FXStreet / TMGM",
+      "impacto": "medio",
+      "resumen": "El euro cae por debajo de 1,0700 (mínimo de 21 meses) mientras el mercado espera la subida de tipos del BCE de esta tarde.",
+      "titular": "El índice dólar toca máximos desde marzo de 2025, por encima de 106,60, antes del BCE y el Banco de Inglaterra",
+      "ts": "2026-12-17T07:20:00Z",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Saxo Bank",
+      "impacto": "alto",
+      "resumen": "La operación, junto a la nueva planta de TSMC en Texas, impulsa a los fabricantes de chips y lleva al Nasdaq 100 a subir cerca de un 2 % el miércoles.",
+      "titular": "Apollo y Goldman Sachs preparan una financiación de 500.000 millones $ para chips de Nvidia",
+      "ts": "2026-12-17T07:10:00Z",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "alcista",
+        "XAU": "neutral"
+      },
+      "fuente": "Saxo Bank",
+      "impacto": "alto",
+      "resumen": "El UKMTO confirma el impacto de un proyectil no identificado en un buque que salía de Ormuz, con la tripulación a salvo, y reaviva el temor a la oferta.",
+      "titular": "Un proyectil impacta un petrolero cerca del estrecho de Ormuz; el Brent sube hacia 88 $",
+      "ts": "2026-12-17T07:00:00Z",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
+    },
+    {
+      "activos": {
         "NQ": "neutral",
         "SPX": "neutral"
       },
@@ -843,29 +1223,6 @@
     },
     {
       "activos": {
-        "EURUSD": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Reuters / Admiral Markets",
-      "impacto": "alto",
-      "resumen": "La encuesta de Reuters (73 de 73 economistas) y los derivados (99% de probabilidad) coinciden en que el BCE subirá tipos 25 pb hoy; el mercado vigila si Lagarde, en su penúltima rueda de prensa, deja la puerta abierta a más subidas en 2027.",
-      "titular": "El consenso da por hecha una subida del BCE hoy: 25 puntos básicos hasta el 2,75%",
-      "ts": "2026-12-17T05:00:00Z",
-      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/ecb-decision-17-december-2026-preview"
-    },
-    {
-      "activos": {
-        "EURUSD": "neutral"
-      },
-      "fuente": "IUX24",
-      "impacto": "bajo",
-      "resumen": "El secretario del Tesoro, en declaraciones en Miami, cita la fuerza militar y la profundidad de los mercados de capital de EE. UU.; el mercado apenas reaccionó, con el índice dólar prácticamente plano.",
-      "titular": "Bessent dice que el dólar seguirá siendo la divisa de reserva mundial durante unos 25 años más",
-      "ts": "2026-12-16T19:00:00Z",
-      "url": "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-predicts-dollar-will-remain-global-reserve-currency-for-decades-20261216/"
-    },
-    {
-      "activos": {
         "NQ": "alcista",
         "SPX": "alcista"
       },
@@ -875,6 +1232,18 @@
       "titular": "Futuros: Nasdaq +3% y S&P 500 +1,5% antes de la apertura, con Micron y Accenture en el foco (estimación de una única fuente, no confirmada)",
       "ts": "2026-12-17T05:30:00Z",
       "url": "https://www.goodreturns.in/news/us-stock-market-nasdaq-futures-jump-3-s-p-500-up-1-5-can-dow-jones-recover-2026-losses-wall-street-1554639.html"
+    },
+    {
+      "activos": {
+        "EURUSD": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Reuters / Admiral Markets",
+      "impacto": "alto",
+      "resumen": "La encuesta de Reuters (73 de 73 economistas) y los derivados (99% de probabilidad) coinciden en que el BCE subirá tipos 25 pb hoy; el mercado vigila si Lagarde, en su penúltima rueda de prensa, deja la puerta abierta a más subidas en 2027.",
+      "titular": "El consenso da por hecha una subida del BCE hoy: 25 puntos básicos hasta el 2,75%",
+      "ts": "2026-12-17T05:00:00Z",
+      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/ecb-decision-17-december-2026-preview"
     },
     {
       "activos": {
@@ -937,6 +1306,17 @@
     },
     {
       "activos": {
+        "EURUSD": "neutral"
+      },
+      "fuente": "IUX24",
+      "impacto": "bajo",
+      "resumen": "El secretario del Tesoro, en declaraciones en Miami, cita la fuerza militar y la profundidad de los mercados de capital de EE. UU.; el mercado apenas reaccionó, con el índice dólar prácticamente plano.",
+      "titular": "Bessent dice que el dólar seguirá siendo la divisa de reserva mundial durante unos 25 años más",
+      "ts": "2026-12-16T19:00:00Z",
+      "url": "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-predicts-dollar-will-remain-global-reserve-currency-for-decades-20261216/"
+    },
+    {
+      "activos": {
         "WTI": "alcista"
       },
       "fuente": "aroundprague.cz",
@@ -967,41 +1347,6 @@
       "titular": "Bitcoin se aleja de sus mínimos del día mientras las bolsas suben con fuerza",
       "ts": "2026-12-16T18:00:00Z",
       "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "The Motley Fool",
-      "impacto": "medio",
-      "resumen": "Micron lidera un rebote más selectivo de los semiconductores en una sesión descrita como «apagada» por Motley Fool.",
-      "titular": "Micron sube un 6% y Apple cede tras comprometer 8.500 millones $ con la compañía",
-      "ts": "2026-12-16T17:30:00Z",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "Yahoo Finance",
-      "impacto": "medio",
-      "resumen": "Bitcoin sigue cayendo por debajo de 44.000 $ mientras continúan las salidas de los fondos cotizados al contado y el índice de miedo y codicia marca miedo extremo.",
-      "titular": "Bitcoin sigue cayendo: el índice de miedo y codicia marca mínimos de miedo extremo",
-      "ts": "2026-12-16T16:30:00Z",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "Reuters / CryptoBriefing",
-      "impacto": "alto",
-      "resumen": "Bowman advierte de que los pasivos fuera de balance ligados a la IA podrían superar los 3 billones $ y provocar una fuerte corrección bursátil.",
-      "titular": "La vicepresidenta de la Fed Bowman avisa de riesgo de corrección por la financiación de centros de datos de IA",
-      "ts": "2026-12-16T16:00:00Z",
-      "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
     }
   ],
   "odte": {
@@ -1037,7 +1382,7 @@
         "valor": "26288"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 17 de diciembre (base open interest, OI actualizado al 15 de diciembre), antes de la apertura de Londres y Wall Street. El S&P 500 cerró ayer en 6.974,08: su rango 0DTE queda con el call wall en 7.119 y el put wall en 7.189 (max pain en 7.018), con el put/call OI en 0,48 (predominio de calls en el open interest). El Nasdaq 100 (estimado por el motor en 26.246) cotiza con el call wall 0DTE en 27.520 y el put wall en 24.234 (max pain 26.288), put/call OI en 0,73. La gamma de fondo del S&P 500 mejora ligeramente a -2,70 mil M$ por 1 % (antes -3,82), con el gamma flip bajando a 7.111 (antes 7.120), aún por encima del precio; en el Nasdaq 100 el gamma flip baja a 26.435 (antes 26.518) y el GEX total sube a +1,16 (antes +0,12): el riesgo de un movimiento amplificado por gamma sigue siendo limitado en ambos índices."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 17 de diciembre (base open interest, OI actualizado al 15 de diciembre), antes de la apertura de Londres y Wall Street. El S&P 500 cerró ayer en 6.974,08: su rango 0DTE queda con el call wall en 7.119 y el put wall en 7.189 (max pain en 7.018), con el put/call OI en 0,48 (predominio de calls en el open interest). El Nasdaq 100 (estimado por el motor en 26.246) cotiza con el call wall 0DTE en 27.520 y el put wall en 24.234 (max pain 26.288), put/call OI en 0,73. La gamma de fondo del S&P 500 mejora a -2,01 mil M$ por 1 % (antes -2,70), con el call wall subiendo a 7.058 y el gamma flip bajando a 7.096 (antes 7.111); en el Nasdaq 100 el gamma flip sube a 26.524 (antes 26.435) y el GEX total sube a +2,27 (antes +1,16): el riesgo de un movimiento amplificado por gamma sigue siendo limitado en ambos índices."
   },
   "politica": {
     "actualizado": "2026-12-17T06:51:07Z",
@@ -1137,76 +1482,76 @@
       }
     ]
   },
-  "resumen": "Son las 09:15 UTC (10:15 en la España peninsular, 09:15 en Canarias) del jueves 17 de diciembre de 2026, antes de la apertura de Londres y de Wall Street. Wall Street cerró ayer con fuerte subida (S&P 500 +1,17% hasta 6.974,08; Nasdaq Composite +1,48%), liderada por Oracle y Micron, y los futuros de hoy suben de forma moderada: S&P 500 (ES) +0,5% y Nasdaq 100 (NQ) +0,95%. El dólar se mantiene cerca de máximos de 21 meses a la espera de la decisión del Banco Central Europeo (13:15 UTC, subida de 25 pb a 2,75% casi descontada al 99%) y del IPC final de la eurozona (10:00 UTC); el euro cotiza en mínimos del periodo en torno a 1,0700-1,0703. El oro ronda los 3.694-3.700 $ pese al dólar fuerte, y el petróleo WTI se mantiene firme en torno a 78,9 $ tras el salto del 3,15% de ayer. Bitcoin cotiza entre 44.000 y 45.400 $, con el índice de miedo y codicia mejorando ligeramente (8, antes 6) pero aún en miedo extremo. La Fed (Kalshi) recorta ligeramente al 98,5% (antes 99,0%) la probabilidad de una nueva subida el 27 de enero, tras el hike hawkish al 4,00-4,25% (12-0) del 9 de diciembre; la vicepresidenta de Supervisión, Michelle Bowman, ha advertido esta semana de un posible riesgo de corrección bursátil por la financiación circular de los centros de datos de IA. El secretario del Tesoro Bessent reforzó la confianza en el dólar como divisa de reserva mundial para las próximas décadas, mientras el tono tras el G20 de Miami entre Trump y Xi sigue siendo conciliador. En el calendario, la jornada trae datos secundarios de EE. UU. (vivienda, Fed de Filadelfia, paro semanal) y, en la eurozona, el IPC final y, sobre todo, la decisión del BCE.",
+  "resumen": "Son las 10:15 UTC (11:15 en la España peninsular, 10:15 en Canarias) del jueves 17 de diciembre de 2026, antes de la apertura de Londres y de Wall Street. Wall Street cerró ayer con fuerte subida (S&P 500 +1,17% hasta 6.974,08; Nasdaq 100 cerca de +2%), liderada por los fabricantes de chips tras conocerse que Apollo y Goldman Sachs preparan una financiación de 500.000 millones $ para Nvidia y una nueva planta de TSMC en Texas; el VIX cayó un 6,4% hasta 23,77. Un proyectil no identificado ha impactado un petrolero que salía del estrecho de Ormuz (tripulación a salvo), lo que dispara el Brent hacia 88 $ y reaviva el riesgo de oferta. El dólar toca máximos desde marzo de 2025 (índice dólar por encima de 106,60) a la espera de la decisión del Banco Central Europeo (13:15 UTC, subida de 25 pb a 2,75% casi descontada al 99%) y del Banco de Inglaterra; el euro cotiza en mínimos de 21 meses, en torno a 1,0700. El oro ronda los 3.700 $ pese al dólar fuerte, y bitcoin cotiza entre 44.000 y 45.400 $, con el índice de miedo y codicia mejorando ligeramente pero aún en miedo extremo. La Fed (Kalshi) mantiene estable al 98,5% la probabilidad de una nueva subida el 27 de enero, sin cambios desde la última revisión. En el calendario, la jornada trae datos secundarios de EE. UU. (vivienda, Fed de Filadelfia, paro semanal) y, en la eurozona, el IPC final y, sobre todo, la decisión del BCE.",
   "semana": {
     "activos": [
       {
-        "cambio": "Se mantiene en torno a 17: los futuros premercado suben de forma más moderada de lo estimado inicialmente (ES +0,5%, no +1,5%), pero el GEX sigue mejorando y el trasfondo político-monetario no ha cambiado.",
-        "expectativa": "La decisión del BCE (13:15 UTC) y la apertura de Wall Street tras el ajuste a la baja de los futuros son las próximas referencias clave.",
+        "cambio": "Baja de 17 a 12: el calendario pierde parte de su sesgo de dólar débil (el Fed de Filadelfia de hoy tendría previsión de mejora a 18 desde 6,3, según FXEmpire), lo que resta algo de soporte al S&P 500, aunque el ataque a un petrolero en Ormuz y la financiación de Nvidia con Apollo y Goldman Sachs no cambian la historia de fondo.",
+        "expectativa": "La decisión del BCE (13:15 UTC) y la apertura de Wall Street son las próximas referencias clave.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar débil (balance -30, frente a una expectativa pre-datos de -62), lastrado por el fallo del NAHB y, en la eurozona, por el PMI flash y el ZEW; ese sesgo da soporte estructural al S&P 500. La Fed de Warsh sigue hawkish (hike al 4,00-4,25% el 9-dic, 99,0% de probabilidad de otra subida en enero) y persiste el riesgo señalado por Bowman sobre la financiación circular de los centros de datos de IA, aunque el tono tras el G20 (Trump-Xi) y la confianza de Bessent en el dólar siguen dando soporte. Los futuros ES suben un +0,5% (corrigiendo a la baja la estimación inicial) y la gamma negativa sigue moderándose (GEX -5,6 mil M$ por 1%, antes -8,28), con el gamma flip en 7.182.",
-        "score": 17,
+        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar débil (balance -20, frente a una expectativa pre-datos de -44), lastrado por el fallo del NAHB y, en la eurozona, por el PMI flash y el ZEW; ese sesgo da soporte estructural al S&P 500. La Fed de Warsh sigue hawkish (hike al 4,00-4,25% el 9-dic, 98,5% de probabilidad de otra subida en enero) y persiste el riesgo señalado por Bowman sobre la financiación circular de los centros de datos de IA, aunque el tono tras el G20 (Trump-Xi) y la confianza de Bessent en el dólar siguen dando soporte. Los futuros ES suben un +0,5% y la gamma negativa sigue moderándose (GEX -2,01 mil M$ por 1%, antes -2,70), con el gamma flip en 7.096.",
+        "score": 12,
         "scoreInicial": 10,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       },
       {
-        "cambio": "Se mantiene en torno a 16: el salto de los futuros se modera (NQ +0,95%, no +3%) pero el GEX casi neutral sigue siendo un soporte técnico relevante.",
+        "cambio": "Baja de 16 a 12 por el mismo ajuste del calendario (el Philly Fed previsto en mejora resta algo de sesgo de dólar débil), aunque la financiación de 500.000 millones $ de Nvidia con Apollo y Goldman Sachs y la planta de TSMC en Texas siguen dando soporte técnico.",
         "expectativa": "El seguimiento de Nvidia/Micron/Accenture y la reacción de los futuros en la apertura son las referencias clave para el Nasdaq hoy.",
         "id": "NQ",
-        "narrativa": "El calendario también se inclina hacia un dólar débil (-30 frente al -62 de la expectativa pre-datos), un soporte adicional para el Nasdaq. El riesgo dominante sigue siendo la financiación de los centros de datos de IA señalada por la gobernadora Bowman, pero los futuros NQ suben un +0,95% ante el optimismo por los resultados de Micron y Accenture, y la gamma negativa se ha moderado con fuerza (GEX -0,87 mil M$ por 1%, antes -3,45), con el gamma flip casi en el precio (26.700).",
-        "score": 16,
+        "narrativa": "El calendario también se inclina hacia un dólar débil (-20 frente al -44 de la expectativa pre-datos), un soporte adicional para el Nasdaq. El riesgo dominante sigue siendo la financiación de los centros de datos de IA señalada por la gobernadora Bowman, pero los futuros NQ suben un +0,95% y la gamma negativa se ha moderado con fuerza (GEX +2,27 mil M$ por 1%, antes +1,16), con el gamma flip subiendo a 26.524.",
+        "score": 12,
         "scoreInicial": 8,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       },
       {
-        "cambio": "Baja de 12 a 2: el dólar real sigue en máximos de 21 meses y hay un dato de alto impacto (BCE) pendiente hoy, lo que acerca la puntuación a 0 pese al rebote técnico del oro.",
+        "cambio": "Baja ligeramente de 2 a -2: el calendario resta algo de sesgo de dólar débil, y el dólar real sigue cerca de máximos desde marzo de 2025 a la espera del BCE (13:15 UTC).",
         "expectativa": "La decisión del BCE de hoy y el tono de Lagarde marcarán el rumbo del dólar real y, por tanto, del oro.",
         "id": "XAU",
-        "narrativa": "El calendario sigue inclinado a un dólar débil (-30), pero el dólar real se mantiene cerca de máximos de 21 meses mientras las divisas asiáticas cotizan planas a la espera de las decisiones del BCE y el Banco de Inglaterra de hoy. La Fed más dura de Warsh y el apetito por activos de riesgo siguen restando atractivo al oro como refugio, aunque hoy rebota técnicamente hasta unos 3.694 $ (+1,5%). La puntuación se acerca a 0 por la decisión del BCE (impacto alto) pendiente esta tarde.",
-        "score": 2,
+        "narrativa": "El calendario sigue inclinado a un dólar débil (-20), pero el dólar real se mantiene cerca de máximos desde marzo de 2025 (índice dólar por encima de 106,60) mientras el mercado espera la decisión del BCE y el Banco de Inglaterra de hoy. La Fed más dura de Warsh y el apetito por activos de riesgo siguen restando atractivo al oro como refugio, aunque hoy ronda los 3.700 $.",
+        "score": -2,
         "scoreInicial": 12,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Mejora de -10 a -6: el rebote se consolida, pero el miedo extremo y las salidas de ETF siguen limitando la mejora.",
+        "cambio": "Se mantiene en torno a -10: el calendario resta algo de soporte indirecto de un dólar más débil, pero el repunte técnico hasta cerca de 45.000 $ se mantiene.",
         "expectativa": "Sin catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general, de los flujos de ETF y del tono de la Fed.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +24, calendario -30), y bitcoin rebota un 6,8% hasta 45.378 $ (y suma otro +0,4% hoy hasta unos 45.100 $) tras ajustes de posiciones de varios millones de dólares, aunque sigue dominado por el miedo extremo (índice de miedo y codicia en zona de miedo extremo) y las salidas de los ETF al contado. El dólar fuerte y el tono hawkish de Warsh siguen penalizando al activo, pese a la mejora del apetito de riesgo en renta variable.",
-        "score": -6,
+        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +16, calendario -20), y bitcoin cotiza entre 44.000 y 45.400 $ tras ajustes de posiciones de varios millones de dólares, aunque sigue dominado por el miedo extremo (índice de miedo y codicia) y las salidas de los ETF al contado. El dólar fuerte y el tono hawkish de Warsh siguen penalizando al activo.",
+        "score": -10,
         "scoreInicial": -10,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Se mantiene cerca de 0, a la espera de la decisión del BCE de las 13:15 UTC; el euro sigue en mínimos de 21 meses.",
+        "cambio": "Baja de 2 a -1: el índice dólar toca máximos desde marzo de 2025 y el calendario de EE. UU. resta algo de sesgo de dólar débil; el euro sigue en mínimos de 21 meses a la espera del BCE (13:15 UTC).",
         "expectativa": "La decisión del BCE de hoy es el catalizador clave: una subida con tono duro de Lagarde podría frenar la caída del euro, mientras un mensaje cauteloso lo debilitaría más.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-30), pero el balance de la eurozona se mantiene neutral (0) tras el PMI flash y el ZEW flojos. El euro cotiza en mínimos de 21 meses en torno a 1,0700 frente al dólar, a la espera de la decisión del BCE de hoy (25 pb esperados a 2,75%, 99% de probabilidad) y del Banco de Inglaterra. La puntuación se mantiene cerca de 0 por el dato de alto impacto (BCE) pendiente esta tarde.",
-        "score": 2,
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-20), pero el balance de la eurozona se mantiene neutral (0) tras el PMI flash y el ZEW flojos. El euro cotiza en mínimos de 21 meses en torno a 1,0700 frente al dólar, a la espera de la decisión del BCE de hoy (25 pb esperados a 2,75%, 99% de probabilidad) y del Banco de Inglaterra.",
+        "score": -1,
         "scoreInicial": 2,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sube ligeramente de 18 a 19: el crudo se mantiene firme y la oferta de más crudo de EE. UU. a China añade un soporte adicional.",
-        "expectativa": "El seguimiento de los flujos en Ormuz y cualquier avance en el acuerdo petrolero entre EE. UU. y China siguen siendo las referencias.",
+        "cambio": "Baja ligeramente de 19 a 17 por el ajuste del calendario, pero un proyectil ha impactado un petrolero cerca del estrecho de Ormuz (tripulación a salvo) y dispara el Brent hacia 88 $, lo que mantiene el sesgo alcista.",
+        "expectativa": "El seguimiento del ataque en Ormuz y cualquier avance en el acuerdo petrolero entre EE. UU. y China siguen siendo las referencias.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -30). El WTI se mantiene firme en torno a 78,9 $ tras el salto del 3,15% de ayer hasta 78,48 $ por la caída sorpresa de inventarios y la mejora de los flujos en el estrecho de Ormuz, apoyado además por la oferta de Trump de más crudo estadounidense a China.",
-        "score": 19,
+        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -20). El WTI se mantiene firme tras el salto del 3,15% de ayer hasta 78,48 $ por la caída sorpresa de inventarios y la mejora de los flujos en el estrecho de Ormuz, apoyado además por la oferta de Trump de más crudo estadounidense a China.",
+        "score": 17,
         "scoreInicial": 17,
         "sesgo": "alcista"
       }
     ],
     "calendarioSesgo": {
       "activos": {
-        "BTC": 24,
-        "EURUSD": 21,
-        "NQ": 30,
-        "SPX": 30,
-        "WTI": 15,
-        "XAU": 30
+        "BTC": 16,
+        "EURUSD": 14,
+        "NQ": 20,
+        "SPX": 20,
+        "WTI": 10,
+        "XAU": 20
       },
-      "actualizado": "2026-12-17T06:51:07Z",
-      "dolar": -30,
-      "dolarEsperado": -62,
+      "actualizado": "2026-12-17T10:16:30.000000Z",
+      "dolar": -20,
+      "dolarEsperado": -44,
       "euro": 0
     },
     "escenarios": [
@@ -1314,8 +1659,8 @@
     "pesoMotivo": "Semana sin los grandes catalizadores (no hay IPC, nóminas, PCE ni FOMC): el dato de mayor peso en EE. UU., las ventas minoristas del miércoles, ya se publicó sin sorpresa, y en la eurozona domina una subida de tipos del BCE ya casi completamente descontada; el resto son datos secundarios (IPP, Empire State, vivienda, Míchigan) con señales mixtas.",
     "rango": "14 de diciembre a 18 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-17T06:51:07Z"
+    "updatedAt": "2026-12-17T10:16:30.000000Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-17T09:16:00.000000Z"
+  "updatedAt": "2026-12-17T10:16:30.000000Z"
 }
