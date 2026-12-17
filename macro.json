@@ -575,7 +575,7 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 20:05 Canarias",
+      "changeNote": "cierre, 21:00 ET / 21:48 UTC",
       "changePct": 3.2,
       "claves": [
         "Call wall en 7.213 y put wall en 7.013; max pain en 7.023.",
@@ -798,7 +798,7 @@
         "vencimientoCercano": "2026-12-17"
       },
       "id": "SPX",
-      "lectura": "Son las 20:05 UTC (20:05 en Canarias, 21:05 en la España peninsular) del jueves 17 de diciembre, con Wall Street ampliando el rally de la tarde. El S&P 500 sube un 3,20 % hasta 7.196 puntos, acercándose al call wall del motor (7.213) y al gamma flip (7.231); la gamma sigue negativa (-1,67 mil M$ por 1 %), por lo que un giro bajista podría amplificarse igual que ha amplificado la subida. Al rally de los semiconductores (Nvidia, Wolfspeed +35 % tras el acuerdo con Micron) y al alivio por la comparecencia de Lutnick se suma ahora un informe de que Anthropic negocia unos 17.000 millones $ de deuda para comprar chips de Nvidia; en contra pesan el tono hawkish de Warsh (99 % de probabilidad de nueva subida el 27 de enero, Kalshi), la escalada de Irán en el estrecho de Ormuz (WTI cerca de 80 $) y el aviso de BTIG (Krinsky) de que el suelo del S&P 500 aún no está hecho, con riesgo de caer hasta 6.600. Sesgo: alcista (31).",
+      "lectura": "Cierre del jueves 17 de diciembre (21:00 ET / 21:48 UTC): el S&P 500 sube un 3,19 % hasta 7.196,60 puntos (CNBC), su segunda mayor subida diaria del año, superando el call wall del motor (7.213) y acercándose al gamma flip (7.230); la gamma del motor sigue negativa (-2,08 mil M$ por 1 %), por lo que un giro bajista mañana podría amplificarse igual que ha amplificado hoy la subida. Domina el rally de los semiconductores (Nvidia cerca de +9-10 % tras la comparecencia de Lutnick ante el Senado sobre el contrabando de chips a China, sin nuevas sanciones anunciadas, y el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar chips de Nvidia; Wolfspeed +32 % por su acuerdo con Micron). En contra pesan el tono hawkish de Kevin Warsh (99,0 % de probabilidad de nueva subida el 27 de enero, Kalshi), la escalada de Irán en el estrecho de Ormuz (al menos 8 petroleros golpeados en 24 horas, WTI +3,4 % a 81,02 $) y el aviso de BTIG (Krinsky) de que el suelo del S&P 500 aún no está hecho, con riesgo de caer hasta 6.600. Sesgo: alcista (31).",
       "levels": {
         "callWall": 7213,
         "gammaFlip": 7230,
@@ -817,15 +817,15 @@
         "putWall": 7193,
         "vencimiento": "2026-12-17"
       },
-      "precio": 7196,
+      "precio": 7196.6,
       "regime": "negativa",
       "regimen": "negativa",
       "score": 31,
       "sesgo": "alcista",
-      "spot": 7196
+      "spot": 7196.6
     },
     {
-      "changeNote": "en vivo, 20:05 Canarias",
+      "changeNote": "cierre, 21:00 ET / 21:48 UTC",
       "changePct": 4.06,
       "claves": [
         "Call wall en 27.936 y put wall en 27.115; max pain en 26.293.",
@@ -1036,7 +1036,7 @@
         "vencimientoCercano": "2026-12-17"
       },
       "id": "NDX",
-      "lectura": "Son las 20:05 UTC del jueves 17 de diciembre, con el Nasdaq 100 ampliando las ganancias hasta un 4,06 % (27.360 puntos), liderado por los semiconductores: Nvidia extiende sus subidas (ahora también impulsada por un informe de que Anthropic negocia unos 17.000 millones $ de deuda para comprar sus chips) y Wolfspeed se dispara más de un 35 % tras el acuerdo con Micron, mientras el mercado espera el resultado de Micron tras el cierre. El motor mantiene la gamma en positivo (+3,36 mil M$ por 1 %, flip en 26.908, por debajo del precio), lo que sigue moderando el riesgo de movimientos bruscos. En contra pesan el tono hawkish de Warsh y la advertencia de Bowman sobre la financiación circular de los centros de datos de IA. Sesgo: alcista (33).",
+      "lectura": "Cierre del jueves 17 de diciembre: el Nasdaq 100 sube un 4,06 % hasta 27.360 puntos, liderado por los semiconductores: Nvidia extiende las ganancias (impulsada también por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips) y Wolfspeed se dispara más de un 32 % tras el acuerdo con Micron, cuyos resultados se conocen tras este cierre. El motor mantiene la gamma en positivo (+3,27 mil M$ por 1 %, flip en 26.903, por debajo del precio), lo que sigue moderando el riesgo de un movimiento amplificado a la baja. En contra pesan el tono hawkish de Warsh y la advertencia de Michelle Bowman sobre la financiación circular de los centros de datos de IA, además de la escalada de Irán en el estrecho de Ormuz como contrapeso geopolítico de fondo. Sesgo: alcista (33).",
       "levels": {
         "callWall": 27936,
         "gammaFlip": 26903,
@@ -1197,6 +1197,22 @@
     "tga": 867.5
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "CNBC",
+      "impacto": "alto",
+      "resumen": "Wall Street cierra la sesión con fuerza, liderada por los semiconductores (Nvidia, Wolfspeed); el mercado espera los resultados de Micron tras el cierre.",
+      "titular": "El S&P 500 cierra con su segunda mayor subida diaria del año (+3,19%, a 7.196,60); el Nasdaq 100 sube un 4,06%",
+      "ts": "2026-12-17T21:00:00Z",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
     {
       "activos": {
         "BTC": "neutral",
@@ -1420,22 +1436,6 @@
       "titular": "La construcción de viviendas y el índice de la Fed de Filadelfia sorprenden a la baja en noviembre y diciembre",
       "ts": "2026-12-17T13:32:00Z",
       "url": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Euronews",
-      "impacto": "alto",
-      "resumen": "El Banco Central Europeo cumple el consenso (73 de 73 economistas, Reuters) y sube el tipo de depósito al 2,75% por el shock energético de la guerra de Irán; Lagarde dice que el BCE 'no se compromete con una senda concreta de tipos' y confirma que cederá la presidencia a Pablo Hernández de Cos el 7 de febrero de 2027, antes de agotar su mandato.",
-      "titular": "El BCE sube tipos 25 pb a 2,75% y Lagarde anuncia que dejará la presidencia el 7 de febrero de 2027",
-      "ts": "2026-12-17T13:15:00Z",
-      "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
     }
   ],
   "odte": {
@@ -1471,10 +1471,10 @@
         "valor": "26293"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 17 de diciembre (base open interest, OI del 15 de diciembre), actualizados a las 20:38 UTC. El S&P 500 (7.196) sigue entre el call wall 0DTE (7.123, ya superado) y el put wall (7.193), prácticamente sobre él; max pain en 7.023, put/call OI en 0,41. El Nasdaq 100 (27.360) sigue entre el call wall 0DTE (27.525) y el put wall (25.266); max pain en 26.293, put/call OI en 0,41. La gamma de fondo sigue negativa en SPX (-2,08 mil M$ por 1 %, flip en 7.230) y positiva en NDX (+3,27 mil M$ por 1 %, flip en 26.903), ambas prácticamente sin cambios frente a la lectura anterior."
+    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 17 de diciembre (base open interest, OI del 15 de diciembre), ya cerrado el mercado (21:48 UTC). El S&P 500 cerró en 7.196,60, por encima del call wall 0DTE (7.123) y del put wall (7.193); max pain en 7.023, put/call OI en 0,41. El Nasdaq 100 cerró en 27.360, entre el call wall 0DTE (27.525) y el put wall (25.266); max pain en 26.293, put/call OI en 0,41. La gamma de fondo sigue negativa en SPX (-2,08 mil M$ por 1 %, flip en 7.230) y positiva en NDX (+3,27 mil M$ por 1 %, flip en 26.903). Mañana vence un nuevo 0DTE con el open interest que se publique con los datos del cierre de hoy."
   },
   "politica": {
-    "actualizado": "2026-12-17T19:48:00Z",
+    "actualizado": "2026-12-17T21:48:00Z",
     "ajuste": -6,
     "declaraciones": [
       {
@@ -1519,7 +1519,7 @@
       }
     ],
     "efecto": "mixto",
-    "lectura": "Kevin Warsh mantiene el sesgo hawkish tras subir tipos al 4,00-4,25% el 9 de diciembre y señalar dos subidas más para 2027 (99,0% de probabilidad de nueva subida el 27 de enero, según Kalshi). El BCE ha cumplido el guion (25 pb a 2,75%) y Lagarde dejará la presidencia el 7 de febrero de 2027. El secretario de Comercio Lutnick ha admitido ante el Senado que una parte de los chips de Nvidia comprados por Megaspeed llegó a China, pero el mercado ha reaccionado con alivio (Nvidia sube casi un 9% durante la comparecencia), sin que por ahora se anuncien nuevas sanciones. Irán ha intensificado los ataques a petroleros en el estrecho de Ormuz (hasta 8 en 24 horas, récord desde que empezó la guerra), lo que dispara el petróleo (WTI +3,4% a 81,02 $) y es un contrapeso geopolítico de fondo; junto con la advertencia de Bowman sobre la financiación circular de los centros de datos de IA, mantiene el efecto neto en mixto, con sesgo ligeramente bajista de fondo pese al fuerte rally bursátil de hoy.",
+    "lectura": "Kevin Warsh mantiene el sesgo hawkish tras subir tipos al 4,00-4,25% el 9 de diciembre y señalar dos subidas más para 2027 (99,0% de probabilidad de nueva subida el 27 de enero, según Kalshi). El BCE ha cumplido el guion (25 pb a 2,75%) y Lagarde dejará la presidencia el 7 de febrero de 2027. El secretario de Comercio Lutnick ha admitido ante el Senado que una parte de los chips de Nvidia comprados por Megaspeed llegó a China, pero el mercado ha reaccionado con fuerte alivio (Nvidia cerca de +9-10% durante la jornada), sin que por ahora se anuncien nuevas sanciones; Bessent, por su parte, reafirmó en Miami que el dólar seguirá siendo la divisa de reserva mundial. Irán ha intensificado los ataques a petroleros en el estrecho de Ormuz (hasta 8 en 24 horas, récord desde que empezó la guerra), lo que ha disparado el petróleo (WTI +3,4% a 81,02 $) y es un contrapeso geopolítico de fondo; junto con la advertencia de Bowman sobre la financiación circular de los centros de datos de IA, mantiene el efecto neto en mixto, con sesgo ligeramente bajista de fondo pese al fuerte rally bursátil de hoy.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -1571,59 +1571,59 @@
       }
     ]
   },
-  "resumen": "Son las 20:05 UTC (20:05 en Canarias, 21:05 en la España peninsular) del jueves 17 de diciembre de 2026, en plena sesión de Wall Street. El S&P 500 sube un 3,20 % hasta 7.196 puntos y el Nasdaq 100 un 4,06 % hasta 27.360, liderados por los semiconductores (Nvidia, Wolfspeed +35 %) y ahora también por un informe de que Anthropic negocia unos 17.000 millones $ de deuda para comprar chips de Nvidia; BTIG (Krinsky) avisa de que el suelo del S&P 500 aún no está hecho y ve riesgo de caer hasta 6.600. El oro ronda 3.674-3.700 $ mientras el bono a 10 años se mantiene cerca del 4,9-4,98 %. Irán ha intensificado los ataques a petroleros en el estrecho de Ormuz: el WTI sube hasta rondar los 80 $. El euro rebota por encima de 1,0700 tras tocar mínimos de 21 meses el miércoles, buscando resistencia en 1,0725 tras la subida de tipos del BCE (25 pb, hasta 2,75%). Bitcoin ronda los 45.000-45.600 $ por liquidaciones de cortos, aunque los ETF spot acumulan unas salidas de 825,5 millones $ esta semana. La Fed (Kalshi) mantiene en el 99,0% la probabilidad de una nueva subida de tipos el 27 de enero de 2027.",
+  "resumen": "Son las 21:48 UTC (21:48 en Canarias, 22:48 en la España peninsular) del jueves 17 de diciembre de 2026, con Wall Street ya cerrado. El S&P 500 cerró con una subida del 3,19 %, hasta 7.196,60 puntos (su segunda mayor subida diaria del año, CNBC), y el Nasdaq 100 avanzó un 4,06 % hasta 27.360, liderados por los semiconductores: Nvidia subió cerca de un 9-10 % tras la comparecencia de Lutnick ante el Senado y el informe de que Anthropic negocia unos 17.000 millones $ de deuda para comprar sus chips, y Wolfspeed se disparó más de un 32 % por su acuerdo con Micron. BTIG (Krinsky) sigue avisando de que el suelo del S&P 500 no está hecho (riesgo hasta 6.600). El oro ronda 3.683 $ (+1,08 %) pese al bono a 10 años en el 4,98 %. Irán ha golpeado al menos 8 petroleros en 24 horas en el estrecho de Ormuz, el récord de la guerra: el WTI sube un 3,4 % hasta 81,02 $. El euro cerró en torno a 1,0706 tras la subida de tipos del BCE (25 pb, hasta 2,75 %) y el anuncio de Lagarde de que dejará la presidencia el 7 de febrero de 2027. Bitcoin ronda los 45.000-45.600 $ pese a las salidas de los ETF spot (825,5 millones $ esta semana). La Fed (Kalshi) mantiene en el 99,0 % la probabilidad de una nueva subida de tipos el 27 de enero de 2027. Micron publica resultados tras este cierre.",
   "semana": {
     "activos": [
       {
-        "cambio": "Se mantiene en 31: el rally continúa en la tarde (S&P 500 en torno a 7.189, +3,09 %), pegado al call wall del motor (7.213), con el bono a 10 años en el 4,98 % como único contrapeso visible.",
-        "expectativa": "Los resultados de Micron tras el cierre y el resto de la comparecencia de Lutnick ante el Senado son las próximas referencias.",
+        "cambio": "Sube de 10 a 31: el rally se amplía hasta el cierre (S&P 500 +3,19%, 7.196,60), superando el call wall del motor (7.213) y acercándose al gamma flip (7.230).",
+        "expectativa": "Los resultados de Micron tras el cierre de hoy y la evolución de la comparecencia de Lutnick son las próximas referencias; mañana se publica la confianza del consumidor de Míchigan (final).",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar débil (balance -27 frente a una expectativa pre-datos de -50), tras un día de datos mixto en EE. UU. (vivienda, permisos y Fed de Filadelfia por debajo de lo esperado, aunque las peticiones de subsidio cayeron a mínimos de 57 años); el peso de este dato en la semana sigue siendo moderado (pesoCalendario 0,45). El S&P 500 se mantiene en 7.189 (+3,09 %), pegado al call wall del motor (7.213) y cerca del gamma flip (7.226), apoyado en el rally de los chips (Wolfspeed +32 % tras acuerdo con Micron) y en el alivio tras la comparecencia de Lutnick. El BCE ha subido tipos como se esperaba. La Fed de Warsh sigue hawkish (99,0 % de probabilidad de nueva subida el 27 de enero) y persiste el riesgo de Bowman sobre la financiación de los centros de datos de IA, y ahora se suma la escalada de Irán en Ormuz (WTI +3,4 %) como contrapeso geopolítico, pero la liquidez entra y el rally de los chips siguen dominando la sesión.",
+        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar algo débil (balance -27 frente a una expectativa pre-datos de -50), tras un día de datos de EE. UU. mixto a la baja (vivienda, permisos y Fed de Filadelfia por debajo de lo esperado, aunque las peticiones de subsidio cayeron a mínimos de 57 años); su peso esta semana es moderado (pesoCalendario 0,45), sin grandes catalizadores (no hay IPC, nóminas ni PCE). El tipo hawkish de Warsh (99,0% de probabilidad de nueva subida el 27 de enero) y la liquidez, que sigue entrando (+101.100 millones $ en la última semana de la Fed), compiten con el fuerte rally de los chips (Wolfspeed +32% tras el acuerdo con Micron, Nvidia cerca de +10% tras la comparecencia de Lutnick sin nuevas sanciones) y con el alivio geopolítico del G20 (Trump-Xi). La gamma del motor sigue negativa en SPX, lo que amplifica el movimiento en ambas direcciones, y pesa como contrapeso la escalada de Irán en el estrecho de Ormuz (WTI +3,4%) y el aviso de BTIG (Krinsky) de riesgo de caída hasta 6.600.",
         "score": 31,
         "scoreInicial": 10,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Se mantiene en 33: el Nasdaq 100 se mantiene en torno a 27.327 puntos (+3,94 %), con Nvidia extendiendo ganancias mientras se espera el resultado de Micron tras el cierre; la gamma del motor sigue positiva (flip en 26.907).",
-        "expectativa": "El resultado de Micron tras el cierre y el resto de la comparecencia de Lutnick son las referencias clave para el Nasdaq hoy.",
+        "cambio": "Sube de 8 a 33: el Nasdaq 100 cierra con una subida del 4,06% (27.360), liderado por Nvidia y Wolfspeed; la gamma del motor sigue positiva (flip en 26.903).",
+        "expectativa": "El resultado de Micron tras el cierre de hoy es la referencia clave inmediata para el Nasdaq.",
         "id": "NQ",
-        "narrativa": "El calendario también se inclina hacia un dólar débil (-27 frente al -50 de la expectativa pre-datos), un soporte adicional para el Nasdaq, aunque con poco peso esta semana (pesoCalendario 0,45); el día de datos ha sido mixto (Fed de Filadelfia floja, peticiones de subsidio en mínimos de 57 años). El catalizador dominante sigue siendo el rally de los fabricantes de chips: Wolfspeed se dispara un 32 % tras un acuerdo de 600 millones $ con Micron y alivio de deuda, mientras Nvidia sigue al alza y Lutnick comparece ante el Senado sin que se anuncien nuevas sanciones; el Nasdaq 100 se mantiene en 27.327 (+3,94 %), con la gamma en positivo (flip en 26.907), lo que modera el riesgo de movimiento amplificado. El riesgo sigue siendo la advertencia de Bowman sobre la financiación circular de los centros de datos de IA, y en el fondo, la escalada de Irán en el estrecho de Ormuz.",
+        "narrativa": "El calendario también se inclina hacia un dólar algo débil (-27 frente al -50 de la expectativa pre-datos), un soporte adicional para el Nasdaq, aunque con poco peso esta semana (pesoCalendario 0,45); el día de datos de EE. UU. ha sido mixto a la baja (Fed de Filadelfia floja, peticiones de subsidio en mínimos de 57 años). El catalizador dominante sigue siendo el rally de los fabricantes de chips: Wolfspeed se disparó un 32% tras el acuerdo de 600 millones $ con Micron, mientras Nvidia extiende sus ganancias por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips y por el alivio tras la comparecencia de Lutnick ante el Senado. La gamma del motor sigue en positivo (flip en 26.903), lo que modera el riesgo de un movimiento amplificado a la baja. El riesgo de fondo sigue siendo la advertencia de Bowman sobre la financiación circular de los centros de datos de IA y, en segundo plano, la escalada de Irán en el estrecho de Ormuz.",
         "score": 33,
         "scoreInicial": 8,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Se mantiene en 12: el oro sigue cerca de 3.683 $ (+1,08 %) pese al dólar fuerte real y a la subida del bono a 10 años al 4,98 %; la escalada en Ormuz añade un leve soporte de refugio.",
-        "expectativa": "El tono de Lagarde tras la decisión de hoy, la evolución del dólar real y de las rentabilidades, y el seguimiento de la escalada en Ormuz son las referencias clave para el oro.",
+        "cambio": "Se mantiene en 12: el oro cierra cerca de 3.683 $ (+1,08 %) pese al dólar fuerte real y a la subida del bono a 10 años al 4,98 %; la escalada en Ormuz añade un leve soporte de refugio.",
+        "expectativa": "El tono de Lagarde tras la decisión de hoy, la evolución del dólar real y de las rentabilidades, y el seguimiento de la escalada en Ormuz son las referencias clave para el oro mañana.",
         "id": "XAU",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar débil (-27), pero el dólar real cotiza cerca de máximos desde marzo de 2025 a la espera de que se asiente la decisión del BCE (ya descontada) y la renuncia de Lagarde (7-feb-2027); ese dólar fuerte real pesa más que el sesgo del calendario, aunque el oro se mantiene con ganancias (1,08%) pese a la subida del bono a 10 años al 4,98%. La Fed de Warsh sigue hawkish y el apetito por activos de riesgo (rally de los chips) resta algo de atractivo al oro como refugio, mientras que la escalada de ataques a petroleros en el estrecho de Ormuz (récord de 8 en 24 horas) es un contrapeso que sostiene la demanda de refugio.",
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), pero el dólar real cotiza cerca de máximos desde marzo de 2025 a la espera de que se asiente la decisión del BCE (ya descontada) y la renuncia de Lagarde (7-feb-2027); ese dólar fuerte real pesa más que el sesgo del calendario, aunque el oro cierra con ganancias (1,08%) pese a la subida del bono a 10 años al 4,98%. La Fed de Warsh sigue hawkish y el fuerte apetito por activos de riesgo (rally de los chips) resta algo de atractivo al oro como refugio, mientras que la escalada de ataques a petroleros en el estrecho de Ormuz (récord de 8 en 24 horas) es un contrapeso que sostiene la demanda de refugio.",
         "score": 12,
         "scoreInicial": 12,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Se mantiene en 14: bitcoin ronda los 45.600 $ (+3,6 %) por liquidaciones de posiciones cortas, pero los ETF spot acumulan unos 825,5 millones $ en salidas esta semana y el índice de miedo y codicia sigue en miedo extremo (8/100).",
+        "cambio": "Se mantiene en 14: bitcoin ronda los 45.000-45.600 $ (+3,6 %) por liquidaciones de posiciones cortas, pero los ETF spot acumulan unos 825,5 millones $ en salidas esta semana y el índice de miedo y codicia sigue en miedo extremo.",
         "expectativa": "Sin catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general, de los flujos de ETF y de la digestión de la decisión del BCE.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), y bitcoin cotiza en torno a 45.000-45.600 $ tras rebotar con fuerza desde los mínimos de la madrugada (42.450 $) por liquidaciones de posiciones cortas, aunque el índice de miedo y codicia sigue en 8 (miedo extremo) y los ETF spot acumulan unos 825,5 millones $ en salidas esta semana. El dólar fuerte y el tono hawkish de Warsh siguen siendo el principal lastre, pero el apetito por el riesgo que impulsa a Nasdaq y S&P 500 también arrastra algo a bitcoin.",
+        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), y bitcoin cierra en torno a 45.000-45.600 $ tras rebotar con fuerza desde los mínimos de la madrugada por liquidaciones de posiciones cortas, aunque el índice de miedo y codicia sigue en miedo extremo y los ETF spot acumulan unos 825,5 millones $ en salidas esta semana. El dólar fuerte y el tono hawkish de Warsh siguen siendo el principal lastre, pero el apetito por el riesgo que impulsa a Nasdaq y S&P 500 también arrastra algo al alza a bitcoin.",
         "score": 14,
         "scoreInicial": -10,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Se mantiene en 6: el euro sigue en torno a 1,0700-1,0706 tras el BCE, con la subida del bono a 10 años (4,98 %) como contrapeso leve al sesgo de dólar débil del calendario.",
-        "expectativa": "El resto de la rueda de prensa de Lagarde y la reacción del mercado a su renuncia son las referencias clave para el euro en las próximas horas.",
+        "cambio": "Se mantiene en 6: el euro cierra en torno a 1,0700-1,0706 tras el BCE, con la subida del bono a 10 años (4,98 %) como contrapeso leve al sesgo de dólar débil del calendario.",
+        "expectativa": "El resto de la rueda de prensa de Lagarde y la reacción del mercado a su renuncia son las referencias clave para el euro en las próximas horas; mañana se publica la confianza del consumidor de Míchigan en EE. UU.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash, el ZEW y el IPC final (confirma el 3,7% avanzado, sin sorpresa); el euro cotiza en mínimos de 21 meses en torno a 1,0700-1,0706 frente al dólar, incluso tras la subida de 25 pb del BCE a 2,75%, porque el mercado ya la daba por segura al 99% y Lagarde no se ha comprometido con una senda concreta de tipos. Su anuncio de dejar la presidencia el 7 de febrero de 2027 añade algo de incertidumbre.",
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash, el ZEW y el IPC final (confirma el 3,7% avanzado, sin sorpresa); el euro cierra cerca de mínimos de 21 meses en torno a 1,0700-1,0706 frente al dólar, incluso tras la subida de 25 pb del BCE a 2,75%, porque el mercado ya la daba por segura al 99% y Lagarde no se ha comprometido con una senda concreta de tipos. Su anuncio de dejar la presidencia el 7 de febrero de 2027 añade algo de incertidumbre.",
         "score": 6,
         "scoreInicial": 2,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sube de 25 a 29: Irán golpea al menos 8 petroleros en 24 horas (récord desde que empezó la guerra), el WTI sube un 3,4 % hasta 81,02 $ y el Brent un 2,9 % hasta 88,69 $ (CNBC).",
-        "expectativa": "El seguimiento de la escalada en Ormuz (UKMTO, Reuters) y cualquier avance en el acuerdo petrolero entre EE. UU. y China siguen siendo las referencias.",
+        "cambio": "Sube de 17 a 29: Irán golpea al menos 8 petroleros en 24 horas (récord desde que empezó la guerra), el WTI sube un 3,4 % hasta 81,02 $ y el Brent un 2,9 % hasta 88,69 $ (CNBC).",
+        "expectativa": "El seguimiento de la escalada en Ormuz (UKMTO, Reuters) y cualquier avance en el acuerdo petrolero entre EE. UU. y China siguen siendo las referencias para mañana.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -27), aunque con poco peso esta semana. El WTI sube con fuerza hasta 81,02 $ (+3,4 %, CNBC) y el Brent hasta 88,69 $ (+2,9 %), tras un nuevo récord de ataques a petroleros (al menos 8 en 24 horas, 6 con crudo, según UKMTO/Reuters) cerca del estrecho de Ormuz, el golfo de Omán y Basora, que Irán enmarca como una campaña de 'ruptura de bloqueo'. La oferta de Trump de más crudo estadounidense a China añade un segundo apoyo de fondo.",
+        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -27), aunque con poco peso esta semana. El WTI cierra con fuerza en torno a 81,02 $ (+3,4%, CNBC) y el Brent en 88,69 $ (+2,9%), tras un nuevo récord de ataques a petroleros (al menos 8 en 24 horas, 6 con crudo, según UKMTO/Reuters) cerca del estrecho de Ormuz, el golfo de Omán y Basora, que Irán enmarca como una campaña de 'ruptura de bloqueo'. La oferta de Trump de más crudo estadounidense a China añade un segundo apoyo de fondo.",
         "score": 29,
         "scoreInicial": 17,
         "sesgo": "alcista"
@@ -1638,7 +1638,7 @@
         "WTI": 14,
         "XAU": 27
       },
-      "actualizado": "2026-12-17T19:48:00Z",
+      "actualizado": "2026-12-17T21:48:00Z",
       "dolar": -27,
       "dolarEsperado": -50,
       "euro": 0
@@ -1751,6 +1751,6 @@
     "pesoMotivo": "Semana sin los grandes catalizadores (no hay IPC, nóminas, PCE ni FOMC): el dato de mayor peso en EE. UU., las ventas minoristas del miércoles, ya se publicó sin sorpresa, y en la eurozona domina una subida de tipos del BCE ya casi completamente descontada; el resto son datos secundarios (IPP, Empire State, vivienda, Míchigan) con señales mixtas.",
     "rango": "14 de diciembre a 18 de diciembre de 2026"
   },
-  "slot": "rapida",
-  "updatedAt": "2026-12-17T21:21:46Z"
+  "slot": "cierre",
+  "updatedAt": "2026-12-17T21:49:00Z"
 }
