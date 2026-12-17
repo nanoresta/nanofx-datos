@@ -243,15 +243,18 @@
       "previstoNum": 2.75
     },
     {
-      "actual": null,
-      "actualNum": null,
+      "actual": "3,7 %",
+      "actualNum": 3.7,
       "anterior": "4,0% a/a (octubre)",
       "anteriorNum": 4,
       "divisaSiSube": "+",
+      "estado": "publicado",
       "evento": "IPC final (noviembre)",
       "fecha": "2026-12-17",
       "horaUtc": "10:00",
       "impacto": "medio",
+      "nota": "Eurostat confirma el dato avanzado del 1 de diciembre, sin revisión.",
+      "ocurrido": true,
       "pais": "Eurozona",
       "previsto": "3,7% a/a (confirma el dato avanzado)",
       "previstoNum": 3.7
@@ -1422,15 +1425,19 @@
     },
     {
       "activos": {
+        "BTC": "alcista",
+        "EURUSD": "neutral",
         "NQ": "neutral",
-        "SPX": "neutral"
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
       },
-      "fuente": "CryptoBriefing",
+      "fuente": "Invezz",
       "impacto": "medio",
-      "resumen": "La Comisión Bancaria del Senado cita hoy a Lutnick, con presión bipartidista tras informaciones de que habría frenado investigaciones sobre el desvío de chips de Nvidia hacia China.",
-      "titular": "El secretario de Comercio Lutnick comparece hoy ante el Senado por el contrabando de chips de Nvidia a China",
-      "ts": "2026-12-17T08:00:00Z",
-      "url": "https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/"
+      "resumen": "Bitcoin rebota a 45.623 $ (+3,6%) tras caer a mínimos de 42.450 $ el miércoles por la noche; los ETF spot acumulan 1.060 millones $ en salidas en cinco sesiones y el índice de miedo y codicia cae a 8 (miedo extremo).",
+      "titular": "Bitcoin rebota a 45.623 $ pese a las salidas de los ETF, con el miedo y codicia en mínimos",
+      "ts": "2026-12-17T09:30:00Z",
+      "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
     }
   ],
   "odte": {
@@ -1600,7 +1607,7 @@
         "cambio": "Sube de -10 a 14: el rebote técnico y el apetito por el riesgo general (rally de Nvidia) compensan buena parte del lastre del dólar fuerte, aunque el índice de miedo y codicia sigue en miedo extremo.",
         "expectativa": "Sin catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general, de los flujos de ETF y de la digestión de la decisión del BCE.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), y bitcoin cotiza en torno a 45.000-46.000 $ tras rebotar con fuerza desde los mínimos de la madrugada, aunque el índice de miedo y codicia sigue en miedo extremo. El dólar fuerte y el tono hawkish de Warsh siguen siendo el principal lastre, pero el apetito por el riesgo que impulsa a Nasdaq y S&P 500 esta mañana también arrastra algo a bitcoin.",
+        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), y bitcoin cotiza en torno a 45.000-46.000 $ tras rebotar con fuerza desde los mínimos de la madrugada (42.450 $), aunque el índice de miedo y codicia sigue en 8 (miedo extremo) y los ETF spot acumulan 1.060 millones $ en salidas en cinco sesiones. El dólar fuerte y el tono hawkish de Warsh siguen siendo el principal lastre, pero el apetito por el riesgo que impulsa a Nasdaq y S&P 500 esta mañana también arrastra algo a bitcoin.",
         "score": 14,
         "scoreInicial": -10,
         "sesgo": "neutral"
@@ -1609,7 +1616,7 @@
         "cambio": "Sube ligeramente de 2 a 6: el BCE ha subido tipos como se esperaba (sin sorpresa alcista para el euro) y Lagarde anuncia su salida anticipada, mientras el dólar real se mantiene cerca de máximos de 21 meses.",
         "expectativa": "El resto de la rueda de prensa de Lagarde y la reacción del mercado a su renuncia son las referencias clave para el euro en las próximas horas.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash y el ZEW flojos; el euro cotiza en mínimos de 21 meses en torno a 1,0700 frente al dólar, incluso tras la subida de 25 pb del BCE a 2,75%, porque el mercado ya la daba por segura al 99% y Lagarde no se ha comprometido con una senda concreta de tipos. Su anuncio de dejar la presidencia el 7 de febrero de 2027 añade algo de incertidumbre. De fondo, la confianza de Bessent en el dólar como reserva mundial no ha movido el mercado.",
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash, el ZEW y el IPC final (confirma el 3,7% avanzado, sin sorpresa); el euro cotiza en mínimos de 21 meses en torno a 1,0700-1,0706 frente al dólar, incluso tras la subida de 25 pb del BCE a 2,75%, porque el mercado ya la daba por segura al 99% y Lagarde no se ha comprometido con una senda concreta de tipos. Su anuncio de dejar la presidencia el 7 de febrero de 2027 añade algo de incertidumbre. De fondo, la confianza de Bessent en el dólar como reserva mundial no ha movido el mercado.",
         "score": 6,
         "scoreInicial": 2,
         "sesgo": "neutral"
@@ -1633,7 +1640,7 @@
         "WTI": 14,
         "XAU": 27
       },
-      "actualizado": "2026-12-17T15:45:00Z",
+      "actualizado": "2026-12-17T17:20:00Z",
       "dolar": -27,
       "dolarEsperado": -50,
       "euro": 0
@@ -1748,5 +1755,5 @@
     "slot": "semanal"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-17T16:20:00.000Z"
+  "updatedAt": "2026-12-17T17:20:00.000Z"
 }
