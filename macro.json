@@ -170,6 +170,7 @@
       "anterior": "55,7 (preliminar, diciembre)",
       "anteriorNum": 55.7,
       "divisaSiSube": "+",
+      "estado": "pendiente",
       "evento": "Confianza del consumidor de la Universidad de Míchigan (final, diciembre)",
       "fecha": "2026-12-18",
       "horaUtc": "15:00",
@@ -277,14 +278,15 @@
     {
       "actual": null,
       "actualNum": null,
-      "anterior": "sin dato confirmado (segunda estimación)",
-      "anteriorNum": null,
+      "anterior": "4,3% anualizado (segunda estimación, revisada desde el 3,4% preliminar)",
+      "anteriorNum": 4.3,
       "divisaSiSube": "+",
       "estado": "pendiente",
       "evento": "PIB (tercera estimación, T3)",
       "fecha": "2026-12-23",
       "horaUtc": "13:30",
       "impacto": "alto",
+      "nota": "BEA: la segunda estimación revisó el PIB una décima al alza; aviso de posible retraso por la situación presupuestaria.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -292,8 +294,8 @@
     {
       "actual": null,
       "actualNum": null,
-      "anterior": "sin dato confirmado",
-      "anteriorNum": null,
+      "anterior": "0,3% m/m / 3,8% a/a (octubre)",
+      "anteriorNum": 0.3,
       "divisaSiSube": "+",
       "estado": "pendiente",
       "evento": "Índice de precios del gasto en consumo personal PCE (noviembre)",
@@ -307,8 +309,8 @@
     {
       "actual": null,
       "actualNum": null,
-      "anterior": "sin dato confirmado",
-      "anteriorNum": null,
+      "anterior": "0,3% m/m / 3,3% a/a (octubre)",
+      "anteriorNum": 0.3,
       "divisaSiSube": "+",
       "estado": "pendiente",
       "evento": "PCE subyacente (noviembre)",
@@ -571,374 +573,414 @@
     {
       "nombre": "CNBC · Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
       "url": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+      "nombre": "Washington Times · Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
+      "url": "https://washingtontimes.com/news/2026/dec/17/trump-disappointed-handpicked-fed-chairman-kevin-warsh"
+    },
+    {
+      "nombre": "Bloomberg · Bessent Says Fed Looking Backwards, Markets Are 'Reacting'",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
+    },
+    {
+      "nombre": "FinScans · Treasury Secretary Bessent Affirms USD Reserve Status; DXY Slips to 106.56",
+      "url": "https://finscans.com/news/2026/12/17/treasury-secretary-bessent-affirms-usd-reserve-status-dxy"
+    },
+    {
+      "nombre": "Al Jazeera · Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    },
+    {
+      "nombre": "Micron Technology · Reports Record Results for the First Quarter of Fiscal 2027",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    {
+      "nombre": "Investing.com · Micron shares slip 5% despite record quarter, strong outlook",
+      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+    },
+    {
+      "nombre": "CNBC · Nasdaq-100 futures slide, dragged lower by Micron's post-earnings slump: Live updates",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+      "nombre": "TMGM · United States Dollar Index eases despite expectations for more Fed tightening next year",
+      "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-states-dollar-index-eases-despite-of-expected-further-fed-tightening-next-year-202612180236"
+    },
+    {
+      "nombre": "ABC News · Coles says 'shop early' for Christmas, US markets soar as Aussie dollar recovers",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+    },
+    {
+      "nombre": "BEA · Gross Domestic Product, 3rd Quarter 2026 (Second Estimate)",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
     }
   ],
   "indices": [
     {
-      "changeNote": "cierre, 21:00 ET / 21:48 UTC",
-      "changePct": 3.2,
+      "changeNote": "estimación a partir del futuro ES, premarket viernes (CNBC: -0,42 %), sobre el cierre del jueves en 7.196,60",
+      "changePct": -0.42,
       "claves": [
-        "Call wall en 7.213 y put wall en 7.013; max pain en 7.023.",
-        "Gamma flip en 7.230, por encima del precio (7.191 según el motor): la gamma negativa por debajo puede seguir amplificando el movimiento.",
-        "GEX total en -2,08 mil M$ por 1 % con 1.626 contratos de OI (open interest del 15 de diciembre); put/call OI en 1,19.",
-        "0DTE de hoy: call wall 7.123 (ya superado), put wall 7.193, max pain 7.023, put/call OI 0,41."
+        "Call wall en 7.514 y put wall en 7.013: el motor ya logra convertir la gamma de SPX al índice (antes se mantenían niveles conservados por fallo de conversión).",
+        "Gamma flip en 7.150, con el precio de referencia del motor en 7.204 (justo por encima del flip): la gamma ha pasado a positiva (+0,12 mil M$ por 1 %, antes -1,23), lo que ahora modera los movimientos en vez de amplificarlos.",
+        "Max pain en 7.264; GEX con 1.729 contratos de OI (open interest del 16 de diciembre) y put/call OI en 1,00 (antes 1,17).",
+        "0DTE de hoy (vence 18-dic): call wall 7.514, put wall 7.013, max pain 7.264, put/call OI 1,1; primera vez que el motor convierte también el 0DTE de SPX al índice."
       ],
       "gex": {
-        "callWall": 720,
-        "contratos": 1626,
+        "callWall": 750,
+        "contratos": 1729,
         "escalera": [
           {
-            "gex": -42.7,
-            "strike": 697
-          },
-          {
-            "gex": -130.4,
+            "gex": -54.9,
             "strike": 698
           },
           {
-            "gex": -16.6,
+            "gex": 8.8,
             "strike": 699
           },
           {
-            "gex": -821.3,
+            "gex": -446.3,
             "strike": 700
           },
           {
-            "gex": -25.7,
+            "gex": -13.7,
             "strike": 701
           },
           {
-            "gex": -186.5,
+            "gex": -8.1,
             "strike": 702
           },
           {
-            "gex": -5.1,
+            "gex": 1.8,
             "strike": 703
           },
           {
-            "gex": -125.9,
+            "gex": -4.9,
             "strike": 704
           },
           {
-            "gex": -300.5,
+            "gex": -128.6,
             "strike": 705
           },
           {
-            "gex": -202.9,
+            "gex": 11.5,
             "strike": 706
           },
           {
-            "gex": -25.6,
+            "gex": 13.1,
             "strike": 707
           },
           {
-            "gex": -22.5,
+            "gex": 63,
             "strike": 708
           },
           {
-            "gex": -8.1,
+            "gex": 32.9,
             "strike": 709
           },
           {
-            "gex": -618.5,
+            "gex": -60.9,
             "strike": 710
           },
           {
-            "gex": 2.6,
+            "gex": 46.8,
             "strike": 711
           },
           {
-            "gex": -134.3,
+            "gex": 37.5,
             "strike": 712
           },
           {
-            "gex": 268.5,
+            "gex": 70.6,
             "strike": 713
           },
           {
-            "gex": 108.1,
+            "gex": 54.3,
             "strike": 714
           },
           {
-            "gex": 220.3,
+            "gex": -59.2,
             "strike": 715
           },
           {
-            "gex": 78,
+            "gex": 50.8,
             "strike": 716
           },
           {
-            "gex": 46.4,
+            "gex": 58.7,
             "strike": 717
           },
           {
-            "gex": 54.8,
+            "gex": 94.1,
             "strike": 718
           },
           {
-            "gex": 194.1,
+            "gex": 81.2,
             "strike": 719
           },
           {
-            "gex": 509.6,
+            "gex": 41.1,
             "strike": 720
           },
           {
-            "gex": 315.4,
+            "gex": 95.6,
             "strike": 721
           },
           {
-            "gex": 107.8,
+            "gex": 37.7,
             "strike": 722
           },
           {
-            "gex": -66.5,
+            "gex": -214.8,
             "strike": 723
           },
           {
-            "gex": 22.2,
+            "gex": 36.6,
             "strike": 724
           },
           {
-            "gex": 564.3,
+            "gex": 265.2,
             "strike": 725
           },
           {
-            "gex": 44.9,
+            "gex": 34.2,
             "strike": 726
           },
           {
-            "gex": 122.4,
+            "gex": 44.2,
             "strike": 727
           },
           {
-            "gex": 51.2,
+            "gex": -16.8,
             "strike": 728
           },
           {
-            "gex": 5.8,
+            "gex": 35.8,
             "strike": 729
           },
           {
-            "gex": -82.7,
+            "gex": -12.2,
             "strike": 730
           },
           {
-            "gex": 33.2,
+            "gex": 24.8,
             "strike": 731
           },
           {
-            "gex": 53.6,
+            "gex": 19.2,
             "strike": 732
           },
           {
-            "gex": 14.5,
+            "gex": 35.2,
             "strike": 733
           },
           {
-            "gex": 111.9,
+            "gex": 87.1,
             "strike": 734
           },
           {
-            "gex": -57.9,
+            "gex": 81.2,
             "strike": 735
           },
           {
-            "gex": 45.7,
+            "gex": 34.4,
             "strike": 736
           },
           {
-            "gex": 5.1,
+            "gex": 24,
             "strike": 737
           },
           {
-            "gex": 5.6,
+            "gex": 24.6,
             "strike": 738
           },
           {
-            "gex": 18.3,
+            "gex": 22.5,
             "strike": 739
+          },
+          {
+            "gex": 161.7,
+            "strike": 740
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 721.68,
-        "gexTotal": -2.08,
+        "gammaFlip": 713.67,
+        "gexTotal": 0.12,
         "indice": {
-          "callWall": 7213,
-          "gammaFlip": 7230,
-          "maxPain": 7023,
-          "precio": 7191,
+          "callWall": 7514,
+          "gammaFlip": 7150,
+          "maxPain": 7264,
+          "precio": 7204,
           "putWall": 7013
         },
-        "maxPain": 701,
+        "maxPain": 725,
         "odte": {
           "base": "open interest",
-          "callWall": 711,
+          "callWall": 750,
           "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7123,
+            "callWall": 7514,
             "gammaFlip": null,
-            "maxPain": 7023,
-            "putWall": 7193
+            "maxPain": 7264,
+            "putWall": 7013
           },
-          "maxPain": 701,
-          "pcrOI": 0.41,
-          "putWall": 718,
-          "vencimiento": "2026-12-17"
+          "maxPain": 725,
+          "pcrOI": 1.1,
+          "putWall": 700,
+          "vencimiento": "2026-12-18"
         },
-        "oiFecha": "2026-12-15",
-        "pcrOI": 1.19,
-        "precio": 717.75,
+        "oiFecha": "2026-12-16",
+        "pcrOI": 1,
+        "precio": 719.07,
         "putWall": 700,
         "ratioFecha": "2026-12-16",
         "ratioIndice": 10.0186,
-        "regimen": "negativa",
-        "vencimientoCercano": "2026-12-17"
+        "regimen": "positiva",
+        "vencimientoCercano": "2026-12-18"
       },
       "id": "SPX",
-      "lectura": "Cierre del jueves 17 de diciembre (21:00 ET / 21:48 UTC): el S&P 500 sube un 3,19 % hasta 7.196,60 puntos (CNBC), su segunda mayor subida diaria del año, superando el call wall del motor (7.213) y acercándose al gamma flip (7.230); la gamma del motor sigue negativa (-2,08 mil M$ por 1 %), por lo que un giro bajista mañana podría amplificarse igual que ha amplificado hoy la subida. Domina el rally de los semiconductores (Nvidia cerca de +9-10 % tras la comparecencia de Lutnick ante el Senado sobre el contrabando de chips a China, sin nuevas sanciones anunciadas, y el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar chips de Nvidia; Wolfspeed +32 % por su acuerdo con Micron). En contra pesan el tono hawkish de Kevin Warsh (99,0 % de probabilidad de nueva subida el 27 de enero, Kalshi), la escalada de Irán en el estrecho de Ormuz (al menos 8 petroleros golpeados en 24 horas, WTI +3,4 % a 81,02 $) y el aviso de BTIG (Krinsky) de que el suelo del S&P 500 aún no está hecho, con riesgo de caer hasta 6.600. Sesgo: alcista (31).",
+      "lectura": "Viernes 18 de diciembre, premarket (pre-Londres): el futuro del S&P 500 cede un 0,42 % (CNBC) tras el cierre del jueves en 7.196,60 (+3,19 %), lastrado sobre todo por el desplome de Micron en el after-hours (-5,6 % pese a resultados récord) que arrastra al sector de semiconductores. Pesan el tono hawkish de Kevin Warsh (99,0 % de probabilidad de nueva subida el 27 de enero, Kalshi) y el nuevo récord de ataques a petroleros de Irán en el estrecho de Ormuz; a favor juegan la liquidez de la Fed, que sigue entrando, y el repliegue del dólar por segundo día consecutivo. Novedad: el motor de gamma ya logra convertir SPX al índice y el régimen pasa a positivo (antes negativo), con el gamma flip en 7.150 por debajo del precio de referencia del motor (7.204), lo que debería moderar los movimientos en vez de amplificarlos. Sesgo: neutral (4), consolidación tras el rally de las dos últimas sesiones.",
       "levels": {
-        "callWall": 7213,
-        "gammaFlip": 7230,
-        "maxPain": 7023,
+        "callWall": 7514,
+        "gammaFlip": 7150,
+        "maxPain": 7264,
         "putWall": 7013
       },
       "name": "S&P 500",
-      "netGex": "negativa (-2,08 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-15)",
+      "netGex": "positiva (0,12 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-16)",
       "odte": {
         "base": "open interest",
-        "callWall": 7123,
+        "callWall": 7514,
         "esHoy": true,
         "gammaFlip": null,
-        "maxPain": 7023,
-        "pcrOI": 0.41,
-        "putWall": 7193,
-        "vencimiento": "2026-12-17"
+        "maxPain": 7264,
+        "pcrOI": 1.1,
+        "putWall": 7013,
+        "vencimiento": "2026-12-18"
       },
-      "precio": 7196.6,
-      "regime": "negativa",
-      "regimen": "negativa",
-      "score": 31,
-      "sesgo": "alcista",
-      "spot": 7196.6
+      "precio": 7166.4,
+      "regime": "positiva",
+      "regimen": "positiva",
+      "score": 4,
+      "sesgo": "neutral",
+      "spot": 7166.4
     },
     {
-      "changeNote": "cierre, 21:00 ET / 21:48 UTC",
-      "changePct": 4.06,
+      "changeNote": "estimación a partir del futuro NQ, premarket viernes (CNBC: -0,86 %), sobre el cierre del jueves en 27.360",
+      "changePct": -0.86,
       "claves": [
-        "Call wall en 27.936 y put wall en 26.704; max pain también en 26.704.",
-        "Gamma flip en 26.924, por debajo del precio (27.259 según el motor): la gamma positiva tiende a frenar los movimientos bruscos mientras el precio se mantenga por encima.",
-        "GEX total en 0,37 mil M$ por 1 % (antes 3,27), con 1.362 contratos de OI (open interest del 15 de diciembre); put/call OI en 0,83 (antes 0,76).",
-        "0DTE de hoy (vence 18 de diciembre): call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69."
+        "Call wall en 27.936 y put wall en 26.704; max pain también en 26.704 (niveles sin cambios).",
+        "Gamma flip baja a 26.735 (antes 26.924), por debajo del precio de referencia del motor (27.259): la gamma positiva (+0,75 mil M$ por 1 %, antes +0,37) sigue moderando los movimientos bruscos.",
+        "GEX con 1.501 contratos de OI (open interest del 16 de diciembre); put/call OI en 0,81 (antes 0,83).",
+        "0DTE de hoy (vence 18-dic): call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69 (sin cambios)."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1362,
+        "contratos": 1501,
         "escalera": [
           {
-            "gex": 1.1,
+            "gex": 2.8,
             "strike": 644
           },
           {
-            "gex": -29,
+            "gex": -16.1,
             "strike": 645
           },
           {
-            "gex": -0.2,
+            "gex": 2.6,
             "strike": 646
           },
           {
-            "gex": 4.6,
+            "gex": 6.8,
             "strike": 647
           },
           {
-            "gex": 2.3,
+            "gex": 4.9,
             "strike": 648
           },
           {
-            "gex": 1.4,
+            "gex": 3,
             "strike": 649
           },
           {
-            "gex": -150.8,
+            "gex": -54.3,
             "strike": 650
           },
           {
-            "gex": 0.4,
+            "gex": 1.9,
             "strike": 651
           },
           {
-            "gex": 1.3,
+            "gex": 3.5,
             "strike": 652
           },
           {
-            "gex": -1.2,
+            "gex": 0.6,
             "strike": 653
           },
           {
-            "gex": 3.5,
+            "gex": 22.6,
             "strike": 654
           },
           {
-            "gex": 0.1,
+            "gex": 21.4,
             "strike": 655
           },
           {
-            "gex": 0.5,
+            "gex": 1.9,
             "strike": 656
           },
           {
-            "gex": -0.1,
+            "gex": 4.3,
             "strike": 657
           },
           {
-            "gex": 1.6,
+            "gex": 2.2,
             "strike": 658
           },
           {
-            "gex": -3.6,
+            "gex": -2.2,
             "strike": 659
           },
           {
-            "gex": 28.9,
+            "gex": 87.1,
             "strike": 660
           },
           {
-            "gex": 38.8,
+            "gex": 42.7,
             "strike": 661
           },
           {
-            "gex": 17.7,
+            "gex": 23.8,
             "strike": 662
           },
           {
-            "gex": 3.2,
+            "gex": 6.7,
             "strike": 663
           },
           {
-            "gex": 4.8,
+            "gex": 18.8,
             "strike": 664
           },
           {
-            "gex": -2.5,
+            "gex": 21.8,
             "strike": 665
           },
           {
-            "gex": 5.6,
+            "gex": 6,
             "strike": 666
           },
           {
-            "gex": 3.9,
+            "gex": 6.7,
             "strike": 667
           },
           {
-            "gex": 10.8,
+            "gex": 13.8,
             "strike": 668
           },
           {
-            "gex": 4.2,
+            "gex": 14.6,
             "strike": 669
           },
           {
@@ -946,35 +988,35 @@
             "strike": 670
           },
           {
-            "gex": 6.4,
+            "gex": 8.1,
             "strike": 671
           },
           {
-            "gex": 6,
+            "gex": 8.7,
             "strike": 672
           },
           {
-            "gex": 8.1,
+            "gex": 9.8,
             "strike": 673
           },
           {
-            "gex": 2.5,
+            "gex": 4.1,
             "strike": 674
           },
           {
-            "gex": 49,
+            "gex": 51.9,
             "strike": 675
           },
           {
-            "gex": 8.6,
+            "gex": 11,
             "strike": 676
           },
           {
-            "gex": 7.4,
+            "gex": 20.1,
             "strike": 677
           },
           {
-            "gex": 4.1,
+            "gex": 7.4,
             "strike": 678
           },
           {
@@ -982,28 +1024,28 @@
             "strike": 679
           },
           {
-            "gex": 188.2,
+            "gex": 194.7,
             "strike": 680
           },
           {
-            "gex": 42.4,
+            "gex": 44.8,
             "strike": 681
           },
           {
-            "gex": 8.1,
+            "gex": 10.5,
             "strike": 682
           },
           {
-            "gex": 4.5,
+            "gex": 5.4,
             "strike": 683
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 655.37,
-        "gexTotal": 0.37,
+        "gammaFlip": 650.75,
+        "gexTotal": 0.75,
         "indice": {
           "callWall": 27936,
-          "gammaFlip": 26924,
+          "gammaFlip": 26735,
           "maxPain": 26704,
           "precio": 27259,
           "putWall": 26704
@@ -1026,8 +1068,8 @@
           "putWall": 610,
           "vencimiento": "2026-12-18"
         },
-        "oiFecha": "2026-12-15",
-        "pcrOI": 0.83,
+        "oiFecha": "2026-12-16",
+        "pcrOI": 0.81,
         "precio": 663.52,
         "putWall": 650,
         "ratioFecha": "2026-12-16",
@@ -1036,15 +1078,15 @@
         "vencimientoCercano": "2026-12-18"
       },
       "id": "NDX",
-      "lectura": "Cierre del jueves 17 de diciembre: el Nasdaq 100 sube un 4,06% hasta 27.360 puntos, liderado por los semiconductores: Nvidia extiende las ganancias (impulsada también por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips) y Wolfspeed se dispara más de un 32% tras el acuerdo con Micron, cuyos resultados se conocen tras este cierre. El motor mantiene la gamma en positivo (+3,27 mil M$ por 1 %, flip en 26.903, por debajo del precio), lo que sigue moderando el riesgo de un movimiento amplificado a la baja. En contra pesan el tono hawkish de Warsh y la advertencia de Michelle Bowman sobre la financiación circular de los centros de datos de IA, además de la escalada de Irán en el estrecho de Ormuz como contrapeso geopolítico de fondo. Sesgo: alcista (33).",
+      "lectura": "Viernes 18 de diciembre, premarket: el futuro del Nasdaq 100 cae un 0,86 % (CNBC), más que el S&P 500, lastrado por el desplome de Micron en el after-hours (-5,6 %) pese a presentar resultados récord (ingresos +366 % a 63.610 millones $, guía de otro trimestre récord, más del 75 % de la producción de 2027 ya comprometida); el mercado vende la noticia tras una fortísima revalorización previa. La gamma del motor sigue positiva y el flip baja ligeramente a 26.735 (antes 26.924), por debajo del precio de referencia (27.259), lo que sigue amortiguando el riesgo de un movimiento amplificado a la baja. A favor juegan el tono conciliador de Xi Jinping tras el G20 y el alivio sobre los chips tras la comparecencia de Lutnick ante el Senado sin nuevas sanciones; en contra, el tono hawkish de Warsh y el aviso de Bowman sobre la financiación circular de los centros de datos de IA. Sesgo: neutral (12), con sesgo de fondo constructivo por la gamma positiva y la narrativa de capex en IA.",
       "levels": {
         "callWall": 27936,
-        "gammaFlip": 26924,
+        "gammaFlip": 26735,
         "maxPain": 26704,
         "putWall": 26704
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,37 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-15)",
+      "netGex": "positiva (0,75 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-16)",
       "odte": {
         "base": "open interest",
         "callWall": 28758,
@@ -1055,12 +1097,12 @@
         "putWall": 25060,
         "vencimiento": "2026-12-18"
       },
-      "precio": 27360,
+      "precio": 27125.5,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 33,
-      "sesgo": "alcista",
-      "spot": 27360
+      "score": 12,
+      "sesgo": "neutral",
+      "spot": 27125.5
     }
   ],
   "liquidez": {
@@ -1199,6 +1241,86 @@
   "noticias": [
     {
       "activos": {
+        "BTC": "neutral",
+        "EURUSD": "alcista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "alcista"
+      },
+      "fuente": "TMGM",
+      "impacto": "medio",
+      "resumen": "El índice dólar cede hacia 105,90 en la sesión asiática del viernes, su segundo descenso diario consecutivo desde el máximo de 21 meses (106,65) marcado el miércoles.",
+      "titular": "El dólar alarga su repliegue por segundo día; el euro sube hacia 1,0715",
+      "ts": "2026-12-18T05:50:00Z",
+      "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-states-dollar-index-eases-despite-of-expected-further-fed-tightening-next-year-202612180236"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Investing.com / FX Leaders",
+      "impacto": "alto",
+      "resumen": "Ingresos de 63.610 millones $ (+366 % interanual) y un BPA ajustado de 39,93 $ superan las previsiones, pero la fuerte revalorización previa (+48 % en el año) y las dudas sobre el ciclo de memoria provocan ventas tras el cierre.",
+      "titular": "Micron se desploma un 5,6 % en el after-hours pese a resultados récord",
+      "ts": "2026-12-17T21:51:00Z",
+      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "CNBC",
+      "impacto": "alto",
+      "resumen": "El desplome de Micron en el after-hours lastra a los futuros tecnológicos; los del Dow Jones ceden 61 puntos (-0,12 %).",
+      "titular": "Los futuros del Nasdaq 100 caen un 0,86 % y los del S&P 500 un 0,42 % este viernes",
+      "ts": "2026-12-18T04:00:00Z",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Washington Times",
+      "impacto": "medio",
+      "resumen": "El presidente reprocha a su presidente de la Fed elegido a dedo que suba tipos «cada vez que a EE. UU. le va bien», reabriendo la duda sobre la independencia de la Fed.",
+      "titular": "Trump dice estar «decepcionado» con Kevin Warsh y acusa a la Fed de hacer política",
+      "ts": "2026-12-17T20:00:00Z",
+      "url": "https://washingtontimes.com/news/2026/dec/17/trump-disappointed-handpicked-fed-chairman-kevin-warsh"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Bloomberg",
+      "impacto": "medio",
+      "resumen": "En el America Business Forum de Miami, el secretario del Tesoro cita la desaceleración en autos y vivienda y responsabiliza a las subidas de tipos del reciente retroceso bursátil.",
+      "titular": "Bessent dice que la Fed «mira hacia atrás» y espera que Warsh no sobreajuste",
+      "ts": "2026-12-16T19:00:00Z",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
+    },
+    {
+      "activos": {
         "BTC": "bajista",
         "EURUSD": "neutral",
         "NQ": "neutral",
@@ -1279,22 +1401,6 @@
     },
     {
       "activos": {
-        "BTC": "alcista",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Invezz",
-      "impacto": "medio",
-      "resumen": "Los ETF spot de bitcoin acumulan unos 825,5 millones $ en salidas esta semana, según datos de SoSoValue.",
-      "titular": "Bitcoin rebota a 45.600 $ (+3,6%) por liquidaciones de cortos, pese a las salidas de ETF",
-      "ts": "2026-12-17T18:30:00Z",
-      "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
-    },
-    {
-      "activos": {
         "BTC": "neutral",
         "EURUSD": "neutral",
         "NQ": "alcista",
@@ -1346,38 +1452,6 @@
         "BTC": "neutral",
         "EURUSD": "neutral",
         "NQ": "alcista",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Everhint",
-      "impacto": "medio",
-      "resumen": "La acción del fabricante de semiconductores salta un 32% tras conocerse el acuerdo con Micron y un alivio de su carga de deuda.",
-      "titular": "Wolfspeed se dispara un 32% por un acuerdo de 600 millones $ con Micron y alivio de deuda",
-      "ts": "2026-12-17T16:00:00Z",
-      "url": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/"
-    },
-    {
-      "activos": {
-        "BTC": "alcista",
-        "EURUSD": "alcista",
-        "NQ": "alcista",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "alcista"
-      },
-      "fuente": "FinScans",
-      "impacto": "medio",
-      "resumen": "El índice dólar retrocede desde 106,65 y el EUR/USD sube a 1,0706 por la tarde, tras la subida de tipos del BCE.",
-      "titular": "El euro rebota a 1,0706 mientras el dólar se aleja de máximos de 21 meses tras el BCE",
-      "ts": "2026-12-17T15:30:00Z",
-      "url": "https://finscans.com/news/2026/12/17/eurusd-rallies-to-10706-as-us-dollar-pulls-back-from-21"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "alcista",
         "SPX": "alcista",
         "WTI": "neutral",
         "XAU": "neutral"
@@ -1404,86 +1478,62 @@
       "titular": "Wall Street abre con fuerza: S&P 500 +2,25% y Nasdaq 100 +2,94%, con los chips liderando la subida",
       "ts": "2026-12-17T14:35:00Z",
       "url": "https://247wallst.com/investing/2026/12/17/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-10/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Yahoo Finance",
-      "impacto": "medio",
-      "resumen": "Lennar incumple las previsiones de ventas y beneficio trimestral, lo que agrava la debilidad ya vista en los datos de vivienda de hoy.",
-      "titular": "La constructora Lennar se desploma un 6,5% tras fallar en ventas y beneficios",
-      "ts": "2026-12-17T14:30:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Yahoo Finance",
-      "impacto": "medio",
-      "resumen": "El consenso apunta a un beneficio ajustado de 38,38 $ por acción sobre 62.160 millones $ de ingresos.",
-      "titular": "El mercado espera los resultados de Micron tras el cierre de hoy",
-      "ts": "2026-12-17T14:15:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
-        "valor": "7123"
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 1,1. El motor ya logra convertir el 0DTE de SPX al índice (antes se conservaba el último nivel válido de un vencimiento expirado).",
+        "valor": "7514"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
-        "valor": "7193"
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 1,1. El motor ya logra convertir el 0DTE de SPX al índice (antes se conservaba el último nivel válido de un vencimiento expirado).",
+        "valor": "7013"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
-        "valor": "7023"
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 1,1. El motor ya logra convertir el 0DTE de SPX al índice (antes se conservaba el último nivel válido de un vencimiento expirado).",
+        "valor": "7264"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 0,69.",
         "valor": "28758"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 0,69.",
         "valor": "25060"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "nota": "Vencimiento de hoy, 18 de diciembre, base open interest (OI del 16 de diciembre); put/call OI 0,69.",
         "valor": "26704"
       }
     ],
-    "lectura": "Niveles 0DTE recalculados por el motor a las 05:58 UTC del 18 de diciembre. NDX: vencimiento de hoy (OI del 15 de diciembre), call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69; precio de referencia del motor 27.259. SPX: el motor no pudo convertir hoy los niveles al índice (ratio no disponible este ciclo); se mantienen los últimos niveles válidos, del vencimiento ya expirado del 17 de diciembre (call wall 7.123, put wall 7.193, max pain 7.023, put/call OI 0,41). La gamma de fondo del motor sigue negativa en SPX (-1,23 mil M$ por 1 % en SPY, sin nivel de índice disponible hoy) y positiva en NDX (+0,37 mil M$ por 1 %, flip en 26.924)."
+    "lectura": "Niveles 0DTE del motor (calculado a las 06:45 UTC del 18 de diciembre). SPX: el motor ya logra convertir el 0DTE de SPX al índice, algo que no conseguía en los dos ciclos anteriores: call wall 7.514, put wall 7.013, max pain 7.264, put/call OI 1,1; la gamma de fondo pasa a positiva (+0,12 mil M$ por 1 %, flip en 7.150, antes -1,23). NDX: vencimiento de hoy, call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69; la gamma de fondo sigue positiva (+0,75 mil M$ por 1 %, flip en 26.735, antes 26.924)."
   },
   "politica": {
-    "actualizado": "2026-12-17T21:48:00Z",
-    "ajuste": -6,
+    "actualizado": "2026-12-17T20:00:00Z",
+    "ajuste": -7,
     "declaraciones": [
       {
-        "dicho": "Admite que 'una parte' de los chips de Nvidia comprados por Megaspeed llegó a China, pero defiende su gestión.",
+        "dicho": "Dice estar 'decepcionado' con Warsh y acusa a la Fed de hacer política con los tipos.",
         "efecto": "neutral",
-        "fuente": "NBC News",
-        "quien": "Howard Lutnick",
-        "ts": "2026-12-17T14:35:00Z",
-        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
+        "fuente": "Washington Times",
+        "quien": "Trump",
+        "ts": "2026-12-17T20:00:00Z",
+        "url": "https://washingtontimes.com/news/2026/dec/17/trump-disappointed-handpicked-fed-chairman-kevin-warsh"
+      },
+      {
+        "dicho": "Dice que la Fed 'mira hacia atrás' y espera que Warsh no sobreajuste los tipos.",
+        "efecto": "alcista",
+        "fuente": "Bloomberg",
+        "quien": "Scott Bessent",
+        "ts": "2026-12-16T19:00:00Z",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
       },
       {
         "dicho": "Sube tipos 25 pb a 2,75 % por el shock energético; anuncia que dejará la presidencia el 7-feb-2027.",
@@ -1494,14 +1544,6 @@
         "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
       },
       {
-        "dicho": "Dice que el dólar seguirá siendo la divisa de reserva mundial unos 25 años más.",
-        "efecto": "neutral",
-        "fuente": "IUX24",
-        "quien": "Scott Bessent",
-        "ts": "2026-12-16T19:00:00Z",
-        "url": "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-predicts-dollar-will-remain-global-reserve-currency-for-decades-20261216/"
-      },
-      {
         "dicho": "Avisa de que la financiación circular de los centros de datos de IA podría provocar una corrección bursátil.",
         "efecto": "bajista",
         "fuente": "Reuters / CryptoBriefing",
@@ -1510,24 +1552,24 @@
         "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
       },
       {
-        "dicho": "Pide respeto a los intereses centrales de cada parte y una relación estable con EE. UU.",
+        "dicho": "Admite que 'una parte' de los chips de Nvidia comprados por Megaspeed llegó a China, pero defiende su gestión.",
         "efecto": "neutral",
-        "fuente": "CCTV / NBC News",
-        "quien": "Xi Jinping",
-        "ts": "2026-12-16T02:00:00Z",
-        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+        "fuente": "NBC News",
+        "quien": "Howard Lutnick",
+        "ts": "2026-12-17T14:35:00Z",
+        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
       }
     ],
     "efecto": "mixto",
-    "lectura": "Kevin Warsh mantiene el sesgo hawkish tras subir tipos al 4,00-4,25% el 9 de diciembre y señalar dos subidas más para 2027 (99,0% de probabilidad de nueva subida el 27 de enero, según Kalshi). El BCE ha cumplido el guion (25 pb a 2,75%) y Lagarde dejará la presidencia el 7 de febrero de 2027. El secretario de Comercio Lutnick ha admitido ante el Senado que una parte de los chips de Nvidia comprados por Megaspeed llegó a China, pero el mercado ha reaccionado con fuerte alivio (Nvidia cerca de +9-10% durante la jornada), sin que por ahora se anuncien nuevas sanciones; Bessent, por su parte, reafirmó en Miami que el dólar seguirá siendo la divisa de reserva mundial. Irán ha intensificado los ataques a petroleros en el estrecho de Ormuz (hasta 8 en 24 horas, récord desde que empezó la guerra), lo que ha disparado el petróleo (WTI +3,4% a 81,02 $) y es un contrapeso geopolítico de fondo; junto con la advertencia de Bowman sobre la financiación circular de los centros de datos de IA, mantiene el efecto neto en mixto, con sesgo ligeramente bajista de fondo pese al fuerte rally bursátil de hoy.",
+    "lectura": "Trump dice estar «decepcionado» con Kevin Warsh y acusa a la Fed de hacer política con los tipos («cada vez que a EE. UU. le va bien, suben tipos»), lo que reabre la duda sobre la independencia de la Fed justo cuando Kalshi mantiene en el 99,0 % la probabilidad de una nueva subida el 27 de enero de 2027. Bessent, por su parte, insiste en que la Fed «mira hacia atrás» y espera que Warsh no sobreajuste, citando la desaceleración en autos y vivienda y responsabilizando a las subidas de tipos del reciente retroceso bursátil; sigue siendo la voz más dovish dentro de la administración. El BCE cumplió el guion (25 pb a 2,75 %) y Lagarde confirmó que dejará la presidencia el 7 de febrero de 2027, sin comprometerse con una senda concreta. Michelle Bowman mantiene su aviso sobre el riesgo de la financiación circular de los centros de datos de IA, mientras Xi Jinping sostiene el tono conciliador tras el G20 de Miami (más chips y crudo estadounidense a cambio de distensión comercial). De fondo, Irán bate hoy un nuevo récord de ataques a petroleros en el estrecho de Ormuz (al menos 8 en 24 horas), el mayor contrapeso geopolítico bajista para la renta variable y alcista para petróleo y oro; el efecto neto se mantiene mixto, con un ajuste algo más negativo que ayer por la escalada en Ormuz.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
-        "efecto": "alcista",
-        "postura": "Tras la cena con Xi en el G20, dice que Miami deja 625.000 millones $ en inversiones y ofrece más chips y petróleo a China.",
+        "efecto": "neutral",
+        "postura": "Dice estar «decepcionado» con Warsh y acusa a la Fed de hacer política con los tipos.",
         "quien": "Trump",
-        "ts": "2026-12-15T22:00:00Z",
-        "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+        "ts": "2026-12-17T20:00:00Z",
+        "url": "https://washingtontimes.com/news/2026/dec/17/trump-disappointed-handpicked-fed-chairman-kevin-warsh"
       },
       {
         "cargo": "Presidente de la Fed",
@@ -1539,11 +1581,11 @@
       },
       {
         "cargo": "Secretario del Tesoro de EE. UU.",
-        "efecto": "neutral",
-        "postura": "Dice que el dólar seguirá siendo la divisa de reserva mundial unos 25 años más, citando IA y mercados de capital.",
+        "efecto": "alcista",
+        "postura": "Dice que la Fed 'mira hacia atrás' y espera que no sobreajuste; culpa a las subidas del retroceso bursátil.",
         "quien": "Scott Bessent",
         "ts": "2026-12-16T19:00:00Z",
-        "url": "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-predicts-dollar-will-remain-global-reserve-currency-for-decades-20261216/"
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
       },
       {
         "cargo": "Presidenta del BCE",
@@ -1571,60 +1613,60 @@
       }
     ]
   },
-  "resumen": "Son las 06:30 UTC (06:30 en Canarias, 07:30 en la España peninsular) del viernes 18 de diciembre de 2026; Wall Street aún no ha abierto tras el fuerte cierre de ayer (S&P 500 +3,19 % a 7.196,60; Nasdaq 100 +4,06 % a 27.360). En Asia, el Banco de Japón ha subido tipos 25 pb y el yen se mantiene fuerte, mientras el índice dólar cede algo desde su máximo de 21 meses (105,96 frente a 106,65); los futuros europeos apuntan a una apertura algo más floja y el Sensex indio abre a la baja por la cautela ante el crudo y el BoJ. Bitcoin oscila entre 44.500 y 46.300 $, con JPMorgan avisando de un posicionamiento extremadamente bajista pese al rebote. La Fed (Kalshi) mantiene en el 99,0 % la probabilidad de una nueva subida de tipos el 27 de enero de 2027. La liquidez neta de la Fed (dato de ayer jueves) subió 14.800 millones $ en la semana hasta 5.890.100 millones $. Micron publicó resultados tras el cierre de ayer.",
+  "resumen": "Son las 06:50 UTC (06:50 en Canarias, 07:50 en la España peninsular) del viernes 18 de diciembre de 2026, en la franja pre-Londres: los futuros del Nasdaq 100 caen un 0,86 % y los del S&P 500 un 0,42 % (CNBC), lastrados por el desplome de Micron en el after-hours (-5,6 %, pese a resultados récord: ingresos +366 % y guía de otro trimestre récord), tras el cierre del jueves con el S&P 500 en 7.196,60 (+3,19 %) y el Nasdaq 100 en 27.360 (+4,06 %). El dólar encadena un segundo día de repliegue desde su máximo de 21 meses (DXY en torno a 105,90) y el euro sube hacia 1,0715; el oro ronda los 3.690-3.706 $ y el WTI los 81 $ mientras Irán bate un nuevo récord de ataques a petroleros en el estrecho de Ormuz (al menos 8 en 24 horas); bitcoin retrocede a unos 44.800 $ con las salidas de ETF y el miedo extremo persistiendo. Trump dice estar «decepcionado» con Kevin Warsh y acusa a la Fed de hacer política con los tipos, mientras Bessent insiste en que la Fed «mira hacia atrás» y espera que no sobreajuste; Kalshi mantiene en el 99,0 % la probabilidad de una nueva subida el 27 de enero de 2027 y la liquidez neta de la Fed sigue al alza.",
   "semana": {
     "activos": [
       {
-        "cambio": "Sube de 10 a 31: el rally se amplía hasta el cierre (S&P 500 +3,19%, 7.196,60), superando el call wall del motor (7.213) y acercándose al gamma flip (7.230).",
-        "expectativa": "Los resultados de Micron tras el cierre de hoy y la evolución de la comparecencia de Lutnick son las próximas referencias; mañana se publica la confianza del consumidor de Míchigan (final).",
+        "cambio": "Baja de 31 a 23: los futuros del S&P 500 ceden un 0,42 % en el premarket del viernes (CNBC), lastrados por el desplome de Micron en el after-hours (-5,6 %) tras el rally del jueves (+3,19 %).",
+        "expectativa": "La confianza del consumidor de Míchigan (final, hoy 15:00 UTC) es de impacto medio y sin gran sorpresa esperada; la atención sigue en la digestión de los resultados de Micron y la escalada en el estrecho de Ormuz de cara al cierre de la semana.",
         "id": "SPX",
-        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar algo débil (balance -27 frente a una expectativa pre-datos de -50), tras un día de datos de EE. UU. mixto a la baja (vivienda, permisos y Fed de Filadelfia por debajo de lo esperado, aunque las peticiones de subsidio cayeron a mínimos de 57 años); su peso esta semana es moderado (pesoCalendario 0,45), sin grandes catalizadores (no hay IPC, nóminas ni PCE). El tipo hawkish de Warsh (99,0% de probabilidad de nueva subida el 27 de enero) y la liquidez, que sigue entrando (+101.100 millones $ en la última semana de la Fed), compiten con el fuerte rally de los chips (Wolfspeed +32% tras el acuerdo con Micron, Nvidia cerca de +10% tras la comparecencia de Lutnick sin nuevas sanciones) y con el alivio geopolítico del G20 (Trump-Xi). La gamma del motor sigue negativa en SPX, lo que amplifica el movimiento en ambas direcciones, y pesa como contrapeso la escalada de Irán en el estrecho de Ormuz (WTI +3,4%) y el aviso de BTIG (Krinsky) de riesgo de caída hasta 6.600.",
-        "score": 31,
+        "narrativa": "El calendario de esta semana sigue inclinado hacia un dólar algo débil (balance -27 frente a una expectativa pre-datos de -50), tras un día de datos de EE. UU. mixto a la baja, aunque con poco peso esta semana (pesoCalendario 0,45, sin IPC, nóminas ni PCE). El tono hawkish de Warsh (99,0 % de probabilidad de nueva subida el 27 de enero) y la fricción con Trump, que dice estar «decepcionado» y acusa a la Fed de hacer política, generan ruido sobre la independencia de la Fed, mientras Bessent presiona en sentido contrario («la Fed mira hacia atrás»). La liquidez sigue entrando (+14.800 millones $ la última semana) y la gamma del motor continúa negativa en SPX, lo que amplifica el movimiento en ambas direcciones; de fondo pesan el nuevo récord de ataques a petroleros de Irán en el estrecho de Ormuz y el aviso de BTIG (Krinsky) de riesgo de caída hasta 6.600, frente al fuerte rally de los semiconductores de esta semana.",
+        "score": 23,
         "scoreInicial": 10,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Sube de 8 a 33: el Nasdaq 100 cierra con una subida del 4,06% (27.360), liderado por Nvidia y Wolfspeed; la gamma del motor sigue positiva (flip en 26.903).",
-        "expectativa": "El resultado de Micron tras el cierre de hoy es la referencia clave inmediata para el Nasdaq.",
+        "cambio": "Baja de 33 a 26: los futuros del Nasdaq 100 caen un 0,86 % en el premarket, lastrados por el desplome de Micron (-5,6 % en el after-hours) pese a resultados récord (ingresos +366 %).",
+        "expectativa": "Sin grandes catalizadores propios hasta el PCE del 23 de diciembre; la digestión de la guía récord de Micron para su segundo trimestre fiscal (68.000 millones $) y la evolución del resto de semiconductores son las referencias inmediatas.",
         "id": "NQ",
-        "narrativa": "El calendario también se inclina hacia un dólar algo débil (-27 frente al -50 de la expectativa pre-datos), un soporte adicional para el Nasdaq, aunque con poco peso esta semana (pesoCalendario 0,45); el día de datos de EE. UU. ha sido mixto a la baja (Fed de Filadelfia floja, peticiones de subsidio en mínimos de 57 años). El catalizador dominante sigue siendo el rally de los fabricantes de chips: Wolfspeed se disparó un 32% tras el acuerdo de 600 millones $ con Micron, mientras Nvidia extiende sus ganancias por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips y por el alivio tras la comparecencia de Lutnick ante el Senado. La gamma del motor sigue en positivo (flip en 26.903), lo que modera el riesgo de un movimiento amplificado a la baja. El riesgo de fondo sigue siendo la advertencia de Bowman sobre la financiación circular de los centros de datos de IA y, en segundo plano, la escalada de Irán en el estrecho de Ormuz.",
-        "score": 33,
+        "narrativa": "El calendario también se inclina hacia un dólar algo débil (-27 frente al -50 de la expectativa pre-datos), un soporte adicional para el Nasdaq, aunque con poco peso esta semana (pesoCalendario 0,45). El catalizador dominante sigue siendo el sector de semiconductores: Micron presentó resultados récord (ingresos +366 %, más del 75 % de la producción de 2027 ya comprometida) pero cae un 5,6 % en el after-hours por la fuerte revalorización previa, arrastrando a los futuros del Nasdaq. La gamma del motor sigue en positivo (flip en 26.924), lo que modera el riesgo de un movimiento amplificado a la baja. A favor juega el tono conciliador de Xi Jinping tras el G20 y el alivio sobre los chips tras la comparecencia de Lutnick; en contra, el tono hawkish de Warsh y el aviso de Bowman sobre la financiación circular de los centros de datos de IA.",
+        "score": 26,
         "scoreInicial": 8,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Se mantiene en 12: el oro cierra cerca de 3.683 $ (+1,08 %) pese al dólar fuerte real y a la subida del bono a 10 años al 4,98 %; la escalada en Ormuz añade un leve soporte de refugio.",
-        "expectativa": "El tono de Lagarde tras la decisión de hoy, la evolución del dólar real y de las rentabilidades, y el seguimiento de la escalada en Ormuz son las referencias clave para el oro mañana.",
+        "cambio": "Sube de 12 a 18: el oro ronda los 3.690-3.706 $, apoyado por el nuevo récord de ataques a petroleros en el estrecho de Ormuz pese al dólar, que sigue cerca de máximos de 21 meses aunque encadena un segundo día de repliegue.",
+        "expectativa": "La evolución de la escalada en Ormuz, el tono de Lagarde tras el BCE y el devenir del dólar real siguen siendo las referencias clave para el oro de cara al cierre de la semana.",
         "id": "XAU",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), pero el dólar real cotiza cerca de máximos desde marzo de 2025 a la espera de que se asiente la decisión del BCE (ya descontada) y la renuncia de Lagarde (7-feb-2027); ese dólar fuerte real pesa más que el sesgo del calendario, aunque el oro cierra con ganancias (1,08%) pese a la subida del bono a 10 años al 4,98%. La Fed de Warsh sigue hawkish y el fuerte apetito por activos de riesgo (rally de los chips) resta algo de atractivo al oro como refugio, mientras que la escalada de ataques a petroleros en el estrecho de Ormuz (récord de 8 en 24 horas) es un contrapeso que sostiene la demanda de refugio.",
-        "score": 12,
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), un apoyo moderado para el oro, aunque el dólar real cotiza cerca de máximos desde marzo de 2025 pese a encadenar ya un segundo día de repliegue (DXY en torno a 105,90). El tono hawkish de Warsh y la fricción con Trump sobre la independencia de la Fed añaden ruido, mientras Bessent presiona por tipos más bajos, lo que es moderadamente favorable para el oro. El principal soporte de la semana sigue siendo el nuevo récord de ataques a petroleros de Irán en el estrecho de Ormuz (al menos 8 en 24 horas), que sostiene la demanda de refugio por encima del lastre de los rendimientos elevados (bono a 10 años en el 4,98 %).",
+        "score": 18,
         "scoreInicial": 12,
-        "sesgo": "neutral"
+        "sesgo": "alcista"
       },
       {
-        "cambio": "Se mantiene en 14: bitcoin ronda los 45.000-45.600 $ (+3,6 %) por liquidaciones de posiciones cortas, pero los ETF spot acumulan unos 825,5 millones $ en salidas esta semana y el índice de miedo y codicia sigue en miedo extremo.",
-        "expectativa": "Sin catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general, de los flujos de ETF y de la digestión de la decisión del BCE.",
+        "cambio": "Baja de 14 a 10: bitcoin retrocede a unos 44.800 $ en la sesión asiática, con JPMorgan advirtiendo de un posicionamiento extremadamente bajista y las salidas de ETF (unos 1.060 millones $ desde el 10 de diciembre) persistiendo.",
+        "expectativa": "Sin catalizador propio en el calendario, bitcoin seguirá dependiendo del apetito de riesgo general (lastrado hoy por Micron), de los flujos de ETF y del tono de la Fed.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), y bitcoin cierra en torno a 45.000-45.600 $ tras rebotar con fuerza desde los mínimos de la madrugada por liquidaciones de posiciones cortas, aunque el índice de miedo y codicia sigue en miedo extremo y los ETF spot acumulan unos 825,5 millones $ en salidas esta semana. El dólar fuerte y el tono hawkish de Warsh siguen siendo el principal lastre, pero el apetito por el riesgo que impulsa a Nasdaq y S&P 500 también arrastra algo al alza a bitcoin.",
-        "score": 14,
+        "narrativa": "El calendario ofrece un soporte indirecto moderado (activos BTC +22, calendario -27, con poco peso esta semana), pero bitcoin retrocede hoy a unos 44.800 $ tras el rebote de ayer, con el índice de miedo y codicia en miedo extremo y las salidas de ETF spot persistiendo. El tono hawkish de Warsh y la fricción Trump-Fed sobre la independencia del banco central siguen siendo el principal lastre, aunque JPMorgan señala que el posicionamiento extremadamente bajista podría allanar el terreno para un rebote técnico; el apetito de riesgo general, hoy lastrado por el desplome de Micron, limita el contagio alcista desde la renta variable.",
+        "score": 10,
         "scoreInicial": -10,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Se mantiene en 6: el euro cierra en torno a 1,0700-1,0706 tras el BCE, con la subida del bono a 10 años (4,98 %) como contrapeso leve al sesgo de dólar débil del calendario.",
-        "expectativa": "El resto de la rueda de prensa de Lagarde y la reacción del mercado a su renuncia son las referencias clave para el euro en las próximas horas; mañana se publica la confianza del consumidor de Míchigan en EE. UU.",
+        "cambio": "Se mantiene en 6: el euro sube hacia 1,0715 con el dólar (DXY ≈105,90) en su segundo día de repliegue desde el máximo de 21 meses, aunque la tendencia de fondo del dólar sigue firme.",
+        "expectativa": "La confianza del consumidor de Míchigan en EE. UU. (hoy) y la digestión de la renuncia de Lagarde (7-feb-2027) son las referencias clave para el euro de cara al cierre de la semana.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash, el ZEW y el IPC final (confirma el 3,7% avanzado, sin sorpresa); el euro cierra cerca de mínimos de 21 meses en torno a 1,0700-1,0706 frente al dólar, incluso tras la subida de 25 pb del BCE a 2,75%, porque el mercado ya la daba por segura al 99% y Lagarde no se ha comprometido con una senda concreta de tipos. Su anuncio de dejar la presidencia el 7 de febrero de 2027 añade algo de incertidumbre.",
+        "narrativa": "El calendario de EE. UU. sigue inclinado a un dólar algo débil (-27), y el balance de la eurozona se mantiene neutral (0) tras el PMI flash, el ZEW y el IPC final sin sorpresa. El euro sube hacia 1,0715 según el dólar encadena un segundo día de repliegue desde el máximo de 21 meses (106,65), pero la tendencia de fondo del dólar sigue firme: la Fed de Warsh sigue hawkish (99,0 % de probabilidad de nueva subida el 27 de enero) frente a un BCE que, pese a subir tipos el jueves, no se compromete con una senda y pierde a Lagarde el 7 de febrero de 2027, lo que añade incertidumbre sobre el liderazgo del BCE.",
         "score": 6,
         "scoreInicial": 2,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sube de 17 a 29: Irán golpea al menos 8 petroleros en 24 horas (récord desde que empezó la guerra), el WTI sube un 3,4 % hasta 81,02 $ y el Brent un 2,9 % hasta 88,69 $ (CNBC).",
-        "expectativa": "El seguimiento de la escalada en Ormuz (UKMTO, Reuters) y cualquier avance en el acuerdo petrolero entre EE. UU. y China siguen siendo las referencias para mañana.",
+        "cambio": "Baja ligeramente de 29 a 26: el WTI ronda los 81 $ mientras Irán bate un nuevo récord de al menos 8 ataques a petroleros en 24 horas en el estrecho de Ormuz.",
+        "expectativa": "El seguimiento de la escalada en Ormuz (UKMTO, Reuters) y la respuesta de EE. UU./Arabia Saudí siguen siendo las referencias clave para el crudo de cara al fin de semana.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -27), aunque con poco peso esta semana. El WTI cierra con fuerza en torno a 81,02 $ (+3,4%, CNBC) y el Brent en 88,69 $ (+2,9%), tras un nuevo récord de ataques a petroleros (al menos 8 en 24 horas, 6 con crudo, según UKMTO/Reuters) cerca del estrecho de Ormuz, el golfo de Omán y Basora, que Irán enmarca como una campaña de 'ruptura de bloqueo'. La oferta de Trump de más crudo estadounidense a China añade un segundo apoyo de fondo.",
-        "score": 29,
+        "narrativa": "El balance del calendario de EE. UU. sigue siendo favorable de fondo al crudo (dólar débil, -27), aunque con poco peso esta semana. El WTI ronda los 81 $ tras un nuevo récord de ataques a petroleros de Irán en el estrecho de Ormuz (al menos 8 en 24 horas, el mayor desde que empezó la guerra), que mantiene la prima de riesgo geopolítico elevada. La oferta de Trump de más crudo estadounidense a China, reiterada en el G20, añade un contrapeso moderado a la subida al introducir más oferta potencial en el mercado, pero de momento la escalada en Ormuz domina el precio.",
+        "score": 26,
         "scoreInicial": 17,
         "sesgo": "alcista"
       }
@@ -1638,7 +1680,7 @@
         "WTI": 14,
         "XAU": 27
       },
-      "actualizado": "2026-12-17T21:48:00Z",
+      "actualizado": "2026-12-18T06:50:00Z",
       "dolar": -27,
       "dolarEsperado": -50,
       "euro": 0
@@ -1752,5 +1794,5 @@
     "rango": "14 de diciembre a 18 de diciembre de 2026"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-18T06:30:00Z"
+  "updatedAt": "2026-12-18T07:18:42Z"
 }
