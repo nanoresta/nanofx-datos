@@ -336,9 +336,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-17T20:37:26Z",
+    "actualizado": "2026-12-18T05:44:05Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado (Kalshi) mantiene sin cambios la probabilidad de una nueva subida en la próxima reunión, el 27 de enero de 2027, en el 99,0% (tasa implícita 4,33%); para marzo se mantiene en el 98,0% (tasa implícita 4,46%) y para abril en el 96,5% (4,48%), sin variación frente a la actualización anterior. No hay reunión de diciembre pendiente: la Fed ya subió tipos al 4,00-4,25% el 9 de diciembre, con Kevin Warsh señalando dos subidas más en 2027.",
+    "lectura": "El mercado (Kalshi) mantiene en el 99,0 % la probabilidad de una nueva subida en la próxima reunión, el 27 de enero de 2027 (tasa implícita 4,33 %), sin cambios; para marzo sube ligeramente a 98,5 % (antes 98,0 %, tasa implícita 4,47 % frente a 4,46 %) y para abril se mantiene en el 96,5 % con la tasa implícita subiendo a 4,49 % (antes 4,48 %). No hay reunión de diciembre pendiente: la Fed ya subió tipos al 4,00-4,25 % el 9 de diciembre, con Kevin Warsh señalando dos subidas más en 2027.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -348,18 +348,18 @@
         "tasaImplicita": 4.33
       },
       {
-        "bajar": 2,
+        "bajar": 1.5,
         "fecha": "2027-03-17",
         "mantener": 0,
-        "subir": 98,
-        "tasaImplicita": 4.46
+        "subir": 98.5,
+        "tasaImplicita": 4.47
       },
       {
         "bajar": 3,
         "fecha": "2027-04-28",
         "mantener": 0.5,
         "subir": 96.5,
-        "tasaImplicita": 4.48
+        "tasaImplicita": 4.49
       }
     ]
   },
@@ -828,232 +828,232 @@
       "changeNote": "cierre, 21:00 ET / 21:48 UTC",
       "changePct": 4.06,
       "claves": [
-        "Call wall en 27.936 y put wall en 27.115; max pain en 26.293.",
-        "Gamma flip en 26.903, por debajo del precio (27.336 según el motor): la gamma positiva tiende a frenar los movimientos bruscos mientras el precio se mantenga por encima.",
-        "GEX total en 3,27 mil M$ por 1 % con 1.460 contratos de OI (open interest del 15 de diciembre); put/call OI en 0,76.",
-        "0DTE de hoy: call wall 27.525, put wall 25.266, max pain 26.293, put/call OI 0,41."
+        "Call wall en 27.936 y put wall en 26.704; max pain también en 26.704.",
+        "Gamma flip en 26.924, por debajo del precio (27.259 según el motor): la gamma positiva tiende a frenar los movimientos bruscos mientras el precio se mantenga por encima.",
+        "GEX total en 0,37 mil M$ por 1 % (antes 3,27), con 1.362 contratos de OI (open interest del 15 de diciembre); put/call OI en 0,83 (antes 0,76).",
+        "0DTE de hoy (vence 18 de diciembre): call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69."
       ],
       "gex": {
         "callWall": 680,
-        "contratos": 1460,
+        "contratos": 1362,
         "escalera": [
           {
-            "gex": 10.4,
+            "gex": 1.1,
+            "strike": 644
+          },
+          {
+            "gex": -29,
+            "strike": 645
+          },
+          {
+            "gex": -0.2,
             "strike": 646
           },
           {
-            "gex": 9.3,
+            "gex": 4.6,
             "strike": 647
           },
           {
-            "gex": 11.3,
+            "gex": 2.3,
             "strike": 648
           },
           {
-            "gex": 5.2,
+            "gex": 1.4,
             "strike": 649
           },
           {
-            "gex": -108,
+            "gex": -150.8,
             "strike": 650
           },
           {
-            "gex": 33.5,
+            "gex": 0.4,
             "strike": 651
           },
           {
-            "gex": 12.4,
+            "gex": 1.3,
             "strike": 652
           },
           {
-            "gex": 13.4,
+            "gex": -1.2,
             "strike": 653
           },
           {
-            "gex": 0,
+            "gex": 3.5,
             "strike": 654
           },
           {
-            "gex": -31.3,
+            "gex": 0.1,
             "strike": 655
           },
           {
-            "gex": 19.1,
+            "gex": 0.5,
             "strike": 656
           },
           {
-            "gex": 22.5,
+            "gex": -0.1,
             "strike": 657
           },
           {
-            "gex": -6.1,
+            "gex": 1.6,
             "strike": 658
           },
           {
-            "gex": 17.8,
+            "gex": -3.6,
             "strike": 659
           },
           {
-            "gex": 29,
+            "gex": 28.9,
             "strike": 660
           },
           {
-            "gex": 77.2,
+            "gex": 38.8,
             "strike": 661
           },
           {
-            "gex": 38.7,
+            "gex": 17.7,
             "strike": 662
           },
           {
-            "gex": 17.5,
+            "gex": 3.2,
             "strike": 663
           },
           {
-            "gex": 12.2,
+            "gex": 4.8,
             "strike": 664
           },
           {
-            "gex": 158.1,
+            "gex": -2.5,
             "strike": 665
           },
           {
-            "gex": 42.8,
+            "gex": 5.6,
             "strike": 666
           },
           {
-            "gex": 53.3,
+            "gex": 3.9,
             "strike": 667
           },
           {
-            "gex": 42.2,
+            "gex": 10.8,
             "strike": 668
           },
           {
-            "gex": 57.5,
+            "gex": 4.2,
             "strike": 669
           },
           {
-            "gex": 819.7,
+            "gex": 202.8,
             "strike": 670
           },
           {
-            "gex": 37.6,
+            "gex": 6.4,
             "strike": 671
           },
           {
-            "gex": 46.9,
+            "gex": 6,
             "strike": 672
           },
           {
-            "gex": 33,
+            "gex": 8.1,
             "strike": 673
           },
           {
-            "gex": 30.5,
+            "gex": 2.5,
             "strike": 674
           },
           {
-            "gex": 300.2,
+            "gex": 49,
             "strike": 675
           },
           {
-            "gex": 31,
+            "gex": 8.6,
             "strike": 676
           },
           {
-            "gex": 46,
+            "gex": 7.4,
             "strike": 677
           },
           {
-            "gex": 82.3,
+            "gex": 4.1,
             "strike": 678
           },
           {
-            "gex": 74,
+            "gex": 6.9,
             "strike": 679
           },
           {
-            "gex": 963.4,
+            "gex": 188.2,
             "strike": 680
           },
           {
-            "gex": 62.9,
+            "gex": 42.4,
             "strike": 681
           },
           {
-            "gex": 21.3,
+            "gex": 8.1,
             "strike": 682
           },
           {
-            "gex": 24.6,
+            "gex": 4.5,
             "strike": 683
-          },
-          {
-            "gex": 18,
-            "strike": 684
-          },
-          {
-            "gex": 166.3,
-            "strike": 685
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 654.84,
-        "gexTotal": 3.27,
+        "gammaFlip": 655.37,
+        "gexTotal": 0.37,
         "indice": {
           "callWall": 27936,
-          "gammaFlip": 26903,
-          "maxPain": 26293,
-          "precio": 27336,
-          "putWall": 27115
+          "gammaFlip": 26924,
+          "maxPain": 26704,
+          "precio": 27259,
+          "putWall": 26704
         },
-        "maxPain": 640,
+        "maxPain": 650,
         "odte": {
           "base": "open interest",
-          "callWall": 670,
+          "callWall": 700,
           "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 27525,
+            "callWall": 28758,
             "gammaFlip": null,
-            "maxPain": 26293,
-            "putWall": 25266
+            "maxPain": 26704,
+            "putWall": 25060
           },
-          "maxPain": 640,
-          "pcrOI": 0.41,
-          "putWall": 615,
-          "vencimiento": "2026-12-17"
+          "maxPain": 650,
+          "pcrOI": 0.69,
+          "putWall": 610,
+          "vencimiento": "2026-12-18"
         },
         "oiFecha": "2026-12-15",
-        "pcrOI": 0.76,
-        "precio": 665.39,
-        "putWall": 660,
+        "pcrOI": 0.83,
+        "precio": 663.52,
+        "putWall": 650,
         "ratioFecha": "2026-12-16",
         "ratioIndice": 41.0827,
         "regimen": "positiva",
-        "vencimientoCercano": "2026-12-17"
+        "vencimientoCercano": "2026-12-18"
       },
       "id": "NDX",
-      "lectura": "Cierre del jueves 17 de diciembre: el Nasdaq 100 sube un 4,06 % hasta 27.360 puntos, liderado por los semiconductores: Nvidia extiende las ganancias (impulsada también por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips) y Wolfspeed se dispara más de un 32 % tras el acuerdo con Micron, cuyos resultados se conocen tras este cierre. El motor mantiene la gamma en positivo (+3,27 mil M$ por 1 %, flip en 26.903, por debajo del precio), lo que sigue moderando el riesgo de un movimiento amplificado a la baja. En contra pesan el tono hawkish de Warsh y la advertencia de Michelle Bowman sobre la financiación circular de los centros de datos de IA, además de la escalada de Irán en el estrecho de Ormuz como contrapeso geopolítico de fondo. Sesgo: alcista (33).",
+      "lectura": "Cierre del jueves 17 de diciembre: el Nasdaq 100 sube un 4,06% hasta 27.360 puntos, liderado por los semiconductores: Nvidia extiende las ganancias (impulsada también por el informe de que Anthropic negocia 17.000 millones $ de deuda para comprar sus chips) y Wolfspeed se dispara más de un 32% tras el acuerdo con Micron, cuyos resultados se conocen tras este cierre. El motor mantiene la gamma en positivo (+3,27 mil M$ por 1 %, flip en 26.903, por debajo del precio), lo que sigue moderando el riesgo de un movimiento amplificado a la baja. En contra pesan el tono hawkish de Warsh y la advertencia de Michelle Bowman sobre la financiación circular de los centros de datos de IA, además de la escalada de Irán en el estrecho de Ormuz como contrapeso geopolítico de fondo. Sesgo: alcista (33).",
       "levels": {
         "callWall": 27936,
-        "gammaFlip": 26903,
-        "maxPain": 26293,
-        "putWall": 27115
+        "gammaFlip": 26924,
+        "maxPain": 26704,
+        "putWall": 26704
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (3,27 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-15)",
+      "netGex": "positiva (0,37 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-15)",
       "odte": {
         "base": "open interest",
-        "callWall": 27525,
+        "callWall": 28758,
         "esHoy": true,
         "gammaFlip": null,
-        "maxPain": 26293,
-        "pcrOI": 0.41,
-        "putWall": 25266,
-        "vencimiento": "2026-12-17"
+        "maxPain": 26704,
+        "pcrOI": 0.69,
+        "putWall": 25060,
+        "vencimiento": "2026-12-18"
       },
       "precio": 27360,
       "regime": "positiva",
@@ -1064,31 +1064,27 @@
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-17T20:03:53Z",
-    "balance": 6743.1,
-    "d4": 31,
-    "dBalance": 5.3,
-    "dNeta": 101.1,
-    "dReservas": 86.9,
-    "dRrp": -0.6,
-    "dTga": -95.2,
-    "fecha": "2026-12-09",
-    "fecha4": "2026-11-11",
-    "fechaPrev": "2026-12-02",
+    "actualizado": "2026-12-18T05:44:05Z",
+    "balance": 6749.7,
+    "d4": 65.5,
+    "dBalance": 6.6,
+    "dNeta": 14.8,
+    "dReservas": 3.4,
+    "dRrp": 9.6,
+    "dTga": -17.8,
+    "fecha": "2026-12-16",
+    "fecha4": "2026-11-18",
+    "fechaPrev": "2026-12-09",
     "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-    "lectura": "En la semana del 2 al 9 de diciembre la liquidez neta subió 101.100 millones $ hasta 5.875.300 millones $, con el Tesoro inyectando con fuerza al reducir su cuenta (TGA) en 95.200 millones $ hasta 867.500 millones $, el balance de la Fed inyectando ligeramente (+5.300 millones $, hasta 6.743.100 millones $) y el repo inverso (RRP) inyectando de forma leve (-600 millones $, hasta 300 millones $); las reservas bancarias se mantienen en torno a 2.992.300 millones $. La tendencia de las últimas cuatro semanas (del 11 de noviembre al 9 de diciembre) sigue siendo positiva, +31.000 millones $. El próximo dato semanal de la Fed (H.4.1) se publica esta noche, jueves 17 de diciembre a las 22:30 (hora de Canarias); todavía no se ha publicado. El uso del repo permanente sigue prácticamente nulo (0 millones $, 17 de diciembre) y el RRP diario sube a 19.502 millones $ (17 de diciembre): sin señales de tensión de caja.",
-    "neta": 5875.3,
+    "lectura": "En la semana del 9 al 16 de diciembre la liquidez neta subió 14.800 millones $ hasta 5.890.100 millones $, con el balance de la Fed inyectando 6.600 millones $ (hasta 6.749.700 millones $), el Tesoro inyectando al reducir su cuenta (TGA) en 17.800 millones $ (hasta 849.700 millones $) y el repo inverso (RRP) retirando 9.600 millones $ (hasta 9.900 millones $); las reservas bancárias suben 3.400 millones $ hasta 2.995.700 millones $. La tendencia de las últimas cuatro semanas (del 18 de noviembre al 16 de diciembre) sigue siendo positiva, +65.500 millones $. El uso del repo permanente sigue nulo (0 millones $, 17 de diciembre) y el RRP diario se mantiene en 19.502 millones $ (17 de diciembre): sin señales de tensión de caja.",
+    "neta": 5890.1,
     "repo": 0,
     "repoFecha": "2026-12-17",
-    "reservas": 2992.3,
-    "rrp": 0.3,
+    "reservas": 2995.7,
+    "rrp": 9.9,
     "rrpFecha": "2026-12-17",
     "rrpHoy": 19.502,
     "serie": [
-      {
-        "fecha": "2026-06-10",
-        "neta": 5896.9
-      },
       {
         "fecha": "2026-06-17",
         "neta": 5848.9
@@ -1192,11 +1188,47 @@
       {
         "fecha": "2026-12-09",
         "neta": 5875.3
+      },
+      {
+        "fecha": "2026-12-16",
+        "neta": 5890.1
       }
     ],
-    "tga": 867.5
+    "tga": 849.7
   },
   "noticias": [
+    {
+      "activos": {
+        "BTC": "bajista",
+        "EURUSD": "neutral",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Eurasia Business News",
+      "impacto": "medio",
+      "resumen": "BTC oscila entre 44.500 y 46.300 $ tras rebotar por liquidaciones de cortos, pero los ETF spot acumulan unos 1.060 millones $ en salidas desde el 10 de diciembre.",
+      "titular": "Bitcoin se mantiene sobre 44.500 $; JPMorgan avisa de posicionamiento extremadamente bajista",
+      "ts": "2026-12-18T05:30:00Z",
+      "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "alcista",
+        "NQ": "neutral",
+        "SPX": "neutral",
+        "WTI": "neutral",
+        "XAU": "alcista"
+      },
+      "fuente": "Investing.com",
+      "impacto": "medio",
+      "resumen": "El índice dólar cede un 0,1 % hasta 105,96 tras tocar 106,65 (máximo desde marzo de 2025); el BoJ sube tipos 25 pb.",
+      "titular": "El yen se mantiene fuerte tras la subida del Banco de Japón; el dólar busca su octava subida semanal",
+      "ts": "2026-12-18T04:30:00Z",
+      "url": "https://investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+    },
     {
       "activos": {
         "BTC": "neutral",
@@ -1404,74 +1436,42 @@
       "titular": "El mercado espera los resultados de Micron tras el cierre de hoy",
       "ts": "2026-12-17T14:15:00Z",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "bajista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "bajista"
-      },
-      "fuente": "Stockanalysis.com / Reuters",
-      "impacto": "medio",
-      "resumen": "Las solicitudes cayeron 12.000 hasta 181.000, muy por debajo de los 195.000 esperados, el nivel más bajo desde 1969.",
-      "titular": "Las peticiones de subsidio por desempleo caen a 181.000, su nivel más bajo en 57 años",
-      "ts": "2026-12-17T13:35:00Z",
-      "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "alcista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "alcista"
-      },
-      "fuente": "InvestingLive",
-      "impacto": "medio",
-      "resumen": "La construcción de viviendas cae un 7,1% hasta 1,191 millones (anualizado) y los permisos un 8,2%, mientras el índice de la Fed de Filadelfia se hunde a 2,3 frente al 11,8 esperado.",
-      "titular": "La construcción de viviendas y el índice de la Fed de Filadelfia sorprenden a la baja en noviembre y diciembre",
-      "ts": "2026-12-17T13:32:00Z",
-      "url": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
+        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
         "valor": "7123"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
+        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
         "valor": "7193"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
+        "nota": "Vencimiento del 17 de diciembre (expirado), base open interest (OI del 15 de diciembre). Put/call OI: 0,41. El motor no pudo convertir niveles de SPX al índice en este ciclo.",
         "valor": "7023"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
-        "valor": "27525"
+        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "valor": "28758"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
-        "valor": "25266"
+        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "valor": "25060"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento del 17 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,41.",
-        "valor": "26293"
+        "nota": "Vencimiento del 18 de diciembre, base open interest (OI del 15 de diciembre). Put/call OI: 0,69.",
+        "valor": "26704"
       }
     ],
-    "lectura": "Niveles 0DTE del vencimiento de hoy, jueves 17 de diciembre (base open interest, OI del 15 de diciembre), ya cerrado el mercado (21:48 UTC). El S&P 500 cerró en 7.196,60, por encima del call wall 0DTE (7.123) y del put wall (7.193); max pain en 7.023, put/call OI en 0,41. El Nasdaq 100 cerró en 27.360, entre el call wall 0DTE (27.525) y el put wall (25.266); max pain en 26.293, put/call OI en 0,41. La gamma de fondo sigue negativa en SPX (-2,08 mil M$ por 1 %, flip en 7.230) y positiva en NDX (+3,27 mil M$ por 1 %, flip en 26.903). Mañana vence un nuevo 0DTE con el open interest que se publique con los datos del cierre de hoy."
+    "lectura": "Niveles 0DTE recalculados por el motor a las 05:58 UTC del 18 de diciembre. NDX: vencimiento de hoy (OI del 15 de diciembre), call wall 28.758, put wall 25.060, max pain 26.704, put/call OI 0,69; precio de referencia del motor 27.259. SPX: el motor no pudo convertir hoy los niveles al índice (ratio no disponible este ciclo); se mantienen los últimos niveles válidos, del vencimiento ya expirado del 17 de diciembre (call wall 7.123, put wall 7.193, max pain 7.023, put/call OI 0,41). La gamma de fondo del motor sigue negativa en SPX (-1,23 mil M$ por 1 % en SPY, sin nivel de índice disponible hoy) y positiva en NDX (+0,37 mil M$ por 1 %, flip en 26.924)."
   },
   "politica": {
     "actualizado": "2026-12-17T21:48:00Z",
@@ -1571,7 +1571,7 @@
       }
     ]
   },
-  "resumen": "Son las 21:48 UTC (21:48 en Canarias, 22:48 en la España peninsular) del jueves 17 de diciembre de 2026, con Wall Street ya cerrado. El S&P 500 cerró con una subida del 3,19 %, hasta 7.196,60 puntos (su segunda mayor subida diaria del año, CNBC), y el Nasdaq 100 avanzó un 4,06 % hasta 27.360, liderados por los semiconductores: Nvidia subió cerca de un 9-10 % tras la comparecencia de Lutnick ante el Senado y el informe de que Anthropic negocia unos 17.000 millones $ de deuda para comprar sus chips, y Wolfspeed se disparó más de un 32 % por su acuerdo con Micron. BTIG (Krinsky) sigue avisando de que el suelo del S&P 500 no está hecho (riesgo hasta 6.600). El oro ronda 3.683 $ (+1,08 %) pese al bono a 10 años en el 4,98 %. Irán ha golpeado al menos 8 petroleros en 24 horas en el estrecho de Ormuz, el récord de la guerra: el WTI sube un 3,4 % hasta 81,02 $. El euro cerró en torno a 1,0706 tras la subida de tipos del BCE (25 pb, hasta 2,75 %) y el anuncio de Lagarde de que dejará la presidencia el 7 de febrero de 2027. Bitcoin ronda los 45.000-45.600 $ pese a las salidas de los ETF spot (825,5 millones $ esta semana). La Fed (Kalshi) mantiene en el 99,0 % la probabilidad de una nueva subida de tipos el 27 de enero de 2027. Micron publica resultados tras este cierre.",
+  "resumen": "Son las 06:30 UTC (06:30 en Canarias, 07:30 en la España peninsular) del viernes 18 de diciembre de 2026; Wall Street aún no ha abierto tras el fuerte cierre de ayer (S&P 500 +3,19 % a 7.196,60; Nasdaq 100 +4,06 % a 27.360). En Asia, el Banco de Japón ha subido tipos 25 pb y el yen se mantiene fuerte, mientras el índice dólar cede algo desde su máximo de 21 meses (105,96 frente a 106,65); los futuros europeos apuntan a una apertura algo más floja y el Sensex indio abre a la baja por la cautela ante el crudo y el BoJ. Bitcoin oscila entre 44.500 y 46.300 $, con JPMorgan avisando de un posicionamiento extremadamente bajista pese al rebote. La Fed (Kalshi) mantiene en el 99,0 % la probabilidad de una nueva subida de tipos el 27 de enero de 2027. La liquidez neta de la Fed (dato de ayer jueves) subió 14.800 millones $ en la semana hasta 5.890.100 millones $. Micron publicó resultados tras el cierre de ayer.",
   "semana": {
     "activos": [
       {
@@ -1751,6 +1751,6 @@
     "pesoMotivo": "Semana sin los grandes catalizadores (no hay IPC, nóminas, PCE ni FOMC): el dato de mayor peso en EE. UU., las ventas minoristas del miércoles, ya se publicó sin sorpresa, y en la eurozona domina una subida de tipos del BCE ya casi completamente descontada; el resto son datos secundarios (IPP, Empire State, vivienda, Míchigan) con señales mixtas.",
     "rango": "14 de diciembre a 18 de diciembre de 2026"
   },
-  "slot": "cierre",
-  "updatedAt": "2026-12-17T21:49:00Z"
+  "slot": "rapida",
+  "updatedAt": "2026-12-18T06:30:00Z"
 }
