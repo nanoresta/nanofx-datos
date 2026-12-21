@@ -10,7 +10,7 @@
       "fecha": "2026-12-21",
       "horaUtc": "13:30",
       "impacto": "bajo",
-      "nota": "Indicador de baja frecuencia de mercado; Investing.com no suele publicar previsión para este dato.",
+      "nota": "Investing.com no suele publicar previsión para este dato; confirmado sin cambios.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -25,8 +25,9 @@
       "fecha": "2026-12-22",
       "horaUtc": "15:00",
       "impacto": "alto",
+      "nota": "Único dato relevante de EE. UU. esa jornada, semana navideña con calendario reducido.",
       "pais": "EE. UU.",
-      "previsto": "101,5 (consenso de previsiones semanales)",
+      "previsto": "101,5 (consenso; Longbridge apunta a 101,9)",
       "previstoNum": 101.5
     },
     {
@@ -53,8 +54,9 @@
       "fecha": "2026-12-23",
       "horaUtc": "13:30",
       "impacto": "alto",
+      "nota": "BofA apunta a un posible repunte hasta el 4,5%.",
       "pais": "EE. UU.",
-      "previsto": "4,3% anualizado (consenso, sin cambios respecto a la segunda estimación)",
+      "previsto": "4,3% anualizado (consenso, sin cambios)",
       "previstoNum": 4.3
     },
     {
@@ -81,9 +83,9 @@
       "fecha": "2026-12-23",
       "horaUtc": "13:30",
       "impacto": "alto",
-      "nota": "Dato de inflación preferido de la Fed; Wells Fargo apunta a un +0,23% m/m.",
+      "nota": "Dato de inflación preferido de la Fed.",
       "pais": "EE. UU.",
-      "previsto": "0,2% m/m / 3,3% a/a (consenso)",
+      "previsto": "0,2% m/m / 3,3% a/a (consenso; Wells Fargo y Pantheon ven el riesgo al alza, ~0,23-0,26%)",
       "previstoNum": 0.2
     },
     {
@@ -125,7 +127,7 @@
       "horaUtc": "13:30",
       "impacto": "medio",
       "pais": "EE. UU.",
-      "previsto": "0,1% m/m (consenso, aunque con fuerte dispersión: U.S. Bank espera -0,5%)",
+      "previsto": "0,1% m/m (consenso, con fuerte dispersión)",
       "previstoNum": 0.1
     },
     {
@@ -138,7 +140,7 @@
       "fecha": "2026-12-23",
       "horaUtc": "15:00",
       "impacto": "medio",
-      "nota": "La caída de confianza de los constructores (NAHB) en noviembre anticipa un posible retroceso.",
+      "nota": "La caída de confianza de los constructores (NAHB) anticipa un posible retroceso.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -153,7 +155,6 @@
       "fecha": "2026-12-24",
       "horaUtc": "13:30",
       "impacto": "medio",
-      "nota": "Citigroup espera un repunte tras los problemas informáticos que cerraron webs de desempleo estatales.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -179,10 +180,10 @@
       "anteriorNum": 57.4,
       "divisaSiSube": "+",
       "evento": "Índice manufacturero de Chicago PMI (diciembre)",
-      "fecha": "2026-12-31",
+      "fecha": "2026-12-30",
       "horaUtc": "14:45",
       "impacto": "medio",
-      "nota": "Semana siguiente (28 dic-1 ene); mercados cierran por Año Nuevo el viernes 1 de enero.",
+      "nota": "Corregido: se publica el miércoles 30 de diciembre, no el 31 (confirmado en Investing.com y ForexFactory).",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -197,16 +198,15 @@
       "fecha": "2026-12-31",
       "horaUtc": "13:30",
       "impacto": "medio",
-      "nota": "Semana siguiente (28 dic-1 ene).",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
     }
   ],
   "fed": {
-    "actualizado": "2026-12-18T21:30:07Z",
+    "actualizado": "2026-12-19T11:56:40Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "Kalshi sigue sin cambios en el cierre de la semana: la próxima reunión, el 27 de enero de 2027, se mantiene en el 99,0 % de probabilidad de subida (tasa implícita 4,33 %); no hay reunión en diciembre. Marzo de 2027 continúa en el 98,5 % (tasa implícita 4,47 %) y abril en el 96,5 % (4,50 %), sin variación frente a las actualizaciones anteriores de hoy.",
+    "lectura": "El motor no se ha actualizado desde la madrugada del sábado 19 de diciembre (11:56 UTC): Kalshi mantiene prácticamente sin cambios la probabilidad de una nueva subida de la Fed el 27 de enero de 2027 en el 99,0 % (tasa implícita 4,33 %); no hay reunión en diciembre. Marzo de 2027 sigue en el 98,5 % (tasa implícita 4,48 %, antes 4,47 %) y abril en el 96,5 % (4,52 %, antes 4,50 %), con una tasa implícita ligeramente más alta pero sin variación relevante en las probabilidades frente al cierre del viernes.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -220,14 +220,14 @@
         "fecha": "2027-03-17",
         "mantener": 0,
         "subir": 98.5,
-        "tasaImplicita": 4.47
+        "tasaImplicita": 4.48
       },
       {
         "bajar": 3,
         "fecha": "2027-04-28",
         "mantener": 0.5,
         "subir": 96.5,
-        "tasaImplicita": 4.5
+        "tasaImplicita": 4.52
       }
     ]
   },
@@ -451,17 +451,81 @@
     {
       "nombre": "Al Jazeera · Iran live updates: Record wave of tanker attacks hits Hormuz routes",
       "url": "https://particle.news/story/iran-declares-new-phase-as-record-wave-of-tanker-attacks-hits-hormuz-routes"
+    },
+    {
+      "nombre": "US News · China and US will work to extend trade truce, Chinese ministry says",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
+    },
+    {
+      "nombre": "Upstream Online · Saudi minister: no new OPEC+ quotas until tanker security problems resolved",
+      "url": "https://www.upstreamonline.com/production/saudi-minister-no-new-opec-quotas-until-tanker-security-problems-resolved/2-1-2089289"
+    },
+    {
+      "nombre": "Wikipedia · List of ships attacked during the 2026 Iran war",
+      "url": "https://en.wikipedia.org/wiki/List_of_ships_attacked_during_the_2026_Iran_war"
+    },
+    {
+      "nombre": "globalsecurity.org · Iran War Day 296 update",
+      "url": "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    },
+    {
+      "nombre": "Yahoo Finance / Business Recorder · China hails US ties after G20 talks",
+      "url": "https://www.yahoo.com/news/politics/articles/china-hails-us-ties-g20-110650868.html"
+    },
+    {
+      "nombre": "Investing.com · CB Consumer Confidence (calendario)",
+      "url": "https://www.investing.com/economic-calendar/cb-consumer-confidence-48"
+    },
+    {
+      "nombre": "Longbridge · Week Ahead",
+      "url": "https://longbridge.com/en/news/309305620"
+    },
+    {
+      "nombre": "Investing.com · Core PCE Price Index (calendario)",
+      "url": "https://www.investing.com/economic-calendar/core-pce-price-index-905"
+    },
+    {
+      "nombre": "FXStreet · Economics Week Ahead",
+      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612181821"
+    },
+    {
+      "nombre": "Investing.com · Initial Jobless Claims (calendario)",
+      "url": "https://www.investing.com/economic-calendar/initial-jobless-claims-294"
+    },
+    {
+      "nombre": "Investing.com · New Home Sales (calendario)",
+      "url": "https://www.investing.com/economic-calendar/new-home-sales-222"
+    },
+    {
+      "nombre": "Investing.com · Chicago PMI (calendario)",
+      "url": "https://www.investing.com/economic-calendar/united-states-chicago-purchasing-managers-index-(pmi)-38"
+    },
+    {
+      "nombre": "ForexFactory · US Chicago PMI",
+      "url": "https://www.forexfactory.com/calendar/189-us-chicago-pmi"
+    },
+    {
+      "nombre": "Investing.com · European CPI YoY (calendario)",
+      "url": "https://www.investing.com/economic-calendar/european-consumer-price-index-(cpi)-yoy-68"
+    },
+    {
+      "nombre": "cot-reports.com · Eurozone CPI",
+      "url": "https://cot-reports.com/economic-calendar/eurozone-cpi/"
+    },
+    {
+      "nombre": "Briefing.com · Economic Calendar",
+      "url": "https://www.briefing.com/calendars/economic?Filter=Week3"
     }
   ],
   "indices": [
     {
-      "changeNote": "cierre oficial, 21:00 hora de Nueva York (Yahoo Finance/CNBC); niveles de gamma del motor calculados a las 21:31 UTC vía SPY, feed Alpaca con ~15 min de retraso",
-      "changePct": 1.45,
+      "changeNote": "futuro ES, lectura ~03:19 UTC del lunes (Yahoo Finance/Benzinga); mercado de EE. UU. cerrado, liquidez de fin de semana muy fina. Niveles de gamma conservados del cálculo del viernes 18-dic 21:31 UTC (OI del 16-dic): el motor no se ha actualizado desde la madrugada del sábado 19-dic (liquidez y ciclo vacíos en FRED).",
+      "changePct": 0.09,
       "claves": [
-        "Call wall en 7.506 y put wall en 7.306.",
-        "Gamma flip en 7.136; la gamma de fondo sube a 3,12 mil M$ por 1 % (antes 3,04), tras digerir el vencimiento trimestral (triple witching).",
-        "Max pain en 7.256; GEX con 1.839 contratos de OI (open interest del 16 de diciembre, ratio del 17) y put/call OI en 0,85.",
-        "0DTE de hoy (venció 18-dic, triple witching): call wall 7.506, put wall 7.006, max pain 7.256, put/call OI 0,93."
+        "Call wall en 7.506 y put wall en 7.306 (conservados; el motor no se ha actualizado desde el sábado 19-dic por la madrugada).",
+        "Gamma flip en 7.136; gamma de fondo en 3,12 mil M$ por 1 % (cálculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic), reforzada tras el vencimiento trimestral.",
+        "Max pain en 7.256; put/call OI en 0,85 (sin cambios).",
+        "Futuro ES cotiza sobre 7.307 (+0,09 % desde el cierre del viernes en 7.301) en la madrugada del lunes, con baja liquidez de fin de semana; 0DTE del viernes (triple witching) ya vencido: call wall 7.506, put wall 7.006, max pain 7.256."
       ],
       "gex": {
         "callWall": 750,
@@ -678,7 +742,7 @@
         "vencimientoCercano": "2026-12-18"
       },
       "id": "SPX",
-      "lectura": "Viernes 18 de diciembre, cierre de Wall Street: el S&P 500 termina en 7.301 puntos (+1,45 % frente al cierre del jueves en 7.196,60, que fue su segunda mayor subida diaria del año, +3,19 %), con el VIX cayendo un 12 % hasta 18,03 y el 92 % de los valores del índice en positivo, en el día de vencimiento trimestral (triple witching, unos 7,6 billones $ en opciones) y rebalanceo del S&P 500. La gamma del motor se refuerza a 3,12 mil M$ por 1 % (antes 3,04; flip en 7.136) tras digerir el vencimiento, lo que debería amortiguar el movimiento de cara al lunes. La liquidez sigue entrando (+14.800 millones $ la última semana) y el calendario de la semana se inclina algo menos hacia un dólar débil de lo que apuntaba antes de los datos (-22 frente a -45), lo que compensa el tono hawkish de Kevin Warsh (99,0 % de probabilidad de nueva subida el 27 de enero) y la fricción de Trump con la Fed; Trump además dice en Miami que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $. Sesgo: alcista (50).",
+      "lectura": "Madrugada del lunes 21 de diciembre (pre-Londres, mercado de EE. UU. cerrado): el futuro ES cotiza en torno a 7.307 (+0,09 % desde el cierre del viernes en 7.301, +1,45 %), con liquidez de fin de semana muy fina. El motor de opciones no se ha actualizado desde el viernes por la noche (OI del 16-dic, gamma calculada el 18-dic a las 21:31 UTC): gamma positiva con flip en 7.136 y gamma de fondo en 3,12 mil M$ por 1 %, call wall en 7.506 y put wall en 7.306, lo que debería seguir amortiguando el movimiento. La liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$ la semana del 9 al 16-dic; el motor no trae liquidez nueva este fin de semana) y Kalshi mantiene el 99,0 % de probabilidad de una nueva subida de tipos el 27 de enero, el principal lastre. El ajuste político pasa a -10 (desde -8) por la escalada sostenida de ataques a petroleros en el estrecho de Ormuz durante todo el fin de semana (el ministro saudí de energía avisa de que no habrá nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito) y porque la tregua comercial China-EE. UU. vence el 10 de enero sin compromiso firme de renovación (Xi Jinping), lo que compensa el mensaje de Bessent a favor del dólar y el fin de los aranceles a India anunciado por Trump. El calendario de la semana se inclina con fuerza hacia un dólar más débil de lo esperado (-73), un apoyo relevante de cara al PCE subyacente y la confianza del consumidor que se publican mañana y pasado, los datos que más pesan esta semana. Sesgo: alcista (38).",
       "levels": {
         "callWall": 7506,
         "gammaFlip": 7136,
@@ -687,21 +751,21 @@
       },
       "name": "S&P 500",
       "netGex": "positiva (3,12 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-16)",
-      "precio": 7301,
+      "precio": 7307,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 50,
+      "score": 38,
       "sesgo": "alcista",
-      "spot": 7301
+      "spot": 7307
     },
     {
-      "changeNote": "cierre oficial, 21:00 hora de Nueva York (Nasdaq.com); niveles de gamma del motor calculados a las 21:31 UTC vía QQQ, feed Alpaca con ~15 min de retraso",
-      "changePct": 1.71,
+      "changeNote": "futuro NQ, lectura ~03:19 UTC del lunes (Yahoo Finance); mercado de EE. UU. cerrado, liquidez de fin de semana muy fina. Niveles de gamma conservados del cálculo del viernes 18-dic 21:31 UTC (OI del 16-dic): el motor no se ha actualizado desde la madrugada del sábado 19-dic.",
+      "changePct": 0.42,
       "claves": [
-        "Call wall en 27.918, ya muy pegado al precio de cierre (menos de un 0,4 %), y put wall en 26.686.",
-        "Gamma flip en 26.471; la gamma de fondo sube a 2,59 mil M$ por 1 % (antes 2,38), tras el vencimiento trimestral.",
-        "Max pain en 26.891; GEX con 1.463 contratos de OI (open interest del 16 de diciembre, ratio del 17) y put/call OI en 0,57.",
-        "0DTE de hoy (venció 18-dic, triple witching): call wall 28.739, put wall 25.865, max pain 26.891, put/call OI 0,44."
+        "Call wall en 27.918, ya muy pegado al precio (conservado; el motor no se ha actualizado desde el sábado 19-dic), y put wall en 26.686.",
+        "Gamma flip en 26.471; gamma de fondo en 2,59 mil M$ por 1 % (cálculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
+        "Max pain en 26.891; put/call OI en 0,57 (sin cambios).",
+        "Futuro NQ cotiza sobre 27.944 (+0,42 % desde el cierre del viernes en 27.827) en la madrugada del lunes, con baja liquidez de fin de semana; 0DTE del viernes (triple witching) ya vencido: call wall 28.739, put wall 25.865, max pain 26.891."
       ],
       "gex": {
         "callWall": 680,
@@ -906,7 +970,7 @@
         "vencimientoCercano": "2026-12-18"
       },
       "id": "NDX",
-      "lectura": "Viernes 18 de diciembre, cierre de Wall Street: el Nasdaq 100 termina en 27.827 puntos (+1,71 % frente a 27.360, que subió un +4,06 % el jueves), superando el lastre inicial de Micron (-5,4/-5,9 % pese a resultados récord) y Nike (-2/-3 %), en el día de vencimiento trimestral (triple witching). La gamma del motor sube a 2,59 mil M$ por 1 % (antes 2,38; flip en 26.471), pero el call wall en 27.918 queda ya a menos de un 0,4 % del precio de cierre, lo que podría limitar nuevas subidas de cara al lunes. El calendario se inclina algo menos hacia un dólar débil de lo esperado (-22 frente a -45), un soporte ya moderado, mientras el aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue pesando sobre el sector que más ha subido este año y el tono conciliador de Xi Jinping tras el G20 ofrece cierto contrapeso. Sesgo: alcista (37).",
+      "lectura": "Madrugada del lunes 21 de diciembre: el futuro NQ cotiza en torno a 27.944 (+0,42 % desde el cierre del viernes en 27.827, +1,71 %), con liquidez de fin de semana fina. El motor de opciones no se ha actualizado desde el viernes (OI del 16-dic): gamma positiva con flip en 26.471 y gamma de fondo en 2,59 mil M$ por 1 %, pero el call wall en 27.918 queda ya muy cerca del precio, lo que limita el recorrido alcista. La liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$) pero el aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue pesando sobre el sector que más ha subido este año, agravado por la resaca de Micron y Nike. El ajuste político pasa a -10 por la escalada en el estrecho de Ormuz y la tregua comercial China-EE. UU. (vence el 10 de enero sin compromiso de renovación), parcialmente compensado por el tono de Bessent. El calendario de la semana apoya de fondo con un dólar más débil de lo esperado (-73), relevante de cara al PCE subyacente de mañana. Sesgo: alcista (24).",
       "levels": {
         "callWall": 27918,
         "gammaFlip": 26471,
@@ -915,12 +979,12 @@
       },
       "name": "Nasdaq 100",
       "netGex": "positiva (2,59 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-16)",
-      "precio": 27827,
+      "precio": 27944,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 37,
+      "score": 24,
       "sesgo": "alcista",
-      "spot": 27827
+      "spot": 27944
     }
   ],
   "liquidez": {
@@ -1066,220 +1130,12 @@
         "WTI": "neutral",
         "XAU": "neutral"
       },
-      "fuente": "Yahoo Finance / CNBC",
-      "impacto": "alto",
-      "resumen": "El S&P 500 cierra en 7.301 puntos y el Nasdaq 100 en 27.827, con el VIX cayendo un 12 % hasta 18,03 y el 92 % de los valores del S&P 500 en positivo, en la mayor expiración trimestral de opciones del año.",
-      "titular": "Wall Street cierra la semana con fuerte subida: S&P 500 +1,45 % y Nasdaq 100 +1,71 % en el día de triple witching",
-      "ts": "2026-12-18T21:05:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Business Today",
+      "fuente": "investingLive",
       "impacto": "medio",
-      "resumen": "En el America Business Forum de Miami, Trump afirma que el acuerdo comercial con India elimina los aranceles, aunque la versión del Gobierno indio no coincide plenamente con la suya.",
-      "titular": "Trump dice en Miami que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $",
-      "ts": "2026-12-18T18:30:00Z",
-      "url": "https://businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "alcista",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "TheStreet Pro / The Motley Fool",
-      "impacto": "alto",
-      "resumen": "El 92% de los valores del S&P 500 suben a media sesión, en la mayor expiración trimestral de opciones del año (unos 7,6 billones $ en notional).",
-      "titular": "El rally de Wall Street se extiende: el S&P 500 toca los 7.295 y el VIX cae un 12% a 18,03",
-      "ts": "2026-12-18T16:31:00Z",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "24/7 Wall St.",
-      "impacto": "medio",
-      "resumen": "Tras el fuerte rally del jueves (+3,19 %), el S&P 500 cotiza plano a ligeramente alcista en la sesión del viernes, recortando las pérdidas del premercado; de cerrar cerca de estos niveles, diciembre dejaría de ser un mes en rojo.",
-      "titular": "El S&P 500 recupera la apertura y queda a un 2 % de cortar su racha mensual negativa",
-      "ts": "2026-12-18T15:30:00Z",
-      "url": "https://247wallst.com/investing/2026/12/18/the-sp-500-is-2-away-from-snapping-its-monthly-losing-streak"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "alcista",
-        "SPX": "alcista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "StockAnalysis.com / Universidad de Míchigan",
-      "impacto": "medio",
-      "resumen": "El índice final de diciembre sube a 56,4 desde el 51,5 de noviembre y por encima del 55,7 preliminar; las expectativas de inflación a 1 año bajan a 3,5 % y a 5 años a 3,2 %, su nivel más alto en 10 meses.",
-      "titular": "La confianza del consumidor de Míchigan bate previsiones en la revisión final de diciembre: sube a 56,4",
-      "ts": "2026-12-18T15:00:00Z",
-      "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Yahoo Finance",
-      "impacto": "medio",
-      "resumen": "En la apertura de Nueva York el S&P 500 cotiza plano y el Dow sube un 0,2 %, mientras el Nasdaq cede en torno a un 0,2 %, mejorando frente a las caídas de hasta el 0,6 % del premercado.",
-      "titular": "Wall Street abre mixto: el S&P 500 se estabiliza y el Nasdaq cede levemente por Micron",
-      "ts": "2026-12-18T14:36:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "bajista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "bajista"
-      },
-      "fuente": "Investing.com (dpa-AFX)",
-      "impacto": "medio",
-      "resumen": "El euro retrocede a unos 1,0671 $ frente al dólar, ampliando su caída desde los 1,0716 $ de la mañana, según un informe de dpa-AFX.",
-      "titular": "El euro cae por debajo de 1,07 $ en la sesión europea de la tarde",
-      "ts": "2026-12-18T14:00:00Z",
-      "url": "https://de.investing.com/news/forex-news/devisen-euro-gibt-vortagskursgewinne-wieder-ab-3818094"
-    },
-    {
-      "activos": {
-        "BTC": "bajista",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "bajista"
-      },
-      "fuente": "The Company Chronicle",
-      "impacto": "alto",
-      "resumen": "A media mañana en EE. UU. los futuros del S&P 500 ceden en torno al 0,3-0,4 % y los del Nasdaq 100 un 0,6 %, lastrados por Micron (-5,9 % premercado) y Nike; el oro retrocede hacia 3.650-3.660 $ y el bitcoin ronda 44.400-44.500 $ con el dólar firme.",
-      "titular": "Los futuros amplían las pérdidas antes de la apertura: el oro cede un 1,5 % y Micron ya se deja un 5,9 %",
-      "ts": "2026-12-18T13:35:00Z",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-18-2026"
-    },
-    {
-      "activos": {
-        "BTC": "bajista",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Cryptoticker",
-      "impacto": "medio",
-      "resumen": "Los ETF spot de bitcoin en EE. UU. encadenan su sexta sesión consecutiva de salidas netas, con unos 1.150 millones $ retirados en total.",
-      "titular": "Bitcoin cae hacia 44.000 $: los ETF spot acumulan ya 1.150 millones $ en seis salidas seguidas",
-      "ts": "2026-12-18T11:40:00Z",
-      "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Reuters / Investing.com",
-      "impacto": "alto",
-      "resumen": "Micron pierde un 5,4 % en premercado pese a superar previsiones, lastrado por los controles a la exportación y la debilidad de la demanda china; Nike cae un 3 % tras fallar en ventas del 2T.",
-      "titular": "Los futuros caen tras la resaca de Micron y Nike: el S&P 500 cede un 0,2 % y el Nasdaq 100 un 0,5 %",
-      "ts": "2026-12-18T11:28:00Z",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-and-nike-slide-after-results-5094715"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "bajista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "bajista"
-      },
-      "fuente": "FXStreet",
-      "impacto": "medio",
-      "resumen": "El EUR/USD retrocede a unos 1,0716 tras tocar antes 1,0725, según el DXY rebota desde el mínimo intradía de 105,81.",
-      "titular": "El euro cede sus ganancias iniciales mientras el dólar rebota",
-      "ts": "2026-12-18T09:24:00Z",
-      "url": "https://www.fxstreet.com/news/euro-gives-back-early-gains-as-us-dollar-rebounds-202612180924"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "bajista",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Investing.com",
-      "impacto": "medio",
-      "resumen": "Ingresos de 11.020 millones $ (-11%) y BPA de 0,37 $, ligeramente por debajo del consenso de 11.100 millones $ y 0,38 $.",
-      "titular": "Nike se desploma un 2,7% en premercado: ventas del 2T caen un 11% y China un 29%",
-      "ts": "2026-12-18T07:45:00Z",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-nike-stock-sliding-today-93CH-5094495"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Al Jazeera",
-      "impacto": "medio",
-      "resumen": "El secretario del Tesoro, en el America Business Forum de Miami tras el G20, cita la fortaleza militar, de mercados de capital y tecnológica de EE. UU. como respaldo al dólar.",
-      "titular": "Bessent: el dólar seguirá siendo la divisa de reserva mundial dentro de 25 años",
-      "ts": "2026-12-18T06:00:00Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
-    },
-    {
-      "activos": {
-        "BTC": "neutral",
-        "EURUSD": "alcista",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "alcista"
-      },
-      "fuente": "TMGM",
-      "impacto": "medio",
-      "resumen": "El índice dólar cede hacia 105,90 en la sesión asiática del viernes, su segundo descenso diario consecutivo desde el máximo de 21 meses (106,65) marcado el miércoles.",
-      "titular": "El dólar alarga su repliegue por segundo día; el euro sube hacia 1,0715",
-      "ts": "2026-12-18T05:50:00Z",
-      "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-states-dollar-index-eases-despite-of-expected-further-fed-tightening-next-year-202612180236"
+      "resumen": "El Kospi sube un 2,7 % hasta 5.290,34 puntos y Japón lidera las subidas tras que el Banco Popular de China mantuviera sin cambios sus tipos de referencia por 19º mes consecutivo.",
+      "titular": "Asia cierra con fuerte subida: el Kospi gana un 2,7 % tras la decisión de tipos de China",
+      "ts": "2026-12-21T06:30:00Z",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
     },
     {
       "activos": {
@@ -1290,12 +1146,44 @@
         "WTI": "neutral",
         "XAU": "neutral"
       },
-      "fuente": "KuCoin / Cryptoticker",
+      "fuente": "Sunday Guardian Live",
       "impacto": "medio",
-      "resumen": "Las salidas de los ETF spot de bitcoin bajan a 89 millones $ el jueves, frente a salidas mayores en sesiones previas, mientras el interés abierto sube unos 40.000 BTC en dos días, el nivel más alto del año.",
-      "titular": "Las salidas de ETF de bitcoin se frenan a 89 millones $ y sube el interés abierto",
-      "ts": "2026-12-18T05:40:00Z",
-      "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+      "resumen": "Bitcoin cotiza en torno a 46.010 $ mientras el índice Fear & Greed se mantiene en 14 puntos, en zona de miedo extremo.",
+      "titular": "Bitcoin rebota hacia 46.000 $ pese al miedo extremo del mercado",
+      "ts": "2026-12-21T06:00:00Z",
+      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-21-2026-btc-trades-at-46010-4248-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-339056/"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "neutral",
+        "XAU": "neutral"
+      },
+      "fuente": "Yahoo Finance / US News",
+      "impacto": "alto",
+      "resumen": "El Ministerio de Comercio chino dice que ambos países trabajarán para ampliar la implementación de la tregua comercial (expira 10-ene-2027), sin fecha concreta.",
+      "titular": "China e India: China dice que ampliará la tregua comercial con EE. UU., sin comprometerse a un plazo",
+      "ts": "2026-12-19T18:00:00Z",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
+    },
+    {
+      "activos": {
+        "BTC": "neutral",
+        "EURUSD": "neutral",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "WTI": "alcista",
+        "XAU": "alcista"
+      },
+      "fuente": "Maritime Executive / Al Jazeera trackers",
+      "impacto": "alto",
+      "resumen": "Irán (IRGC) reporta nuevos tanqueros incendiados en el estrecho de Ormuz el 19-dic; seguimientos independientes cuentan 14 buques atacados en una semana.",
+      "titular": "Irán reporta más tanqueros incendiados en Ormuz; 14 buques atacados en la última semana",
+      "ts": "2026-12-19T12:00:00Z",
+      "url": "https://en.wikipedia.org/wiki/List_of_ships_attacked_during_the_2026_Iran_war"
     }
   ],
   "odte": {
@@ -1334,8 +1222,8 @@
     "lectura": "Niveles 0DTE del motor del vencimiento de hoy, 18 de diciembre (triple witching), calculados a las 21:31 UTC, ya con el mercado cerrado. SPX: call wall 7.506, put wall 7.006, max pain 7.256, put/call OI 0,93 (sin cambios); gamma de fondo 3,12 mil M$ por 1 % (flip en 7.136, sube desde 3,04). NDX: call wall 28.739, put wall 25.865, max pain 26.891, put/call OI 0,44 (sin cambios); gamma de fondo 2,59 mil M$ por 1 % (flip en 26.471, sube desde 2,38). La gamma se refuerza en ambos índices tras digerir el vencimiento trimestral, lo que debería ayudar a contener la volatilidad de cara a la apertura del lunes, aunque en NDX el call wall ya está muy pegado al precio de cierre."
   },
   "politica": {
-    "actualizado": "2026-12-18T21:48:00Z",
-    "ajuste": -8,
+    "actualizado": "2026-12-21T06:52:00Z",
+    "ajuste": -10,
     "declaraciones": [
       {
         "dicho": "Dice en Miami que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $.",
@@ -1354,37 +1242,37 @@
         "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
       },
       {
-        "dicho": "Dice que la Fed 'mira hacia atrás' y que los mercados están reaccionando a las subidas de tipos.",
-        "efecto": "alcista",
-        "fuente": "Bloomberg",
-        "quien": "Scott Bessent",
-        "ts": "2026-12-16T19:00:00Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
-      },
-      {
-        "dicho": "Sube tipos 25 pb a 2,75 % por el shock energético; anuncia que dejará la presidencia el 7-feb-2027.",
-        "efecto": "neutral",
-        "fuente": "Euronews",
-        "quien": "Christine Lagarde",
-        "ts": "2026-12-17T13:15:00Z",
-        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+        "dicho": "China trabajará para ampliar la tregua comercial con EE. UU., que vence el 10 de enero, sin fecha concreta.",
+        "efecto": "mixto",
+        "fuente": "US News",
+        "quien": "Xi Jinping / Ministerio de Comercio chino",
+        "ts": "2026-12-17T00:00:00Z",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
       },
       {
         "dicho": "Avisa de que la financiación circular de los centros de datos de IA podría provocar una corrección bursátil.",
         "efecto": "bajista",
-        "fuente": "Reuters / CryptoBriefing",
+        "fuente": "CryptoBriefing",
         "quien": "Michelle Bowman",
         "ts": "2026-12-16T16:00:00Z",
         "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
+      },
+      {
+        "dicho": "Sin nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito en el estrecho de Ormuz.",
+        "efecto": "bajista",
+        "fuente": "Upstream Online",
+        "quien": "Príncipe Abdulaziz bin Salman",
+        "ts": "2026-12-15T00:00:00Z",
+        "url": "https://www.upstreamonline.com/production/saudi-minister-no-new-opec-quotas-until-tanker-security-problems-resolved/2-1-2089289"
       }
     ],
     "efecto": "mixto",
-    "lectura": "Trump afirmó en Miami, en el America Business Forum tras el G20, que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $, aunque el Gobierno indio no confirma plenamente esa versión; sigue además «decepcionado» con Kevin Warsh por la subida de tipos del 9 de diciembre, lo que mantiene la duda sobre la independencia de la Fed justo cuando Kalshi conserva en el 99,0 % la probabilidad de una nueva subida el 27 de enero de 2027. Bessent contrarresta presionando en sentido contrario («la Fed mira hacia atrás») y defendiendo que el dólar seguirá siendo la divisa de reserva mundial durante 25 años más. El BCE cumplió el guion (25 pb a 2,75 %) y Lagarde confirmó que dejará la presidencia el 7 de febrero de 2027, sin comprometerse con una senda concreta. Michelle Bowman mantiene su aviso sobre el riesgo de la financiación circular de los centros de datos de IA, un lastre específico para el Nasdaq, mientras Xi Jinping sostiene el tono conciliador tras el G20 de Miami. De fondo, Irán bate un nuevo récord de ataques a petroleros en el estrecho de Ormuz (al menos ocho en 24 horas, el máximo desde que empezó la guerra), el mayor contrapeso geopolítico bajista para la renta variable y alcista para petróleo y oro; el efecto neto se mantiene mixto, con un ligero sesgo bajista por el tono hawkish de la Fed y la escalada en Ormuz, parcialmente compensado por el mensaje comercial de Trump y Bessent.",
+    "lectura": "Trump no ha hecho declaraciones nuevas de mercado desde el 18-dic en Miami (fin de aranceles a India, acuerdo de 600.000 M$); sigue «decepcionado» con Kevin Warsh por la subida de tipos del 9-dic y mantiene sobre la mesa su propuesta del 25-nov de aranceles del 20-40 % a 14 países, incl. China, Japón, India y la UE. Kevin Warsh conserva el tono hawkish («el comité garantizará la estabilidad de precios») justo cuando Kalshi mantiene en el 99,0 % la probabilidad de una nueva subida el 27 de enero de 2027. Bessent contrarresta defendiendo que el dólar seguirá siendo la divisa de reserva mundial 25 años más y avisando a la Fed de que «mira hacia atrás». La tregua comercial China-EE. UU. vence el 10 de enero de 2027 y el Ministerio de Comercio chino solo se compromete a «trabajar para ampliarla», sin fecha ni garantía (Xi Jinping). Michelle Bowman mantiene su aviso sobre el riesgo de la financiación circular de los centros de datos de IA, un lastre específico para el Nasdaq. De fondo, la escalada de ataques a petroleros en el estrecho de Ormuz continuó sin tregua todo el fin de semana (IRGC reporta nuevos tanqueros incendiados el 19-dic, Irán llegó a declarar un veto temporal de navegación), y el ministro saudí de energía, príncipe Abdulaziz bin Salman, descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito. El efecto neto se mantiene mixto, con el ajuste pasando de -8 a -10 por la persistencia de ambos riesgos (Ormuz y la tregua con China pendiente de renovación).",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
-        "efecto": "neutral",
-        "postura": "Dice en Miami que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $; India no confirma del todo esa versión.",
+        "efecto": "mixto",
+        "postura": "Dice que ya no hay aranceles a India (acuerdo 600.000M$), pero mantiene su propuesta del 25-nov de 20-40 % a China/UE/Japón.",
         "quien": "Trump",
         "ts": "2026-12-18T18:30:00Z",
         "url": "https://businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18"
@@ -1400,18 +1288,18 @@
       {
         "cargo": "Secretario del Tesoro de EE. UU.",
         "efecto": "alcista",
-        "postura": "Dice que la Fed 'mira hacia atrás' y que los mercados están reaccionando a sus subidas de tipos.",
+        "postura": "El dólar seguirá siendo divisa de reserva mundial 25 años más; avisa a la Fed de que «mira hacia atrás».",
         "quien": "Scott Bessent",
-        "ts": "2026-12-16T19:00:00Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
+        "ts": "2026-12-18T06:00:00Z",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
       },
       {
-        "cargo": "Presidenta del BCE",
-        "efecto": "neutral",
-        "postura": "Sube tipos 25 pb a 2,75 % por el shock energético de Irán, sin comprometerse a una senda; dejará la presidencia el 7-feb-2027.",
-        "quien": "Christine Lagarde",
-        "ts": "2026-12-17T13:15:00Z",
-        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+        "cargo": "Presidente de China",
+        "efecto": "mixto",
+        "postura": "La tregua comercial con EE. UU. vence el 10-ene-2027; China solo se compromete a «trabajar para ampliarla», sin fecha.",
+        "quien": "Xi Jinping",
+        "ts": "2026-12-17T00:00:00Z",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
       },
       {
         "cargo": "Vicepresidenta de Supervisión de la Fed",
@@ -1422,69 +1310,69 @@
         "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
       },
       {
-        "cargo": "Presidente de China",
-        "efecto": "alcista",
-        "postura": "Tras la cena con Trump en el G20, pide respeto a los intereses centrales de cada parte y una relación estable con EE. UU.",
-        "quien": "Xi Jinping",
-        "ts": "2026-12-16T02:00:00Z",
-        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+        "cargo": "Ministro de Energía de Arabia Saudí",
+        "efecto": "bajista",
+        "postura": "Dice que no habrá nuevas cuotas OPEP+ hasta resolver la seguridad de los petroleros en el estrecho de Ormuz.",
+        "quien": "Príncipe Abdulaziz bin Salman",
+        "ts": "2026-12-15T00:00:00Z",
+        "url": "https://www.upstreamonline.com/production/saudi-minister-no-new-opec-quotas-until-tanker-security-problems-resolved/2-1-2089289"
       }
     ]
   },
-  "resumen": "Son las 21:48 UTC (21:48 en Canarias, 22:48 en la España peninsular) del viernes 18 de diciembre de 2026, tras el cierre de Wall Street en el día de vencimiento trimestral (triple witching) y rebalanceo del S&P 500: el S&P 500 cierra en 7.301 puntos (+1,45 % frente al cierre del jueves en 7.196,60, que fue su segunda mayor subida diaria del año, +3,19 %) y el Nasdaq 100 cierra en 27.827 puntos (+1,71 % frente a 27.360, +4,06 % el jueves), con el VIX desplomándose un 12 % hasta 18,03 y el 92 % de los valores del S&P 500 en positivo. El dólar se mantiene firme pese a varios días de repliegue, con el euro cediendo hacia 1,0672 $. El oro cae a 3.650 $ (-1,4 %) por el apetito por el riesgo, y el WTI sube a 81,2 $ (+1,8 %) tras el nuevo récord de ataques de Irán a petroleros en el estrecho de Ormuz (al menos ocho en 24 horas). Bitcoin se estabiliza en torno a 45.600 $ (-1,0 %), con las salidas de ETF frenándose. Kalshi mantiene en el 99,0 % la probabilidad de una nueva subida de la Fed el 27 de enero de 2027, sin cambios. La gamma del motor se refuerza tras el vencimiento trimestral en ambos índices (SPX a 3,12 mil M$ por 1 %, NDX a 2,59), lo que debería ayudar a contener la volatilidad de cara a la apertura del lunes, aunque el call wall del Nasdaq (27.918) queda ya muy pegado al precio. La liquidez neta sigue entrando (+14.800 millones $ la última semana) y Trump afirmó en Miami que ya no hay aranceles sobre India tras un acuerdo de 600.000 millones $, aunque el Gobierno indio no confirma plenamente esa versión. Sesgo: S&P 500 alcista (50); Nasdaq 100 alcista (37).",
+  "resumen": "Son las 06:52 UTC (07:52 en Canarias, 08:52 en la España peninsular) del lunes 21 de diciembre de 2026, slot pre-Londres: los mercados de EE. UU. siguen cerrados tras el cierre del viernes, con los futuros ES y NQ ligeramente al alza (ES ~7.307, +0,09 %; NQ ~27.944, +0,42 %) en una sesión nocturna de baja liquidez. El oro cotiza sobre 3.671 $ (-0,18 %), el WTI sobre 81,16 $ (+0,58 %) tras un nuevo fin de semana de ataques a petroleros en el estrecho de Ormuz, bitcoin se mantiene en torno a 45.580 $ (entre -1 % y -1,7 % en 24h) y el EUR/USD ronda 1,069. El motor de datos (tipos, liquidez, gamma) no se ha actualizado desde la madrugada del sábado 19-dic (generado 11:56 UTC, con liquidez y ciclo vacíos en FRED); Kalshi mantiene el 99,0 % de probabilidad de una nueva subida de la Fed el 27 de enero de 2027. La escalada de ataques a petroleros en Ormuz continuó sin tregua todo el fin de semana y la tregua comercial China-EE. UU. vence el 10 de enero sin compromiso firme de renovación, lo que lleva el ajuste político a -10 (desde -8). El calendario de la semana se inclina con fuerza hacia un dólar más débil de lo esperado (-73), de cara al PCE subyacente y la confianza del consumidor que se publican mañana y pasado. Sesgo: S&P 500 alcista (38); Nasdaq 100 alcista (24).",
   "semana": {
     "activos": [
       {
-        "cambio": "Inicio de semana",
+        "cambio": "58 -> 56 (-2): la escalada sostenida en Ormuz y la mayor incertidumbre sobre la renovación de la tregua con China (vence 10-ene) compensan el sesgo de dólar débil del calendario.",
         "expectativa": "El PCE subyacente y el PIB final del T3 son las citas clave de la semana, con el consenso apuntando a una ligera desaceleración frente a octubre que, de confirmarse, aliviaría algo la presión de la Fed sobre el dólar. La gamma reforzada tras el vencimiento trimestral y la liquidez positiva sostienen el sesgo alcista de partida.",
         "id": "SPX",
-        "narrativa": "El calendario de la semana se inclina con fuerza hacia un dólar más débil de lo esperado (balance -73 sobre 100, con la confianza del consumidor, los ingresos personales, los pedidos de bienes duraderos y el PCE apuntando todos a una desaceleración frente a octubre), con un peso medio-alto esta semana (pesoCalendario 0,55) por el PCE subyacente y el PIB final del T3. La gamma del motor se refuerza tras el vencimiento trimestral (3,12 mil M$ por 1%, flip en 7.136) y la liquidez neta sigue entrando (+14.800 millones $ la última semana), un contexto técnico que debería amortiguar caídas y sostener el fuerte momentum de los tres últimos cierres (+1,45% el viernes). El tono hawkish de Warsh (99,0% de probabilidad de subida el 27 de enero) y la fricción con Trump sobre la independencia de la Fed son el principal lastre, parcialmente compensados por Bessent defendiendo la hegemonía del dólar; la escalada récord de Irán en el estrecho de Ormuz es el riesgo geopolítico de fondo a vigilar. Sin publicaciones nuevas ni movimientos de mercado confirmados desde el cierre del viernes: aún no hay apertura en EE. UU.",
-        "score": 58,
+        "narrativa": "El calendario de la semana mantiene un fuerte sesgo hacia un dólar más débil de lo esperado (balance -73 sobre 100): los datos de EE. UU. de esta semana -confianza del consumidor, PIB final, PCE general y subyacente, ingresos, gasto y pedidos de bienes duraderos- vienen previstos todos por debajo de sus lecturas de octubre/noviembre, con el PCE subyacente y la confianza del consumidor (22 y 23-dic) pesando más por su impacto alto. Kevin Warsh mantiene un tono hawkish (Kalshi: 99,0 % de probabilidad de subida el 27-ene) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$), mientras la gamma se mantiene positiva y reforzada tras el vencimiento trimestral (flip en 7.136, call wall en 7.506). El ajuste político baja a -10 por la escalada sostenida de ataques a petroleros en Ormuz (el ministro saudí de energía descarta nuevas cuotas OPEP+) y porque la tregua comercial China-EE. UU. vence el 10 de enero sin compromiso firme de renovación (Xi Jinping), lo que compensa el mensaje de Bessent a favor del dólar y el fin de los aranceles a India anunciado por Trump.",
+        "score": 56,
         "scoreInicial": 58,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Inicio de semana",
+        "cambio": "51 -> 49 (-2): el call wall ya muy próximo al precio y el aviso de Bowman limitan el recorrido pese al calendario favorable; el ajuste político baja a -10.",
         "expectativa": "El mismo enfriamiento esperado en el PCE y la confianza del consumidor ofrece un apoyo indirecto al Nasdaq, aunque el call wall ya muy próximo al precio y el aviso de Bowman sobre los centros de datos de IA limitan el recorrido. La gamma reforzada tras el vencimiento ayuda a contener la volatilidad de cara al lunes.",
         "id": "NQ",
-        "narrativa": "El calendario también apunta a un dólar más débil de lo esperado esta semana (mismo balance -73, peso 0,55), un soporte indirecto para el Nasdaq. El índice cerró la semana pasada con un +1,71% adicional y gamma reforzada (2,59 mil M$ por 1%), pero el call wall en 27.918 queda a menos de un 0,4% del precio de cierre, lo que podría limitar el recorrido alcista de cara al lunes. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA y la resaca de Micron y Nike siguen pesando sobre el sector que más ha subido este año, mientras el tono conciliador de Xi Jinping tras el G20 ofrece cierto contrapeso. Sin novedades confirmadas desde el cierre del viernes.",
-        "score": 51,
+        "narrativa": "El calendario también apoya con un dólar más débil de lo esperado esta semana (balance -73), con el mismo peso en el PCE subyacente y la confianza del consumidor como citas clave. El Nasdaq 100 conserva gamma positiva reforzada tras el vencimiento (flip en 26.471, gex 2,59 mil M$ por 1 %), pero el call wall en 27.918 queda a menos de un 0,4 % del precio, lo que limita el recorrido, agravado por el aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA y la resaca de Micron y Nike. La liquidez de la Fed seguía entrando en la última lectura conocida, un soporte de fondo, mientras el tono hawkish de Warsh y la fricción política (ajuste -10) por Ormuz y la tregua con China pendiente de renovación son el principal lastre.",
+        "score": 49,
         "scoreInicial": 51,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Inicio de semana",
+        "cambio": "36 -> 38 (+2): la escalada sostenida en Ormuz todo el fin de semana refuerza la demanda de refugio y compensa el lastre hawkish de la Fed.",
         "expectativa": "El consenso espera un PCE e ingresos personales más flojos que en octubre, un apoyo de fondo para el oro pese a la caída del viernes por el apetito de riesgo. La escalada en el estrecho de Ormuz mantiene la demanda de refugio como contrapeso.",
         "id": "XAU",
-        "narrativa": "El calendario se inclina hacia un dólar más débil de lo esperado esta semana (peso 0,55), un apoyo de fondo para el oro a través del PCE y la confianza del consumidor, aunque el metal cerró el viernes con una caída del 1,4% lastrado por el fuerte apetito por el riesgo en bolsa y el tono hawkish de Warsh. La escalada récord de ataques de Irán a petroleros en el estrecho de Ormuz mantiene viva la demanda de refugio, mientras Bessent sigue defendiendo la hegemonía del dólar a largo plazo, lo que añade un techo adicional al metal de cara a la semana. Sin precio en vivo confirmado todavía esta madrugada.",
-        "score": 36,
+        "narrativa": "El calendario de EE. UU. se inclina hacia un dólar más débil de lo esperado esta semana (-73), un apoyo de fondo para el oro a través del PCE y la confianza del consumidor, aunque el metal cerró el viernes con una caída del 1,4 % por el fuerte apetito de riesgo en bolsa. El tono hawkish de Warsh (99,0 % de probabilidad de subida en enero) sigue siendo un techo relevante, mientras la escalada de ataques a petroleros en el estrecho de Ormuz, que continuó sin tregua todo el fin de semana (el ministro saudí de energía avisa de que no habrá nuevas cuotas OPEP+ hasta resolver la seguridad), mantiene viva la demanda de refugio. Bessent sigue defendiendo la hegemonía del dólar a largo plazo, lo que añade cierto techo adicional al metal.",
+        "score": 38,
         "scoreInicial": 36,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Inicio de semana",
+        "cambio": "37 -> 39 (+2): el frenazo de las salidas de ETF y el repunte del interés abierto compensan ligeramente el tono hawkish de la Fed.",
         "expectativa": "El calendario apunta a datos algo más débiles que en octubre, lo que restaría presión a la Fed y ofrece un soporte indirecto a bitcoin. El frenazo de las salidas de ETF y el repunte del interés abierto refuerzan el sesgo de partida alcista.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto moderado para bitcoin esta semana (peso 0,55), con la mayoría de los datos apuntando a una desaceleración que, de cumplirse, restaría presión a la Fed. Bitcoin cerró la semana pasada en torno a 45.600 $ (-1,0%), con las salidas de ETF spot frenándose (89 millones $ el jueves) y el interés abierto repuntando con fuerza, el nivel más alto del año, lo que sugiere que el posicionamiento extremadamente bajista podría allanar el terreno para un rebote técnico. El tono hawkish de Warsh y la fricción Trump-Fed sobre la independencia del banco central siguen siendo el principal lastre de fondo. Sin precio en vivo confirmado todavía esta madrugada.",
-        "score": 37,
+        "narrativa": "El calendario ofrece un soporte indirecto moderado para bitcoin esta semana (-73 el balance del dólar), con la mayoría de los datos de EE. UU. apuntando a una desaceleración que restaría presión a la Fed. Bitcoin cotiza en torno a 45.580 $ (entre -1 % y -1,7 % en 24h), con las salidas de ETF spot frenándose (89 millones $ el jueves) y el interés abierto repuntando con fuerza, el nivel más alto del año, lo que sugiere que el posicionamiento extremadamente bajista podría allanar el terreno para un rebote técnico. El tono hawkish de Warsh y la fricción política de fondo (ajuste -10 por Ormuz y la tregua con China) siguen siendo el principal lastre.",
+        "score": 39,
         "scoreInicial": 37,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Inicio de semana",
+        "cambio": "35 -> 36 (+1): sin cambios relevantes; el diferencial de tipos Fed-BCE sigue limitando el recorrido del euro pese al calendario favorable.",
         "expectativa": "El calendario de EE. UU. se inclina hacia un dólar algo más débil de lo esperado, mientras la eurozona no tiene citas de alto o medio impacto hasta después de Navidad. La renuncia anunciada de Lagarde y la falta de compromiso del BCE con una senda de tipos añaden incertidumbre de fondo al euro.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. se inclina hacia un dólar más débil de lo esperado esta semana (peso 0,55), con el balance de la eurozona neutral al no haber citas propias de alto o medio impacto hasta la semana de Navidad (confirmado: sin publicaciones eurozona entre el 22 y el 24 de diciembre). El euro cerró el viernes en torno a 1,0672 $, cediendo las ganancias previas mientras el dólar se mantenía firme pese a su repliegue de los últimos días. La Fed de Warsh sigue más hawkish (99,0% de probabilidad de nueva subida el 27 de enero) que un BCE que, aunque subió tipos el jueves, no se comprometió con una senda concreta y pierde a Lagarde el 7 de febrero de 2027, lo que añade incertidumbre sobre su liderazgo futuro.",
-        "score": 35,
+        "narrativa": "El calendario de EE. UU. se inclina hacia un dólar más débil de lo esperado esta semana (-73), con el balance de la eurozona neutral al no haber citas propias de alto o medio impacto hasta el IPC del 6 de enero de 2027 (confirmado). El euro cotiza en torno a 1,069 $, tras cerrar el viernes en 1,0672 $. La Fed de Warsh sigue más hawkish (99,0 % de probabilidad de subida el 27 de enero) que un BCE que ya subió tipos el jueves sin comprometerse con una senda concreta y que pierde a Lagarde el 7 de febrero de 2027, lo que añade incertidumbre sobre su liderazgo futuro y limita el recorrido alcista del euro.",
+        "score": 36,
         "scoreInicial": 35,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Inicio de semana",
+        "cambio": "47 -> 49 (+2): la escalada de ataques a petroleros en Ormuz continuó sin tregua todo el fin de semana, reforzando el sesgo alcista.",
         "expectativa": "El calendario de EE. UU. es un apoyo menor de fondo (dólar algo más débil de lo esperado), pero el precio sigue dominado por la escalada récord de ataques de Irán a petroleros en el estrecho de Ormuz. La oferta de más crudo de Trump a China es el único contrapeso bajista relevante.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. es favorable de fondo al crudo esta semana (dólar más débil de lo esperado), aunque con un peso medio (0,55) frente al dominio claro de la escalada récord de ataques de Irán a petroleros en el estrecho de Ormuz (al menos ocho en 24 horas el viernes, el máximo desde que empezó la guerra), que es con diferencia el principal motor del precio. El WTI cerró la semana en torno a 81,2 $ (+1,8% en el día). La oferta de Trump de más crudo estadounidense a China, reiterada en el G20, sigue siendo el único contrapeso bajista relevante al introducir más oferta potencial en el mercado. Sin precio en vivo confirmado todavía esta madrugada.",
-        "score": 47,
+        "narrativa": "El balance del calendario de EE. UU. es favorable de fondo al crudo esta semana (dólar más débil de lo esperado, -73), pero con un peso medio (0,55) frente al dominio claro de la escalada de ataques a petroleros en el estrecho de Ormuz, que continuó sin tregua todo el fin de semana (el IRGC reporta nuevos tanqueros incendiados el 19-dic, Irán llegó a declarar un veto temporal de navegación) y es, con diferencia, el principal motor del precio. El WTI cotiza en torno a 81,16 $ en la sesión nocturna, tras cerrar la semana en 81,2 $ (+1,8 %). El ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito, reforzando el sesgo alcista, mientras la oferta de Trump de más crudo a China sigue siendo el único contrapeso bajista relevante.",
+        "score": 49,
         "scoreInicial": 47,
         "sesgo": "alcista"
       }
@@ -1498,7 +1386,7 @@
         "WTI": 36,
         "XAU": 73
       },
-      "actualizado": "2026-12-21T06:25:00.000000Z",
+      "actualizado": "2026-12-21T06:52:00Z",
       "dolar": -73,
       "dolarEsperado": -73,
       "euro": 0
@@ -1701,13 +1589,13 @@
         "previsto": "0,2% m/m / 3,3% a/a (consenso; Wells Fargo apunta a +0,23% m/m, Pantheon a +0,26% m/m)"
       }
     ],
-    "narrativa": "El calendario de la semana se inclina con fuerza hacia un dólar más débil de lo que marcaban los datos de octubre (balance -73 sobre 100), con el PCE subyacente y el PIB final del tercer trimestre como citas clave en una semana de Navidad de mercados cerrados el viernes y liquidez fina, por lo que el peso del calendario se queda en un nivel medio-alto (0,55). Kevin Warsh mantiene un tono duro (Kalshi da un 99,0% de probabilidad de nueva subida el 27 de enero) y la fricción con Trump sobre la independencia de la Fed sigue de fondo, mientras Bessent contrarresta defendiendo la hegemonía del dólar a largo plazo. La gamma del motor se refuerza tras el vencimiento trimestral (SPX en 3,12 mil M$ por 1%, NDX en 2,59), lo que debería contener la volatilidad de cara al lunes, y la liquidez neta de la Fed sigue entrando (+14.800 millones $ la última semana), un contexto de fondo favorable para la renta variable. La escalada récord de ataques de Irán a petroleros en el estrecho de Ormuz es el principal motor ajeno al calendario, claramente alcista para el crudo y un soporte adicional para el oro pese al tono hawkish de la Fed. A primera hora de este lunes no hay todavía ni datos publicados ni movimientos de mercado confirmados desde el cierre del viernes; los motores de tipos, liquidez y opciones del sistema no se han actualizado desde el viernes por la noche, por lo que se mantienen sin cambios.",
+    "narrativa": "El calendario de la semana mantiene un sesgo fuerte hacia un dólar más débil de lo que marcaban los datos de octubre (balance -73 sobre 100), con el PCE subyacente y el PIB final del tercer trimestre como citas clave en una semana de Navidad de mercados cerrados el viernes y liquidez fina, por lo que el peso del calendario se mantiene en un nivel medio-alto (0,55). Kevin Warsh sigue con un tono duro (Kalshi: 99,0 % de probabilidad de nueva subida el 27 de enero) y la fricción con Trump sobre la independencia de la Fed continúa de fondo, mientras Bessent contrarresta defendiendo la hegemonía del dólar a largo plazo. La gamma del motor sigue reforzada tras el vencimiento trimestral (SPX en 3,12 mil M$ por 1 %, NDX en 2,59; el motor no se ha actualizado desde la madrugada del sábado) y la liquidez neta de la Fed seguía entrando en la última lectura conocida (+14.800 millones $). La escalada de ataques a petroleros en el estrecho de Ormuz continuó sin tregua todo el fin de semana (el IRGC reporta nuevos tanqueros incendiados, Irán llegó a declarar un veto temporal de navegación, y el ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad), y la tregua comercial China-EE. UU. vence el 10 de enero sin compromiso firme de renovación por parte de Xi Jinping; ambos factores llevan el ajuste político de -8 a -10. En la madrugada del lunes los futuros ES y NQ cotizan ligeramente al alza (+0,09 % y +0,42 % respectivamente) con baja liquidez de fin de semana.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "El PCE subyacente (medida de inflación preferida de la Fed) y el PIB final del tercer trimestre son los datos clave de la semana, y la mayoría de las previsiones apunta en la misma dirección -desaceleración frente a octubre, en confianza del consumidor, ingresos, pedidos de bienes duraderos y PCE-, pero es semana de Navidad con el viernes cerrado y liquidez muy fina, lo que puede amortiguar la reacción del mercado.",
     "rango": "21 de diciembre a 25 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-21T06:25:00.000000Z"
+    "updatedAt": "2026-12-21T06:52:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-21T06:25:00.000000Z"
+  "updatedAt": "2026-12-21T07:19:00Z"
 }
