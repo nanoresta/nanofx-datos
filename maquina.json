@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18T19:45:45Z",
+  "actualizado": "2026-12-21T07:47:22Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
     "fase": 0.74,
-    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado da un 99 % a otra subida en enero, mientras la economía se frena: empleo -6.000 en noviembre, viviendas iniciadas -7,1 % y el GDPNow del 4T en el 1,5 % (17 dic). Pero las peticiones de subsidio caen a 181.000, así que aún no hay despidos: pasado el techo, sin recesión todavía."
+    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado espera otra subida en enero (84 % en futuros, 99 % en Kalshi), mientras la economía se frena: empleo -6.000 en noviembre, viviendas iniciadas -7,1 % y GDPNow del 4T en el 1,5 % (17 dic). Pero las peticiones de subsidio caen a 181.000, así que aún no hay despidos: pasado el techo, sin recesión todavía."
   },
   "fuentes": [
     {
@@ -12,16 +12,12 @@
       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
     },
     {
-      "nombre": "Trading Economics – Bono 30 años EE. UU. (18 dic)",
+      "nombre": "Trading Economics – Bono 30 años EE. UU. (21 dic)",
       "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
     },
     {
-      "nombre": "Trading Economics – Bono 10 años EE. UU. (18 dic)",
+      "nombre": "Trading Economics – Bono 10 años EE. UU. y futuros de la Fed (21 dic)",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "nombre": "Trading Economics – Dólar y futuros de la Fed (18 dic)",
-      "url": "https://tradingeconomics.com/united-states/currency"
     },
     {
       "nombre": "StockAnalysis – El IPC de noviembre se mantiene en el 3,7 % (10 dic)",
@@ -48,7 +44,7 @@
       "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
-      "nombre": "FRED – Diferencial high yield (15 dic)",
+      "nombre": "FRED – Diferencial high yield (17 dic)",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
@@ -98,9 +94,13 @@
     {
       "nombre": "US News – Confianza de Míchigan final de diciembre (18 dic)",
       "url": "https://www.usnews.com/news/national-news/articles/2026-12-18/mixed-bag-on-consumers-economy-as-2026-comes-to-a-close"
+    },
+    {
+      "nombre": "FXStreet – Semana económica: PIB y PCE (18 dic)",
+      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612181821"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; Goldman le da un 20 % de probabilidad (15 dic). La acercan una Fed que sigue subiendo (99 % de otra subida en enero, Kalshi, 18 dic), la vivienda en caída, el crédito cada vez más caro y un bono a 30 años que pasara del 5,5 % (hoy 5,38 %). La retrasan la productividad fuerte (+4,9 %), las peticiones de subsidio en mínimos de 57 años (181.000) y un consumidor algo más animado (Míchigan 56,4, expectativa de inflación al 3,5 %); las próximas pistas son el PIB y el PCE (23 dic).",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; Goldman le da un 20 % de probabilidad (15 dic). La acercan una Fed que sigue subiendo (84 % de otra subida en enero según los futuros, 21 dic; 99 % en Kalshi), la vivienda en caída, el crédito de IA cada vez más caro y un bono a 30 años que pasara del 5,5 % (hoy 5,38 %). La retrasan la productividad fuerte (+4,9 %), las peticiones de subsidio en mínimos de 57 años (181.000) y el rebote de la bolsa. Próxima pista, el miércoles 23: PIB del 3T (se espera 4,3 %) y PCE (3,6 % general y 3,3 % subyacente).",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1) · deuda de centros de datos de IA 680.000 M$ (Fed, informe de estabilidad nov.)",
@@ -109,7 +109,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: Kalshi 99 % (impl. 4,33 %, 18 dic), futuros ~85 % (Trading Economics, 18 dic)",
+      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: futuros 84 % (Trading Economics, 21 dic), Kalshi 99 % (impl. 4,33 %, 19 dic)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "4,00-4,25 %"
@@ -145,7 +145,7 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "18 dic (Trading Economics) · sin cambios en el día, -3 pb en 1 mes, +56 pb en un año · 10 años 4,99 %",
+      "c": "21 dic (Trading Economics) · +1 pb en el día, +7 pb en 1 mes, +55 pb en un año · 10 años 4,99 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
       "v": "5,38 %"
@@ -155,9 +155,9 @@
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,38 % (18 dic, +56 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,38 % (21 dic, +55 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: la construcción de viviendas cae un 7,1 % en noviembre, la Fed de Filadelfia baja a 2,3 y el empleo cayó en 6.000 puestos, con la Fed todavía subiendo (4,00-4,25 %) y el IPC en el 3,7 %. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años cierra la semana en el 5,38 %. Lo mejor: la productividad (4,9 % anualizado en el 3T), casi no hay despidos y la confianza del consumidor mejora (Míchigan 56,4).",
+  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: el empleo cayó en 6.000 puestos en noviembre, las viviendas iniciadas un 7,1 % y la Fed de Atlanta estima solo un 1,5 % de crecimiento en el 4T, con la Fed todavía subiendo tipos (4,00-4,25 %) y el IPC en el 3,7 %. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años sigue en el 5,38 % (21 dic). Lo mejor: la productividad (4,9 % anualizado en el 3T) y que casi no hay despidos.",
   "palancas": [
     {
       "estado": "rojo",
@@ -168,7 +168,7 @@
     {
       "estado": "amarillo",
       "n": "Reestructurar o impagar deuda",
-      "nota": "Morosidad de los hogares estable (tarjetas 6,87 %, coches 3,02 %, 3T), pero los bonos basura están en 391 pb (15 dic) y un 42 % de los gestores ve la deuda de IA como el origen más probable de una crisis de crédito (BofA, 15 dic); sin impagos grandes aún.",
+      "nota": "Morosidad de los hogares estable (tarjetas 6,87 %, coches 3,02 %, 3T) y los bonos basura mejoran a 371 pb (17 dic), pero un 42 % de los gestores ve la deuda de IA como el origen más probable de una crisis de crédito (BofA, 15 dic); sin impagos grandes aún.",
       "valor": "Leve"
     },
     {
@@ -644,6 +644,11 @@
       "corto": 0.74,
       "largo": 0.76,
       "ts": "2026-12-18T19:45:45Z"
+    },
+    {
+      "corto": 0.74,
+      "largo": 0.76,
+      "ts": "2026-12-21T07:47:22Z"
     }
   ]
 }
