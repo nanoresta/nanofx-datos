@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-21T07:47:22Z",
+  "actualizado": "2026-12-21T19:47:20Z",
   "corto": {
     "etapa": 2,
     "etiqueta": "Calentamiento tardío",
     "fase": 0.74,
-    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado espera otra subida en enero (84 % en futuros, 99 % en Kalshi), mientras la economía se frena: empleo -6.000 en noviembre, viviendas iniciadas -7,1 % y GDPNow del 4T en el 1,5 % (17 dic). Pero las peticiones de subsidio caen a 181.000, así que aún no hay despidos: pasado el techo, sin recesión todavía."
+    "lectura": "La Fed subió al 4,00-4,25 % (9 dic) y el mercado espera otra subida en enero (~85 % en futuros, 99 % en Kalshi), mientras la economía se frena: empleo -6.000 en noviembre, actividad de la Fed de Chicago en -0,15 (por debajo de su media histórica) y GDPNow del 4T en el 1,5 % (17 dic). Pero las peticiones de subsidio caen a 181.000, así que aún no hay despidos: pasado el techo, sin recesión todavía."
   },
   "fuentes": [
     {
@@ -44,7 +44,7 @@
       "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
-      "nombre": "FRED – Diferencial high yield (17 dic)",
+      "nombre": "FRED – Diferencial high yield (18 dic)",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
@@ -98,9 +98,13 @@
     {
       "nombre": "FXStreet – Semana económica: PIB y PCE (18 dic)",
       "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612181821"
+    },
+    {
+      "nombre": "StockAnalysis – Índice de actividad de la Fed de Chicago, nov. (21 dic)",
+      "url": "https://stockanalysis.com/news/chicago-fed-national-activity-index-november-2026/"
     }
   ],
-  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; Goldman le da un 20 % de probabilidad (15 dic). La acercan una Fed que sigue subiendo (84 % de otra subida en enero según los futuros, 21 dic; 99 % en Kalshi), la vivienda en caída, el crédito de IA cada vez más caro y un bono a 30 años que pasara del 5,5 % (hoy 5,38 %). La retrasan la productividad fuerte (+4,9 %), las peticiones de subsidio en mínimos de 57 años (181.000) y el rebote de la bolsa. Próxima pista, el miércoles 23: PIB del 3T (se espera 4,3 %) y PCE (3,6 % general y 3,3 % subyacente).",
+  "hacia": "Lo que viene según el patrón es la desaceleración o recesión en 6-18 meses; Goldman le da un 20 % de probabilidad (15 dic). La acercan una Fed que sigue subiendo (cerca de un 85 % de otra subida en enero según los futuros, 21 dic; 99 % en Kalshi), la vivienda en caída, el crédito de IA cada vez más caro y un bono a 30 años que pasara del 5,5 % (hoy 5,40 %). La retrasan la productividad fuerte (+4,9 %), las peticiones de subsidio en mínimos de 57 años (181.000) y el rebote de la bolsa. Próxima pista, el miércoles 23: PIB del 3T (se espera 4,3 %) y PCE (3,6 % general y 3,3-3,4 % subyacente).",
   "indicadores": [
     {
       "c": "2T 2026 · Fed (Z.1) · deuda de centros de datos de IA 680.000 M$ (Fed, informe de estabilidad nov.)",
@@ -109,7 +113,7 @@
       "v": "+5,2 % anual"
     },
     {
-      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: futuros 84 % (Trading Economics, 21 dic), Kalshi 99 % (impl. 4,33 %, 19 dic)",
+      "c": "subida de 25 pb el 9 dic · dot plot: dos subidas más en 2027 · otra subida el 27 ene: futuros ~85 % (Trading Economics, 21 dic), Kalshi 99 % (impl. 4,33 %, 19 dic)",
       "estado": "rojo",
       "n": "Tipos de la Fed",
       "v": "4,00-4,25 %"
@@ -127,7 +131,7 @@
       "v": "-6.000 · paro 4,0 %"
     },
     {
-      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · GDPNow 4T 1,5 % (17 dic) · PMI compuesto 51,3 en dic. · Fed de Filadelfia 2,3 (antes 6,3) · 3.ª estimación el 23 dic · Míchigan final dic. 56,4 (18 dic)",
+      "c": "3T 2026 · 2.ª estimación (BEA, 25 nov) · GDPNow 4T 1,5 % (17 dic) · índice de actividad de la Fed de Chicago -0,15 en nov. (21 dic; antes 0,00) · PMI compuesto 51,3 en dic. · Fed de Filadelfia 2,3 (antes 6,3) · 3.ª estimación el 23 dic · Míchigan final dic. 56,4 (18 dic)",
       "estado": "amarillo",
       "n": "Crecimiento (PIB real)",
       "v": "+4,3 % anual"
@@ -145,19 +149,19 @@
       "v": "~100 % PIB · 3,4 % PIB"
     },
     {
-      "c": "21 dic (Trading Economics) · +1 pb en el día, +7 pb en 1 mes, +55 pb en un año · 10 años 4,99 %",
+      "c": "21 dic (Trading Economics) · +3 pb en el día, +9 pb en 1 mes, +57 pb en un año · 10 años 5,01 %",
       "estado": "amarillo",
       "n": "Bono a 30 años",
-      "v": "5,38 %"
+      "v": "5,40 %"
     }
   ],
   "largo": {
     "etapa": 2,
     "etiqueta": "Cerca del techo",
     "fase": 0.76,
-    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,38 % (21 dic, +55 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
+    "lectura": "La deuda pública ronda el 100 % del PIB, la negociable sube un 8 % en un año (~32 billones) y los intereses cuestan el 3,4 % del PIB. El bono a 30 años está en el 5,40 % (21 dic, +57 pb en un año): zona en la que los pagos de la deuda crecen más que los ingresos."
   },
-  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: el empleo cayó en 6.000 puestos en noviembre, las viviendas iniciadas un 7,1 % y la Fed de Atlanta estima solo un 1,5 % de crecimiento en el 4T, con la Fed todavía subiendo tipos (4,00-4,25 %) y el IPC en el 3,7 %. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años sigue en el 5,38 % (21 dic). Lo mejor: la productividad (4,9 % anualizado en el 3T) y que casi no hay despidos.",
+  "lectura": "EE. UU. ha pasado el techo del ciclo corto y se frena: el empleo cayó en 6.000 puestos en noviembre, el índice de actividad de la Fed de Chicago bajó a -0,15 (dato de hoy) y la Fed de Atlanta estima solo un 1,5 % de crecimiento en el 4T, con la Fed todavía subiendo tipos (4,00-4,25 %) y el IPC en el 3,7 %. En el ciclo largo seguimos cerca del techo: la deuda crece al 5,2 % anual, más que los salarios (3,0 %), y el bono a 30 años sube al 5,40 % (21 dic). Lo mejor: la productividad (4,9 % anualizado en el 3T) y que casi no hay despidos.",
   "palancas": [
     {
       "estado": "rojo",
@@ -168,7 +172,7 @@
     {
       "estado": "amarillo",
       "n": "Reestructurar o impagar deuda",
-      "nota": "Morosidad de los hogares estable (tarjetas 6,87 %, coches 3,02 %, 3T) y los bonos basura mejoran a 371 pb (17 dic), pero un 42 % de los gestores ve la deuda de IA como el origen más probable de una crisis de crédito (BofA, 15 dic); sin impagos grandes aún.",
+      "nota": "Morosidad de los hogares estable (tarjetas 6,87 %, coches 3,02 %, 3T) y los bonos basura mejoran a 365 pb (18 dic), pero un 42 % de los gestores ve la deuda de IA como el origen más probable de una crisis de crédito (BofA, 15 dic); sin impagos grandes aún.",
       "valor": "Leve"
     },
     {
@@ -649,6 +653,11 @@
       "corto": 0.74,
       "largo": 0.76,
       "ts": "2026-12-21T07:47:22Z"
+    },
+    {
+      "corto": 0.74,
+      "largo": 0.76,
+      "ts": "2026-12-21T19:47:20Z"
     }
   ]
 }
