@@ -582,8 +582,8 @@
   ],
   "indices": [
     {
-      "changeNote": "futuro ES en preapertura de Nueva York (~08:45 ET): +0,57% frente al cierre del viernes (7.301,33), segun el tracker en vivo de WSJ y Reuters (rango de lecturas 0,41%-0,57% segun la fuente y el minuto). Nvidia sube un 2,6-3,1% y el rally de chips se amplia mientras la Camara de Representantes debate nuevas restricciones a la exportacion de chips de IA a China. Niveles de gamma conservados del calculo del viernes 18-dic 21:31 UTC (OI del 16-dic): el motor no se ha actualizado desde la madrugada del sabado 19-dic.",
-      "changePct": 0.57,
+      "changeNote": "mercado ya abierto en Nueva York (10:15 ET / 15:15 Canarias): el S&P 500 amplia la subida hasta aprox. +0,75% sobre el cierre del viernes (7.301,33), con el rally de los chips ampliandose (Nvidia +2,6-3,1%) en el primer dia de la recomposicion anual del Nasdaq 100 (Yahoo Finance/CNBC, apertura).",
+      "changePct": 0.75,
       "claves": [
         "Call wall en 7.506 y put wall en 7.306 (conservados; el motor no se ha actualizado desde el sabado 19-dic).",
         "Gamma flip en 7.136; gamma de fondo en 3,12 mil M$ por 1% (calculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
@@ -814,16 +814,16 @@
       },
       "name": "S&P 500",
       "netGex": "positiva (3,12 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-16)",
-      "precio": 7344,
+      "precio": 7355,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 40,
       "sesgo": "alcista",
-      "spot": 7344
+      "spot": 7355
     },
     {
-      "changeNote": "futuro NQ en preapertura de Nueva York (~08:45 ET): +0,65% frente al cierre del viernes (27.827), segun el tracker en vivo de WSJ ('Nasdaq 100 Up 0,65%, Nvidia 3,1%'). El precio (~28.008) ya supera el call wall conservado del viernes (27.918), aunque ese nivel esta desactualizado desde el sabado y no refleja la gamma de hoy. Hoy entra en vigor la recomposicion anual del Nasdaq 100 (entran Anthropic, GM, Hilton, Kimberly-Clark y Medline; sale CoreWeave, ~12.700 millones $ en compras forzosas).",
-      "changePct": 0.65,
+      "changeNote": "mercado ya abierto en Nueva York (10:15 ET / 15:15 Canarias): el Nasdaq 100 amplia la subida hasta aprox. +0,75% sobre el cierre del viernes (27.827); el Nasdaq Composite sube un 0,8-0,9% en la apertura (Yahoo Finance/CNBC).",
+      "changePct": 0.75,
       "claves": [
         "Call wall en 27.918 (conservado del viernes); el futuro NQ (~28.008) ya cotiza por encima de ese nivel, aunque la gamma no se ha recalculado desde el sabado.",
         "Gamma flip en 26.471; gamma de fondo en 2,59 mil M$ por 1% (calculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
@@ -1042,12 +1042,12 @@
       },
       "name": "Nasdaq 100",
       "netGex": "positiva (2,59 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-16)",
-      "precio": 28008,
+      "precio": 28035,
       "regime": "positiva",
       "regimen": "positiva",
       "score": 23,
       "sesgo": "alcista",
-      "spot": 28008
+      "spot": 28035
     }
   ],
   "liquidez": {
@@ -1189,6 +1189,18 @@
         "NQ": "alcista",
         "SPX": "alcista"
       },
+      "fuente": "Yahoo Finance / CNBC",
+      "impacto": "medio",
+      "resumen": "El S&P 500 sube un 0,7-0,8 % y el Nasdaq Composite un 0,8-0,9 % tras la apertura de Nueva York.",
+      "titular": "Wall Street abre al alza en la primera sesión de la semana corta de Navidad",
+      "ts": "2026-12-21T14:35:00Z",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    },
+    {
+      "activos": {
+        "NQ": "alcista",
+        "SPX": "alcista"
+      },
       "fuente": "WSJ / Reuters / Yahoo Finance",
       "impacto": "medio",
       "resumen": "El repunte de los chips se extiende (Nvidia +2,6-3,1%) mientras la Camara de Representantes debate nuevas restricciones a la exportacion de chips de IA a China.",
@@ -1292,6 +1304,29 @@
     },
     {
       "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "The Company Chronicle",
+      "impacto": "medio",
+      "resumen": "Bitcoin pierde un 4 % en 24 horas hasta unos 45.080 $, con Ether retrocediendo a 1.488 $.",
+      "titular": "Bitcoin cae un 4 % hasta 45.080 $; Ether baja a 1.488 $",
+      "ts": "2026-12-21T08:00:00Z",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    },
+    {
+      "activos": {
+        "EURUSD": "bajista",
+        "XAU": "bajista"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "EUR/USD ronda 1,0680 $, cerca de los mínimos de 21 meses en 1,0663 $, presionado por el repunte del petróleo.",
+      "titular": "El euro roza mínimos de 21 meses por el petróleo al alza y apuestas de Fed más dura",
+      "ts": "2026-12-21T07:32:00Z",
+      "url": "https://www.fxstreet.com/news/euro-struggles-near-21-month-lows-amid-higher-oil-prices-fed-hiking-bets-202612210732"
+    },
+    {
+      "activos": {
         "BTC": "bajista",
         "NQ": "bajista",
         "SPX": "bajista",
@@ -1335,33 +1370,6 @@
       "titular": "Asia cierra con fuerte subida: el Kospi gana un 2,7 % tras la decisión de tipos de China",
       "ts": "2026-12-21T06:30:00Z",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
-    },
-    {
-      "activos": {
-        "BTC": "alcista",
-        "EURUSD": "neutral",
-        "NQ": "neutral",
-        "SPX": "neutral",
-        "WTI": "neutral",
-        "XAU": "neutral"
-      },
-      "fuente": "Sunday Guardian Live",
-      "impacto": "medio",
-      "resumen": "Bitcoin cotiza en torno a 46.010 $ mientras el índice Fear & Greed se mantiene en 14 puntos, en zona de miedo extremo.",
-      "titular": "Bitcoin rebota hacia 46.000 $ pese al miedo extremo del mercado",
-      "ts": "2026-12-21T06:00:00Z",
-      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-21-2026-btc-trades-at-46010-4248-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-339056/"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "Cryptotimes",
-      "impacto": "medio",
-      "resumen": "Los ETF spot de bitcoin suman 902 millones $ en salidas netas en los cinco días hasta el 18 de diciembre, con el índice Fear & Greed en 14 puntos.",
-      "titular": "Los ETF de bitcoin acumulan 902 millones $ en salidas en la última semana",
-      "ts": "2026-12-21T05:00:00Z",
-      "url": "https://www.cryptotimes.io/2026/12/21/bitcoin-price-today-btc-hovers-at-45k-amid-extreme-fear-mixed-etf-flows-and-elevated-india-premium/"
     }
   ],
   "odte": {
@@ -1497,7 +1505,7 @@
       }
     ]
   },
-  "resumen": "Son las 08:45 de la mañana en Nueva York (13:45 UTC) del lunes 21 de diciembre de 2026, en la antesala de la apertura de Wall Street: los futuros ES y NQ amplian las subidas de la preapertura, +0,57% y +0,65% respectivamente sobre el cierre del viernes, con el rally de los chips ampliandose (Nvidia +2,6-3,1%, Micron +1,4%) en el primer dia de la recomposicion anual del Nasdaq 100 (entran Anthropic, GM, Hilton, Kimberly-Clark y Medline; sale CoreWeave). El motor de opciones y de liquidez sigue sin actualizarse desde la madrugada del sabado 19-dic, por lo que la gamma y la liquidez de la Fed se conservan de la ultima lectura valida; el precio del NQ ya supera el call wall conservado del viernes (27.918), un nivel que no refleja la gamma real de hoy. El dolar sigue debil (EUR/USD en torno a 1,071 $) a la espera del PCE subyacente del miercoles. La escalada en el estrecho de Ormuz se agrava: el IRGC eleva a cuatro los petroleros incendiados desde el domingo, lo que mantiene el ajuste politico en -10, mientras China confirma que trabajara en prorrogar la tregua comercial (vence 10-ene) sin que EE. UU. (Jamieson Greer) se comprometa a un plazo largo. El oro ronda 3.675,80 $ (Kitco, referencia del 17-dic, la mas reciente verificable) y bitcoin cae a unos 44.981 $ (-3,1% en 24h), con el indice Fear & Greed en zona de miedo extremo. Sesgo: S&P 500 alcista (40); Nasdaq 100 alcista (23).",
+  "resumen": "Son las 10:15 de la manana en Nueva York (15:15 UTC) del lunes 21 de diciembre de 2026, con Wall Street ya abierta: el S&P 500 y el Nasdaq Composite amplian las subidas de la preapertura hasta un 0,7-0,8% y un 0,8-0,9% respectivamente sobre el cierre del viernes, con el rally de los chips ampliandose (Nvidia +2,6-3,1%, Micron +1,4%) en el primer dia de la recomposicion anual del Nasdaq 100 (entran Anthropic, GM, Hilton, Kimberly-Clark y Medline; sale CoreWeave). El motor de opciones y de liquidez sigue sin actualizarse desde la madrugada del sabado 19-dic, por lo que la gamma y la liquidez de la Fed se conservan de la ultima lectura valida. El dolar se mantiene fuerte pese al breve retroceso de la madrugada: el euro ronda 1,0680 $, cerca de minimos de 21 meses, presionado por el petroleo al alza y las apuestas de una Fed mas dura, a la espera del PCE subyacente del miercoles. La escalada en el estrecho de Ormuz sigue sin tregua (el IRGC mantiene en cuatro los petroleros incendiados desde el domingo), lo que mantiene el ajuste politico en -10, mientras China confirma que trabajara en prorrogar la tregua comercial (vence 10-ene) sin que EE. UU. (Jamieson Greer) se comprometa a un plazo largo. Bitcoin cae un 4% hasta unos 45.080 $, ampliando su desacople del rally bursatil, con el indice Fear & Greed en zona de miedo extremo. Sesgo: S&P 500 alcista (40); Nasdaq 100 alcista (23).",
   "semana": {
     "activos": [
       {
@@ -1775,5 +1783,5 @@
     "updatedAt": "2026-12-21T12:55:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-21T14:20:00Z"
+  "updatedAt": "2026-12-21T15:20:00Z"
 }
