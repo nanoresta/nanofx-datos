@@ -219,9 +219,9 @@
     }
   ],
   "fed": {
-    "actualizado": "2026-12-22T14:52:53Z",
+    "actualizado": "2026-12-22T17:11:22Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado de Kalshi reduce ligeramente la probabilidad de una nueva subida de la Fed el 27 de enero de 2027 al 98,5% (desde el 99,0% previo), con la tasa implícita sin cambios en el 4,33%. No hay reunión en diciembre; marzo de 2027 baja al 98,0% (tasa implícita 4,46%) y abril se mantiene en el 96,5% (4,52%).",
+    "lectura": "El mercado de Kalshi mantiene la probabilidad de una nueva subida de la Fed el 27 de enero de 2027 en el 98,5% (sin cambios), con la tasa implícita en el 4,33%. La reunión de marzo de 2027 recorta ligeramente la probabilidad de subida al 97,5% (desde el 98,0%) y eleva la de mantener al 1,0% (desde 0,5%), con la tasa implícita sin cambios en el 4,46%; abril se mantiene en el 96,5% (4,52%). No hay reunión en diciembre.",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -233,8 +233,8 @@
       {
         "bajar": 1.5,
         "fecha": "2027-03-17",
-        "mantener": 0.5,
-        "subir": 98,
+        "mantener": 1,
+        "subir": 97.5,
         "tasaImplicita": 4.46
       },
       {
@@ -346,204 +346,204 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 10:55 hora de Nueva York / 16:55 Canarias (S&P 500 -0,59%, en torno a 7.306 puntos; mercado de caja abierto desde las 14:30 UTC)",
-      "changePct": -0.59,
+      "changeNote": "en vivo, 12:12 hora de Nueva York / 17:12 Canarias (S&P 500 -0.82%, en torno a 7289 puntos; mercado de caja abierto desde las 14:30 UTC)",
+      "changePct": -0.82,
       "claves": [
-        "Call wall en 7.506 y put wall en 7.306 (conservados; el motor sigue sin convertir el índice SPX en este ciclo, ya cinco días sin una nueva conversión).",
-        "Gamma flip de referencia en 7.136; gamma de fondo ahora en 2,56 mil M$ por 1% (recalculado con OI del 18 de diciembre, antes del 16; antes era 3,12 mil M$).",
-        "Max pain en 7.256 (referencia, sin recalcular); put/call OI sube a 0,94 desde 0,85.",
-        "El S&P 500 ronda los 7.306 puntos a media sesión (-0,59%), justo sobre su put wall, lastrado por el hundimiento de la confianza del consumidor y la caída de los fabricantes de chips."
+        "Call wall ahora en 7.283 y put wall en 7.334 (recalculados al índice); el S&P 500 cotiza entre ambos, en torno a 7.289 puntos.",
+        "Gamma flip en 7.261: el índice sigue en terreno de gamma positiva, aunque la gamma de fondo cae a 1,82 mil M$ por 1% (antes 2,56), con menos amortiguación de los creadores de mercado.",
+        "Max pain en 7.173; put/call OI sube ligeramente a 0,97 (antes 0,94).",
+        "El S&P 500 amplía su caída a un 0,82% hasta 7.289 puntos, lastrado por el desplome de la confianza del consumidor y la presión sobre los fabricantes de chips."
       ],
       "gex": {
-        "callWall": 750,
-        "contratos": 1579,
+        "callWall": 725,
+        "contratos": 1584,
         "escalera": [
           {
-            "gex": 6.3,
+            "gex": -4.1,
+            "strike": 704
+          },
+          {
+            "gex": -478.9,
+            "strike": 705
+          },
+          {
+            "gex": 7.2,
             "strike": 706
           },
           {
-            "gex": -13.4,
+            "gex": -15.9,
             "strike": 707
           },
           {
-            "gex": -6.8,
+            "gex": -5.9,
             "strike": 708
           },
           {
-            "gex": -8,
+            "gex": -8.7,
             "strike": 709
           },
           {
-            "gex": -184.1,
+            "gex": -208.6,
             "strike": 710
           },
           {
-            "gex": 6.6,
+            "gex": 8,
             "strike": 711
           },
           {
-            "gex": -37.9,
+            "gex": -42.9,
             "strike": 712
           },
           {
-            "gex": -16.5,
+            "gex": -16.6,
             "strike": 713
           },
           {
-            "gex": -25.6,
+            "gex": -31.2,
             "strike": 714
           },
           {
-            "gex": -137.1,
+            "gex": -144.2,
             "strike": 715
           },
           {
-            "gex": 0.3,
+            "gex": -2.1,
             "strike": 716
           },
           {
-            "gex": 34,
+            "gex": 40.7,
             "strike": 717
           },
           {
-            "gex": -25.9,
+            "gex": -31.2,
             "strike": 718
           },
           {
-            "gex": 15,
+            "gex": 20.3,
             "strike": 719
           },
           {
-            "gex": -189.9,
+            "gex": -186.6,
             "strike": 720
           },
           {
-            "gex": 153.7,
+            "gex": 178.3,
             "strike": 721
           },
           {
-            "gex": 31.5,
+            "gex": 22.2,
             "strike": 722
           },
           {
-            "gex": -133.1,
+            "gex": -127.8,
             "strike": 723
           },
           {
-            "gex": 42.5,
+            "gex": 47.5,
             "strike": 724
           },
           {
-            "gex": 551.1,
+            "gex": 577.1,
             "strike": 725
           },
           {
-            "gex": 63,
+            "gex": 64.3,
             "strike": 726
           },
           {
-            "gex": 137.3,
+            "gex": 144,
             "strike": 727
           },
           {
-            "gex": 42.9,
+            "gex": 50.4,
             "strike": 728
           },
           {
-            "gex": 86.6,
+            "gex": 83.9,
             "strike": 729
           },
           {
-            "gex": 189.5,
+            "gex": 181,
             "strike": 730
           },
           {
-            "gex": 97.5,
+            "gex": 91.1,
             "strike": 731
           },
           {
-            "gex": 178.4,
+            "gex": 159.3,
             "strike": 732
           },
           {
-            "gex": 252.9,
+            "gex": 220.3,
             "strike": 733
           },
           {
-            "gex": 439.3,
+            "gex": 319.1,
             "strike": 734
           },
           {
-            "gex": 291.9,
+            "gex": 201.8,
             "strike": 735
           },
           {
-            "gex": 84.8,
+            "gex": 72.3,
             "strike": 736
           },
           {
-            "gex": 79.2,
+            "gex": 61.7,
             "strike": 737
           },
           {
-            "gex": 70.9,
+            "gex": 49.2,
             "strike": 738
           },
           {
-            "gex": 60.1,
+            "gex": 47.1,
             "strike": 739
           },
           {
-            "gex": 442.5,
+            "gex": 380.6,
             "strike": 740
           },
           {
-            "gex": 46.1,
+            "gex": 33.5,
             "strike": 741
           },
           {
-            "gex": 116.4,
+            "gex": 111.9,
             "strike": 742
           },
           {
-            "gex": 77.5,
+            "gex": 55.8,
             "strike": 743
           },
           {
-            "gex": 101.1,
+            "gex": 82,
             "strike": 744
           },
           {
-            "gex": 32.8,
+            "gex": 30.3,
             "strike": 745
           },
           {
-            "gex": 28.3,
+            "gex": 21.6,
             "strike": 746
           },
           {
-            "gex": 37.9,
+            "gex": 36.3,
             "strike": 747
-          },
-          {
-            "gex": 36.6,
-            "strike": 748
-          },
-          {
-            "gex": 18.8,
-            "strike": 749
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 723.19,
-        "gexTotal": 2.56,
+        "gammaFlip": 722.81,
+        "gexTotal": 1.82,
         "indice": {
-          "callWall": 7506,
-          "gammaFlip": 7136,
-          "maxPain": 7256,
-          "precio": 7349,
-          "putWall": 7306
+          "callWall": 7283,
+          "gammaFlip": 7261,
+          "maxPain": 7173,
+          "precio": 7289,
+          "putWall": 7334
         },
         "maxPain": 714,
         "odte": {
@@ -553,94 +553,106 @@
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": null,
+            "callWall": 7364,
             "gammaFlip": null,
-            "maxPain": null,
-            "putWall": null
+            "maxPain": 7173,
+            "putWall": 6932
           },
           "maxPain": 714,
-          "pcrOI": 0.6,
+          "pcrOI": 0.63,
           "putWall": 690,
           "vencimiento": "2026-12-22"
         },
         "oiFecha": "2026-12-18",
-        "pcrOI": 0.94,
-        "precio": 727.54,
+        "pcrOI": 0.97,
+        "precio": 725.57,
         "putWall": 730,
-        "ratioFecha": "2026-12-17",
-        "ratioIndice": 10.0082,
+        "ratioFecha": "2026-12-21",
+        "ratioIndice": 10.046,
         "regimen": "positiva",
         "vencimientoCercano": "2026-12-22"
       },
       "id": "SPX",
-      "lectura": "Sesión del martes 22 de diciembre (10:55 ET / 16:55 Canarias): el S&P 500 corta su racha de cuatro sesiones alcistas y cae un 0,59% hasta 7.306 puntos, justo sobre su put wall (7.306) dentro de un régimen de gamma todavía positivo (flip de referencia en 7.136, call wall en 7.506; el motor sigue sin convertir el índice en este ciclo, ya cinco días sin niveles nuevos, aunque hoy sí ha recalculado la gamma en términos de SPY con OI del 18-dic: gamma total 2,56 mil M$ por 1%, antes 3,12; put/call OI 0,94, antes 0,85). El detonante de hoy es la confianza del consumidor del Conference Board, que se hunde a 92,2 en diciembre frente al consenso de 101,5-102,0, con el componente de expectativas (73,8) por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión; a ello se suma la renovada caída de los fabricantes de chips (Nvidia -5%, Micron, AMD) tras la aprobación en la Cámara (331-0) de la ley de controles a China, pendiente de la firma de Trump, con el Ministerio de Comercio chino (MOFCOM) como el personaje que más pesa hoy al advertir represalias. Kevin Warsh mantiene el tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$). El ajuste político se mantiene en -14 por la escalada sin tregua en el estrecho de Ormuz (dos petroleros más alcanzados por minas esta madrugada, además del misil contra la base de Kuwait) y la fricción con China por los chips. El balance del dólar del calendario de la semana, ahora con el dato de confianza ya publicado, se profundiza a -73. Sesgo: neutral (-9).",
+      "lectura": "Sesión del martes 22 de diciembre (12:12 ET / 17:12 Canarias): el S&P 500 amplía su caída al 0,82% hasta 7.289 puntos, dentro de un régimen de gamma todavía positivo pero con la gamma de fondo cayendo a 1,82 mil M$ por 1% (antes 2,56; recalculada con el mismo OI del 18-dic). El call wall baja a 7.283 y el put wall a 7.334 (ambos convertidos al índice), con el gamma flip en 7.261 y el max pain en 7.173; el put/call OI sube a 0,97 (antes 0,94). El detonante sigue siendo el hundimiento de la confianza del consumidor del Conference Board (92,2 en diciembre frente al consenso 101,5-102,0) y la renovada presión sobre los fabricantes de chips (Nvidia, Micron, AMD) tras la ley de controles a China aprobada en la Cámara. Kevin Warsh mantiene el tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero, sin cambios) y el ajuste político se mantiene en -14. Sesgo: neutral (-9).",
       "levels": {
-        "callWall": 7506,
-        "gammaFlip": 7136,
-        "maxPain": 7256,
-        "putWall": 7306
+        "callWall": 7283,
+        "gammaFlip": 7261,
+        "maxPain": 7173,
+        "putWall": 7334
       },
       "name": "S&P 500",
-      "netGex": "positiva (2,56 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-18)",
-      "pcrOI": 0.94,
+      "netGex": "positiva (1.82 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-18)",
+      "pcrOI": 0.97,
       "precio": 7349.16,
       "regime": "positiva",
       "regimen": "positiva",
       "score": -9,
       "sesgo": "neutral",
-      "spot": 7306
+      "spot": 7289
     },
     {
-      "changeNote": "en vivo, 10:55 hora de Nueva York / 16:55 Canarias (Nasdaq 100 -1,64%, en torno a 27.439 puntos; mercado de caja abierto desde las 14:30 UTC)",
-      "changePct": -1.64,
+      "changeNote": "en vivo, 12:12 hora de Nueva York / 17:12 Canarias (Nasdaq 100 -1.96%, en torno a 27351 puntos; mercado de caja abierto desde las 14:30 UTC)",
+      "changePct": -1.96,
       "claves": [
-        "Call wall en 27.570 y put wall en 27.364 (convertidos por el motor); gamma flip en 27.306.",
-        "Gamma de fondo en 0,79 mil M$ por 1% (OI del 18-dic, sin cambios en este ciclo); max pain en 27.529; put/call OI en 1,00.",
-        "El Nasdaq 100 cae un 1,64% hasta unos 27.439 puntos, perdiendo su call wall (27.570) y acercándose al gamma flip (27.306) y al put wall (27.364), lastrado por Nvidia (-5%), Micron y AMD ante la ley de controles a la exportación de chips a China, con China (MOFCOM) como el personaje que más pesa hoy al advertir represalias.",
-        "La confianza del consumidor (92,2, muy por debajo del consenso) refuerza el miedo a una desaceleración y pesa también sobre el sector tecnológico."
+        "Call wall en 27.570 y put wall en 27.364 (sin cambios); gamma flip sube ligeramente a 27.316 (antes 27.306).",
+        "Gamma de fondo se desploma a 0,26 mil M$ por 1% (antes 0,79), con el índice cotizando ya muy cerca de su gamma flip y de su put wall.",
+        "Max pain en 27.529; put/call OI sube a 1,02 (antes 1,00).",
+        "El Nasdaq 100 profundiza su caída a un 1,96% hasta unos 27.351 puntos, lastrado por los fabricantes de chips."
       ],
       "gex": {
         "callWall": 670,
-        "contratos": 1379,
+        "contratos": 1376,
         "escalera": [
           {
-            "gex": -3.8,
+            "gex": -38.4,
+            "strike": 645
+          },
+          {
+            "gex": -4.6,
+            "strike": 646
+          },
+          {
+            "gex": -5.9,
+            "strike": 647
+          },
+          {
+            "gex": -4.7,
             "strike": 648
           },
           {
-            "gex": 1.4,
+            "gex": 1.2,
             "strike": 649
           },
           {
-            "gex": -166.7,
+            "gex": -175.2,
             "strike": 650
           },
           {
-            "gex": -2.8,
+            "gex": -3.7,
             "strike": 651
           },
           {
-            "gex": -0.7,
+            "gex": -0.8,
             "strike": 652
           },
           {
-            "gex": -11.3,
+            "gex": -14.3,
             "strike": 653
           },
           {
-            "gex": -2.7,
+            "gex": -4.3,
             "strike": 654
           },
           {
-            "gex": -64.7,
+            "gex": -78.3,
             "strike": 655
           },
           {
-            "gex": -8.3,
+            "gex": -10.1,
             "strike": 656
           },
           {
-            "gex": -13.4,
+            "gex": -16.4,
             "strike": 657
           },
           {
@@ -648,130 +660,118 @@
             "strike": 658
           },
           {
-            "gex": -8.4,
+            "gex": -11.1,
             "strike": 659
           },
           {
-            "gex": -82.9,
+            "gex": -101.6,
             "strike": 660
           },
           {
-            "gex": 81.3,
+            "gex": 92.1,
             "strike": 661
           },
           {
-            "gex": 25.9,
+            "gex": 29.6,
             "strike": 662
           },
           {
-            "gex": -17.8,
+            "gex": -20.9,
             "strike": 663
           },
           {
-            "gex": -64.1,
+            "gex": -76.5,
             "strike": 664
           },
           {
-            "gex": -248,
+            "gex": -273.4,
             "strike": 665
           },
           {
-            "gex": 11.4,
+            "gex": 12.9,
             "strike": 666
           },
           {
-            "gex": 4.4,
+            "gex": 4.9,
             "strike": 667
           },
           {
-            "gex": 10.1,
+            "gex": 9.6,
             "strike": 668
           },
           {
-            "gex": -5.6,
+            "gex": -5.9,
             "strike": 669
           },
           {
-            "gex": 444.8,
+            "gex": 447.2,
             "strike": 670
           },
           {
-            "gex": 27.1,
+            "gex": 26,
             "strike": 671
           },
           {
-            "gex": 3.9,
+            "gex": 3.8,
             "strike": 672
           },
           {
-            "gex": 10.4,
+            "gex": 9.2,
             "strike": 673
           },
           {
-            "gex": -15.8,
+            "gex": -15.5,
             "strike": 674
           },
           {
-            "gex": 179.1,
+            "gex": 162.1,
             "strike": 675
           },
           {
-            "gex": 40.9,
+            "gex": 30.4,
             "strike": 676
           },
           {
-            "gex": 32,
+            "gex": 30.1,
             "strike": 677
           },
           {
-            "gex": 16.1,
+            "gex": 11.7,
             "strike": 678
           },
           {
-            "gex": 16.8,
+            "gex": 12.3,
             "strike": 679
           },
           {
-            "gex": 403.8,
+            "gex": 348,
             "strike": 680
           },
           {
-            "gex": 68.3,
+            "gex": 45.3,
             "strike": 681
           },
           {
-            "gex": 13.7,
+            "gex": 9.9,
             "strike": 682
           },
           {
-            "gex": 16.1,
+            "gex": 8.8,
             "strike": 683
           },
           {
-            "gex": 10.5,
+            "gex": 8.2,
             "strike": 684
-          },
-          {
-            "gex": 262.4,
-            "strike": 685
-          },
-          {
-            "gex": 9.9,
-            "strike": 686
-          },
-          {
-            "gex": 11.1,
-            "strike": 687
           }
         ],
         "etf": "QQQ",
-        "gammaFlip": 663.58,
-        "gexTotal": 0.79,
+        "gammaFlip": 663.82,
+        "gexTotal": 0.26,
         "indice": {
           "callWall": 27570,
-          "gammaFlip": 27306,
+          "gammaFlip": 27316,
           "maxPain": 27529,
-          "precio": 27470,
+          "precio": 27351,
           "putWall": 27364
         },
         "maxPain": 669,
@@ -788,13 +788,13 @@
             "putWall": 27282
           },
           "maxPain": 669,
-          "pcrOI": 1.38,
+          "pcrOI": 1.41,
           "putWall": 663,
           "vencimiento": "2026-12-22"
         },
         "oiFecha": "2026-12-18",
-        "pcrOI": 1,
-        "precio": 667.56,
+        "pcrOI": 1.02,
+        "precio": 664.69,
         "putWall": 665,
         "ratioFecha": "2026-12-21",
         "ratioIndice": 41.1492,
@@ -802,22 +802,22 @@
         "vencimientoCercano": "2026-12-22"
       },
       "id": "NDX",
-      "lectura": "Sesión del martes 22 de diciembre (10:55 ET / 16:55 Canarias): el Nasdaq 100 profundiza su caída hasta un 1,64% (unos 27.439 puntos), perdiendo terreno frente a su call wall (27.570) y acercándose al gamma flip (27.306) y al put wall (27.364), ambos convertidos al índice con gamma de fondo positiva (0,79 mil M$ por 1%, sin cambios en este ciclo respecto a la hora anterior). El motor mantiene además un 0DTE real para hoy: call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,38). El detonante es doble: la ley de controles a la exportación de chips a China, aprobada en la Cámara (331-0) y pendiente de la firma de Trump, sigue hundiendo a Nvidia (-5%), Micron y AMD -con el Ministerio de Comercio chino (MOFCOM) como el personaje que más pesa hoy al advertir represalias-, y la confianza del consumidor del Conference Board se desploma a 92,2 en diciembre (consenso 101,5-102,0), con el componente de expectativas (73,8) por debajo del umbral de recesión de 80. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue siendo un lastre específico del sector. El ajuste político se mantiene en -14 por la escalada en el estrecho de Ormuz y la fricción con China. Sesgo: bajista (-18).",
+      "lectura": "Sesión del martes 22 de diciembre (12:12 ET / 17:12 Canarias): el Nasdaq 100 profundiza su caída hasta un 1,96% (unos 27.351 puntos), encajonado ya entre su gamma flip (27.316, antes 27.306) y su put wall (27.364), con la gamma de fondo desplomándose a 0,26 mil M$ por 1% (antes 0,79; mismo OI del 18-dic) y el put/call OI subiendo a 1,02 (antes 1,00). El 0DTE de hoy mantiene call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,41, antes 1,38). El detonante sigue siendo la ley de controles a la exportación de chips a China -aprobada en la Cámara y pendiente de la firma de Trump- que mantiene a Nvidia, Micron y AMD bajo presión, agravada por el hundimiento de la confianza del consumidor (92,2 en diciembre). El ajuste político se mantiene en -14. Sesgo: bajista (-18).",
       "levels": {
         "callWall": 27570,
-        "gammaFlip": 27306,
+        "gammaFlip": 27316,
         "maxPain": 27529,
         "putWall": 27364
       },
       "name": "Nasdaq 100",
-      "netGex": "positiva (0,79 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-18)",
-      "pcrOI": 1,
+      "netGex": "positiva (0.26 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-18)",
+      "pcrOI": 1.02,
       "precio": 27897.92,
       "regime": "positiva",
       "regimen": "positiva",
       "score": -18,
       "sesgo": "bajista",
-      "spot": 27439
+      "spot": 27351
     }
   ],
   "liquidez": {
@@ -954,6 +954,29 @@
     "tga": 849.7
   },
   "noticias": [
+    {
+      "activos": {
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
+      "fuente": "Yahoo Finance",
+      "impacto": "alto",
+      "resumen": "El S&P 500 cae a unos 7.289 puntos y el Nasdaq 100 a unos 27.351 por la toma de beneficios en semiconductores y el hundimiento de la confianza del consumidor.",
+      "titular": "Wall Street amplía pérdidas: el S&P 500 cae un 0,82% y el Nasdaq 100 un 1,96% por la presión en chips",
+      "ts": "2026-12-22T17:00:00Z",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    },
+    {
+      "activos": {
+        "BTC": "alcista"
+      },
+      "fuente": "CryptoTimes",
+      "impacto": "medio",
+      "resumen": "Los ETF spot de bitcoin en EE. UU. registraron salidas de unos 217 millones $ el lunes (902 millones $ en la semana) antes de un vencimiento de opciones de 9.900 millones $ el 25 de diciembre.",
+      "titular": "Bitcoin remonta a unos 45.200 $ pese a las salidas de ETF antes del vencimiento de Navidad",
+      "ts": "2026-12-22T16:00:00Z",
+      "url": "https://www.cryptotimes.io/2026/12/22/bitcoin-price-today-btc-holds-45k-ahead-of-9-9b-christmas-options-expiry/"
+    },
     {
       "activos": {
         "NQ": "bajista",
@@ -1108,65 +1131,42 @@
       "titular": "Trump dice que EE. UU. esta a punto de ganar la guerra con Iran y culpa a los democratas por la ley de Defensa",
       "ts": "2026-12-22T01:00:00Z",
       "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "CNBC",
-      "impacto": "medio",
-      "resumen": "El índice avanza un 0,66% hasta 7.349,16 puntos en su cuarta sesión alcista consecutiva, mientras el Nasdaq 100 cierra prácticamente plano (27.897,92).",
-      "titular": "El S&P 500 cierra al alza por cuarta sesión seguida pese al freno del Nasdaq 100",
-      "ts": "2026-12-21T21:00:00Z",
-      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-    },
-    {
-      "activos": {
-        "NQ": "bajista"
-      },
-      "fuente": "CNBC / NBC News",
-      "impacto": "alto",
-      "resumen": "El paquete (ley MATCH, AI Overwatch Act y Chip Security Act) bloquea la venta de equipos de fabricación de chips a países rivales y solo necesita la firma de Trump; China (MOFCOM) lamenta su aprobación y advierte represalias.",
-      "titular": "La Cámara de Representantes aprueba por 331-0 el paquete de controles a chips para China; pasa a Trump",
-      "ts": "2026-12-21T20:00:00Z",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     }
   ],
   "odte": {
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real, recalculado por primera vez en varios días), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado al índice aplicando el último ratio SPY/SPX conocido del motor (10,0082, del 17-dic); el motor aún no ha convertido este dato al índice directamente.",
-        "valor": "7336"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0.63. Ahora convertido directamente al índice por el motor.",
+        "valor": "7364"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado aplicando el ratio SPY/SPX de 10,0082 (17-dic); pendiente de conversión directa del motor.",
-        "valor": "6906"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0.63. Ahora convertido directamente al índice por el motor.",
+        "valor": "6932"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado aplicando el ratio SPY/SPX de 10,0082 (17-dic); pendiente de conversión directa del motor.",
-        "valor": "7146"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0.63. Ahora convertido directamente al índice por el motor.",
+        "valor": "7173"
       },
       {
         "nombre": "Call wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1,38.",
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1.41.",
         "valor": "29422"
       },
       {
         "nombre": "Put wall 0DTE NDX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1,38.",
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1.41.",
         "valor": "27282"
       },
       {
         "nombre": "Max pain 0DTE NDX",
-        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1,38.",
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 1.41.",
         "valor": "27529"
       }
     ],
-    "lectura": "El motor recalcula hoy, por primera vez en varios días, un 0DTE real también para el S&P 500 (vencimiento de hoy, 22 de diciembre): call wall en torno a 7.336, put wall en torno a 6.906 y max pain en torno a 7.146 (put/call OI 0,60, OI del 18-dic), niveles aproximados al índice con el último ratio SPY/SPX conocido (10,0082) porque el motor aún no entrega la conversión directa. Para el Nasdaq 100 se mantiene el 0DTE real de hoy ya convertido por el motor: call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,38, OI del 18-dic)."
+    "lectura": "El motor convierte ya directamente al índice el 0DTE real de hoy (22 de diciembre) para ambos índices: en el S&P 500, call wall en 7.364, put wall en 6.932 y max pain en 7.173 (put/call OI 0,63, OI del 18-dic); en el Nasdaq 100 se mantiene call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,41, antes 1,38)."
   },
   "politica": {
     "actualizado": "2026-12-22T15:50:00Z",
@@ -1266,7 +1266,7 @@
       }
     ]
   },
-  "resumen": "Son las 15:55 UTC del martes 22 de diciembre de 2026 (10:55 ET), en plena sesión de Wall Street: el S&P 500 cae un 0,59% hasta 7.306 puntos, cortando su racha de cuatro sesiones alcistas, y el Nasdaq 100 profundiza hasta un 1,64% hasta 27.439 puntos, lastrado por Nvidia (-5%), Micron y AMD tras la aprobación en la Cámara (331-0) de la ley de controles a la exportación de chips a China, aún pendiente de la firma de Trump. A las 15:00 UTC la confianza del consumidor del Conference Board se ha hundido a 92,2 en diciembre, muy por debajo del consenso (101,5-102,0) y de la revisión de noviembre (102,4, antes 103,3): el componente de expectativas cae a 73,8, por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión, lo que agrava el tono de la sesión. Iran suma esta madrugada un ataque con misiles a la base de Ali Al Salem en Kuwait y, según el IRGC, dos petroleros más alcanzados por minas navales en el estrecho de Ormuz -una semana ya con más de una decena de ataques a buques-; el dólar se mantiene firme (EUR/USD en torno a 1,0685 $) con el bono a 10 años por encima del 5% antes del PCE de mañana. El oro oscila con fuerte volatilidad entre mínimos del día y nuevos máximos por la demanda de refugio; bitcoin sigue débil en torno a 44.800 $ con el índice Fear & Greed en 12 (miedo extremo); el WTI se mantiene firme por la escalada en Ormuz. Sesgo de hoy: S&P 500 neutral (-9); Nasdaq 100 bajista (-18).",
+  "resumen": "Son las 17:15 UTC del martes 22 de diciembre de 2026 (12:15 ET), en plena sesión de Wall Street: el S&P 500 amplía su caída a un 0,82% hasta 7.289 puntos y el Nasdaq 100 profundiza hasta un 1,96% hasta 27.351 puntos, lastrados por Nvidia, Micron y AMD tras la ley de controles a la exportación de chips a China, aún pendiente de la firma de Trump, y por el hundimiento de la confianza del consumidor de diciembre (92,2, muy por debajo del consenso). La gamma de fondo cae con fuerza en ambos índices según el motor de opciones (S&P 500: 1,82 mil M$ por 1%, antes 2,56; Nasdaq 100: 0,26, antes 0,79), señal de menor amortiguación de los creadores de mercado. Bitcoin remonta a unos 45.200 $ pese a las salidas de los ETF, antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre; el dólar se mantiene firme (EUR/USD en 1,069-1,072) con el bono a 10 años por encima del 5% antes del PCE de mañana; el oro cotiza bajo los 3.600 $ y el WTI firme por la escalada en el estrecho de Ormuz. Sesgo de hoy: S&P 500 neutral (-9); Nasdaq 100 bajista (-18).",
   "semana": {
     "activos": [
       {
@@ -1547,5 +1547,5 @@
     "updatedAt": "2026-12-22T15:55:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-22T16:17:00Z"
+  "updatedAt": "2026-12-22T17:20:00Z"
 }
