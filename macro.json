@@ -10,22 +10,22 @@
       "fecha": "2026-12-21",
       "horaUtc": "13:30",
       "impacto": "bajo",
-      "nota": "Publicado el 21-dic: cae a -0,15 en noviembre desde una revisión al alza de octubre (0,00); media de tres meses en -0,05, mínimo desde enero. Confirmado por Trading Economics y mlq.ai.",
+      "nota": "Publicado el 21-dic: cae a -0,15 en noviembre desde una revisión al alza de octubre (0,00); media de tres meses en -0,05, mínimo desde enero.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
     },
     {
-      "actual": null,
-      "actualNum": null,
-      "anterior": "103,3 (noviembre)",
-      "anteriorNum": 103.3,
+      "actual": "92,2 (diciembre)",
+      "actualNum": 92.2,
+      "anterior": "102,4 (noviembre, revisado a la baja desde 103,3)",
+      "anteriorNum": 102.4,
       "divisaSiSube": "+",
       "evento": "Confianza del consumidor del Conference Board (diciembre)",
       "fecha": "2026-12-22",
       "horaUtc": "15:00",
       "impacto": "alto",
-      "nota": "Único dato relevante de EE. UU. esa jornada, semana navideña con calendario reducido. Consenso entre 101,5 y 102,0 según la fuente.",
+      "nota": "Fuerte sorpresa a la baja: 92,2 frente al consenso 101,5-102,0 y a la revisión de noviembre (102,4, antes 103,3). El componente de expectativas se hunde a 73,8 (desde 83), por debajo del umbral de 80 que el Conference Board asocia a riesgo de recesión; condiciones actuales bajan a 119,9 desde 131,3. El propio Conference Board lo atribuye a las pérdidas bursátiles recientes, la subida de tipos de la Fed, la inflación persistente y el deterioro del empleo. Confirmado por Reuters/Investing.com, Stockanalysis.com y PIQ Markets.",
       "pais": "EE. UU.",
       "previsto": "101,5 (consenso; rango 101,5-102,0)",
       "previstoNum": 101.5
@@ -183,7 +183,7 @@
       "fecha": "2026-12-30",
       "horaUtc": "14:45",
       "impacto": "medio",
-      "nota": "Corregido: se publica el miércoles 30 de diciembre, no el 31 (confirmado en Investing.com y ForexFactory).",
+      "nota": "Corregido: se publica el miércoles 30 de diciembre, no el 31.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -198,7 +198,7 @@
       "fecha": "2026-12-30",
       "horaUtc": "19:00",
       "impacto": "alto",
-      "nota": "Publicación programada tres semanas después de la reunión de diciembre (confirmado en el calendario de la Reserva Federal).",
+      "nota": "Publicación programada tres semanas después de la reunión de diciembre.",
       "pais": "EE. UU.",
       "previsto": "sin consenso confirmado",
       "previstoNum": null
@@ -221,7 +221,7 @@
   "fed": {
     "actualizado": "2026-12-22T14:52:53Z",
     "fuente": "Kalshi, mercado de predicción en vivo (contratos KXFED) · motor de datos",
-    "lectura": "El mercado de Kalshi reduce ligeramente la probabilidad de una nueva subida de la Fed el 27 de enero de 2027 al 98,5% (desde el 99,0% del sábado 19-dic), con la tasa implícita sin cambios en el 4,33%. No hay reunión en diciembre; marzo de 2027 baja al 98,0% (tasa implícita 4,46%, antes 98,5%/4,48%) y abril se mantiene en el 96,5% (4,52%).",
+    "lectura": "El mercado de Kalshi reduce ligeramente la probabilidad de una nueva subida de la Fed el 27 de enero de 2027 al 98,5% (desde el 99,0% previo), con la tasa implícita sin cambios en el 4,33%. No hay reunión en diciembre; marzo de 2027 baja al 98,0% (tasa implícita 4,46%) y abril se mantiene en el 96,5% (4,52%).",
     "reuniones": [
       {
         "bajar": 0.5,
@@ -248,24 +248,36 @@
   },
   "fuentes": [
     {
+      "nombre": "Investing.com / Reuters · US consumer confidence falls in December amid stock market selloff",
+      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+    },
+    {
+      "nombre": "Stockanalysis.com · Conference Board consumer confidence index falls from 102.4 to 92.2 in December",
+      "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+    },
+    {
+      "nombre": "PIQ Markets · US consumer confidence falls to 92.2 in December, missing forecasts",
+      "url": "https://piqmarkets.com/story/us-consumer-confidence-falls-to-92-2-in-december-missing-forecasts"
+    },
+    {
+      "nombre": "Advisor Perspectives · Consumer Confidence Drops Sharply in December",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+    },
+    {
+      "nombre": "The Company Chronicle · Consumer confidence sinks 10.2 points to 92.2 as Americans sour on jobs",
+      "url": "https://thecompanychronicle.com/story/consumer-confidence-92-2-december-2026-jobs-vacation-plans-drop"
+    },
+    {
+      "nombre": "investingLive · Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+      "url": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/"
+    },
+    {
       "nombre": "Euronews · ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
       "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
     },
     {
       "nombre": "Bloomberg · Stock Market Today: Dow, S&P Live Updates for December 16",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates"
-    },
-    {
-      "nombre": "24/7 Wall St. · The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak",
-      "url": "https://247wallst.com/investing/2026/12/18/the-sp-500-is-2-away-from-snapping-its-monthly-losing-streak"
-    },
-    {
-      "nombre": "Benzinga · Stock Market Today: Dow, S&P 500 futures rise as Trump mulls sending American crude to China",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
-    },
-    {
-      "nombre": "Mitrade · Bitcoin vs Gold Forecast: BTC and XAU face fresh headwinds amid rising Oil prices",
-      "url": "https://mitrade.com/au/insights/news/live-news/article-5-2315086-20261215"
     },
     {
       "nombre": "CNBC · Fed raises rates, signals two more hikes coming in 2027 despite Trump's protests",
@@ -276,592 +288,256 @@
       "url": "https://finance.yahoo.com/video/warsh-the-committee-will-deliver-price-stability-as-fed-hikes-rate-200200377.html"
     },
     {
-      "nombre": "Breitbart · Exclusive: Bessent Touts Trump's Four-Pronged Economic Strategy",
-      "url": "https://www.breitbart.com/politics/2026/12/10/exclusive-bessent-touts-great-momentum-in-trumps-four-legged-economic-approach/"
-    },
-    {
-      "nombre": "RFA · Trump offers more US oil to China at G20; Xi warns against protectionism",
-      "url": "https://www.rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/"
-    },
-    {
-      "nombre": "Fox News · Trump G20 summit in Miami puts Xi Jinping trade truce talks in focus",
-      "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
-    },
-    {
-      "nombre": "Investing.com · Economic Week Ahead: PPI, Retail Sales and Global Rate Decisions in Focus",
-      "url": "https://www.investing.com/analysis/economic-week-ahead-ppi-retail-sales-and-global-rate-decisions-in-focus-200693463"
-    },
-    {
-      "nombre": "HUD · HUD and Census Bureau Report New Residential Sales in October 2026",
-      "url": "https://www.hud.gov/news/hud-no-26-098"
-    },
-    {
-      "nombre": "CNBC/Reuters · Nvidia suspende el envío a China de chips de IA que cumplen las normas de exportación de EE. UU.",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
-    },
-    {
-      "nombre": "Reuters/Investing.com · Trump to host Xi for dinner at end of G20 summit in Miami",
-      "url": "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603"
-    },
-    {
-      "nombre": "SCMP · With AI on the table, Trump and Xi sit down for private dinner as G20 ends",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
-    },
-    {
-      "nombre": "Fox News · Trump touts $625B in 'investments and purchases,' hosts Xi Jinping as G20 summit wraps in Miami",
-      "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
-    },
-    {
-      "nombre": "TMGM · WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers lower prices",
-      "url": "https://tmgm.com/eng/analysis/market-news/article/wti-rises-above-7600-as-strait-of-hormuz-flows-improve-gulf-producers-cut-prices-202612160412"
-    },
-    {
-      "nombre": "Stockanalysis.com / Census Bureau · US retail sales unchanged in November",
-      "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
-    },
-    {
-      "nombre": "Kitco · Fed Chair Warsh: 'Behind the curve? That's not our judgment — we consider the economy strong'",
-      "url": "https://www.kitco.com/news/article/2026-12-09/behind-curve-thats-not-our-judgment-we-consider-economy-strong-fed-chair"
-    },
-    {
-      "nombre": "ChainCatcher · Bitcoin falls below $45,000 with fear and greed index at extreme fear",
-      "url": "https://www.chaincatcher.com/en/article/2313312"
-    },
-    {
-      "nombre": "NAHB · Housing Market in Deep Freeze as 2027 Approaches",
-      "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
-    },
-    {
-      "nombre": "FinScans · Eurozone Composite PMI Slips to 51.3 in December as Growth Slows",
-      "url": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
-    },
-    {
-      "nombre": "ActionForex · US Retail Sales Flat in November, but Ex-Autos and Gasoline Sales Rise 0.7%",
-      "url": "https://www.actionforex.com/live-comments/664375-us-retail-sales-flat-in-november-but-ex-autos-and-gasoline-sales-rise-0-7/"
-    },
-    {
-      "nombre": "Axios · How Fed chairman Warsh is viewing financial risk",
-      "url": "https://www.axios.com/2026/12/10/warsh-fed-rates-ai-cybersecurity-risks"
-    },
-    {
-      "nombre": "Khaleej Times · Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-      "url": "https://www.khaleejtimes.com/business/gold-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets"
-    },
-    {
-      "nombre": "IUX24 · US Treasury Secretary Scott Bessent Predicts Dollar Will Remain Global Reserve Currency for Decades",
-      "url": "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-predicts-dollar-will-remain-global-reserve-currency-for-decades-20261216/"
-    },
-    {
-      "nombre": "CNBC · Oil prices rise as Middle East tanker attacks revive supply concerns",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
-    },
-    {
-      "nombre": "CryptoBriefing · Howard Lutnick faces bipartisan Senate questions over Nvidia chip exports to China",
-      "url": "https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/"
-    },
-    {
-      "nombre": "Al Jazeera · Five oil tankers catch fire in Strait of Hormuz, Iran says",
-      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-    },
-    {
-      "nombre": "FXStreet · European Central Bank set to hike interest rates to 2.75%",
-      "url": "https://www.fxstreet.com/news/european-central-bank-set-to-hike-interest-rates-to-275-202612170800"
-    },
-    {
-      "nombre": "CNBC · Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "url": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
-    },
-    {
-      "nombre": "Washington Times · Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
-      "url": "https://washingtontimes.com/news/2026/dec/17/trump-disappointed-handpicked-fed-chairman-kevin-warsh"
-    },
-    {
-      "nombre": "Bloomberg · Bessent Says Fed Looking Backwards, Markets Are 'Reacting'",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
-    },
-    {
-      "nombre": "FinScans · Treasury Secretary Bessent Affirms USD Reserve Status; DXY Slips to 106.56",
-      "url": "https://finscans.com/news/2026/12/17/treasury-secretary-bessent-affirms-usd-reserve-status-dxy"
-    },
-    {
-      "nombre": "Al Jazeera · Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-    },
-    {
-      "nombre": "Micron Technology · Reports Record Results for the First Quarter of Fiscal 2027",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
-    },
-    {
-      "nombre": "Investing.com · Micron shares slip 5% despite record quarter, strong outlook",
-      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
-    },
-    {
-      "nombre": "CNBC · Nasdaq-100 futures slide, dragged lower by Micron's post-earnings slump: Live updates",
-      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
-    },
-    {
-      "nombre": "TMGM · United States Dollar Index eases despite expectations for more Fed tightening next year",
-      "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-states-dollar-index-eases-despite-of-expected-further-fed-tightening-next-year-202612180236"
-    },
-    {
-      "nombre": "ABC News · Coles says 'shop early' for Christmas, US markets soar as Aussie dollar recovers",
-      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
-    },
-    {
-      "nombre": "BEA · Gross Domestic Product, 3rd Quarter 2026 (Second Estimate)",
-      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
-    },
-    {
-      "nombre": "FXStreet · WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop",
-      "url": "https://www.fxstreet.com/news/wti-rises-above-8000-as-iran-steps-up-attacks-on-shipping-crude-oil-inventories-drop-202612180018"
-    },
-    {
       "nombre": "Al Jazeera · US's Bessent says the dollar's reign will endure. Why he's probably right",
       "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
-    },
-    {
-      "nombre": "Investing.com / Reuters · US stock futures dip as chip rally pauses; Micron and Nike slide after results",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-and-nike-slide-after-results-5094715"
-    },
-    {
-      "nombre": "Fortune · Price of bitcoin 12-18-2026",
-      "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
-    },
-    {
-      "nombre": "The Company Chronicle · Before the bell: Nasdaq futures slip 0.6% as Micron falls 5.9% premarket, gold sinks 1.5%",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-18-2026"
-    },
-    {
-      "nombre": "Forth News · Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
-      "url": "https://www.forth.news/articles/Ci7vqG9dxGQLQBecak1A2"
-    },
-    {
-      "nombre": "Reuters / Iran International · Iran struck at least eight oil tankers in 24 hours",
-      "url": "https://www.iranintl.com/en/202612177177"
-    },
-    {
-      "nombre": "CNBC · Iran war: oil prices surge 4% as tanker attacks escalate in Strait of Hormuz",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
-    },
-    {
-      "nombre": "Upstox · Dow, S&P 500, Nasdaq futures hint gap-down open on Dec 18; Micron, SanDisk, SK Hynix ADR others fall in pre-market trade",
-      "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-hint-gap-down-open-on-dec-18-micron-san-disk-sk-hynix-adr-others-fall-in-pre-market-trade/article-205304/"
-    },
-    {
-      "nombre": "NBC News · US-China trade truce talks: Trump-Xi G20 live updates",
-      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
-    },
-    {
-      "nombre": "StockAnalysis.com · Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading",
-      "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
-    },
-    {
-      "nombre": "Yahoo Finance / CNBC · Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-    },
-    {
-      "nombre": "Business Today · 'No more tariffs, $600 billion...': Trump makes sweeping claims on India trade deal",
-      "url": "https://businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18"
-    },
-    {
-      "nombre": "Al Jazeera · Iran live updates: Record wave of tanker attacks hits Hormuz routes",
-      "url": "https://particle.news/story/iran-declares-new-phase-as-record-wave-of-tanker-attacks-hits-hormuz-routes"
-    },
-    {
-      "nombre": "US News · China and US will work to extend trade truce, Chinese ministry says",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
-    },
-    {
-      "nombre": "Upstream Online · Saudi minister: no new OPEC+ quotas until tanker security problems resolved",
-      "url": "https://www.upstreamonline.com/production/saudi-minister-no-new-opec-quotas-until-tanker-security-problems-resolved/2-1-2089289"
-    },
-    {
-      "nombre": "Wikipedia · List of ships attacked during the 2026 Iran war",
-      "url": "https://en.wikipedia.org/wiki/List_of_ships_attacked_during_the_2026_Iran_war"
-    },
-    {
-      "nombre": "globalsecurity.org · Iran War Day 296 update",
-      "url": "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    },
-    {
-      "nombre": "Yahoo Finance / Business Recorder · China hails US ties after G20 talks",
-      "url": "https://www.yahoo.com/news/politics/articles/china-hails-us-ties-g20-110650868.html"
-    },
-    {
-      "nombre": "Investing.com · CB Consumer Confidence (calendario)",
-      "url": "https://www.investing.com/economic-calendar/cb-consumer-confidence-48"
-    },
-    {
-      "nombre": "Longbridge · Week Ahead",
-      "url": "https://longbridge.com/en/news/309305620"
-    },
-    {
-      "nombre": "Investing.com · Core PCE Price Index (calendario)",
-      "url": "https://www.investing.com/economic-calendar/core-pce-price-index-905"
-    },
-    {
-      "nombre": "FXStreet · Economics Week Ahead",
-      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612181821"
-    },
-    {
-      "nombre": "Investing.com · Initial Jobless Claims (calendario)",
-      "url": "https://www.investing.com/economic-calendar/initial-jobless-claims-294"
-    },
-    {
-      "nombre": "Investing.com · New Home Sales (calendario)",
-      "url": "https://www.investing.com/economic-calendar/new-home-sales-222"
-    },
-    {
-      "nombre": "Investing.com · Chicago PMI (calendario)",
-      "url": "https://www.investing.com/economic-calendar/united-states-chicago-purchasing-managers-index-(pmi)-38"
-    },
-    {
-      "nombre": "ForexFactory · US Chicago PMI",
-      "url": "https://www.forexfactory.com/calendar/189-us-chicago-pmi"
-    },
-    {
-      "nombre": "Investing.com · European CPI YoY (calendario)",
-      "url": "https://www.investing.com/economic-calendar/european-consumer-price-index-(cpi)-yoy-68"
-    },
-    {
-      "nombre": "cot-reports.com · Eurozone CPI",
-      "url": "https://cot-reports.com/economic-calendar/eurozone-cpi/"
-    },
-    {
-      "nombre": "Briefing.com · Economic Calendar",
-      "url": "https://www.briefing.com/calendars/economic?Filter=Week3"
-    },
-    {
-      "nombre": "Al Jazeera · Two more ships attacked in Hormuz as Iran remains defiant",
-      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-    },
-    {
-      "nombre": "Kitco · Live gold price (referencia del 17 de diciembre de 2026)",
-      "url": "https://www.kitco.com/price/gold"
-    },
-    {
-      "nombre": "Federal Reserve · Meeting calendars, statements, and minutes (2021-2027)",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "nombre": "Regards of Wall Street · FOMC Minutes December 30, 2026: What Time, and What They Could Say About a January Rate Hike",
-      "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
-    },
-    {
-      "nombre": "babypips · Headline: BOJ hiked 150, Ueda mum on future tightening",
-      "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-    },
-    {
-      "nombre": "Axios · ECB's Lagarde to resign, step down February 7",
-      "url": "https://www.axios.com/2026/10/29/ecb-lagarde-euro"
-    },
-    {
-      "nombre": "US News / Reuters · Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
-      "url": "https://money.usnews.com/investing/news/articles/2026-12-21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes"
-    },
-    {
-      "nombre": "The Company Chronicle · Before the bell: Nasdaq futures rise 0.6% and Nvidia gains 2.6% as the House takes up AI chip curbs",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-21-2026"
-    },
-    {
-      "nombre": "MarketAlleys · US Premarket Brief: Monday, December 21, 2026",
-      "url": "https://www.marketalleys.com/post/marketalleys-premarket-brief-2026-12-21"
-    },
-    {
-      "nombre": "Press TV · Four more tankers ablaze in Strait of Hormuz as Iran warns ships",
-      "url": "https://presstv.co.uk/Detail/2026/12/21/783691/four-more-tankers-ablaze-in-strait-of-hormuz-as-iran-warns-ships"
     },
     {
       "nombre": "SCMP · Beijing confirms further extension of US-China trade truce",
       "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
     },
     {
-      "nombre": "money.usnews.com / Reuters · Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+      "nombre": "Al Jazeera · Two more ships attacked in Hormuz as Iran remains defiant",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+    },
+    {
+      "nombre": "Upstream Online · Saudi minister: no new OPEC+ quotas until tanker security problems resolved",
+      "url": "https://www.upstreamonline.com/production/saudi-minister-no-new-opec-quotas-until-tanker-security-problems-resolved/2-1-2089289"
+    },
+    {
+      "nombre": "CryptoBriefing · Fed's Bowman flags AI data-center financing risk",
+      "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
+    },
+    {
+      "nombre": "Washington Times / US News · Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
       "url": "https://money.usnews.com/investing/news/articles/2026-12-17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt"
     },
     {
-      "nombre": "HNGN / Al Jazeera · Two Ships Hit in Hormuz as Iran Defies U.S. Blockade",
-      "url": "https://www.hngn.com/articles/274190/20261221/two-ships-hit-hormuz-iran-defies-us-blockade.htm"
+      "nombre": "CNBC / NBC News · House approves 331-0 chip export control package for China; heads to Trump",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     },
     {
-      "nombre": "Bloomberg Law · China Pledges to Implement Trade Truce Extension With US",
-      "url": "https://news.bloomberglaw.com/international-trade/china-pledges-to-implement-further-trade-truce-extension-with-us"
-    },
-    {
-      "nombre": "Investing.com · Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
-      "url": "https://investing.com/news/stock-market-news/holidayweek-market-watchlist-pce-thin-liquidity-and-key-sp-500-levels-93CH-5098071"
-    },
-    {
-      "nombre": "Benzinga · Anthropic Sinks in Nasdaq 100 Debut, Yields Top 5%: Stock Market Today",
-      "url": "https://benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
-    },
-    {
-      "nombre": "TheStreet Pro · Stock Market Today: December 21, 2026",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-21"
-    },
-    {
-      "nombre": "Profile News · Gold and Oil Prices Today: Gold Falls, Brent Holds Above $90",
-      "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"
-    },
-    {
-      "nombre": "The Motley Fool · Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
-    },
-    {
-      "nombre": "SCMP · What 2-month trade truce extension between China and US reveals, rifts persist",
-      "url": "https://www.scmp.com/economy/global-economy/article/3368663/what-2-month-trade-truce-extension-between-china-and-us-reveals-rifts-persist"
-    },
-    {
-      "nombre": "Fox Business · Senate passes bipartisan AI chip export controls targeting China, sends package to House",
-      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
-    },
-    {
-      "nombre": "CNBC · Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-    },
-    {
-      "nombre": "CNBC · Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
-    },
-    {
-      "nombre": "Fortune · Current price of gold: December 21, 2026",
-      "url": "https://fortune.com/article/current-price-of-gold-12-21-2026"
-    },
-    {
-      "nombre": "Trading Economics · Chicago Fed National Activity Index",
-      "url": "https://tradingeconomics.com/united-states/chicago-fed-national-activity-index"
-    },
-    {
-      "nombre": "mlq.ai · Chicago Fed activity index falls to -0.15 in November on weaker output",
-      "url": "https://mlq.ai/news/chicago-fed-activity-index-falls-to-015-in-november-on-weaker-output/"
-    },
-    {
-      "nombre": "Invezz · Nasdaq 100 futures plunge 290 points: 5 things to know before Wall Street opens",
-      "url": "https://invezz.com/news/2026/12/22/nasdaq-100-futures-plunge-290-points-5-things-to-know-before-wall-street-opens/"
-    },
-    {
-      "nombre": "The Company Chronicle · Before the bell: Nasdaq futures sink 1.2% and Nvidia drops 5% after Congress passes chip curbs",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026"
-    },
-    {
-      "nombre": "Yahoo Finance · Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html"
-    },
-    {
-      "nombre": "PIQ Markets · Iran's IRGC says two more tankers hit mines in Strait of Hormuz",
-      "url": "https://piqmarkets.com/story/iran-s-irgc-says-two-more-tankers-hit-mines-in-strait-of-hormuz"
-    },
-    {
-      "nombre": "The Cradle · IRGC strikes Patriot system in Kuwait in response to 'failed US aggression' on south Iran",
-      "url": "https://thecradle.co/articles-id/41717"
+      "nombre": "Newsquawk · IRGC says Iran targeted Kuwait base and US Patriot missile sites",
+      "url": "https://www.newsquawk.com/headlines/irgc-says-iran-targeted-kuwait-base-and-us-patriot-missile-sites-after-us-violation-of-iranian-airspace"
     },
     {
       "nombre": "KuCoin · Crypto Daily Market Report, December 22 2026",
       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     },
     {
-      "nombre": "Mitrade · Gold Price Analysis Today: Gold nears $3,600 as yields breach 5%",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3600-yields-breach"
+      "nombre": "Investing.com · Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+      "url": "https://investing.com/news/stock-market-news/holidayweek-market-watchlist-pce-thin-liquidity-and-key-sp-500-levels-93CH-5098071"
+    },
+    {
+      "nombre": "TechFlow Post · US stocks Dec 22: four-day rally, Nasdaq tops 25,000, SOX dips, Anthropic falls 4.2%",
+      "url": "https://www.techflowpost.com/en-US/article/36305/us-stocks-dec-22-four-day-rally-nasdaq-tops-25000-sox-dips-anthropic-falls-4-2"
     },
     {
       "nombre": "Aktiencheck · Euro-Dollar-Kurs heute, 22.12.2026",
       "url": "https://aktiencheck.de/en/artikel/euro-dollar-kurs-heute-22-12-2026"
     },
     {
-      "nombre": "XTB · Economic Calendar: UK GDP Revised Down, US Consumer Confidence Data (22.12.2026)",
-      "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026"
+      "nombre": "Yahoo Finance · Stock Market Today, Dec. 22: Tech Stocks Rise as Nvidia Anchors AI Rebound (titular contradictorio con la apertura a la baja; se prioriza CNBC/Investing.com, más consistentes con el resto de fuentes)",
+      "url": "https://finance.yahoo.com/news/stock-market-today-dec-22-223050501.html"
+    },
+    {
+      "nombre": "Federal Reserve · Meeting calendars, statements, and minutes (2021-2027)",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 09:35 hora de Nueva York / 15:15 Canarias (S&P 500 -0,5%, en torno a 7.312 puntos; mercado de caja ya abierto)",
-      "changePct": -0.5,
+      "changeNote": "en vivo, 10:55 hora de Nueva York / 16:55 Canarias (S&P 500 -0,59%, en torno a 7.306 puntos; mercado de caja abierto desde las 14:30 UTC)",
+      "changePct": -0.59,
       "claves": [
-        "Call wall en 7.506 y put wall en 7.306 (conservados; el motor no se ha actualizado desde el sábado 19-dic, ya más de tres días sin niveles de índice convertidos).",
-        "Gamma flip en 7.136; gamma de fondo en 3,12 mil M$ por 1% (cálculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
-        "Max pain en 7.256; put/call OI en 0,85 (sin cambios).",
-        "El S&P 500 abre a la baja un 0,5% (en torno a 7.312 puntos) en la apertura de Wall Street, por la renovada caída de los fabricantes de chips (Nvidia -5,13%, Micron y AMD en torno a -5%) ante la ley de control de exportación a China pendiente de la firma de Trump; Iran suma esta mañana nuevos ataques con minas navales a dos petroleros en el estrecho de Ormuz, además del misil contra la base de Kuwait de esta madrugada. La confianza del consumidor del Conference Board (consenso 101,5-102,0), prevista a las 15:00 UTC, aún no se ha confirmado."
+        "Call wall en 7.506 y put wall en 7.306 (conservados; el motor sigue sin convertir el índice SPX en este ciclo, ya cinco días sin una nueva conversión).",
+        "Gamma flip de referencia en 7.136; gamma de fondo ahora en 2,56 mil M$ por 1% (recalculado con OI del 18 de diciembre, antes del 16; antes era 3,12 mil M$).",
+        "Max pain en 7.256 (referencia, sin recalcular); put/call OI sube a 0,94 desde 0,85.",
+        "El S&P 500 ronda los 7.306 puntos a media sesión (-0,59%), justo sobre su put wall, lastrado por el hundimiento de la confianza del consumidor y la caída de los fabricantes de chips."
       ],
       "gex": {
         "callWall": 750,
-        "contratos": 1839,
+        "contratos": 1579,
         "escalera": [
           {
-            "gex": 11,
+            "gex": 6.3,
             "strike": 706
           },
           {
-            "gex": 10.4,
+            "gex": -13.4,
             "strike": 707
           },
           {
-            "gex": 37.5,
+            "gex": -6.8,
             "strike": 708
           },
           {
-            "gex": 29.1,
+            "gex": -8,
             "strike": 709
           },
           {
-            "gex": -11.8,
+            "gex": -184.1,
             "strike": 710
           },
           {
-            "gex": 38.5,
+            "gex": 6.6,
             "strike": 711
           },
           {
-            "gex": 28.8,
+            "gex": -37.9,
             "strike": 712
           },
           {
-            "gex": 51.5,
+            "gex": -16.5,
             "strike": 713
           },
           {
-            "gex": 57.3,
+            "gex": -25.6,
             "strike": 714
           },
           {
-            "gex": -2.7,
+            "gex": -137.1,
             "strike": 715
           },
           {
-            "gex": 57.9,
+            "gex": 0.3,
             "strike": 716
           },
           {
-            "gex": 70.1,
+            "gex": 34,
             "strike": 717
           },
           {
-            "gex": 110,
+            "gex": -25.9,
             "strike": 718
           },
           {
-            "gex": 114.9,
+            "gex": 15,
             "strike": 719
           },
           {
-            "gex": 156.1,
+            "gex": -189.9,
             "strike": 720
           },
           {
-            "gex": 142.6,
+            "gex": 153.7,
             "strike": 721
           },
           {
-            "gex": 66.9,
+            "gex": 31.5,
             "strike": 722
           },
           {
-            "gex": -172.6,
+            "gex": -133.1,
             "strike": 723
           },
           {
-            "gex": 62.2,
+            "gex": 42.5,
             "strike": 724
           },
           {
-            "gex": 477.4,
+            "gex": 551.1,
             "strike": 725
           },
           {
-            "gex": 71,
+            "gex": 63,
             "strike": 726
           },
           {
-            "gex": 95,
+            "gex": 137.3,
             "strike": 727
           },
           {
-            "gex": 5.7,
+            "gex": 42.9,
             "strike": 728
           },
           {
-            "gex": 97,
+            "gex": 86.6,
             "strike": 729
           },
           {
-            "gex": 140.9,
+            "gex": 189.5,
             "strike": 730
           },
           {
-            "gex": 47.4,
+            "gex": 97.5,
             "strike": 731
           },
           {
-            "gex": 44.6,
+            "gex": 178.4,
             "strike": 732
           },
           {
-            "gex": 69,
+            "gex": 252.9,
             "strike": 733
           },
           {
-            "gex": 199.1,
+            "gex": 439.3,
             "strike": 734
           },
           {
-            "gex": 75.4,
+            "gex": 291.9,
             "strike": 735
           },
           {
-            "gex": 57.1,
+            "gex": 84.8,
             "strike": 736
           },
           {
-            "gex": 45.4,
+            "gex": 79.2,
             "strike": 737
           },
           {
-            "gex": 25,
+            "gex": 70.9,
             "strike": 738
           },
           {
-            "gex": 26.3,
+            "gex": 60.1,
             "strike": 739
           },
           {
-            "gex": 267.2,
+            "gex": 442.5,
             "strike": 740
           },
           {
-            "gex": 53,
+            "gex": 46.1,
             "strike": 741
           },
           {
-            "gex": 33.6,
+            "gex": 116.4,
             "strike": 742
           },
           {
-            "gex": 27.2,
+            "gex": 77.5,
             "strike": 743
           },
           {
-            "gex": 29.3,
+            "gex": 101.1,
             "strike": 744
           },
           {
-            "gex": 5.4,
+            "gex": 32.8,
             "strike": 745
           },
           {
-            "gex": 11.3,
+            "gex": 28.3,
             "strike": 746
           },
           {
-            "gex": 20.8,
+            "gex": 37.9,
             "strike": 747
           },
           {
-            "gex": 20.8,
+            "gex": 36.6,
             "strike": 748
+          },
+          {
+            "gex": 18.8,
+            "strike": 749
           }
         ],
         "etf": "SPY",
-        "gammaFlip": 713.02,
-        "gexTotal": 3.12,
+        "gammaFlip": 723.19,
+        "gexTotal": 2.56,
         "indice": {
           "callWall": 7506,
           "gammaFlip": 7136,
@@ -869,35 +545,35 @@
           "precio": 7349,
           "putWall": 7306
         },
-        "maxPain": 725,
+        "maxPain": 714,
         "odte": {
           "base": "open interest",
-          "callWall": 750,
-          "esHoy": false,
+          "callWall": 733,
+          "esHoy": true,
           "gammaFlip": null,
           "gexTotal": null,
           "indice": {
-            "callWall": 7506,
+            "callWall": null,
             "gammaFlip": null,
-            "maxPain": 7256,
-            "putWall": 7006
+            "maxPain": null,
+            "putWall": null
           },
-          "maxPain": 725,
-          "pcrOI": 0.93,
-          "putWall": 700,
-          "vencimiento": "2026-12-18"
+          "maxPain": 714,
+          "pcrOI": 0.6,
+          "putWall": 690,
+          "vencimiento": "2026-12-22"
         },
-        "oiFecha": "2026-12-16",
-        "pcrOI": 0.85,
-        "precio": 727.13,
+        "oiFecha": "2026-12-18",
+        "pcrOI": 0.94,
+        "precio": 727.54,
         "putWall": 730,
         "ratioFecha": "2026-12-17",
         "ratioIndice": 10.0082,
         "regimen": "positiva",
-        "vencimientoCercano": "2026-12-18"
+        "vencimientoCercano": "2026-12-22"
       },
       "id": "SPX",
-      "lectura": "Apertura de Wall Street del martes 22 de diciembre (09:35 ET / 15:15 Canarias): tras cerrar el lunes su cuarta sesión alcista consecutiva (+0,66%, 7.349,16), el S&P 500 abre ahora a la baja un 0,5% (en torno a 7.312 puntos), profundizando la caída que ya traían los futuros, lastrado por una nueva caída de Nvidia (-5,13%), Micron y AMD ante el paquete de control de exportación de chips a China, aprobado en la Cámara (331-0) y pendiente de la firma de Trump; el Ministerio de Comercio chino (MOFCOM) sigue siendo quien más pesa hoy sobre el índice al advertir represalias, junto con el tono hawkish de Kevin Warsh, cuya probabilidad de nueva subida el 27 de enero baja ligeramente al 98,5% según Kalshi (desde el 99,0% previo). El motor de opciones de SPX sigue sin convertir los niveles al índice en este ciclo (gamma a nivel SPY: positiva, 2,56 mil M$ por 1%, call wall en 750 $ y put wall en 730 $ sobre SPY); se mantienen como referencia el flip en 7.136 y el call wall en 7.506 de la última conversión válida. La liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$, semana del 9 al 16 de diciembre). El ajuste político se mantiene en -14. A las 15:00 UTC se esperaba la confianza del consumidor del Conference Board (consenso 101,5-102,0), aún sin confirmar su resultado; el balance del dólar del calendario de la semana sigue en -70. Iran suma esta madrugada un ataque con misiles a la base de Ali Al Salem en Kuwait y, según el IRGC, dos petroleros más alcanzados por minas navales en el estrecho de Ormuz, una semana ya con al menos 13 ataques a buques. Sesgo: alcista (18).",
+      "lectura": "Sesión del martes 22 de diciembre (10:55 ET / 16:55 Canarias): el S&P 500 corta su racha de cuatro sesiones alcistas y cae un 0,59% hasta 7.306 puntos, justo sobre su put wall (7.306) dentro de un régimen de gamma todavía positivo (flip de referencia en 7.136, call wall en 7.506; el motor sigue sin convertir el índice en este ciclo, ya cinco días sin niveles nuevos, aunque hoy sí ha recalculado la gamma en términos de SPY con OI del 18-dic: gamma total 2,56 mil M$ por 1%, antes 3,12; put/call OI 0,94, antes 0,85). El detonante de hoy es la confianza del consumidor del Conference Board, que se hunde a 92,2 en diciembre frente al consenso de 101,5-102,0, con el componente de expectativas (73,8) por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión; a ello se suma la renovada caída de los fabricantes de chips (Nvidia -5%, Micron, AMD) tras la aprobación en la Cámara (331-0) de la ley de controles a China, pendiente de la firma de Trump, con el Ministerio de Comercio chino (MOFCOM) como el personaje que más pesa hoy al advertir represalias. Kevin Warsh mantiene el tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$). El ajuste político se mantiene en -14 por la escalada sin tregua en el estrecho de Ormuz (dos petroleros más alcanzados por minas esta madrugada, además del misil contra la base de Kuwait) y la fricción con China por los chips. El balance del dólar del calendario de la semana, ahora con el dato de confianza ya publicado, se profundiza a -73. Sesgo: neutral (-9).",
       "levels": {
         "callWall": 7506,
         "gammaFlip": 7136,
@@ -905,23 +581,23 @@
         "putWall": 7306
       },
       "name": "S&P 500",
-      "netGex": "positiva (3,12 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-16)",
-      "pcrOI": 0.85,
-      "precio": 7349,
+      "netGex": "positiva (2,56 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-18)",
+      "pcrOI": 0.94,
+      "precio": 7349.16,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 18,
-      "sesgo": "alcista",
-      "spot": 7312
+      "score": -9,
+      "sesgo": "neutral",
+      "spot": 7306
     },
     {
-      "changeNote": "en vivo, 09:35 hora de Nueva York / 15:15 Canarias (Nasdaq 100 -1,1%, en torno a 27.533 puntos; mercado de caja ya abierto)",
-      "changePct": -1.1,
+      "changeNote": "en vivo, 10:55 hora de Nueva York / 16:55 Canarias (Nasdaq 100 -1,64%, en torno a 27.439 puntos; mercado de caja abierto desde las 14:30 UTC)",
+      "changePct": -1.64,
       "claves": [
-        "Call wall en 27.570 y put wall en 27.364 (recién convertidos al índice por el motor).",
-        "Gamma flip en 27.306; gamma de fondo en 0,79 mil M$ por 1% (cálculo de las 14:53 UTC de hoy, OI del 18-dic).",
-        "Max pain en 27.529; put/call OI en 1,00 (antes 0,57, ahora equilibrado entre calls y puts).",
-        "El Nasdaq 100 abre a la baja en torno a un 1,1% (unos 27.533 puntos) en la apertura de Wall Street, lastrado por Nvidia (-5,13%), Micron y AMD ante la ley de control de chips a China y la norma en preparación para bloquear el acceso remoto chino a la computación de IA en EE. UU."
+        "Call wall en 27.570 y put wall en 27.364 (convertidos por el motor); gamma flip en 27.306.",
+        "Gamma de fondo en 0,79 mil M$ por 1% (OI del 18-dic, sin cambios en este ciclo); max pain en 27.529; put/call OI en 1,00.",
+        "El Nasdaq 100 cae un 1,64% hasta unos 27.439 puntos, perdiendo su call wall (27.570) y acercándose al gamma flip (27.306) y al put wall (27.364), lastrado por Nvidia (-5%), Micron y AMD ante la ley de controles a la exportación de chips a China, con China (MOFCOM) como el personaje que más pesa hoy al advertir represalias.",
+        "La confianza del consumidor (92,2, muy por debajo del consenso) refuerza el miedo a una desaceleración y pesa también sobre el sector tecnológico."
       ],
       "gex": {
         "callWall": 670,
@@ -1104,6 +780,7 @@
           "callWall": 715,
           "esHoy": true,
           "gammaFlip": null,
+          "gexTotal": null,
           "indice": {
             "callWall": 29422,
             "gammaFlip": null,
@@ -1125,7 +802,7 @@
         "vencimientoCercano": "2026-12-22"
       },
       "id": "NDX",
-      "lectura": "Apertura de Wall Street del martes 22 de diciembre (09:35 ET / 15:15 Canarias): tras cerrar el lunes prácticamente plano (+0,04%, 27.839), el Nasdaq 100 abre ahora a la baja en torno a un 1,1% (unos 27.533 puntos), en línea con lo que ya marcaban los futuros, lastrado por una nueva caída de Nvidia (-5,13%), Micron y AMD por el paquete de control de exportación de chips a China, aprobado en la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) es quien más pesa hoy sobre el índice al advertir represalias, un frente que se agrava con la norma en preparación del Departamento de Comercio para bloquear el acceso remoto chino a la computación de IA alojada en EE. UU. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue pesando como lastre específico del sector. El motor de opciones ya calcula hoy un 0DTE real para el Nasdaq 100 (vencimiento de hoy): call wall en 27.570, put wall en 27.364 y gamma flip en 27.306, con gamma de fondo en 0,79 mil M$ por 1% y un put/call OI de 1,00 (antes 0,57). El ajuste político se mantiene en -14. El calendario de la semana apoya de fondo con un dólar algo menos débil de lo esperado (balance -70), pero el riesgo regulatorio sobre semiconductores sigue limitando el recorrido; la confianza del consumidor (consenso 101,5-102,0), prevista a las 15:00 UTC, aún no se ha confirmado. Esta madrugada Iran atacó la base de Ali Al Salem en Kuwait y, según el IRGC, minó dos petroleros más en el estrecho de Ormuz, sumando riesgo geopolítico de fondo. Sesgo: neutral (-5).",
+      "lectura": "Sesión del martes 22 de diciembre (10:55 ET / 16:55 Canarias): el Nasdaq 100 profundiza su caída hasta un 1,64% (unos 27.439 puntos), perdiendo terreno frente a su call wall (27.570) y acercándose al gamma flip (27.306) y al put wall (27.364), ambos convertidos al índice con gamma de fondo positiva (0,79 mil M$ por 1%, sin cambios en este ciclo respecto a la hora anterior). El motor mantiene además un 0DTE real para hoy: call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,38). El detonante es doble: la ley de controles a la exportación de chips a China, aprobada en la Cámara (331-0) y pendiente de la firma de Trump, sigue hundiendo a Nvidia (-5%), Micron y AMD -con el Ministerio de Comercio chino (MOFCOM) como el personaje que más pesa hoy al advertir represalias-, y la confianza del consumidor del Conference Board se desploma a 92,2 en diciembre (consenso 101,5-102,0), con el componente de expectativas (73,8) por debajo del umbral de recesión de 80. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue siendo un lastre específico del sector. El ajuste político se mantiene en -14 por la escalada en el estrecho de Ormuz y la fricción con China. Sesgo: bajista (-18).",
       "levels": {
         "callWall": 27570,
         "gammaFlip": 27306,
@@ -1135,12 +812,12 @@
       "name": "Nasdaq 100",
       "netGex": "positiva (0,79 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-18)",
       "pcrOI": 1,
-      "precio": 27839,
+      "precio": 27897.92,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": -5,
-      "sesgo": "neutral",
-      "spot": 27533
+      "score": -18,
+      "sesgo": "bajista",
+      "spot": 27439
     }
   ],
   "liquidez": {
@@ -1282,6 +959,32 @@
         "NQ": "bajista",
         "SPX": "bajista"
       },
+      "fuente": "CNBC / Investing.com",
+      "impacto": "alto",
+      "resumen": "A media sesión el S&P 500 cae un 0,59% (en torno a 7.306 puntos) y el Nasdaq 100 un 1,64% (en torno a 27.439), lastrados por los fabricantes de chips y por el hundimiento de la confianza del consumidor de diciembre a 92,2.",
+      "titular": "El Nasdaq 100 profundiza hasta un 1,64% y el S&P 500 corta su racha alcista tras el derrumbe de la confianza del consumidor",
+      "ts": "2026-12-22T15:45:00Z",
+      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+    },
+    {
+      "activos": {
+        "EURUSD": "alcista",
+        "NQ": "bajista",
+        "SPX": "bajista",
+        "XAU": "alcista"
+      },
+      "fuente": "Stockanalysis.com / PIQ Markets / Reuters",
+      "impacto": "alto",
+      "resumen": "El índice del Conference Board cae desde una revisión a la baja de noviembre (102,4, antes 103,3) hasta 92,2, frente a un consenso de 101,5-102,0; el componente de expectativas (73,8) se sitúa por debajo del umbral de 80 que el Conference Board asocia a riesgo de recesión.",
+      "titular": "La confianza del consumidor de EE. UU. se desploma a 92,2 en diciembre, muy por debajo del consenso",
+      "ts": "2026-12-22T15:00:00Z",
+      "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+    },
+    {
+      "activos": {
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
       "fuente": "Yahoo Finance",
       "impacto": "alto",
       "resumen": "El S&P 500 retrocede un 0,5% y el Nasdaq Composite un 1,1% en la apertura (el Dow sube un 0,2%), tras la aprobación en el Congreso de la ley de controles a la exportación de chips a China.",
@@ -1336,17 +1039,6 @@
     },
     {
       "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "Sunday Guardian Live",
-      "impacto": "medio",
-      "resumen": "BTC cotiza cerca de 44.884 $, con el índice Fear & Greed aún en zona de miedo extremo y salidas de ETF.",
-      "titular": "Bitcoin se mantiene bajo presión en torno a 44.800 $",
-      "ts": "2026-12-22T10:00:00Z",
-      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-22-2026-btc-trades-at-4153-lakh-44884-is-bitcoin-heading-for-a-major-price-move-next-check-latest-bitcoin-price-market-trends-more-339477/"
-    },
-    {
-      "activos": {
         "WTI": "alcista",
         "XAU": "alcista"
       },
@@ -1367,17 +1059,6 @@
       "titular": "El oro toca minimos del dia y cae brevemente por debajo de 3.600 $ en la apertura europea",
       "ts": "2026-12-22T08:00:00Z",
       "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---22nd-december-2026"
-    },
-    {
-      "activos": {
-        "BTC": "bajista"
-      },
-      "fuente": "KuCoin / Aktualita",
-      "impacto": "medio",
-      "resumen": "BTC cotiza entre 44.800 y 45.600 $ mientras resurgen los reembolsos en los ETF spot de EE. UU. antes del vencimiento de opciones por 9.900 M$ del 25 de diciembre.",
-      "titular": "Bitcoin se estabiliza cerca de 45.000 $ con renovadas salidas de ETF",
-      "ts": "2026-12-22T07:05:00Z",
-      "url": "https://www.kucoin.com/news/flash/bitcoin-stalls-near-45-500-amid-holiday-trading-and-9-9b-options-expiry"
     },
     {
       "activos": {
@@ -1435,7 +1116,7 @@
       },
       "fuente": "CNBC",
       "impacto": "medio",
-      "resumen": "El índice avanza un 0,66% hasta 7.349,16 puntos en su cuarta sesión alcista consecutiva, mientras el Nasdaq 100 cierra prácticamente plano.",
+      "resumen": "El índice avanza un 0,66% hasta 7.349,16 puntos en su cuarta sesión alcista consecutiva, mientras el Nasdaq 100 cierra prácticamente plano (27.897,92).",
       "titular": "El S&P 500 cierra al alza por cuarta sesión seguida pese al freno del Nasdaq 100",
       "ts": "2026-12-21T21:00:00Z",
       "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
@@ -1456,18 +1137,18 @@
     "datos": [
       {
         "nombre": "Call wall 0DTE SPX",
-        "nota": "Vencimiento del 18 de diciembre (triple witching, ya vencido), base open interest (OI del 16 de diciembre); put/call OI 0,93. El motor no ha recalculado un 0DTE propio desde el sábado (ya más de tres días); se conserva como referencia.",
-        "valor": "7506"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real, recalculado por primera vez en varios días), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado al índice aplicando el último ratio SPY/SPX conocido del motor (10,0082, del 17-dic); el motor aún no ha convertido este dato al índice directamente.",
+        "valor": "7336"
       },
       {
         "nombre": "Put wall 0DTE SPX",
-        "nota": "Vencimiento del 18 de diciembre (triple witching, ya vencido), base open interest (OI del 16 de diciembre); put/call OI 0,93. El motor no ha recalculado un 0DTE propio desde el sábado (ya más de tres días); se conserva como referencia.",
-        "valor": "7006"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado aplicando el ratio SPY/SPX de 10,0082 (17-dic); pendiente de conversión directa del motor.",
+        "valor": "6906"
       },
       {
         "nombre": "Max pain 0DTE SPX",
-        "nota": "Vencimiento del 18 de diciembre (triple witching, ya vencido), base open interest (OI del 16 de diciembre); put/call OI 0,93. El motor no ha recalculado un 0DTE propio desde el sábado (ya más de tres días); se conserva como referencia.",
-        "valor": "7256"
+        "nota": "Vencimiento de hoy, 22 de diciembre (0DTE real), base open interest (OI del 18-dic); put/call OI 0,60. Nivel aproximado aplicando el ratio SPY/SPX de 10,0082 (17-dic); pendiente de conversión directa del motor.",
+        "valor": "7146"
       },
       {
         "nombre": "Call wall 0DTE NDX",
@@ -1485,14 +1166,14 @@
         "valor": "27529"
       }
     ],
-    "lectura": "El motor recalcula hoy un 0DTE real para el Nasdaq 100 (vencimiento de hoy, 22 de diciembre): call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,38, OI del 18-dic). Para el S&P 500 el motor no ha convertido el 0DTE al índice en este ciclo; se mantienen como referencia los valores del vencimiento ya vencido del 18 de diciembre (triple witching): call wall 7.506, put wall 7.006 y max pain 7.256 (put/call OI 0,93)."
+    "lectura": "El motor recalcula hoy, por primera vez en varios días, un 0DTE real también para el S&P 500 (vencimiento de hoy, 22 de diciembre): call wall en torno a 7.336, put wall en torno a 6.906 y max pain en torno a 7.146 (put/call OI 0,60, OI del 18-dic), niveles aproximados al índice con el último ratio SPY/SPX conocido (10,0082) porque el motor aún no entrega la conversión directa. Para el Nasdaq 100 se mantiene el 0DTE real de hoy ya convertido por el motor: call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,38, OI del 18-dic)."
   },
   "politica": {
-    "actualizado": "2026-12-22T13:45:00Z",
+    "actualizado": "2026-12-22T15:50:00Z",
     "ajuste": -14,
     "declaraciones": [
       {
-        "dicho": "Dice que EE. UU. esta a punto de ganar la guerra con Iran; culpa a los democratas por bloquear la ley de Defensa.",
+        "dicho": "Dice que EE. UU. está a punto de ganar la guerra con Iran; culpa a los demócratas por bloquear la ley de Defensa.",
         "efecto": "mixto",
         "fuente": "CNBC",
         "quien": "Trump",
@@ -1533,12 +1214,12 @@
       }
     ],
     "efecto": "mixto",
-    "lectura": "Pre-NY del martes 22 de diciembre (13:45 UTC): el IRGC afirma haber alcanzado con misiles un sistema Patriot en la base de Ali Al Salem (Kuwait) y asegura ademas haber minado otros dos petroleros en el estrecho de Ormuz, en lo que ya es la semana con mas ataques a buques desde que empezo la escalada; Kuwait confirma una respuesta de sus defensas a 'amenazas de drones y misiles' sin senalar al autor. Trump insiste en que EE. UU. esta 'a punto de ganar' la guerra con Iran y culpa a los democratas por el retraso de la ley de Defensa, aunque Rubio no confirma avances hacia una resolucion. El paquete de controles a chips a China (ley MATCH, aprobado 331-0 en la Camara el lunes) sigue pendiente de la firma de Trump, y el Departamento de Comercio prepara ademas una norma para bloquear el acceso remoto chino a la computacion de IA alojada en EE. UU.; el Ministerio de Comercio chino (MOFCOM) mantiene su amenaza de represalias, lo que esta hundiendo de nuevo a Nvidia, Micron y AMD en premercado (en torno a -5%). Kevin Warsh sigue con el tono hawkish de la subida del 9 de diciembre (Kalshi: 99,0% de probabilidad de otra subida el 27 de enero) y Bessent continua defendiendo la hegemonia del dolar a largo plazo. No hay declaraciones nuevas de los tres fijos desde la ultima lectura; el ajuste politico se mantiene en -14.",
+    "lectura": "Sesión del martes 22 de diciembre (15:50 UTC): el IRGC afirma haber alcanzado con misiles un sistema Patriot en la base de Ali Al Salem (Kuwait) y asegura además haber minado otros dos petroleros en el estrecho de Ormuz esta madrugada, en la semana con más ataques a buques desde que empezó la escalada; Kuwait condena la agresión sin atribuirla formalmente. Trump insiste en que EE. UU. está 'a punto de ganar' la guerra con Iran y culpa a los demócratas por el retraso de la ley de Defensa. La ley de controles a la exportación de chips a China (aprobada 331-0 en la Cámara el lunes) sigue pendiente de la firma de Trump, con el Ministerio de Comercio chino (MOFCOM) manteniendo su amenaza de represalias -lo que hoy hunde de nuevo a Nvidia, Micron y AMD en torno a un 5%-. Kevin Warsh sigue con el tono hawkish de la subida del 9 de diciembre (Kalshi: 98,5% de probabilidad de otra subida el 27 de enero) y Bessent continúa defendiendo la hegemonía del dólar a largo plazo. No hay declaraciones nuevas de los tres fijos desde la última lectura; el ajuste político se mantiene en -14.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
         "efecto": "mixto",
-        "postura": "Dice que EE. UU. esta a punto de ganar la guerra con Iran tras el ataque a una base en Kuwait; culpa a los democratas de retrasar la ley de Defensa, que segun el costara vidas.",
+        "postura": "Dice que EE. UU. está a punto de ganar la guerra con Iran tras el ataque a una base en Kuwait; culpa a los demócratas de retrasar la ley de Defensa.",
         "quien": "Trump",
         "ts": "2026-12-22T01:00:00Z",
         "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
@@ -1585,81 +1266,82 @@
       }
     ]
   },
-  "resumen": "Son las 15:15 UTC del martes 22 de diciembre de 2026 (10:15 ET), con Wall Street ya abierto desde las 14:30 UTC: el S&P 500 cae un 0,5% (en torno a 7.312 puntos) y el Nasdaq 100 un 1,1% (en torno a 27.533 puntos), lastrados por una nueva caída de los fabricantes de chips -Nvidia -5,13%, Micron y AMD en torno a -5%- ante la ley de control de exportaciones a China, pendiente de la firma de Trump, y la norma del Departamento de Comercio en preparación para bloquear el acceso remoto chino a la computación de IA en EE. UU. Iran suma esta madrugada un ataque con misiles a la base de Ali Al Salem en Kuwait (sistema Patriot) y, según el IRGC, dos petroleros más alcanzados por minas navales en el estrecho de Ormuz -una semana ya con al menos 13 ataques a buques-; Trump insiste en que EE. UU. está 'a punto de ganar' la guerra con Iran, aunque Rubio no confirma avances. El dólar se mantiene firme cerca de máximos de 21 meses (EUR/USD en torno a 1,0684-1,0690 $) mientras el rendimiento del bono a 10 años vuelve a superar el 5% antes del PCE de EE. UU. del miércoles. El oro ronda mínimos del día, algo por debajo de 3.600 $ la onza; el WTI se mantiene firme por la escalada en Ormuz; y bitcoin recupera algo de terreno hacia 45.200 $ tras tocar mínimos cerca de 44.800 $, con el índice Fear & Greed aún en 12 (miedo extremo). La confianza del consumidor del Conference Board (consenso 101,5-102,0), prevista a las 15:00 UTC, aún no se ha confirmado. El motor actualiza hoy el calendario de la Fed (Kalshi: 98,5% de probabilidad de subida el 27-ene, antes 99,0%) y la liquidez (sin cambios significativos); las opciones de SPX siguen sin convertir al índice en este ciclo, mientras las de NDX sí se han actualizado con un 0DTE real para hoy. Sesgo: S&P 500 alcista (18); Nasdaq 100 neutral (-5).",
+  "resumen": "Son las 15:55 UTC del martes 22 de diciembre de 2026 (10:55 ET), en plena sesión de Wall Street: el S&P 500 cae un 0,59% hasta 7.306 puntos, cortando su racha de cuatro sesiones alcistas, y el Nasdaq 100 profundiza hasta un 1,64% hasta 27.439 puntos, lastrado por Nvidia (-5%), Micron y AMD tras la aprobación en la Cámara (331-0) de la ley de controles a la exportación de chips a China, aún pendiente de la firma de Trump. A las 15:00 UTC la confianza del consumidor del Conference Board se ha hundido a 92,2 en diciembre, muy por debajo del consenso (101,5-102,0) y de la revisión de noviembre (102,4, antes 103,3): el componente de expectativas cae a 73,8, por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión, lo que agrava el tono de la sesión. Iran suma esta madrugada un ataque con misiles a la base de Ali Al Salem en Kuwait y, según el IRGC, dos petroleros más alcanzados por minas navales en el estrecho de Ormuz -una semana ya con más de una decena de ataques a buques-; el dólar se mantiene firme (EUR/USD en torno a 1,0685 $) con el bono a 10 años por encima del 5% antes del PCE de mañana. El oro oscila con fuerte volatilidad entre mínimos del día y nuevos máximos por la demanda de refugio; bitcoin sigue débil en torno a 44.800 $ con el índice Fear & Greed en 12 (miedo extremo); el WTI se mantiene firme por la escalada en Ormuz. Sesgo de hoy: S&P 500 neutral (-9); Nasdaq 100 bajista (-18).",
   "semana": {
     "activos": [
       {
-        "cambio": "55 -> 54 (-1): los futuros del S&P 500 profundizan ligeramente la caída premarket (-0,23% -> -0,34%) por el agravamiento de la venta en chips; sin cambios en gamma, liquidez, tipos o el balance del calendario (-70).",
-        "expectativa": "El PCE subyacente de mañana (consenso interanual revisado a 3,4%) y la confianza del consumidor de hoy (15:00 UTC, consenso 101,5-102,0) son las citas clave; una desaceleración confirmaría el alivio de presión sobre la Fed.",
+        "cambio": "54 -> 45 (-9): la confianza del consumidor se hunde a 92,2 (consenso 101,5-102,0), profundizando el balance del dólar del calendario a -73; el S&P 500 corta su racha alcista y cae un 0,59% en sesión, agravado por la renovada caída de los fabricantes de chips.",
+        "expectativa": "El PCE subyacente de mañana sigue siendo la cita clave que falta; una lectura en línea o floja confirmaría el alivio de presión sobre la Fed que ya apunta el calendario (balance -73).",
         "id": "SPX",
-        "narrativa": "El calendario de la semana mantiene un sesgo hacia un dólar más débil de lo esperado (balance -70 sobre 100), sin cambios desde la última lectura; la confianza del consumidor de hoy y el PCE subyacente de mañana siguen siendo las citas que más pesan. Kevin Warsh mantiene un tono hawkish (Kalshi: 99,0% de probabilidad de subida el 27-ene) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$), mientras la gamma se mantiene positiva y reforzada (flip en 7.136, call wall en 7.506). El ajuste político se mantiene en -14 por el paquete de controles a chips a China -pendiente de la firma de Trump- y la amenaza de represalias de China (MOFCOM), sumado a una escalada sin tregua en Ormuz (dos petroleros más alcanzados por minas esta madrugada) y el ataque a la base de Kuwait. El S&P 500 encadena su cuarta sesión alcista aunque los futuros profundizan hoy la caída hasta un 0,34% por la renovada presión sobre los fabricantes de chips.",
-        "score": 54,
+        "narrativa": "El calendario de la semana profundiza su sesgo hacia un dólar más débil de lo esperado (balance -73 sobre 100, desde -70) tras el fuerte fallo de la confianza del consumidor (92,2 frente a 101,5-102,0); el PCE subyacente de mañana sigue siendo la cita que más pesa. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$), mientras la gamma se mantiene positiva (flip en 7.136, call wall en 7.506, con el índice cotizando hoy justo sobre su put wall en 7.306). El ajuste político se mantiene en -14 por el paquete de controles a chips a China -pendiente de la firma de Trump- y la amenaza de represalias de China (MOFCOM), sumado a una escalada sin tregua en Ormuz. El S&P 500 corta hoy su racha de cuatro sesiones alcistas (-0,59%) por el deterioro brusco de la confianza del consumidor, con el componente de expectativas ya en zona de riesgo de recesión.",
+        "score": 45,
         "scoreInicial": 58,
         "sesgo": "alcista"
       },
       {
-        "cambio": "44 -> 42 (-2): los futuros del Nasdaq 100 amplían la caída premarket (-0,98% -> -1,1/-1,2%) y Nvidia profundiza su retroceso hasta -5,13%; el riesgo regulatorio sobre semiconductores sigue siendo el principal lastre.",
-        "expectativa": "El mismo enfriamiento esperado en el PCE y la confianza del consumidor ofrece un apoyo indirecto, pero el riesgo regulatorio sobre los fabricantes de equipos de semiconductores sigue limitando el recorrido esta semana, agravado por la amenaza de represalias de China.",
+        "cambio": "42 -> 27 (-15): la confianza del consumidor se hunde a 92,2 y el Nasdaq 100 profundiza su caída hasta un 1,64% en sesión, con Nvidia -5% tras la ley de controles a chips a China ya aprobada en la Cámara.",
+        "expectativa": "El riesgo regulatorio sobre semiconductores sigue siendo el principal lastre a corto plazo, mientras el PCE subyacente de mañana ofrece un apoyo indirecto si confirma la desaceleración esperada.",
         "id": "NQ",
-        "narrativa": "El calendario también apoya con un dólar algo menos débil de lo esperado esta semana (balance -70), pero el Nasdaq 100 sigue lastrado por el riesgo regulatorio sobre semiconductores: Nvidia profundiza su caída hasta un 5,13% en premercado, con Micron y AMD también en torno a un 5%, por el avance del paquete de controles a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) advierte represalias. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue siendo un lastre específico del sector. La liquidez de la Fed y la gamma reforzada (flip en 26.471) son un soporte de fondo, mientras el tono hawkish de Warsh y la fricción política (ajuste -14) siguen pesando.",
-        "score": 42,
+        "narrativa": "El calendario también profundiza su apoyo con un dólar más débil de lo esperado (balance -73), pero el Nasdaq 100 sigue lastrado por el riesgo regulatorio sobre semiconductores: Nvidia cae un 5%, con Micron y AMD también a la baja, por el avance del paquete de controles a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) advierte represalias. La confianza del consumidor (92,2, con el componente de expectativas por debajo del umbral de recesión) añade presión adicional sobre el sentimiento tecnológico. La liquidez de la Fed y la gamma reforzada (flip en 27.306, convertido hoy al índice) son un soporte de fondo, mientras el tono hawkish de Warsh y la fricción política (ajuste -14) siguen pesando.",
+        "score": 27,
         "scoreInicial": 51,
         "sesgo": "alcista"
       },
       {
-        "cambio": "35 -> 34 (-1): sin cambios materiales; el oro sigue rondando mínimos del día bajo presión del dólar fuerte y el rendimiento a 10 años por encima del 5%.",
-        "expectativa": "El consenso espera un PCE e ingresos personales más flojos que en octubre, un apoyo de fondo para el oro; la escalada en el estrecho de Ormuz (dos petroleros más minados esta madrugada) mantiene la demanda de refugio como contrapeso a la fortaleza del dólar.",
+        "cambio": "34 -> 51 (+17): la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) y la escalada sin tregua en el estrecho de Ormuz refuerzan la demanda de refugio del oro.",
+        "expectativa": "El PCE e ingresos personales de mañana, si confirman la desaceleración, reforzarían el apoyo de fondo; la escalada en Ormuz (dos petroleros más minados esta madrugada) mantiene viva la demanda de refugio pese al dólar fuerte.",
         "id": "XAU",
-        "narrativa": "El calendario de EE. UU. se inclina hacia un dólar algo menos débil de lo esperado esta semana (-70), un apoyo de fondo moderado para el oro a través del PCE y la confianza del consumidor de hoy. El oro ronda ahora mínimos del día, algo por debajo de 3.600 $ la onza, presionado por el dólar fuerte cerca de máximos de 21 meses y un rendimiento del bono a 10 años que se mantiene por encima del 5%. El tono hawkish de Warsh (99,0% de probabilidad de subida en enero) sigue siendo un techo relevante, mientras la escalada de ataques a petroleros y minas navales en el estrecho de Ormuz mantiene viva la demanda de refugio. Bessent sigue defendiendo la hegemonía del dólar a largo plazo, lo que añade cierto techo adicional al metal.",
-        "score": 34,
+        "narrativa": "El calendario de EE. UU. profundiza su sesgo hacia un dólar más débil de lo esperado esta semana (-73), reforzado por el fuerte fallo de la confianza del consumidor (92,2, con el componente de expectativas ya en zona de riesgo de recesión según el propio Conference Board), lo que activa un apoyo adicional para el oro según la regla de datos muy débiles con miedo a recesión. El oro cotiza con fuerte volatilidad intradía entre mínimos y nuevos máximos, presionado por un dólar que se mantiene firme cerca de máximos de 21 meses y un rendimiento del bono a 10 años por encima del 5%, pero sostenido por la escalada de ataques y minas navales en el estrecho de Ormuz (dos petroleros más esta madrugada, además del misil contra la base de Kuwait) y ahora también por el miedo a una desaceleración del consumo en EE. UU. El tono hawkish de Warsh sigue siendo un techo relevante, mientras Bessent defiende la hegemonía del dólar a largo plazo.",
+        "score": 51,
         "scoreInicial": 36,
         "sesgo": "alcista"
       },
       {
-        "cambio": "32 -> 30 (-2): bitcoin profundiza la caída hasta unos 44.789 $ (-2,3%) con el índice Fear & Greed en 12 (miedo extremo), agravando el desacople con la renta variable.",
-        "expectativa": "El calendario apunta a datos algo más débiles que en octubre, lo que restaría presión a la Fed y ofrece un soporte indirecto a bitcoin, aunque el desacople actual con la renta variable y las salidas de ETF limitan el recorrido a corto plazo.",
+        "cambio": "30 -> 14 (-16): bitcoin sigue débil en torno a 44.800 $ con el índice Fear & Greed en 12 (miedo extremo) y renovadas salidas de ETF; la fuerte caída de la confianza del consumidor (92,2) activa la lectura de 'dato muy débil con miedo a recesión', bajista y no alcista para el activo pese al balance del dólar más débil de lo esperado.",
+        "expectativa": "El vencimiento de opciones de 9.900 M$ del 25 de diciembre y la persistencia del miedo extremo limitan el recorrido a corto plazo pese al apoyo indirecto del calendario.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece un soporte indirecto para bitcoin esta semana (balance del dólar en -70), con la mayoría de los datos de EE. UU. apuntando a una desaceleración que restaría presión a la Fed. Pese a ello, bitcoin profundiza su caída hasta unos 44.789 $ (-2,3%), con el índice Fear & Greed en 12 (miedo extremo) y renovadas salidas de los ETF spot de EE. UU. antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre. El tono hawkish de Warsh y la fricción política de fondo (ajuste -14) siguen siendo el principal lastre.",
-        "score": 30,
+        "narrativa": "El calendario ofrece en teoría un soporte indirecto para bitcoin esta semana (balance del dólar en -73), pero la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) activa la regla de datos muy débiles con miedo a recesión, que en bitcoin pesa como bajista y no como alivio. Bitcoin se mantiene débil en torno a 44.800 $, con el índice Fear & Greed en 12 (miedo extremo) y renovadas salidas de los ETF spot de EE. UU. antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre. El tono hawkish de Warsh y la fricción política de fondo (ajuste -14) siguen siendo el principal lastre.",
+        "score": 14,
         "scoreInicial": 37,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       },
       {
-        "cambio": "34 -> 33 (-1): el euro se mantiene débil en torno a 1,0684-1,0690 $, sin cambios en el balance del calendario (-70); el rendimiento a 10 años de EE. UU. sigue por encima del 5%.",
-        "expectativa": "El calendario de EE. UU. se inclina hacia un dólar algo menos débil de lo esperado, mientras la eurozona no tiene citas de alto o medio impacto hasta la CPI flash del 6 de enero de 2027.",
+        "cambio": "33 -> 36 (+3): el balance del dólar del calendario se profundiza a -73 tras el fuerte fallo de la confianza del consumidor, aunque el euro se mantiene débil en torno a 1,0685 $ con el bono a 10 años de EE. UU. por encima del 5%.",
+        "expectativa": "El PCE subyacente de mañana es la próxima cita clave para el dólar; la eurozona no tiene datos de alto o medio impacto hasta la CPI flash del 6 de enero de 2027.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. se inclina hacia un dólar algo menos débil de lo esperado que los datos previos, mientras la eurozona no tiene citas de alto o medio impacto hasta la CPI flash del 6 de enero de 2027 (PMI manufacturero el 4-ene). El euro se mantiene débil en torno a 1,0684-1,0690 $, por debajo de los 1,0706-1,0709 $ de ayer, mientras el rendimiento del bono a 10 años de EE. UU. sigue por encima del 5% ante la espera del PCE. La Fed de Warsh sigue más hawkish (99,0% de probabilidad de subida el 27 de enero) que un BCE que ya subió tipos el 17-dic sin comprometerse con una senda concreta y que pierde a Lagarde el 7 de febrero de 2027, lo que añade incertidumbre sobre su liderazgo futuro y limita el recorrido alcista del euro.",
-        "score": 33,
+        "narrativa": "El calendario de EE. UU. profundiza su sesgo hacia un dólar más débil de lo esperado (-73, desde -70) tras el fuerte fallo de la confianza del consumidor, mientras la eurozona no tiene citas de alto o medio impacto hasta la CPI flash del 6 de enero de 2027. El euro se mantiene no obstante débil, en torno a 1,0685 $, porque el mercado sigue priorizando el rendimiento del bono a 10 años de EE. UU. por encima del 5% y el tono hawkish de Warsh (98,5% de probabilidad de subida el 27 de enero) frente a un BCE que ya subió tipos el 17-dic sin comprometerse con una senda concreta y que pierde a Lagarde el 7 de febrero de 2027.",
+        "score": 36,
         "scoreInicial": 35,
         "sesgo": "alcista"
       },
       {
-        "cambio": "55 -> 56 (+1): el IRGC denuncia dos petroleros más alcanzados por minas navales esta madrugada en el estrecho de Ormuz, reforzando el sesgo alcista del crudo.",
-        "expectativa": "El calendario de EE. UU. es un apoyo menor de fondo (dólar algo menos débil de lo esperado), pero el precio sigue dominado por la escalada de ataques y minas navales en el estrecho de Ormuz.",
+        "cambio": "56 -> 54 (-2): la escalada en el estrecho de Ormuz se agrava de nuevo (dos petroleros más alcanzados por minas esta madrugada, además del misil contra la base de Kuwait), mientras el balance del dólar del calendario, aunque más débil, pesa poco frente al riesgo geopolítico.",
+        "expectativa": "El PIB del T3 de mañana es un apoyo menor de fondo; el precio sigue dominado por la escalada de ataques y minas navales en el estrecho de Ormuz, ya la semana con más ataques a buques desde que empezó el conflicto.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. es un apoyo menor de fondo al crudo esta semana (dólar algo menos débil de lo esperado, -70), con un peso medio (0,55) frente al dominio claro de la escalada en el estrecho de Ormuz: el IRGC denuncia esta madrugada dos petroleros más alcanzados por minas navales, sumándose a una semana ya con al menos 13 ataques a buques, además del misil lanzado contra la base de Ali Al Salem en Kuwait. El WTI se mantiene en torno a 81-82 $ (futuro de enero), con el Brent por encima de 90 $. El ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito, reforzando el sesgo alcista, mientras la oferta de Trump de más crudo a China sigue siendo el único contrapeso bajista relevante.",
-        "score": 56,
+        "narrativa": "El balance del calendario de EE. UU. es un apoyo menor de fondo al crudo esta semana (dólar más débil de lo esperado, -73), con un peso medio (0,55) frente al dominio claro de la escalada en el estrecho de Ormuz: el IRGC denuncia esta madrugada dos petroleros más alcanzados por minas navales, sumándose a una semana ya con más de una decena de ataques a buques, además del misil lanzado contra la base de Ali Al Salem en Kuwait. El ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito, reforzando el sesgo alcista, mientras la oferta de Trump de más crudo a China sigue siendo el único contrapeso bajista relevante.",
+        "score": 54,
         "scoreInicial": 47,
         "sesgo": "alcista"
       }
     ],
     "calendarioSesgo": {
       "activos": {
-        "BTC": 56,
-        "EURUSD": 70,
-        "NQ": 70,
-        "SPX": 70,
-        "WTI": 35,
-        "XAU": 70
+        "BTC": 58,
+        "EURUSD": 73,
+        "NQ": 73,
+        "SPX": 73,
+        "WTI": 36,
+        "XAU": 73
       },
-      "actualizado": "2026-12-22T13:50:00Z",
-      "dolar": -70,
+      "actualizado": "2026-12-22T15:55:00Z",
+      "dolar": -73,
       "dolarEsperado": -73,
       "euro": 0
     },
     "escenarios": [
       {
-        "anterior": "103,3 (noviembre, máximo desde enero de 2025)",
+        "actual": "92,2 (diciembre)",
+        "anterior": "102,4 (noviembre, revisado a la baja desde 103,3)",
         "casos": [
           {
             "condicion": "Sube o se mantiene por encima de 103",
@@ -1688,22 +1370,24 @@
           {
             "condicion": "Cae con fuerza, por debajo de 97-98",
             "impactos": {
-              "BTC": "alcista",
+              "BTC": "bajista",
               "EURUSD": "alcista",
-              "NQ": "alcista",
-              "SPX": "alcista",
-              "WTI": "alcista",
+              "NQ": "bajista",
+              "SPX": "bajista",
+              "WTI": "bajista",
               "XAU": "alcista"
             },
-            "nota": "Deterioro brusco del ánimo del consumidor: abre la puerta a un tono menos duro de la Fed y favorece a los activos de riesgo y al oro."
+            "nota": "Deterioro brusco del ánimo del consumidor; cumplido (92,2). Con el componente de expectativas ya por debajo del umbral de recesión del Conference Board (80), se activa la regla de 'dato muy débil con miedo a recesión': en vez del alivio habitual para la renta variable, el resultado es bajista para el S&P 500, el Nasdaq 100, bitcoin y el WTI, y alcista solo para el oro (refugio) y, por dólar más débil de lo esperado, para el euro."
           }
         ],
-        "estado": "pendiente",
+        "estado": "publicado",
         "evento": "Confianza del consumidor del Conference Board (diciembre)",
-        "expectativa": "El consenso espera un retroceso moderado desde el máximo de casi un año de noviembre (103,3) hasta 101,5-102,0; se publica hoy a las 15:00 UTC, el único dato de alto impacto de EE. UU. de la jornada.",
+        "expectativa": "El consenso esperaba un retroceso moderado desde noviembre hasta 101,5-102,0; se ha publicado a las 15:00 UTC muy por debajo de esa cifra.",
         "fecha": "2026-12-22",
         "horaUtc": "15:00",
         "impacto": "alto",
+        "lectura": "Se cumple el escenario de caída fuerte (92,2, por debajo de 97-98), pero con un matiz bajista para la renta variable: el componente de expectativas (73,8) cae por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión, por lo que aplica la regla de 'dato muy débil con miedo a recesión' en vez del alivio habitual de un dato flojo. El mercado ya lo refleja: el S&P 500 corta su racha de cuatro sesiones alcistas (-0,59%) y el Nasdaq 100 profundiza su caída (-1,64%), agravada además por la ley de controles a la exportación de chips a China.",
+        "ocurrido": true,
         "pais": "EE. UU.",
         "previsto": "101,5-102,0 (consenso de previsiones semanales)"
       },
@@ -1855,13 +1539,13 @@
         "previsto": "0,2% m/m / 3,4% a/a (consenso; Wells Fargo apunta a +0,23% m/m, Pantheon a +0,26% m/m)"
       }
     ],
-    "narrativa": "El calendario de la semana mantiene un sesgo hacia un dólar más débil de lo que marcaban los datos de octubre/noviembre (balance -70 sobre 100), sin cambios desde la última lectura: el índice de actividad de Chicago ya se publicó ayer (-0,15, débil pero de bajo impacto), y quedan como citas clave la confianza del consumidor de hoy (15:00 UTC, consenso 101,5-102,0) y el PCE subyacente de mañana (consenso interanual elevado por Investing.com a 3,4%), en una semana de Navidad con el viernes de mercados cerrados y liquidez fina; el peso del calendario se mantiene en un nivel medio-alto (0,55). Kevin Warsh sigue con un tono duro (Kalshi: 99,0% de probabilidad de nueva subida el 27 de enero) y la fricción con Trump sobre la independencia de la Fed continúa de fondo, mientras Bessent contrarresta defendiendo la hegemonía del dólar a largo plazo. La gamma del motor sigue reforzada (SPX en 3,12 mil M$ por 1%, NDX en 2,59; el motor no se ha actualizado desde la madrugada del sábado, ya más de tres días) y la liquidez neta de la Fed seguía entrando en la última lectura conocida (+14.800 millones $). La escalada de ataques a petroleros en el estrecho de Ormuz se agrava esta madrugada con dos minas navales más denunciadas por el IRGC, además del misil contra la base de Kuwait, y la tregua comercial China-EE. UU. vence el 10 de enero sin una extensión de plazo confirmada; el paquete de controles a chips a China completó el lunes por la noche el visto bueno de la Cámara (331-0) y pasa ahora a la firma de Trump, con China (MOFCOM) advirtiendo represalias -el ajuste político se mantiene en -14 por esta escalada-.",
+    "narrativa": "La confianza del consumidor del Conference Board se hunde hoy a 92,2 en diciembre, muy por debajo del consenso (101,5-102,0) y de la revisión de noviembre (102,4, antes 103,3), profundizando el balance del dólar del calendario de la semana a -73 (desde -70): el componente de expectativas (73,8) cae por debajo del umbral de 80 que el Conference Board asocia a riesgo de recesión. El PCE subyacente de mañana (consenso interanual 3,4%) y el PIB final del T3 siguen siendo las citas que más pesan en lo que resta de semana, en un tramo navideño de liquidez fina. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$); la gamma del motor se mantiene positiva en ambos índices. La escalada en el estrecho de Ormuz (dos petroleros más minados esta madrugada, además del misil contra la base de Kuwait) y la ley de controles a chips a China -aprobada en la Cámara y pendiente de la firma de Trump, con China (MOFCOM) advirtiendo represalias- mantienen el ajuste político en -14.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "El PCE subyacente (medida de inflación preferida de la Fed) y el PIB final del tercer trimestre son los datos clave de la semana, y la mayoría de las previsiones apunta en la misma dirección -desaceleración mensual frente a octubre, en confianza del consumidor, ingresos, pedidos de bienes duraderos y PCE-, pero es semana de Navidad con el viernes cerrado y liquidez muy fina, lo que puede amortiguar la reacción del mercado.",
     "rango": "21 de diciembre a 25 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-22T13:50:00Z"
+    "updatedAt": "2026-12-22T15:55:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-22T15:17:00.000000Z"
+  "updatedAt": "2026-12-22T16:17:00Z"
 }
