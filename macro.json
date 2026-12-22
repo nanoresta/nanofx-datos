@@ -630,13 +630,13 @@
   ],
   "indices": [
     {
-      "changeNote": "pre-Londres, 09:15 UTC (mercado de caja cerrado; cierre de referencia: 7.349,16, +0,66% del lunes 21-dic)",
-      "changePct": 0.66,
+      "changeNote": "premercado NY, 11:15 Canarias (futuros ES -0,23%; mercado de caja cerrado hasta la apertura de Nueva York, 14:30 UTC)",
+      "changePct": -0.23,
       "claves": [
         "Call wall en 7.506 y put wall en 7.306 (conservados; el motor no se ha actualizado desde el sábado 19-dic, ya 3 días sin niveles de índice convertidos).",
         "Gamma flip en 7.136; gamma de fondo en 3,12 mil M$ por 1% (cálculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
         "Max pain en 7.256; put/call OI en 0,85 (sin cambios).",
-        "El S&P 500 cerró el lunes con su cuarta sesión alcista consecutiva (+0,66%, 7.349,16); sin sesión de caja hasta la apertura de Nueva York de hoy martes."
+        "Futuros del S&P 500 en premercado -0,23% por la caída de los fabricantes de chips ante la ley de control de exportaciones a China."
       ],
       "gex": {
         "callWall": 750,
@@ -807,7 +807,7 @@
             "strike": 746
           },
           {
-            "gex": 21.3,
+            "gex": 20.8,
             "strike": 747
           },
           {
@@ -853,7 +853,7 @@
         "vencimientoCercano": "2026-12-18"
       },
       "id": "SPX",
-      "lectura": "Madrugada del martes 22 de diciembre (pre-Londres, 09:15 UTC), con Wall Street cerrado desde las 21:00 UTC del lunes: el S&P 500 cerró su cuarta sesión alcista consecutiva en 7.349,16 puntos (+0,66%), tras moderar a +0,3% a media sesión por la caída de los fabricantes de equipos de semiconductores (KLA, Applied Materials, Lam Research, en torno a -5%) ante el paquete de controles a la exportación de chips a China, que el lunes por la noche completó también el visto bueno de la Cámara de Representantes (331-0) y queda ahora a la espera de la firma de Trump; China (MOFCOM) ha lamentado su aprobación y advierte de represalias si EE. UU. sigue adelante. El motor de opciones sigue sin actualizarse desde el viernes (ya tres días): gamma positiva con flip en 7.136 y gamma de fondo en 3,12 mil M$ por 1%, call wall en 7.506 y put wall en 7.306, con el precio cómodamente entre ambos. La liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$) y Kevin Warsh, quien más pesa hoy en el sesgo, mantiene a Kalshi en el 99,0% de probabilidad de una nueva subida de tipos el 27 de enero. El ajuste político pasa de -10 a -14 por la escalada del enfrentamiento tecnológico con China y la falta de tregua en el estrecho de Ormuz. El calendario de la semana sigue inclinado con fuerza hacia un dólar más débil de lo esperado (-73), pero hoy hay un dato de alto impacto pendiente (confianza del consumidor, 15:00 UTC) que acerca el sesgo hacia el centro hasta la publicación. Sesgo: alcista (24).",
+      "lectura": "Madrugada/premercado del martes 22 de diciembre (11:15 UTC): tras cerrar el lunes su cuarta sesión alcista consecutiva (+0,66%, 7.349,16), los futuros del S&P 500 ceden un 0,23% en el premercado de Nueva York, lastrados por una nueva caída de Nvidia, Micron y AMD (en torno a -5%) ante el avance del proyecto de ley de control de exportación de chips a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) advierte represalias. El motor de opciones sigue sin actualizarse desde el viernes (ya tres días): gamma positiva con flip en 7.136 y gamma de fondo en 3,12 mil M$ por 1%, call wall en 7.506 y put wall en 7.306. La liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$) y Kevin Warsh mantiene a Kalshi en el 99,0% de probabilidad de una nueva subida de tipos el 27 de enero. El ajuste político se mantiene en -14 por la escalada del enfrentamiento tecnológico con China y la falta de tregua en el estrecho de Ormuz. El calendario de la semana sigue inclinado con fuerza hacia un dólar más débil de lo esperado (-73), con la confianza del consumidor (15:00 UTC, consenso 101,5) como próxima cita. Sesgo: alcista (24).",
       "levels": {
         "callWall": 7506,
         "gammaFlip": 7136,
@@ -868,16 +868,16 @@
       "regimen": "positiva",
       "score": 24,
       "sesgo": "alcista",
-      "spot": 7349
+      "spot": 7332
     },
     {
-      "changeNote": "pre-Londres, 09:15 UTC (mercado de caja cerrado; cierre de referencia: 27.839, +0,04% del lunes 21-dic)",
-      "changePct": 0.04,
+      "changeNote": "premercado NY, 11:15 Canarias (futuros NQ -0,98%; chips -5% en premercado; mercado de caja cerrado hasta la apertura de Nueva York, 14:30 UTC)",
+      "changePct": -0.98,
       "claves": [
         "Call wall en 27.918 (conservado del viernes, ya 3 días sin actualizar); el precio sigue algo por debajo.",
         "Gamma flip en 26.471; gamma de fondo en 2,59 mil M$ por 1% (cálculo del viernes 18-dic a las 21:31 UTC, OI del 16-dic).",
         "Max pain en 26.891; put/call OI en 0,57 (sin cambios).",
-        "El Nasdaq 100 cerró el lunes prácticamente plano (+0,04%), lastrado por el debut de Anthropic y la caída de los fabricantes de equipos de semiconductores; sin sesión de caja hasta hoy."
+        "Futuros del Nasdaq 100 en premercado -0,98%, con Nvidia, Micron y AMD cayendo en torno a un 5% por la ley de control de chips a China."
       ],
       "gex": {
         "callWall": 680,
@@ -1082,7 +1082,7 @@
         "vencimientoCercano": "2026-12-18"
       },
       "id": "NDX",
-      "lectura": "Madrugada del martes 22 de diciembre (pre-Londres, 09:15 UTC), con Wall Street cerrado: el Nasdaq 100 cerró el lunes prácticamente plano (+0,04%, 27.839), tras abrir con una subida de hasta +0,75% y girar a negativo en sesión, lastrado por el flojo debut de Anthropic en el índice (recomposición anual) y por la ampliación de las caídas de los fabricantes de equipos de semiconductores (KLA, Applied Materials, Lam Research, en torno a -5%) ante el paquete de controles a la exportación de equipos de fabricación de chips a China, que el lunes por la noche completó también el visto bueno de la Cámara (331-0) y pasa ahora a la firma de Trump; China (MOFCOM) lamenta la aprobación y advierte de represalias. El aviso de Michelle Bowman sobre el riesgo de la financiación circular de los centros de datos de IA sigue pesando como lastre específico del sector. El motor de opciones sigue sin actualizarse desde el sábado (ya tres días): gamma positiva con flip en 26.471 y gamma de fondo en 2,59 mil M$ por 1%, call wall conservado en 27.918. El ajuste político pasa de -10 a -14 por la escalada del enfrentamiento tecnológico con China y Ormuz sin tregua. El calendario de la semana apoya de fondo con un dólar más débil de lo esperado (-73), pero el riesgo regulatorio sobre semiconductores sigue limitando el recorrido esta semana, y hoy hay un dato de alto impacto pendiente (confianza del consumidor, 15:00 UTC) que acerca el sesgo hacia el centro. Sesgo: neutral (2).",
+      "lectura": "Madrugada/premercado del martes 22 de diciembre (11:15 UTC): tras cerrar el lunes prácticamente plano (+0,04%, 27.839), los futuros del Nasdaq 100 ceden un 0,98% en el premercado de Nueva York, lastrados por una nueva caída de Nvidia, Micron y AMD (en torno a -5%) ante el avance del proyecto de ley de control de exportación de chips a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) advierte represalias. El aviso de Michelle Bowman sobre la financiación circular de los centros de datos de IA sigue pesando como lastre específico del sector. El motor de opciones sigue sin actualizarse desde el sábado (ya tres días): gamma positiva con flip en 26.471 y gamma de fondo en 2,59 mil M$ por 1%, call wall conservado en 27.918. El ajuste político se mantiene en -14 por la escalada del enfrentamiento tecnológico con China y Ormuz sin tregua. El calendario de la semana apoya de fondo con un dólar más débil de lo esperado (-73), pero el riesgo regulatorio sobre semiconductores sigue limitando el recorrido. Sesgo: neutral (2).",
       "levels": {
         "callWall": 27918,
         "gammaFlip": 26471,
@@ -1097,7 +1097,7 @@
       "regimen": "positiva",
       "score": 2,
       "sesgo": "neutral",
-      "spot": 27839
+      "spot": 27567
     }
   ],
   "liquidez": {
@@ -1236,6 +1236,40 @@
   "noticias": [
     {
       "activos": {
+        "NQ": "bajista",
+        "SPX": "bajista"
+      },
+      "fuente": "TipRanks",
+      "impacto": "alto",
+      "resumen": "Nvidia, Micron y AMD caen en torno a un 5% en premercado mientras los futuros del S&P 500 bajan un 0,23% y los del Nasdaq 100 un 0,98%.",
+      "titular": "Los futuros de EE. UU. flaquean y los chips caen un 5% por la ley de control a China",
+      "ts": "2026-12-22T10:30:00Z",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
+    },
+    {
+      "activos": {
+        "EURUSD": "alcista"
+      },
+      "fuente": "Investing.com",
+      "impacto": "medio",
+      "resumen": "El euro sube un 0,09% hasta 1,0709 $ a las 10:21 UTC, con el dólar aún cerca de máximos de 21 meses.",
+      "titular": "El euro rebota a 1,0709 $ antes del dato de inflación de EE. UU. del miércoles",
+      "ts": "2026-12-22T10:21:00Z",
+      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843"
+    },
+    {
+      "activos": {
+        "BTC": "bajista"
+      },
+      "fuente": "Sunday Guardian Live",
+      "impacto": "medio",
+      "resumen": "BTC cotiza cerca de 44.884 $, con el índice Fear & Greed aún en zona de miedo extremo y salidas de ETF.",
+      "titular": "Bitcoin se mantiene bajo presión en torno a 44.800 $",
+      "ts": "2026-12-22T10:00:00Z",
+      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-22-2026-btc-trades-at-4153-lakh-44884-is-bitcoin-heading-for-a-major-price-move-next-check-latest-bitcoin-price-market-trends-more-339477/"
+    },
+    {
+      "activos": {
         "XAU": "bajista"
       },
       "fuente": "Newsquawk",
@@ -1368,41 +1402,6 @@
       "titular": "El indice Fear & Greed cripto sube a 14 (miedo extremo) desde 6 hace una semana",
       "ts": "2026-12-21T16:30:00Z",
       "url": "https://newstodayworld.org/breaking-news/2026/12/21/daily-crypto-news-december-21-2026"
-    },
-    {
-      "activos": {
-        "BTC": "alcista"
-      },
-      "fuente": "Invezz",
-      "impacto": "medio",
-      "resumen": "La firma de Michael Saylor adquirió 1.500 BTC por 68,3 millones $ (precio medio 45.551 $) entre el 14 y el 20 de diciembre, elevando sus reservas totales a 855.000 BTC.",
-      "titular": "Strategy triplica su compra semanal de bitcoin pese a la caída del precio",
-      "ts": "2026-12-21T15:00:00Z",
-      "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "Yahoo Finance / CNBC",
-      "impacto": "medio",
-      "resumen": "El S&P 500 sube un 0,7-0,8 % y el Nasdaq Composite un 0,8-0,9 % tras la apertura de Nueva York.",
-      "titular": "Wall Street abre al alza en la primera sesión de la semana corta de Navidad",
-      "ts": "2026-12-21T14:35:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
-    },
-    {
-      "activos": {
-        "NQ": "alcista",
-        "SPX": "alcista"
-      },
-      "fuente": "WSJ / Reuters / Yahoo Finance",
-      "impacto": "medio",
-      "resumen": "El repunte de los chips se extiende (Nvidia +2,6-3,1%) mientras la Camara de Representantes debate nuevas restricciones a la exportacion de chips de IA a China.",
-      "titular": "Los futuros de EE. UU. amplian subidas: S&P 500 +0,57% y Nasdaq 100 +0,65% antes de la apertura",
-      "ts": "2026-12-21T13:30:00Z",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-21-2026"
     }
   ],
   "odte": {
@@ -1538,7 +1537,7 @@
       }
     ]
   },
-  "resumen": "Son las 09:15 UTC del martes 22 de diciembre de 2026 (pre-Londres), con Wall Street cerrado desde el cierre del lunes: el S&P 500 encadenó su cuarta sesión alcista consecutiva (+0,66%, 7.349,16), mientras el Nasdaq 100 cerró prácticamente plano (+0,04%, ~27.839), lastrado por el flojo debut de Anthropic en el índice y la caída de los fabricantes de equipos de semiconductores (KLA, Applied Materials, Lam Research, ~-5%) tras el paquete de controles a la exportación de chips a China, que el lunes por la noche obtuvo también el visto bueno de la Cámara de Representantes (331-0) y pasa ahora a la firma de Trump; China (MOFCOM) lamenta la aprobación y advierte represalias si EE. UU. sigue adelante. El oro cerró el lunes en torno a 3.618-3.635 $ la onza con el dólar firme cerca de máximos de 21 meses, el euro retrocede esta madrugada a 1,0686 $ (desde 1,0706 $ del lunes) mientras el rendimiento del bono a 10 años de EE. UU. recupera el 5% ante la espera del PCE del miércoles, el petróleo WTI sostenido en 81-82 $ por la escalada sin tregua en el estrecho de Ormuz (Brent sobre 90 $), y bitcoin débil en torno a 44.800-45.600 $ con renovadas salidas de ETF antes del vencimiento de opciones del 25 de diciembre. El motor de opciones y de liquidez sigue sin actualizarse desde la madrugada del sábado 19 de diciembre, ya tres días. Hoy a las 15:00 UTC se publica la confianza del consumidor del Conference Board (consenso 101,5), único dato relevante de EE. UU. de la jornada. Sesgo: S&P 500 alcista (24); Nasdaq 100 neutral (2).",
+  "resumen": "Son las 11:15 UTC del martes 22 de diciembre de 2026, en el premercado de Nueva York: los futuros del S&P 500 ceden un 0,23% y los del Nasdaq 100 un 0,98%, lastrados por una nueva caída de los fabricantes de chips (Nvidia, Micron, AMD, en torno a -5%) mientras el proyecto de ley de control de exportaciones a China avanza hacia la firma de Trump tras su aprobación en la Cámara (331-0) el lunes por la noche. El dólar se mantiene firme cerca de máximos de 21 meses, aunque el euro rebota ligeramente a 1,0709 $ (+0,09%) antes del dato de inflación PCE de EE. UU. del miércoles. El oro ronda los 3.600 $ la onza, el petróleo WTI se mantiene en 81-82 $ por la escalada en el estrecho de Ormuz, y bitcoin sigue débil en torno a 44.800 $ con el índice Fear & Greed en miedo extremo. El motor de opciones y de liquidez sigue sin actualizarse desde la madrugada del sábado 19 de diciembre, ya tres días. Hoy a las 15:00 UTC se publica la confianza del consumidor del Conference Board (consenso 101,5), el único dato relevante de EE. UU. de la jornada. Sesgo: S&P 500 alcista (24); Nasdaq 100 neutral (2).",
   "semana": {
     "activos": [
       {
@@ -1816,5 +1815,5 @@
     "updatedAt": "2026-12-21T19:50:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-22T10:16:00.000000Z"
+  "updatedAt": "2026-12-22T11:18:41.000000Z"
 }
