@@ -346,12 +346,12 @@
   ],
   "indices": [
     {
-      "changeNote": "en vivo, 14:15 hora de Nueva York / 19:15 Canarias (S&P 500 -0,82%, en torno a 7.288,85 puntos; mercado de caja abierto desde las 14:30 UTC)",
+      "changeNote": "en vivo, 15:16 hora de Nueva York / 20:16 Canarias (S&P 500 -0,82%, en torno a 7.288,85 puntos; mercado de caja abierto desde las 14:30 UTC)",
       "changePct": -0.82,
       "claves": [
-        "Call wall en 7.283 y put wall en 7.334, sin cambios (convertidos al índice); el S&P 500 cotiza entre ambos, en torno a 7.289 puntos.",
-        "Gamma flip sube ligeramente a 7.263 (antes 7.261): el índice sigue en terreno de gamma positiva, con la gamma de fondo recuperándose a 2,32 mil M$ por 1% (antes 1,82), más amortiguación de los creadores de mercado.",
-        "Max pain en 7.173; put/call OI baja a 0,95 (antes 0,97)."
+        "Call wall en 7.283 y put wall en 7.334, sin cambios (convertidos al índice); el S&P 500 cotiza justo por encima del call wall, en torno a 7.289 puntos.",
+        "Gamma flip en 7.263: el índice sigue en terreno de gamma positiva, con la gamma de fondo en 2,32 mil M$ por 1% de movimiento, algo más de amortiguación de los creadores de mercado.",
+        "Max pain en 7.173; put/call OI en 0,95."
       ],
       "gex": {
         "callWall": 725,
@@ -572,7 +572,7 @@
         "vencimientoCercano": "2026-12-22"
       },
       "id": "SPX",
-      "lectura": "Sesión del martes 22 de diciembre (14:15 ET / 19:15 Canarias): el S&P 500 amplía su caída al 0,82% hasta 7.288,85 puntos, dentro de un régimen de gamma positivo que se refuerza: la gamma de fondo sube a 2,32 mil M$ por 1% (antes 1,82; mismo OI del 18-dic), con el call wall en 7.283, el put wall en 7.334 y el gamma flip en 7.263 (antes 7.261). El max pain se mantiene en 7.173 y el put/call OI baja a 0,95 (antes 0,97). El detonante sigue siendo el hundimiento de la confianza del consumidor del Conference Board (92,2 en diciembre) y la renovada presión sobre los fabricantes de chips (Nvidia, Micron, AMD) tras la ley de controles a China aprobada en la Cámara, con el índice de semiconductores de Filadelfia cayendo un 5,8%. Kevin Warsh mantiene el tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y el ajuste político se mantiene en -14. Sesgo: neutral (-9).",
+      "lectura": "Sesión del martes 22 de diciembre (14:45 ET / 19:45 Canarias): el S&P 500 se mantiene con una caída del 0,82% en 7.288,85 puntos, justo por encima de su call wall (7.283) y en régimen de gamma positiva (2,32 mil M$ por 1%, OI del 18-dic), lo que limita el recorrido pero no anula el riesgo de un tirón adicional si pierde ese nivel. El dato que más pesa hoy es el hundimiento de la confianza del consumidor del Conference Board (92,2 frente a un consenso de 101,5-102,0, con el componente de expectativas ya en zona de riesgo de recesión); mañana el PCE subyacente y el PIB final del T3 son las próximas citas. En lo político, pesa más la ley de controles a la exportación de chips a China -aprobada en la Cámara 331-0 y pendiente de la firma de Trump-, con el Ministerio de Comercio chino (MOFCOM/Xi Jinping) amenazando represalias, a lo que se suma la escalada en el estrecho de Ormuz (misil contra una base de EE. UU. en Kuwait y nuevos petroleros minados) que empuja el petróleo al alza. Kevin Warsh mantiene el tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed sigue entrando. Sesgo: neutral (-8).",
       "levels": {
         "callWall": 7283,
         "gammaFlip": 7263,
@@ -585,17 +585,17 @@
       "precio": 7349.16,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": -9,
+      "score": -8,
       "sesgo": "neutral",
       "spot": 7288.85
     },
     {
-      "changeNote": "en vivo, 14:15 hora de Nueva York / 19:15 Canarias (Nasdaq 100 -2%, en torno a 27.340 puntos; mercado de caja abierto desde las 14:30 UTC)",
-      "changePct": -2,
+      "changeNote": "en vivo, 15:16 hora de Nueva York / 20:16 Canarias (Nasdaq 100 -2,3%, en torno a 27.256 puntos; Marvell -9% y Nvidia -4% a media sesión; mercado de caja abierto desde las 14:30 UTC)",
+      "changePct": -2.3,
       "claves": [
-        "Call wall en 27.570 y put wall en 27.364, sin cambios; el gamma flip sube a 27.323 (antes 27.316).",
-        "La gamma de fondo repunta a 0,46 mil M$ por 1% (antes 0,26), aunque sigue siendo la más baja de los dos índices, con poca amortiguación.",
-        "Max pain en 27.529; put/call OI se mantiene en 1,02."
+        "Call wall en 27.570 y put wall en 27.364, sin cambios; el gamma flip está en 27.323, muy cerca del precio actual (27.340).",
+        "La gamma de fondo es de 0,46 mil M$ por 1%, la más baja de los dos índices: poca amortiguación de los creadores de mercado si sigue cayendo.",
+        "Max pain en 27.529; put/call OI en 1,02."
       ],
       "gex": {
         "callWall": 670,
@@ -800,7 +800,7 @@
         "vencimientoCercano": "2026-12-22"
       },
       "id": "NDX",
-      "lectura": "Sesión del martes 22 de diciembre (14:15 ET / 19:15 Canarias): el Nasdaq 100 amplía su caída a un 2% (en torno a 27.340 puntos), con la gamma de fondo recuperándose a 0,46 mil M$ por 1% (antes 0,26; mismo OI del 18-dic), aunque sigue siendo la más baja de los dos índices. El call wall se mantiene en 27.570 y el put wall en 27.364, con el gamma flip subiendo a 27.323 (antes 27.316) y el max pain en 27.529; el put/call OI se mantiene en 1,02. El 0DTE de hoy mantiene call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,40, antes 1,41). El detonante sigue siendo la ley de controles a la exportación de chips a China -aprobada en la Cámara y pendiente de la firma de Trump- que mantiene a Nvidia, Micron y AMD bajo presión (índice de semiconductores de Filadelfia -5,8%), agravada por el hundimiento de la confianza del consumidor. El ajuste político se mantiene en -14. Sesgo: bajista (-18).",
+      "lectura": "Sesión del martes 22 de diciembre (14:45 ET / 19:45 Canarias): el Nasdaq 100 profundiza su caída a un 2% en torno a 27.340 puntos, pegado al gamma flip (27.323) y con la gamma de fondo más baja de los dos índices (0,46 mil M$ por 1%), lo que deja poco colchón de los creadores de mercado ante nuevas ventas. El principal motor político es la ley de controles a la exportación de chips a China -aprobada en la Cámara 331-0 y pendiente de la firma de Trump-, con el Ministerio de Comercio chino (MOFCOM, bajo Xi Jinping) advirtiendo represalias, lo que hoy hunde de nuevo a Nvidia, Micron y AMD (índice de semiconductores de Filadelfia -5,8%); se suma el hundimiento de la confianza del consumidor (92,2, muy por debajo del consenso). Kevin Warsh sigue con el tono hawkish de la subida del 9 de diciembre y la fricción política se mantiene en -14. Sesgo: bajista (-24).",
       "levels": {
         "callWall": 27570,
         "gammaFlip": 27323,
@@ -813,13 +813,13 @@
       "precio": 27897.92,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": -18,
+      "score": -24,
       "sesgo": "bajista",
-      "spot": 27340
+      "spot": 27256.27
     }
   ],
   "liquidez": {
-    "actualizado": "2026-12-22T14:52:53Z",
+    "actualizado": "2026-12-22T18:22:04Z",
     "balance": 6749.7,
     "d4": 65.5,
     "dBalance": 6.6,
@@ -955,6 +955,29 @@
     {
       "activos": {
         "NQ": "bajista",
+        "SPX": "bajista"
+      },
+      "fuente": "The Motley Fool",
+      "impacto": "alto",
+      "resumen": "A media sesión del martes, Marvell cae un 9% y Nvidia un 4% mientras Wall Street digiere las nuevas restricciones a la exportación de chips a China.",
+      "titular": "Marvell se hunde un 9% y Nvidia cae un 4% a media sesión por los controles a chips a China",
+      "ts": "2026-12-22T19:30:00Z",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+    },
+    {
+      "activos": {
+        "XAU": "alcista"
+      },
+      "fuente": "FXStreet",
+      "impacto": "medio",
+      "resumen": "El oro marca un nuevo máximo histórico en la madrugada europea por la escalada de tensión geopolítica (Ormuz, Kuwait), antes de ceder parte de la subida y caer brevemente por debajo de 3.600 $ en la apertura de Europa.",
+      "titular": "El oro toca un nuevo máximo histórico de madrugada por la escalada geopolítica antes de corregir en Europa",
+      "ts": "2026-12-22T06:52:00Z",
+      "url": "https://www.fxstreet.com/news/forex-today-gold-hits-new-record-high-on-escalating-geopolitical-tensions-202512220652"
+    },
+    {
+      "activos": {
+        "NQ": "bajista",
         "SPX": "bajista",
         "WTI": "alcista"
       },
@@ -1013,18 +1036,6 @@
       "titular": "La confianza del consumidor de EE. UU. se desploma a 92,2 en diciembre, muy por debajo del consenso",
       "ts": "2026-12-22T15:00:00Z",
       "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
-    },
-    {
-      "activos": {
-        "NQ": "bajista",
-        "SPX": "bajista"
-      },
-      "fuente": "Yahoo Finance",
-      "impacto": "alto",
-      "resumen": "El S&P 500 retrocede un 0,5% y el Nasdaq Composite un 1,1% en la apertura (el Dow sube un 0,2%), tras la aprobación en el Congreso de la ley de controles a la exportación de chips a China.",
-      "titular": "Wall Street abre a la baja: el S&P 500 cae un 0,5% y el Nasdaq un 1,1% por la ley de chips a China",
-      "ts": "2026-12-22T14:35:00Z",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
     },
     {
       "activos": {
@@ -1116,21 +1127,6 @@
       "titular": "El euro cede parte de la subida del lunes y baja a 1,0686 $ frente al dólar",
       "ts": "2026-12-22T06:49:00Z",
       "url": "https://aktiencheck.de/en/artikel/euro-dollar-kurs-heute-22-12-2026"
-    },
-    {
-      "activos": {
-        "BTC": "bajista",
-        "NQ": "bajista",
-        "SPX": "bajista",
-        "WTI": "alcista",
-        "XAU": "alcista"
-      },
-      "fuente": "Newsquawk",
-      "impacto": "alto",
-      "resumen": "El CGRI (IRGC) dice haber alcanzado el sistema Patriot de la base Ali Al Salem; Kuwait confirma una respuesta a 'amenazas de drones y misiles' sin identificar al autor.",
-      "titular": "Iran ataca con misiles una base de EE. UU. en Kuwait tras una presunta violacion de su espacio aereo",
-      "ts": "2026-12-22T04:00:00Z",
-      "url": "https://www.newsquawk.com/headlines/irgc-says-iran-targeted-kuwait-base-and-us-patriot-missile-sites-after-us-violation-of-iranian-airspace"
     }
   ],
   "odte": {
@@ -1166,10 +1162,10 @@
         "valor": "27529"
       }
     ],
-    "lectura": "El motor convierte ya directamente al índice el 0DTE real de hoy (22 de diciembre) para ambos índices: en el S&P 500, call wall en 7.364, put wall en 6.932 y max pain en 7.173 (put/call OI 0,62, OI del 18-dic); en el Nasdaq 100 se mantiene call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,40, antes 1,41)."
+    "lectura": "El motor convierte ya directamente al índice el 0DTE real de hoy (22 de diciembre) para ambos índices: en el S&P 500, call wall en 7.364, put wall en 6.932 y max pain en 7.173 (put/call OI 0,62, OI del 18-dic); en el Nasdaq 100, call wall en 29.422, put wall en 27.282 y max pain en 27.529 (put/call OI 1,40). Ambos niveles confirman el sesgo de rango amplio en una jornada 0DTE marcada por la caída de la confianza del consumidor y la presión sobre semiconductores."
   },
   "politica": {
-    "actualizado": "2026-12-22T15:50:00Z",
+    "actualizado": "2026-12-22T19:45:00Z",
     "ajuste": -14,
     "declaraciones": [
       {
@@ -1181,7 +1177,7 @@
         "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
       },
       {
-        "dicho": "Lamenta la aprobación de la ley MATCH en el Congreso de EE. UU. y advierte represalias si Washington sigue adelante.",
+        "dicho": "Lamenta la aprobación de la ley de controles a chips en el Congreso de EE. UU. y advierte represalias si Washington sigue adelante.",
         "efecto": "bajista",
         "fuente": "CNBC / Yahoo Finance",
         "quien": "Ministerio de Comercio de China (MOFCOM)",
@@ -1189,7 +1185,7 @@
         "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "dicho": "Confirma que trabajará en prorrogar la tregua; EE.UU. (Greer) prefiere una extensión corta, sin plazo fijado.",
+        "dicho": "Confirma que trabajará en prorrogar la tregua comercial; EE. UU. (Greer) prefiere una extensión corta, sin plazo fijado.",
         "efecto": "mixto",
         "fuente": "SCMP / Bloomberg Law",
         "quien": "Xi Jinping / Ministerio de Comercio chino",
@@ -1205,16 +1201,16 @@
         "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
       },
       {
-        "dicho": "Dice estar 'decepcionado' con Warsh; pide bajar tipos para ayudar a pagar deuda.",
-        "efecto": "neutral",
-        "fuente": "Washington Times / US News",
-        "quien": "Trump",
+        "dicho": "El BCE sube tipos 25 pb hasta el 2,75 % por el shock energético; avisa de que hay 'nubes de incertidumbre'.",
+        "efecto": "bajista",
+        "fuente": "Euronews",
+        "quien": "Christine Lagarde",
         "ts": "2026-12-17T00:00:00Z",
-        "url": "https://money.usnews.com/investing/news/articles/2026-12-17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt"
+        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
       }
     ],
     "efecto": "mixto",
-    "lectura": "Sesión del martes 22 de diciembre (15:50 UTC): el IRGC afirma haber alcanzado con misiles un sistema Patriot en la base de Ali Al Salem (Kuwait) y asegura además haber minado otros dos petroleros en el estrecho de Ormuz esta madrugada, en la semana con más ataques a buques desde que empezó la escalada; Kuwait condena la agresión sin atribuirla formalmente. Trump insiste en que EE. UU. está 'a punto de ganar' la guerra con Iran y culpa a los demócratas por el retraso de la ley de Defensa. La ley de controles a la exportación de chips a China (aprobada 331-0 en la Cámara el lunes) sigue pendiente de la firma de Trump, con el Ministerio de Comercio chino (MOFCOM) manteniendo su amenaza de represalias -lo que hoy hunde de nuevo a Nvidia, Micron y AMD en torno a un 5%-. Kevin Warsh sigue con el tono hawkish de la subida del 9 de diciembre (Kalshi: 98,5% de probabilidad de otra subida el 27 de enero) y Bessent continúa defendiendo la hegemonía del dólar a largo plazo. No hay declaraciones nuevas de los tres fijos desde la última lectura; el ajuste político se mantiene en -14.",
+    "lectura": "Sesión del martes 22 de diciembre (19:45 UTC): la ley de controles a la exportación de chips a China (aprobada 331-0 en la Cámara) sigue pendiente de la firma de Trump, con el Ministerio de Comercio chino (MOFCOM, bajo Xi Jinping) manteniendo su amenaza de represalias -lo que hoy hunde de nuevo a Nvidia, Micron y AMD en torno a un 5%-. El IRGC afirma haber alcanzado con misiles un sistema Patriot en la base de Ali Al Salem (Kuwait) y asegura además haber minado otros dos petroleros en el estrecho de Ormuz esta madrugada, en la semana con más ataques a buques desde que empezó la escalada. Trump insiste en que EE. UU. está 'a punto de ganar' la guerra con Iran y culpa a los demócratas por el retraso de la ley de Defensa. Kevin Warsh sigue con el tono hawkish de la subida del 9 de diciembre (Kalshi: 98,5% de probabilidad de otra subida el 27 de enero) y Bessent continúa defendiendo la hegemonía del dólar a largo plazo; la presidenta del BCE, Christine Lagarde, subió tipos el 17 de diciembre citando 'nubes de incertidumbre' por el shock energético. No hay declaraciones nuevas de los tres fijos desde la última lectura; el ajuste político se mantiene en -14.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -1243,18 +1239,18 @@
       {
         "cargo": "Presidente de China",
         "efecto": "bajista",
-        "postura": "Su Ministerio de Comercio lamenta la aprobación en el Congreso de EE. UU. de la ley MATCH (331-0) y advierte represalias si Washington sigue adelante.",
+        "postura": "Su Ministerio de Comercio lamenta la ley de controles a chips aprobada en el Congreso de EE. UU. (331-0) y advierte represalias si Washington sigue adelante.",
         "quien": "Xi Jinping",
         "ts": "2026-12-21T20:00:00Z",
         "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "cargo": "Vicepresidenta de Supervisión de la Fed",
+        "cargo": "Presidenta del BCE",
         "efecto": "bajista",
-        "postura": "Avisa de que la financiación circular de los centros de datos de IA, con pasivos que podrían superar los 3 billones $, podría provocar una corrección.",
-        "quien": "Michelle Bowman",
-        "ts": "2026-12-16T16:00:00Z",
-        "url": "https://cryptobriefing.com/fed-bowman-ai-data-center-financing-risk/"
+        "postura": "Sube tipos 25 pb hasta el 2,75 % por el shock energético; dice que el BCE está «bajo una nube de incertidumbre».",
+        "quien": "Christine Lagarde",
+        "ts": "2026-12-17T00:00:00Z",
+        "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
       },
       {
         "cargo": "Ministro de Energía de Arabia Saudí",
@@ -1266,59 +1262,59 @@
       }
     ]
   },
-  "resumen": "Son las 19:15 UTC del martes 22 de diciembre de 2026 (14:15 ET), en plena sesión de Wall Street: el S&P 500 amplía su caída a un 0,82% hasta 7.288,85 puntos y el Nasdaq 100 profundiza hasta un 2% en torno a 27.340 puntos, lastrados por Nvidia, Micron y AMD tras la ley de controles a la exportación de chips a China (aprobada por la Cámara 331-0, pendiente de la firma de Trump) y por el hundimiento de la confianza del consumidor de diciembre (92,2, muy por debajo del consenso). La gamma de fondo se recupera en ambos índices según el motor de opciones (S&P 500: 2,32 mil M$ por 1%, antes 1,82; Nasdaq 100: 0,46, antes 0,26), señal de algo más de amortiguación de los creadores de mercado. El petróleo sube en torno a un 3% por la escalada en el estrecho de Ormuz; bitcoin se mantiene en torno a 45.200 $ antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre; el dólar sigue firme (EUR/USD en 1,068-1,071) con el bono a 10 años por encima del 5% antes del PCE de mañana. Sesgo de hoy: S&P 500 neutral (-9); Nasdaq 100 bajista (-18).",
+  "resumen": "Son las 20:16 UTC del martes 22 de diciembre de 2026 (15:16 ET), en plena sesión de Wall Street: el S&P 500 se mantiene con una caída del 0,82% en 7.288,85 puntos y el Nasdaq 100 amplía su descenso al 2,3% en torno a 27.256 puntos, lastrados por Nvidia (-4%) y sobre todo Marvell (-9%) tras la ley de controles a la exportación de chips a China (aprobada por la Cámara 331-0, pendiente de la firma de Trump) y por el hundimiento de la confianza del consumidor de diciembre (92,2, muy por debajo del consenso). El oro marcó un nuevo máximo histórico de madrugada por la escalada en Ormuz antes de corregir en la apertura europea; el petróleo sube en torno a un 3%, rondando los 80 $ el barril, por los nuevos ataques con minas a petroleros y el misil contra una base de EE. UU. en Kuwait; bitcoin se mantiene en torno a 45.000 $ antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre; el dólar sigue firme (EUR/USD en 1,068-1,071) con el bono a 10 años por encima del 5% antes del PCE de mañana. La gamma de ambos índices se mantiene positiva según el motor de opciones (S&P 500: 2,32 mil M$ por 1%; Nasdaq 100: 0,46). Sesgo de hoy: S&P 500 neutral (-8); Nasdaq 100 bajista (-24).",
   "semana": {
     "activos": [
       {
-        "cambio": "54 -> 45 (-9): la confianza del consumidor se hunde a 92,2 (consenso 101,5-102,0), profundizando el balance del dólar del calendario a -73; el S&P 500 corta su racha alcista y cae un 0,59% en sesión, agravado por la renovada caída de los fabricantes de chips.",
+        "cambio": "54 -> 45 (-9): la confianza del consumidor se hunde a 92,2 (consenso 101,5-102,0), profundizando el balance del dólar del calendario a -73; el S&P 500 corta su racha alcista y se mantiene con pérdidas del 0,82% en sesión, agravado por la renovada caída de los fabricantes de chips.",
         "expectativa": "El PCE subyacente de mañana sigue siendo la cita clave que falta; una lectura en línea o floja confirmaría el alivio de presión sobre la Fed que ya apunta el calendario (balance -73).",
         "id": "SPX",
-        "narrativa": "El calendario de la semana profundiza su sesgo hacia un dólar más débil de lo esperado (balance -73 sobre 100, desde -70) tras el fuerte fallo de la confianza del consumidor (92,2 frente a 101,5-102,0); el PCE subyacente de mañana sigue siendo la cita que más pesa. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$), mientras la gamma se mantiene positiva (flip en 7.136, call wall en 7.506, con el índice cotizando hoy justo sobre su put wall en 7.306). El ajuste político se mantiene en -14 por el paquete de controles a chips a China -pendiente de la firma de Trump- y la amenaza de represalias de China (MOFCOM), sumado a una escalada sin tregua en Ormuz. El S&P 500 corta hoy su racha de cuatro sesiones alcistas (-0,59%) por el deterioro brusco de la confianza del consumidor, con el componente de expectativas ya en zona de riesgo de recesión.",
+        "narrativa": "El calendario de la semana mantiene su sesgo hacia un dólar más débil de lo esperado (balance -73) tras el fuerte fallo de la confianza del consumidor (92,2 frente a 101,5-102,0); el PCE subyacente de mañana sigue siendo la cita que más pesa. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$), mientras la gamma se mantiene positiva (el índice cotiza hoy justo por encima de su call wall, en 7.289). El ajuste político se mantiene en -14 por el paquete de controles a chips a China -pendiente de la firma de Trump- y la amenaza de represalias de China (MOFCOM/Xi Jinping), sumado a una escalada sin tregua en Ormuz; la subida de tipos del BCE (Lagarde, 17-dic) añade presión global. El S&P 500 se mantiene con una caída del 0,82% por el deterioro de la confianza del consumidor y la presión renovada en semiconductores.",
         "score": 45,
         "scoreInicial": 58,
         "sesgo": "alcista"
       },
       {
-        "cambio": "42 -> 27 (-15): la confianza del consumidor se hunde a 92,2 y el Nasdaq 100 profundiza su caída hasta un 1,64% en sesión, con Nvidia -5% tras la ley de controles a chips a China ya aprobada en la Cámara.",
+        "cambio": "42 -> 27 (-15): la confianza del consumidor se hunde a 92,2 y el Nasdaq 100 profundiza su caída hasta un 2% en sesión, con Nvidia, Micron y AMD bajo presión por la ley de controles a chips a China ya aprobada en la Cámara.",
         "expectativa": "El riesgo regulatorio sobre semiconductores sigue siendo el principal lastre a corto plazo, mientras el PCE subyacente de mañana ofrece un apoyo indirecto si confirma la desaceleración esperada.",
         "id": "NQ",
-        "narrativa": "El calendario también profundiza su apoyo con un dólar más débil de lo esperado (balance -73), pero el Nasdaq 100 sigue lastrado por el riesgo regulatorio sobre semiconductores: Nvidia cae un 5%, con Micron y AMD también a la baja, por el avance del paquete de controles a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM) advierte represalias. La confianza del consumidor (92,2, con el componente de expectativas por debajo del umbral de recesión) añade presión adicional sobre el sentimiento tecnológico. La liquidez de la Fed y la gamma reforzada (flip en 27.306, convertido hoy al índice) son un soporte de fondo, mientras el tono hawkish de Warsh y la fricción política (ajuste -14) siguen pesando.",
+        "narrativa": "El calendario también mantiene su apoyo con un dólar más débil de lo esperado (balance -73), pero el Nasdaq 100 sigue lastrado por el riesgo regulatorio sobre semiconductores: Nvidia, Micron y AMD caen por el avance del paquete de controles a China, ya aprobado por la Cámara (331-0) y pendiente de la firma de Trump; China (MOFCOM/Xi Jinping) advierte represalias. La confianza del consumidor (92,2, con el componente de expectativas por debajo del umbral de recesión) añade presión adicional sobre el sentimiento tecnológico. La liquidez de la Fed y la gamma (el índice cotiza pegado a su gamma flip, en 27.340) son un soporte de fondo, mientras el tono hawkish de Warsh, la subida de tipos del BCE y la fricción política (ajuste -14) siguen pesando.",
         "score": 27,
         "scoreInicial": 51,
         "sesgo": "alcista"
       },
       {
-        "cambio": "34 -> 51 (+17): la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) y la escalada sin tregua en el estrecho de Ormuz refuerzan la demanda de refugio del oro.",
-        "expectativa": "El PCE e ingresos personales de mañana, si confirman la desaceleración, reforzarían el apoyo de fondo; la escalada en Ormuz (dos petroleros más minados esta madrugada) mantiene viva la demanda de refugio pese al dólar fuerte.",
+        "cambio": "34 -> 51 (+17): la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) y la escalada sin tregua en el estrecho de Ormuz refuerzan la demanda de refugio del oro, que marca un nuevo máximo histórico de madrugada.",
+        "expectativa": "El PCE e ingresos personales de mañana, si confirman la desaceleración, reforzarían el apoyo de fondo; la escalada en Ormuz mantiene viva la demanda de refugio pese al dólar fuerte.",
         "id": "XAU",
-        "narrativa": "El calendario de EE. UU. profundiza su sesgo hacia un dólar más débil de lo esperado esta semana (-73), reforzado por el fuerte fallo de la confianza del consumidor (92,2, con el componente de expectativas ya en zona de riesgo de recesión según el propio Conference Board), lo que activa un apoyo adicional para el oro según la regla de datos muy débiles con miedo a recesión. El oro cotiza con fuerte volatilidad intradía entre mínimos y nuevos máximos, presionado por un dólar que se mantiene firme cerca de máximos de 21 meses y un rendimiento del bono a 10 años por encima del 5%, pero sostenido por la escalada de ataques y minas navales en el estrecho de Ormuz (dos petroleros más esta madrugada, además del misil contra la base de Kuwait) y ahora también por el miedo a una desaceleración del consumo en EE. UU. El tono hawkish de Warsh sigue siendo un techo relevante, mientras Bessent defiende la hegemonía del dólar a largo plazo.",
+        "narrativa": "El calendario de EE. UU. mantiene su sesgo hacia un dólar más débil de lo esperado esta semana (-73), reforzado por el fuerte fallo de la confianza del consumidor (92,2, con el componente de expectativas ya en zona de riesgo de recesión según el propio Conference Board), lo que activa un apoyo adicional para el oro según la regla de datos muy débiles con miedo a recesión. El oro marcó un nuevo máximo histórico de madrugada por la escalada en Ormuz y Kuwait antes de corregir brevemente por debajo de 3.600 $ en la apertura europea, con fuerte volatilidad intradía; el dólar se mantiene firme cerca de máximos de 21 meses y el bono a 10 años por encima del 5%, pero la escalada de ataques y minas navales en el estrecho de Ormuz y el miedo a una desaceleración del consumo en EE. UU. sostienen la demanda de refugio. El tono hawkish de Warsh y la subida de tipos del BCE siguen siendo un techo relevante, mientras Bessent defiende la hegemonía del dólar a largo plazo.",
         "score": 51,
         "scoreInicial": 36,
         "sesgo": "alcista"
       },
       {
-        "cambio": "30 -> 14 (-16): bitcoin sigue débil en torno a 44.800 $ con el índice Fear & Greed en 12 (miedo extremo) y renovadas salidas de ETF; la fuerte caída de la confianza del consumidor (92,2) activa la lectura de 'dato muy débil con miedo a recesión', bajista y no alcista para el activo pese al balance del dólar más débil de lo esperado.",
+        "cambio": "30 -> 14 (-16): bitcoin sigue débil en torno a 45.200 $ con renovadas salidas de ETF; la fuerte caída de la confianza del consumidor (92,2) activa la lectura de 'dato muy débil con miedo a recesión', bajista y no alcista para el activo pese al balance del dólar más débil de lo esperado.",
         "expectativa": "El vencimiento de opciones de 9.900 M$ del 25 de diciembre y la persistencia del miedo extremo limitan el recorrido a corto plazo pese al apoyo indirecto del calendario.",
         "id": "BTC",
-        "narrativa": "El calendario ofrece en teoría un soporte indirecto para bitcoin esta semana (balance del dólar en -73), pero la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) activa la regla de datos muy débiles con miedo a recesión, que en bitcoin pesa como bajista y no como alivio. Bitcoin se mantiene débil en torno a 44.800 $, con el índice Fear & Greed en 12 (miedo extremo) y renovadas salidas de los ETF spot de EE. UU. antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre. El tono hawkish de Warsh y la fricción política de fondo (ajuste -14) siguen siendo el principal lastre.",
+        "narrativa": "El calendario ofrece en teoría un soporte indirecto para bitcoin esta semana (balance del dólar en -73), pero la fuerte sorpresa a la baja de la confianza del consumidor (92,2, con expectativas en zona de riesgo de recesión) activa la regla de datos muy débiles con miedo a recesión, que en bitcoin pesa como bajista y no como alivio. Bitcoin se mantiene en torno a 45.200 $, con salidas de ETF antes del vencimiento de opciones de 9.900 M$ del 25 de diciembre. El tono hawkish de Warsh y la fricción política de fondo (ajuste -14) siguen siendo el principal lastre.",
         "score": 14,
         "scoreInicial": 37,
         "sesgo": "neutral"
       },
       {
-        "cambio": "33 -> 36 (+3): el balance del dólar del calendario se profundiza a -73 tras el fuerte fallo de la confianza del consumidor, aunque el euro se mantiene débil en torno a 1,0685 $ con el bono a 10 años de EE. UU. por encima del 5%.",
+        "cambio": "33 -> 36 (+3): el balance del dólar del calendario se mantiene en -73 tras el fuerte fallo de la confianza del consumidor, aunque el euro se mantiene débil en torno a 1,068-1,071 $ con el bono a 10 años de EE. UU. por encima del 5%.",
         "expectativa": "El PCE subyacente de mañana es la próxima cita clave para el dólar; la eurozona no tiene datos de alto o medio impacto hasta la CPI flash del 6 de enero de 2027.",
         "id": "EURUSD",
-        "narrativa": "El calendario de EE. UU. profundiza su sesgo hacia un dólar más débil de lo esperado (-73, desde -70) tras el fuerte fallo de la confianza del consumidor, mientras la eurozona no tiene citas de alto o medio impacto hasta la CPI flash del 6 de enero de 2027. El euro se mantiene no obstante débil, en torno a 1,0685 $, porque el mercado sigue priorizando el rendimiento del bono a 10 años de EE. UU. por encima del 5% y el tono hawkish de Warsh (98,5% de probabilidad de subida el 27 de enero) frente a un BCE que ya subió tipos el 17-dic sin comprometerse con una senda concreta y que pierde a Lagarde el 7 de febrero de 2027.",
+        "narrativa": "El calendario de EE. UU. mantiene su sesgo hacia un dólar más débil de lo esperado (-73) tras el fuerte fallo de la confianza del consumidor, mientras la eurozona no tiene citas de alto o medio impacto hasta la CPI flash del 6 de enero de 2027. El euro se mantiene no obstante débil, en torno a 1,068-1,071 $, porque el mercado sigue priorizando el rendimiento del bono a 10 años de EE. UU. por encima del 5% y el tono hawkish de Warsh (98,5% de probabilidad de subida el 27 de enero) frente a un BCE que ya subió tipos el 17-dic (Lagarde: 'nubes de incertidumbre') sin comprometerse con una senda concreta y que pierde a Lagarde el 7 de febrero de 2027.",
         "score": 36,
         "scoreInicial": 35,
         "sesgo": "alcista"
       },
       {
-        "cambio": "56 -> 54 (-2): la escalada en el estrecho de Ormuz se agrava de nuevo (dos petroleros más alcanzados por minas esta madrugada, además del misil contra la base de Kuwait), mientras el balance del dólar del calendario, aunque más débil, pesa poco frente al riesgo geopolítico.",
-        "expectativa": "El PIB del T3 de mañana es un apoyo menor de fondo; el precio sigue dominado por la escalada de ataques y minas navales en el estrecho de Ormuz, ya la semana con más ataques a buques desde que empezó el conflicto.",
+        "cambio": "56 -> 54 (-2): la escalada en el estrecho de Ormuz se agrava de nuevo (nuevos petroleros alcanzados por minas, además del misil contra la base de Kuwait), mientras el balance del dólar del calendario, aunque más débil, pesa poco frente al riesgo geopolítico.",
+        "expectativa": "El PIB del T3 de mañana es un apoyo menor de fondo; el precio sigue dominado por la escalada de ataques y minas navales en el estrecho de Ormuz.",
         "id": "WTI",
-        "narrativa": "El balance del calendario de EE. UU. es un apoyo menor de fondo al crudo esta semana (dólar más débil de lo esperado, -73), con un peso medio (0,55) frente al dominio claro de la escalada en el estrecho de Ormuz: el IRGC denuncia esta madrugada dos petroleros más alcanzados por minas navales, sumándose a una semana ya con más de una decena de ataques a buques, además del misil lanzado contra la base de Ali Al Salem en Kuwait. El ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito, reforzando el sesgo alcista, mientras la oferta de Trump de más crudo a China sigue siendo el único contrapeso bajista relevante.",
+        "narrativa": "El balance del calendario de EE. UU. es un apoyo menor de fondo al crudo esta semana (dólar más débil de lo esperado, -73), con un peso medio (0,55) frente al dominio claro de la escalada en el estrecho de Ormuz: el IRGC denuncia nuevos petroleros alcanzados por minas navales, sumándose a una semana ya con más de una decena de ataques a buques, además del misil lanzado contra la base de Ali Al Salem en Kuwait. El crudo sube en torno a un 3% hoy, rondando los 80 $ el barril. El ministro saudí de energía descarta nuevas cuotas OPEP+ hasta resolver la seguridad del tránsito, reforzando el sesgo alcista, mientras la oferta de Trump de más crudo a China sigue siendo el único contrapeso bajista relevante.",
         "score": 54,
         "scoreInicial": 47,
         "sesgo": "alcista"
@@ -1333,7 +1329,7 @@
         "WTI": 36,
         "XAU": 73
       },
-      "actualizado": "2026-12-22T15:55:00Z",
+      "actualizado": "2026-12-22T19:45:00Z",
       "dolar": -73,
       "dolarEsperado": -73,
       "euro": 0
@@ -1377,7 +1373,7 @@
               "WTI": "bajista",
               "XAU": "alcista"
             },
-            "nota": "Deterioro brusco del ánimo del consumidor; cumplido (92,2). Con el componente de expectativas ya por debajo del umbral de recesión del Conference Board (80), se activa la regla de 'dato muy débil con miedo a recesión': en vez del alivio habitual para la renta variable, el resultado es bajista para el S&P 500, el Nasdaq 100, bitcoin y el WTI, y alcista solo para el oro (refugio) y, por dólar más débil de lo esperado, para el euro."
+            "nota": "Deterioro brusco del ánimo del consumidor; cumplido (92,2). Con expectativas por debajo del umbral de recesión, se activa la regla de 'dato muy débil con miedo a recesión': bajista para renta variable, bitcoin y WTI, alcista para oro y euro."
           }
         ],
         "estado": "publicado",
@@ -1386,12 +1382,13 @@
         "fecha": "2026-12-22",
         "horaUtc": "15:00",
         "impacto": "alto",
-        "lectura": "Se cumple el escenario de caída fuerte (92,2, por debajo de 97-98), pero con un matiz bajista para la renta variable: el componente de expectativas (73,8) cae por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión, por lo que aplica la regla de 'dato muy débil con miedo a recesión' en vez del alivio habitual de un dato flojo. El mercado ya lo refleja: el S&P 500 corta su racha de cuatro sesiones alcistas (-0,59%) y el Nasdaq 100 profundiza su caída (-1,64%), agravada además por la ley de controles a la exportación de chips a China.",
+        "lectura": "Se cumple el escenario de caída fuerte (92,2, por debajo de 97-98), pero con un matiz bajista para la renta variable: el componente de expectativas (73,8) cae por debajo del umbral de 80 que el propio Conference Board asocia a riesgo de recesión, por lo que aplica la regla de 'dato muy débil con miedo a recesión' en vez del alivio habitual de un dato flojo. El mercado ya lo refleja: el S&P 500 y el Nasdaq 100 se mantienen con pérdidas, agravadas por la ley de controles a la exportación de chips a China.",
         "ocurrido": true,
         "pais": "EE. UU.",
         "previsto": "101,5-102,0 (consenso de previsiones semanales)"
       },
       {
+        "actual": null,
         "anterior": "4,3% anualizado (segunda estimación, revisada desde el 3,4% preliminar)",
         "casos": [
           {
@@ -1441,6 +1438,7 @@
         "previsto": "4,3% anualizado (consenso, sin cambios)"
       },
       {
+        "actual": null,
         "anterior": "0,3% m/m / 3,8% a/a (octubre)",
         "casos": [
           {
@@ -1490,6 +1488,7 @@
         "previsto": "0,0% m/m / 3,6% a/a (consenso; Oxford Economics apunta a 3,7% a/a)"
       },
       {
+        "actual": null,
         "anterior": "0,3% m/m / 3,3% a/a (octubre)",
         "casos": [
           {
@@ -1539,13 +1538,13 @@
         "previsto": "0,2% m/m / 3,4% a/a (consenso; Wells Fargo apunta a +0,23% m/m, Pantheon a +0,26% m/m)"
       }
     ],
-    "narrativa": "La confianza del consumidor del Conference Board se hunde hoy a 92,2 en diciembre, muy por debajo del consenso (101,5-102,0) y de la revisión de noviembre (102,4, antes 103,3), profundizando el balance del dólar del calendario de la semana a -73 (desde -70): el componente de expectativas (73,8) cae por debajo del umbral de 80 que el Conference Board asocia a riesgo de recesión. El PCE subyacente de mañana (consenso interanual 3,4%) y el PIB final del T3 siguen siendo las citas que más pesan en lo que resta de semana, en un tramo navideño de liquidez fina. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$); la gamma del motor se mantiene positiva en ambos índices. La escalada en el estrecho de Ormuz (dos petroleros más minados esta madrugada, además del misil contra la base de Kuwait) y la ley de controles a chips a China -aprobada en la Cámara y pendiente de la firma de Trump, con China (MOFCOM) advirtiendo represalias- mantienen el ajuste político en -14.",
+    "narrativa": "La confianza del consumidor del Conference Board se hundió hoy a 92,2 en diciembre, muy por debajo del consenso (101,5-102,0) y de la revisión de noviembre (102,4, antes 103,3), dejando el balance del dólar del calendario de la semana en -73: el componente de expectativas (73,8) cae por debajo del umbral de 80 que el Conference Board asocia a riesgo de recesión. El PCE subyacente de mañana (consenso interanual 3,4%) y el PIB final del T3 siguen siendo las citas que más pesan en lo que resta de semana, en un tramo navideño de liquidez fina. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27 de enero) y la liquidez de la Fed seguía entrando en la última lectura conocida (+14.800 M$); la gamma del motor se mantiene positiva en ambos índices. La escalada en el estrecho de Ormuz (nuevos petroleros minados y el misil contra la base de Kuwait) y la ley de controles a chips a China -pendiente de la firma de Trump, con China (MOFCOM/Xi Jinping) advirtiendo represalias- mantienen el ajuste político en -14; la presidenta del BCE, Christine Lagarde, subió tipos el 17-dic citando 'nubes de incertidumbre'.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "El PCE subyacente (medida de inflación preferida de la Fed) y el PIB final del tercer trimestre son los datos clave de la semana, y la mayoría de las previsiones apunta en la misma dirección -desaceleración mensual frente a octubre, en confianza del consumidor, ingresos, pedidos de bienes duraderos y PCE-, pero es semana de Navidad con el viernes cerrado y liquidez muy fina, lo que puede amortiguar la reacción del mercado.",
     "rango": "21 de diciembre a 25 de diciembre de 2026",
     "slot": "semanal",
-    "updatedAt": "2026-12-22T15:55:00Z"
+    "updatedAt": "2026-12-22T19:45:00Z"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-22T19:18:56Z"
+  "updatedAt": "2026-12-22T20:16:00Z"
 }
