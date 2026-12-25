@@ -697,7 +697,7 @@
         "vencimientoCercano": "2026-12-28"
       },
       "id": "SPX",
-      "lectura": "Sesgo del día alcista (+26, antes +28): el motor mantiene la gamma recalculada a las 11:01 UTC (open interest del 23-dic), con gamma positiva de 11,14 mil M$ por 1% y el índice estimado en 7.435, entre el gamma flip (7.338) y el call wall (7.534). El mercado sigue cerrado por Navidad; el último cierre real, la sesión reducida de Nochebuena, dejó al índice subiendo un 0,7% hasta 7.430,93 puntos, su mejor racha de siete sesiones desde abril de 2025. El pequeño recorte en el score frente a la revisión anterior se debe a que Kevin Warsh respondió el 24-dic a la presión de la Casa Blanca para bajar tipos afirmando que 'la conducción de la política monetaria es independiente', lo que refuerza el tono hawkish (98,5% de probabilidad de subida el 27-ene según Kalshi) y lleva el ajuste político de -12 a -14; la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent) sigue siendo el principal soporte alcista, frente al riesgo residual en el estrecho de Ormuz.",
+      "lectura": "Sesgo del día alcista (+28, antes +26): el motor mantiene la gamma recalculada a las 11:01 UTC (open interest del 23-dic), con gamma positiva de 11,14 mil M$ por 1% y el índice estimado en 7.435, entre el gamma flip (7.338) y el call wall (7.534). El mercado sigue cerrado por Navidad; el último cierre real, la sesión reducida de Nochebuena, dejó al índice subiendo un 0,7% hasta 7.430,93 puntos, su mejor racha de siete sesiones desde abril de 2025. La subida en el score frente a la revisión anterior se debe a que Scott Bessent acusó hoy a la 'cúpula del IRGC, que se desmorona' de mentir sobre las minas en Ormuz y afirmó que el estrecho está abierto salvo para Irán, lo que mejora el ajuste político de -14 a -12; el tono hawkish de Kevin Warsh (independencia de la Fed, 98,5% de probabilidad de subida el 27-ene en Kalshi) y la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent, 23-dic) siguen siendo los principales factores de fondo.",
       "levels": {
         "callWall": 7534,
         "gammaFlip": 7338,
@@ -707,10 +707,10 @@
       "name": "S&P 500",
       "netGex": "positiva (11,14 mil M$ por 1 %), calculado por NanoFx con Alpaca (SPY, open interest del 2026-12-23)",
       "pcrOI": 0.7,
-      "precio": 740.08,
+      "precio": 7435,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 26,
+      "score": 28,
       "sesgo": "alcista",
       "spot": 7431
     },
@@ -929,7 +929,7 @@
         "vencimientoCercano": "2026-12-28"
       },
       "id": "NDX",
-      "lectura": "Sesgo del día alcista (+18, antes +20), el más frágil de los dos: el índice estimado (27.973) sigue prácticamente pegado tanto al call wall como al put wall (27.980), con gamma positiva fina (3,29 mil M$ por 1%). El mercado sigue cerrado por Navidad; el último cierre real dejó al Nasdaq Composite subiendo en torno a un 0,6%, aunque el índice de semiconductores de Filadelfia retrocedió un 0,9%. El recorte del score refleja la misma razón que en el S&P 500: Kevin Warsh afirmó el 24-dic que 'la conducción de la política monetaria es independiente' en respuesta a la presión de la Casa Blanca para bajar tipos, lo que lleva el ajuste político de -12 a -14. Nvidia lidera el rebote de los semiconductores y la tregua comercial ampliada con China (Bessent) alivia parte del riesgo regulatorio, aunque Trump sigue sin firmar la ley de controles a la exportación de chips ('we'll see') y el PCE subyacente (3,4% a/a, máximo desde 2023) mantiene vivo el sesgo hawkish de Warsh.",
+      "lectura": "Sesgo del día alcista (+20, antes +18), el más frágil de los dos: el índice estimado (27.973) sigue prácticamente pegado tanto al call wall como al put wall (27.980), con gamma positiva fina (3,29 mil M$ por 1%). El mercado sigue cerrado por Navidad; el último cierre real dejó al Nasdaq Composite subiendo en torno a un 0,6%, aunque el índice de semiconductores de Filadelfia retrocedió un 0,9%. La mejora del score responde, como en el S&P 500, a que Scott Bessent desmintió hoy las minas en Ormuz reclamadas por el IRGC, lo que lleva el ajuste político de -14 a -12; persiste de fondo el tono hawkish de Warsh y la incógnita sobre si Trump firma la ley de controles a la exportación de chips ('we'll see'), con el PCE subyacente (3,4% a/a, máximo desde 2023) manteniendo vivo el sesgo hawkish.",
       "levels": {
         "callWall": 27980,
         "gammaFlip": 27498,
@@ -939,10 +939,10 @@
       "name": "Nasdaq 100",
       "netGex": "positiva (3,29 mil M$ por 1 %), calculado por NanoFx con Alpaca (QQQ, open interest del 2026-12-23)",
       "pcrOI": 0.82,
-      "precio": 679.83,
+      "precio": 27973,
       "regime": "positiva",
       "regimen": "positiva",
-      "score": 18,
+      "score": 20,
       "sesgo": "alcista",
       "spot": 27995
     }
@@ -1083,6 +1083,20 @@
   "noticias": [
     {
       "activos": {
+        "NQ": "alcista",
+        "SPX": "alcista",
+        "WTI": "bajista",
+        "XAU": "bajista"
+      },
+      "fuente": "ANI News",
+      "impacto": "alto",
+      "resumen": "El secretario del Tesoro dice que la 'cúpula del IRGC, que se desmorona' miente sobre que los petroleros golpearon minas en Ormuz, y que el estrecho está abierto para todos salvo para Irán.",
+      "titular": "Bessent acusa al IRGC de 'mentir' sobre las minas en el estrecho de Ormuz",
+      "ts": "2026-12-25T01:07:00Z",
+      "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
+    },
+    {
+      "activos": {
         "NQ": "bajista",
         "SPX": "bajista"
       },
@@ -1133,7 +1147,7 @@
       },
       "fuente": "KuCoin",
       "impacto": "medio",
-      "resumen": "BTC tocó un máximo intradía de 49.945 $ y cedió a unos 49.300 $ tras liquidarse 162,6 millones $ en posiciones (mayoría cortas) en las 24 horas hasta las 05:05 UTC.",
+      "resumen": "BTC tocó un máximo intradía de 49.945 $ y cedió a unos 49.300 $ tras liquidarse 162,6 millones $ en posiciones (mayoría cortos) en las 24 horas hasta las 05:05 UTC.",
       "titular": "Bitcoin roza los 50.000 $ y liquida 162,6 millones $ en cortos antes de caer a 49.300 $",
       "ts": "2026-12-25T05:05:00Z",
       "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
@@ -1245,17 +1259,6 @@
       "titular": "El euro recupera terreno hacia 1,0700 mientras el rally del dólar pierde fuelle",
       "ts": "2026-12-24T14:35:00Z",
       "url": "https://www.fxstreet.com/news/euro-climbs-toward-10700-as-us-dollar-rally-stalls-202612241435"
-    },
-    {
-      "activos": {
-        "XAU": "neutral"
-      },
-      "fuente": "CNBC / Trading Economics / Yahoo Finance",
-      "impacto": "bajo",
-      "resumen": "Las cotizaciones de la mañana oscilan entre 3.622 $ (Trading Economics, -0,05 %) y 3.647 $ (Yahoo/USA Today, +0,84 %), sin dirección clara tras el PCE subyacente y con la escalada en Ormuz de fondo.",
-      "titular": "El oro cotiza entre 3.620 y 3.650 $ la onza, sin dirección clara antes del fin de año",
-      "ts": "2026-12-24T13:30:00Z",
-      "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-24-2026/"
     }
   ],
   "odte": {
@@ -1294,8 +1297,8 @@
     "lectura": "Al estar el mercado cerrado por Navidad, el motor sigue estimando, con base en gamma (cálculo de las 11:01 UTC del 25-dic), los niveles para el próximo vencimiento, el lunes 28 de diciembre: en el S&P 500, call wall en 7.434, put wall en 7.364 y max pain en 7.283 (put/call OI 0,60); en el Nasdaq 100, call wall en 27.980, put wall en 27.568 y max pain en 27.527 (put/call OI 0,95, sesgo hacia las puts). El mercado permanece cerrado hasta el lunes."
   },
   "politica": {
-    "actualizado": "2026-12-25T13:48:44Z",
-    "ajuste": -14,
+    "actualizado": "2026-12-25T15:48:40Z",
+    "ajuste": -12,
     "declaraciones": [
       {
         "dicho": "Dice que EE. UU. controla el petróleo iraní y el estrecho de Ormuz; avisa a Irán que 'no durará mucho'.",
@@ -1306,12 +1309,12 @@
         "url": "https://gulfnews.com/world/mena/trump-we-control-iran-oil-hormuz-war-nears-tremendous-victory-how-iran-uses-iraqs-name-to-secretly-sell-oil-1.500795637"
       },
       {
-        "dicho": "Afirma que la política monetaria es independiente, tras conocerse la presión de la Casa Blanca para bajar tipos.",
-        "efecto": "bajista",
-        "fuente": "The Motley Fool / CNBC",
-        "quien": "Kevin Warsh",
-        "ts": "2026-12-24T00:00:00Z",
-        "url": "https://www.fool.com/investing/2026/12/24/fed-chair-kevin-warsh-took-7-word-jab-at-donald-trump-over-interest-rates-wall-street-pay-attention/"
+        "dicho": "Acusa a la 'cúpula del IRGC, que se desmorona' de mentir sobre minas en Ormuz; dice que el estrecho está abierto salvo para Irán.",
+        "efecto": "alcista",
+        "fuente": "ANI News",
+        "quien": "Scott Bessent",
+        "ts": "2026-12-25T01:07:00Z",
+        "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
       },
       {
         "dicho": "Afirma haber destruido un dron naval no tripulado de EE. UU. cerca del estrecho de Ormuz.",
@@ -1330,16 +1333,16 @@
         "url": "https://www.aninews.in/news/world/us/biggest-problem-isnt-china-its-the-fed-trump-escalates-clash-with-central-bank-over-interest-rate-hikes20261224062327/"
       },
       {
-        "dicho": "Anuncia con el USTR la ampliación de la tregua comercial con China hasta julio de 2027.",
-        "efecto": "alcista",
-        "fuente": "Investing.com",
-        "quien": "Scott Bessent",
-        "ts": "2026-12-23T20:45:00Z",
-        "url": "https://uk.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5051246"
+        "dicho": "Afirma que la política monetaria es independiente, tras conocerse la presión de la Casa Blanca para bajar tipos.",
+        "efecto": "bajista",
+        "fuente": "The Motley Fool / CNBC",
+        "quien": "Kevin Warsh",
+        "ts": "2026-12-24T00:00:00Z",
+        "url": "https://www.fool.com/investing/2026/12/24/fed-chair-kevin-warsh-took-7-word-jab-at-donald-trump-over-interest-rates-wall-street-pay-attention/"
       }
     ],
     "efecto": "mixto",
-    "lectura": "Revisión a las 13:48 UTC del 25 de diciembre (mercados cerrados por Navidad): sin novedades verificadas desde la revisión de las 12:52 UTC. Se mantiene como última novedad que Kevin Warsh respondió el 24-dic a la presión directa de la Casa Blanca -la asesora Natalie Harp envió correos a miembros del FOMC pidiendo bajar tipos- afirmando que 'la conducción de la política monetaria es independiente', lo que refuerza el tono hawkish ya descontado por Kalshi (98,5% de probabilidad de subida el 27-ene) y mantiene el ajuste político en -14 (mixto); el catalizador alcista dominante sigue siendo la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent), frente al tono hawkish de Warsh y el riesgo residual en el estrecho de Ormuz, donde el IRGC mantiene sin verificación independiente de CENTCOM su reclamo de tanques dañados y un dron de EE. UU. destruido.",
+    "lectura": "Revisión a las 15:48 UTC del 25 de diciembre (mercados cerrados por Navidad, reabren el lunes 28): Scott Bessent acusa a la 'cúpula del IRGC, que se desmorona' de mentir sobre las minas en el estrecho de Ormuz y afirma que el estrecho está abierto para todos salvo para Irán, lo que reduce algo la prima de riesgo geopolítico que sostenía al petróleo y al oro; el ajuste político mejora de -14 a -12 (mixto). Se mantiene de fondo el tono hawkish de Kevin Warsh, que el 24-dic reafirmó la independencia de la Fed frente a la presión de la Casa Blanca (Kalshi: 98,5% de probabilidad de subida el 27-ene), mientras la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent, 23-dic) sigue siendo el principal soporte alcista estructural; CENTCOM continúa sin confirmar los reclamos del IRGC sobre petroleros dañados.",
     "personas": [
       {
         "cargo": "Presidente de EE. UU.",
@@ -1360,10 +1363,10 @@
       {
         "cargo": "Secretario del Tesoro de EE. UU.",
         "efecto": "alcista",
-        "postura": "Anuncia con el USTR la ampliación de la tregua comercial con China seis meses, hasta el 10 de julio de 2027.",
+        "postura": "Acusa a la cúpula del IRGC, 'que se desmorona', de mentir sobre minas en Ormuz: dice que el estrecho está abierto salvo para Irán.",
         "quien": "Scott Bessent",
-        "ts": "2026-12-23T20:45:00Z",
-        "url": "https://uk.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5051246"
+        "ts": "2026-12-25T01:07:00Z",
+        "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
       },
       {
         "cargo": "Presidente de China",
@@ -1384,71 +1387,72 @@
       {
         "cargo": "Fuerzas armadas de Irán",
         "efecto": "bajista",
-        "postura": "Reivindica el hundimiento de once petroleros por minas en 48 horas y la destrucción de un dron naval de EE. UU. cerca de Ormuz, sin confirmación de CENTCOM.",
+        "postura": "Reivindica el hundimiento de once petroleros por minas en 48 horas y la destrucción de un dron de EE. UU. cerca de Ormuz; Bessent lo desmiente, sin confirmación de CENTCOM.",
         "quien": "Guardia Revolucionaria de Irán (IRGC)",
         "ts": "2026-12-24T20:00:00Z",
         "url": "https://tldrdailynews.com/news/world/world/iran-claims-11-tankers-hit-by-mines-in-hormuz-as-us-drone-destroyed-ncccx1q9nz"
       }
     ]
   },
-  "resumen": "Son las 13:48 UTC (13:48 Canarias / 08:48 Nueva York) del viernes 25 de diciembre de 2026: los mercados de EE. UU., Reino Unido, Europa, Canadá y Australia siguen cerrados por Navidad (EE. UU. reabre el lunes 28). Revisión macro completa sin cambios materiales frente a la anterior (12:52 UTC): no hay nuevas declaraciones verificadas de Trump, Kevin Warsh o Scott Bessent, ni novedades confirmadas en el estrecho de Ormuz (CENTCOM sigue sin corroborar los reclamos del IRGC); se confirma con el calendario oficial de la Reserva Federal que las actas del FOMC del 8-9 de diciembre se publican el 30 de diciembre a las 19:00 UTC (14:00 hora del Este). El último cierre real, la sesión reducida de Nochebuena, dejó al S&P 500 subiendo un 0,7% hasta 7.430,93 puntos y al Dow Jones en máximo histórico (50.539,15, +0,9%); en la semana el S&P 500 sube un 1,8% y el Nasdaq Composite un 1,2%. Bitcoin se mantiene por encima de los 49.000-50.000 $, recuperando ese nivel por primera vez desde el 9 de diciembre. La gamma del motor sigue amplia y positiva en ambos índices (SPX +26, NDX +18, ambos alcistas); Kalshi sin cambios (98,5% de probabilidad de subida de tipos el 27-ene). El balance del dólar del calendario semanal se mantiene en -42 (dólar débil) con dólar esperado en -68; no hay más datos del calendario hasta el lunes 28 (festivo hoy).",
+  "resumen": "Son las 15:48 UTC (15:48 Canarias / 10:48 Nueva York) del viernes 25 de diciembre de 2026: los mercados de EE. UU., Reino Unido, Europa, Canadá y Australia siguen cerrados por Navidad (EE. UU. reabre el lunes 28). Novedad desde la última revisión (15:16 UTC): Scott Bessent acusa a la 'cúpula del IRGC, que se desmorona' de mentir sobre las minas en el estrecho de Ormuz y dice que el estrecho está abierto salvo para Irán, lo que reduce algo la prima de riesgo geopolítico sobre petróleo y oro; el ajuste político mejora de -14 a -12 (mixto). El último cierre real, la sesión reducida de Nochebuena, dejó al S&P 500 subiendo un 0,7% hasta 7.430,93 puntos y al Dow Jones en máximo histórico (50.539,15, +0,9%); en la semana el S&P 500 sube un 1,8% y el Nasdaq Composite un 1,2%. Bitcoin se mantiene por encima de los 49.000-50.000 $. La gamma del motor sigue amplia y positiva en ambos índices (SPX +28, NDX +20, ambos alcistas); Kalshi sin cambios (98,5% de probabilidad de subida de tipos el 27-ene). El balance del dólar del calendario semanal se mantiene en -42 (dólar débil) con dólar esperado en -68; no hay más datos del calendario hasta el lunes 28 (festivo hoy).",
   "semana": {
     "activos": [
       {
-        "cambio": "Pequeño recorte (31→29) frente a la revisión anterior: Kevin Warsh respondió el 24-dic a la presión de la Casa Blanca para bajar tipos afirmando que la política monetaria es independiente, lo que refuerza el tono hawkish y lleva el ajuste político de -12 a -14. El balance del calendario (-42, dólar débil) no cambia.",
-        "expectativa": "Semana de liquidez fina por Navidad (viernes cerrado); sin más datos de alto impacto hasta las actas del FOMC del 30-dic, el foco pasa a si Trump firma o veta la ley de chips, a la postura de independencia de Warsh y a la escalada en Ormuz.",
+        "cambio": "Pequeño repunte (29→30): Scott Bessent desmintió hoy las minas iraníes en Ormuz reclamadas por el IRGC ('la cúpula del IRGC está mintiendo'), lo que mejora el ajuste político de -14 a -12; Kevin Warsh mantiene el tono hawkish de fondo tras reafirmar la independencia de la Fed el 24-dic.",
+        "expectativa": "Semana de liquidez fina por Navidad (viernes cerrado); sin más datos de alto impacto hasta las actas del FOMC del 30-dic, el foco pasa a si Trump firma o veta la ley de chips, al pulso Bessent-IRGC sobre Ormuz y a la postura de independencia de Warsh.",
         "id": "SPX",
-        "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023, pero en línea en su lectura mensual), el PIB del T3 confirmado en el 4,3% y unas peticiones de subsidio (181 mil, en línea) ya publicadas; el índice de la Fed de Richmond también salió en línea. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y el 24-dic respondió a la presión de la Casa Blanca para bajar tipos afirmando que la política monetaria es independiente, lo que endurece el ajuste político a -14 (mixto); la liquidez de la Fed sigue entrando (+14.800 M$ la última semana) y la gamma del motor se mantiene amplia (11,14 mil M$ por 1% en el S&P 500). Para el S&P 500, la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent) se suma al colchón de gamma como principal soporte, frente al riesgo residual en Ormuz; la sesión reducida de Nochebuena cerró con el índice subiendo un 0,7% hacia 7.431.",
-        "score": 29,
+        "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023, pero en línea en su lectura mensual), el PIB del T3 confirmado en el 4,3% y unas peticiones de subsidio (181 mil, en línea) ya publicadas; el índice de la Fed de Richmond también salió en línea. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) tras reafirmar el 24-dic la independencia de la Fed frente a la presión de la Casa Blanca; hoy Scott Bessent acusa al IRGC de mentir sobre las minas en Ormuz, lo que suaviza algo el ajuste político (-14→-12) y reduce la prima de riesgo geopolítico. La liquidez de la Fed sigue entrando (+14.800 M$ la última semana) y la gamma del motor se mantiene amplia (11,14 mil M$ por 1% en el S&P 500). Para el S&P 500, la ampliación de la tregua comercial con China hasta julio de 2027 (Bessent) se suma al colchón de gamma como principal soporte; la sesión reducida de Nochebuena cerró con el índice subiendo un 0,7% hacia 7.431.",
+        "score": 30,
         "scoreInicial": 58,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Pequeño recorte (22→20): misma razón que en el S&P 500 (independencia de la Fed reafirmada por Warsh), con el Nasdaq 100 cerrando pegado a su call wall y gamma algo más fina.",
-        "expectativa": "El catalizador más inmediato sigue siendo si Trump firma o veta la ley de controles a chips (mayoría de 331-0 suficiente para anular un veto) y la respuesta de China; la tregua ampliada reduce el riesgo de represalia inmediata.",
+        "cambio": "Pequeño repunte (20→21): misma razón que en el S&P 500 (Bessent desmiente las minas en Ormuz, ajuste político -14→-12), con el Nasdaq 100 cerrando pegado a su call wall y gamma algo más fina.",
+        "expectativa": "El catálisador más inmediato sigue siendo si Trump firma o veta la ley de controles a chips (mayoría de 331-0 suficiente para anular un veto) y la respuesta de China; la tregua ampliada reduce el riesgo de represalia inmediata.",
         "id": "NQ",
-        "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023) y el PIB del T3 confirmado en el 4,3%. Kevin Warsh mantiene un tono hawkish (98,5% de probabilidad de subida el 27-ene) y reafirmó el 24-dic la independencia de la Fed frente a la presión de la Casa Blanca, lo que lleva el ajuste político a -14 (mixto); la liquidez de la Fed sigue entrando (+14.800 M$) y la gamma del motor se mantiene amplia en ambos índices. El Nasdaq 100 cierra la sesión reducida prácticamente pegado a su call wall (27.980), el más sensible al riesgo regulatorio sobre semiconductores, aunque el rebote de los chips y el alivio comercial reducen la fragilidad de la lectura anterior.",
-        "score": 20,
+        "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023) y el PIB del T3 confirmado en el 4,3%. Kevin Warsh mantiene un tono hawkish (98,5% de probabilidad de subida el 27-ene) tras reafirmar el 24-dic la independencia de la Fed; hoy Bessent desmiente las minas iraníes en Ormuz reclamadas por el IRGC, lo que mejora el ajuste político a -12. La liquidez de la Fed sigue entrando (+14.800 M$) y la gamma del motor se mantiene amplia en ambos índices. El Nasdaq 100 cierra la sesión reducida prácticamente pegado a su call wall (27.980), el más sensible al riesgo regulatorio sobre semiconductores, aunque el rebote de los chips y el alivio comercial reducen la fragilidad de la lectura anterior.",
+        "score": 21,
         "scoreInicial": 51,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Sin cambios de fondo; la escalada en Ormuz sigue dando soporte de fondo al oro, atenuado por el antecedente de desmentidos de CENTCOM a reclamos similares; el endurecimiento del ajuste político (-12→-14) resta algo de recorrido.",
-        "expectativa": "La escalada de minas navales en Ormuz sigue siendo el principal soporte de fondo; un tono más duro de la Fed (Warsh reafirma independencia) y el alivio comercial limitan el recorrido al alza a corto plazo.",
+        "cambio": "Pequeño retroceso (29→27): Scott Bessent acusó hoy a la 'cúpula del IRGC, que se desmorona' de mentir sobre las minas en Ormuz, lo que reduce algo la prima de riesgo geopolítico que venía sosteniendo al oro; el ajuste político mejora de -14 a -12.",
+        "expectativa": "La disputa entre Bessent y el IRGC sobre si hay minas en Ormuz sigue siendo el principal foco de riesgo de fondo; un tono más duro de la Fed (Warsh reafirma independencia) y el alivio comercial limitan el recorrido al alza a corto plazo.",
         "id": "XAU",
-        "narrativa": "El balance del dólar del calendario sigue siendo favorable para los activos de riesgo (-42, dólar débil), pero Kevin Warsh reafirmó el 24-dic que la política monetaria es independiente frente a la presión de la Casa Blanca para bajar tipos, lo que endurece el ajuste político a -14 (mixto) y resta algo de soporte al oro como cobertura de tipos. El oro cotiza sin dirección clara entre 3.620 y 3.650 $ porque la escalada en Ormuz da soporte de fondo, mientras el alivio comercial reduce la demanda de refugio.",
-        "score": 29,
+        "narrativa": "El balance del dólar del calendario sigue siendo favorable para los activos de riesgo (-42, dólar débil), pero Kevin Warsh reafirmó el 24-dic que la política monetaria es independiente, lo que había endurecido el ajuste político a -14; hoy Bessent acusa al IRGC de mentir sobre las minas en Ormuz y afirma que el estrecho está abierto salvo para Irán, lo que mejora el ajuste a -12 y resta algo de soporte geopolítico al oro como cobertura. El oro cotizaba sin dirección clara entre 3.620 y 3.650 $ el 24-dic; la escalada de reclamos del IRGC daba soporte de fondo, pero la desmentida de Bessent reduce la demanda de refugio por este factor concreto.",
+        "score": 27,
         "scoreInicial": 36,
         "sesgo": "alcista"
       },
       {
-        "cambio": "Sin cambios de fondo; bitcoin recupera los 50.000 $ por primera vez desde el 9-dic (281,7 M$ de entradas en ETF en Nochebuena), pero el endurecimiento del ajuste político (-12→-14) por la independencia reafirmada de Warsh resta algo de puntuación.",
+        "cambio": "Sin cambios de fondo; bitcoin recupera los 50.000 $ por primera vez desde el 9-dic (281,7 M$ de entradas en ETF en Nochebuena), pero el ajuste político (-14→-12) no es un catalizador directo para el activo.",
         "expectativa": "El vencimiento de opciones de unos 9.000-10.000 M$ del 25 de diciembre y el índice de miedo y codicia en mínimos (13-15) limitan el recorrido alcista a corto plazo pese a la recuperación de los 50.000 $.",
         "id": "BTC",
-        "narrativa": "El balance del dólar del calendario sigue siendo favorable (-42, dólar débil), pero la reafirmación de independencia de Warsh (24-dic) endurece el ajuste político a -14 y no es un catalizador directo para el activo. Bitcoin recupera los 50.000 $ por primera vez desde el 9 de diciembre, con entradas netas de 281,7 M$ en los ETF al contado en Nochebuena, aunque el índice de miedo y codicia sigue en zona de miedo extremo.",
+        "narrativa": "El balance del dólar del calendario sigue siendo favorable (-42, dólar débil). Bitcoin recupera los 50.000 $ por primera vez desde el 9 de diciembre, con entradas netas de 281,7 M$ en los ETF al contado en Nochebuena, aunque el índice de miedo y codicia sigue en zona de miedo extremo.",
         "score": 10,
         "scoreInicial": 37,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sin cambios; el par se mantiene hacia 1,0695-1,0700 tras rozar mínimos del año en 1,0676; el endurecimiento del ajuste político (-12→-14) resta algo de soporte al euro.",
+        "cambio": "Sin cambios; el par se mantiene hacia 1,0695-1,0700 tras rozar mínimos del año en 1,0676; el ajuste político (-14→-12) no afecta de forma directa al euro.",
         "expectativa": "Sin citas propias de la eurozona esta semana; el BCE no vuelve a reunirse hasta finales de enero.",
         "id": "EURUSD",
-        "narrativa": "El balance del dólar del calendario sigue siendo favorable para el euro (-42, dólar débil), pero Warsh reafirmó el 24-dic la independencia de la Fed frente a la presión de Trump para bajar tipos, lo que endurece el ajuste político a -14 y sostiene algo el dólar. El par se mantiene hacia 1,0695-1,0700 tras rozar mínimos del año en 1,0676, con el rally del dólar perdiendo algo de fuelle.",
+        "narrativa": "El balance del dólar del calendario sigue siendo favorable para el euro (-42, dólar débil). El par se mantiene hacia 1,0695-1,0700 tras rozar mínimos del año en 1,0676, con el rally del dólar perdiendo algo de fuelle.",
         "score": 12,
         "scoreInicial": 35,
         "sesgo": "neutral"
       },
       {
-        "cambio": "Sin cambios; el crudo sigue presionado al alza por la escalada en Ormuz (IRGC reivindica un dron de EE. UU. destruido el 24-dic), aunque sin cifra confirmada hoy por ser festivo.",
-        "expectativa": "El precio sigue dominado por la escalada de ataques y minas navales en el estrecho de Ormuz y por si CENTCOM termina pronunciándose sobre los incidentes, así como por si Trump cambia su postura sobre una acción militar.",
+        "cambio": "Retroceso (15→11, pasa a neutral): Bessent desmiente hoy las minas iraníes en Ormuz reclamadas por el IRGC ('la cúpula del IRGC está mintiendo'; el estrecho está abierto salvo para Irán), lo que reduce la prima de riesgo geopolítico que sostenía al crudo; el ajuste político mejora de -14 a -12.",
+        "expectativa": "El precio sigue dominado por si CENTCOM termina pronunciándose sobre los incidentes de Ormuz y por la disputa pública Bessent-IRGC sobre si hay minas reales, así como por si Trump cambia su postura sobre una acción militar.",
         "id": "WTI",
-        "narrativa": "El balance del dólar del calendario sigue siendo favorable para las materias primas (-42, dólar débil), con el ajuste político en -14 (mixto) tras la reafirmación de independencia de Warsh. El crudo cerró el 23-dic en 81,29 $ (-3,6 %) tras que Trump descartara una acción militar inmediata sobre Irán; la escalada de esta semana (IRGC reivindica ahora once petroleros dañados y un dron de EE. UU. destruido en 48 horas, sin confirmación de CENTCOM) apunta a presión alcista de fondo, atenuada por el antecedente de desmentidos de CENTCOM a reclamos similares.",
-        "score": 15,
+        "narrativa": "El balance del dólar del calendario sigue siendo favorable para las materias primas (-42, dólar débil), con el ajuste político mejorando a -12 tras que Bessent acusara hoy al IRGC de mentir sobre las minas en Ormuz y afirmara que el estrecho está abierto salvo para Irán. El crudo cerró el 23-dic en 81,29 $ (-3,6 %) tras que Trump descartara una acción militar inmediata sobre Irán; la disputa pública entre Washington y el IRGC sobre si los reclamos de minas son reales reduce algo la prima de riesgo de fondo, atenuada también por el antecedente de desmentidos de CENTCOM a reclamos similares.",
+        "score": 11,
         "scoreInicial": 47,
-        "sesgo": "alcista"
+        "sesgo": "neutral"
       }
     ],
+    "actualizado": "2026-12-25T15:48:40Z",
     "calendarioSesgo": {
       "activos": {
         "BTC": 34,
@@ -1677,12 +1681,12 @@
         "previsto": "0,2% m/m / 3,4% a/a (consenso)"
       }
     ],
-    "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023, pero en línea en su lectura mensual), el PIB del T3 confirmado en el 4,3% y unas peticiones de subsidio (181 mil, en línea) ya publicadas. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y el 24-dic respondió a la presión de la Casa Blanca -correos de la asesora Natalie Harp a miembros del FOMC- afirmando que la política monetaria es independiente, lo que endurece el ajuste político de -12 a -14 (mixto); la liquidez de la Fed sigue entrando (+14.800 M$) y la gamma del motor se mantiene amplia en ambos índices. La ampliación de la tregua comercial con China (Bessent) sigue dando soporte, frente al riesgo residual de Ormuz, cuyos reclamos de minas del IRGC CENTCOM nunca ha confirmado.",
+    "narrativa": "El balance del dólar del calendario de esta semana sigue siendo favorable para los activos de riesgo (-42, dólar débil) tras el PCE subyacente (3,4% interanual, máximo desde 2023, pero en línea en su lectura mensual), el PIB del T3 confirmado en el 4,3% y unas peticiones de subsidio (181 mil, en línea) ya publicadas. Kevin Warsh mantiene un tono hawkish (Kalshi: 98,5% de probabilidad de subida el 27-ene) y el 24-dic reafirmó la independencia de la Fed frente a la presión de la Casa Blanca, lo que llevó el ajuste político a -14; hoy (25-dic) Scott Bessent acusa a la 'cúpula del IRGC, que se desmorona' de mentir sobre minas en Ormuz, lo que mejora el ajuste político a -12 y reduce algo la prima de riesgo geopolítico. La liquidez de la Fed sigue entrando (+14.800 M$) y la gamma del motor se mantiene amplia en ambos índices. La ampliación de la tregua comercial con China (Bessent, 23-dic) sigue dando soporte estructural, frente al riesgo residual de Ormuz, cuyos reclamos de minas del IRGC CENTCOM nunca ha confirmado.",
     "pesoCalendario": 0.55,
     "pesoMotivo": "El PCE subyacente (medida de inflación preferida de la Fed) y el PIB final del tercer trimestre son los datos clave de la semana, y la mayoría de las previsiones apunta en la misma dirección -desaceleración mensual frente a octubre, en confianza del consumidor, ingresos, pedidos de bienes duraderos y PCE-, pero es semana de Navidad con el viernes cerrado y liquidez muy fina, lo que puede amortiguar la reacción del mercado.",
     "rango": "21 de diciembre a 25 de diciembre de 2026",
     "slot": "semanal"
   },
   "slot": "rapida",
-  "updatedAt": "2026-12-25T15:16:00Z"
+  "updatedAt": "2026-12-25T16:18:00Z"
 }
