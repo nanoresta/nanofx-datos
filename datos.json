@@ -1,6 +1,8 @@
 {
- "generado": "2026-12-27T15:18:57Z",
- "errores": [],
+ "generado": "2026-12-27T16:23:47Z",
+ "errores": [
+  "liquidez: list index out of range"
+ ],
  "fed": [
   {
    "fecha": "2027-01-27",
@@ -24,137 +26,6 @@
    "tasaImplicita": 4.53
   }
  ],
- "liquidez": {
-  "fecha": "2026-12-16",
-  "fechaPrev": "2026-12-09",
-  "fecha4": "2026-11-18",
-  "fuente": "Reserva Federal (H.4.1 y operaciones diarias) vía FRED",
-  "neta": 5890.1,
-  "dNeta": 14.8,
-  "d4": 65.5,
-  "balance": 6749.7,
-  "dBalance": 6.6,
-  "tga": 849.7,
-  "dTga": -17.8,
-  "rrp": 9.9,
-  "dRrp": 9.6,
-  "reservas": 2995.7,
-  "dReservas": 3.4,
-  "repo": 0.0,
-  "repoFecha": "2026-12-24",
-  "rrpHoy": 0.85,
-  "rrpFecha": "2026-12-24",
-  "serie": [
-   {
-    "fecha": "2026-06-17",
-    "neta": 5848.9
-   },
-   {
-    "fecha": "2026-06-24",
-    "neta": 5812.4
-   },
-   {
-    "fecha": "2026-07-01",
-    "neta": 5843.4
-   },
-   {
-    "fecha": "2026-07-08",
-    "neta": 5958.2
-   },
-   {
-    "fecha": "2026-07-15",
-    "neta": 5986.6
-   },
-   {
-    "fecha": "2026-07-22",
-    "neta": 5917.4
-   },
-   {
-    "fecha": "2026-07-29",
-    "neta": 5824.8
-   },
-   {
-    "fecha": "2026-08-05",
-    "neta": 5839.7
-   },
-   {
-    "fecha": "2026-08-12",
-    "neta": 5795.3
-   },
-   {
-    "fecha": "2026-08-19",
-    "neta": 5791.8
-   },
-   {
-    "fecha": "2026-08-26",
-    "neta": 5779.5
-   },
-   {
-    "fecha": "2026-09-02",
-    "neta": 5768.8
-   },
-   {
-    "fecha": "2026-09-09",
-    "neta": 5856.9
-   },
-   {
-    "fecha": "2026-09-16",
-    "neta": 5864.1
-   },
-   {
-    "fecha": "2026-09-23",
-    "neta": 5770.1
-   },
-   {
-    "fecha": "2026-09-30",
-    "neta": 5782.8
-   },
-   {
-    "fecha": "2026-10-07",
-    "neta": 5865.0
-   },
-   {
-    "fecha": "2026-10-14",
-    "neta": 5872.0
-   },
-   {
-    "fecha": "2026-10-21",
-    "neta": 5801.4
-   },
-   {
-    "fecha": "2026-10-28",
-    "neta": 5745.7
-   },
-   {
-    "fecha": "2026-11-04",
-    "neta": 5790.7
-   },
-   {
-    "fecha": "2026-11-11",
-    "neta": 5844.3
-   },
-   {
-    "fecha": "2026-11-18",
-    "neta": 5824.6
-   },
-   {
-    "fecha": "2026-11-25",
-    "neta": 5829.7
-   },
-   {
-    "fecha": "2026-12-02",
-    "neta": 5774.2
-   },
-   {
-    "fecha": "2026-12-09",
-    "neta": 5875.3
-   },
-   {
-    "fecha": "2026-12-16",
-    "neta": 5890.1
-   }
-  ]
- },
  "opciones": {
   "SPX": {
    "etf": "SPY",
@@ -168,7 +39,7 @@
    "pcrOI": 0.7,
    "callWall": 750.0,
    "putWall": 730.0,
-   "gammaFlip": 730.07,
+   "gammaFlip": 730.11,
    "maxPain": 725.0,
    "vencimientoCercano": "2026-12-28",
    "escalera": [
@@ -357,7 +228,7 @@
     "precio": 7435,
     "callWall": 7534,
     "putWall": 7333,
-    "gammaFlip": 7334,
+    "gammaFlip": 7335,
     "maxPain": 7283
    },
    "odte": {
@@ -390,7 +261,7 @@
    "pcrOI": 0.82,
    "callWall": 680.0,
    "putWall": 680.0,
-   "gammaFlip": 668.4,
+   "gammaFlip": 668.44,
    "maxPain": 669.0,
    "vencimientoCercano": "2026-12-28",
    "escalera": [
@@ -563,7 +434,7 @@
     "precio": 27973,
     "callWall": 27980,
     "putWall": 27980,
-    "gammaFlip": 27503,
+    "gammaFlip": 27504,
     "maxPain": 27527
    },
    "odte": {
@@ -585,10 +456,10 @@
    }
   },
   "fuente": "Calculado por NanoFx con Alpaca: open interest diario (OCC) y gamma del feed indicativo (≈15 min de retraso). Niveles del índice convertidos desde SPY/QQQ.",
-  "calculado": "2026-12-27T15:19:27Z"
+  "calculado": "2026-12-27T16:39:49Z"
  },
  "ciclo": {
-  "actualizado": "2026-12-27T15:20:00Z",
+  "actualizado": "2026-12-27T16:40:27Z",
   "total": 39,
   "fase": "Expansión",
   "cambio4": -3,
