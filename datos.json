@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T01:17:03Z",
+ "generado": "2026-12-31T01:48:05Z",
  "errores": [],
  "fed": [
   {
@@ -168,7 +168,7 @@
    "pcrOI": 0.84,
    "callWall": 750.0,
    "putWall": 730.0,
-   "gammaFlip": 731.32,
+   "gammaFlip": 731.34,
    "maxPain": 730.0,
    "vencimientoCercano": "2026-12-31",
    "escalera": [
@@ -386,7 +386,7 @@
    "pcrOI": 0.96,
    "callWall": 680.0,
    "putWall": 660.0,
-   "gammaFlip": 668.8,
+   "gammaFlip": 668.81,
    "maxPain": 669.0,
    "vencimientoCercano": "2026-12-31",
    "escalera": [
@@ -555,7 +555,7 @@
     "precio": 27547,
     "callWall": 27974,
     "putWall": 27151,
-    "gammaFlip": 27513,
+    "gammaFlip": 27514,
     "maxPain": 27522
    },
    "odte": {
@@ -577,15 +577,15 @@
    }
   },
   "fuente": "Calculado por NanoFx con Alpaca: open interest diario (OCC) y gamma del feed indicativo (≈15 min de retraso). Niveles del índice convertidos desde SPY/QQQ.",
-  "calculado": "2026-12-31T01:17:31Z"
+  "calculado": "2026-12-31T01:48:34Z"
  },
  "ciclo": {
-  "actualizado": "2026-12-31T01:18:01Z",
-  "total": 42,
+  "actualizado": "2026-12-31T01:49:03Z",
+  "total": 41,
   "fase": "Expansión",
-  "cambio4": 0,
-  "cambio13": -20,
-  "lectura": "Expansión (+42). Lo que más empuja a expansión: beneficios empresariales (EE. UU.). Lo más débil: petróleo (WTI).",
+  "cambio4": -1,
+  "cambio13": -21,
+  "lectura": "Expansión (+41). Lo que más empuja a expansión: beneficios empresariales (EE. UU.). Lo más débil: petróleo (WTI).",
   "indicadores": [
    {
     "id": "pib_bono",
@@ -651,10 +651,10 @@
     "id": "spx_m50",
     "n": "S&P 500 frente a su media de 50 semanas",
     "peso": 2,
-    "score": 23,
-    "valor": "7.393 · +1,8 % sobre la media",
+    "score": 12,
+    "valor": "7.331 · +1,0 % sobre la media",
     "nota": "Regla de largo plazo: por encima de la media exponencial de 50 semanas, tranquilidad; si la pierde, señal de salida.",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "frec": "a diario"
    },
    {
@@ -1339,7 +1339,7 @@
    },
    {
     "fecha": "2026-12-31",
-    "v": 42
+    "v": 41
    }
   ],
   "fuente": "FRED (Reserva Federal de St. Louis): GDP, DGS10, DFF, WALCL, WRESBAL, BAMLH0A0HYM2, BAMLHYH0A0HYM2TRIV, SP500, CP, TOTBKCR, FYFSGDA188S, PCOPPUSDM, DCOILWTICO",
